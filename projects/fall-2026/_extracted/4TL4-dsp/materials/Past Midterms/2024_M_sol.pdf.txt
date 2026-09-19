@@ -1,0 +1,380 @@
+--- p1 ---
+Given name: Family name:
+Student number :
+MCMASTER UNIVERSITY
+Department of Electrical and Computer Engineering
+COMP ENG 4TL4 and ECE 6TL4 (Digital Signal Processing)
+Instructor: Dr. Ratnasingham Tharmarasa
+MIDTERM TEST
+October 29, 2024
+Duration: 2 hours
+This is a closed book exam. No reference material of any kind i s permitted.
+This examination paper consists of 11 pages and 4 questions. You are responsible for
+ensuring that your copy of the paper is complete. Bring any discrep ancy to the attention
+of your invigilator. The number in brackets at the start of each que stion is the number of
+points the question is worth. Please write your name and student nu mber on this exam and
+the answer sheet.
+Answer all questions.
+Only a McMaster standard calculator (Casio FX-991 MS or MS Pl us) is permit-
+ted. Answer all questions on the Answer Sheet. This paper mus t be returned
+with your answers.
+For instructor’s use:
+Score
+1 (27)
+2 (25)
+3 (25)
+4 (23)
+Total (100)
+Page 1 of 11
+--- p2 ---
+page 2
+1. (a) The quantization levels used in 2-bit uniform rounding quantize r for the range -4
+to 4 are given in Table 1. For example, the value 0.8 will be quantized as 1 .0.
+The error introduced by the quantizer is deﬁned as (input value - quantized
+value).
+Input Quantized
+value value
+[-∞ − 2. 0] − 3. 0
+(− 2. 0 0] − 1. 0
+(0 2.0] 1.0
+(2.0 ∞ ] 3.0
+T able 1. Quantized levels
+Write the possible maximum absolute error value and plot the expected his-
+togram of the error introduced by the quantization of the following signals.
+You can assume the bin size of the histogram is 0.5, i.e., the bins should be
+. . . , [− 0. 5, 0), [0, 0. 5), . . .
+You need to mark the x-axis range and ticks clearly. The exact coun t value for
+each bin is not necessary, but the relative values of bins, i.e., the sha pe, should
+be correct.
+i. [4] 10000 signal values are Gaussian distributed with mean 0 and stan-
+dard deviation 0.5 . See Figure 4 for sample signal values.
+Answer:
+Maximum absolute error = 1 (can be ∞ for general Gaussian distribution)
+Figure 1 . Error histogram - Gaussian distribution N (0, 0. 5)
+ii. [4] 10000 signal values are uniformly distributed between − 4 and 4 . See
+Figure 5 for sample signal values.
+Answer:
+Maximum absolute error = 1
+iii. [4] 10000 signal values are uniformly distributed between − 6 and 5 . See
+Figure 6 for sample signal values.
+Answer:
+Maximum absolute error = 3
+--- p3 ---
+page 3
+Figure 2 . Error histogram - Gaussian distribution N (0, 0. 5)
+Figure 3 . Error histogram - Gaussian distribution N (0, 0. 5)
+(b) Consider uniform and nonuniform quantizers.
+i. [2] Give an advantage of uniform quantizer over nonuniform quant izer.
+Answer:
+Easier to implement, maximum error is lower
+ii. [2] Give an advantage of nonuniform quantizer over uniform quant izer.
+Answer:
+Average error can be lower than of a uniform quantizer
+(c) The sequence x[n] = cos((3 π/ 4)n+π/ 6) was obtained by sampling the continuous-
+time signal x(t) with frequency f0 Hz at a sampling rate of 1000 samples/s.
+i. [5] What are the possible values of f0 that should have resulted in the sequence
+x[n] if we know that 4500 ≤ f0 ≤ 5500? Justify your answer.
+Answer:
+3π/ 4 = 2 πf 0/ 1000 (1)
+f0 = 3000 / 8 = 375 (2)
+f0 could be 375, 1000-375, 1000+375, ..... Two possible values between 4 500
+and 5500 are 5000-375 = 4625 and 5375.
+(d) [6] For emotion detection, brain activity is monitored with EEG sign als. In the
+frequency domain, EEG signals contain frequency values 0 to 100 Hz . However,
+we are interested only in the frequency components 0 to 60 Hz. If n o antialiasing
+ﬁlter is used, what should be the minimum sampling frequency that we n eed to
+--- p4 ---
+page 4
+use in order to avoid the aliasing eﬀect on the frequency component s 0 to 60 Hz?
+Justify your answer.
+Answer:
+fmax = 100 Hz. If we sample at m hz, the aliasing eﬀect the frequency components
+beyond m − 100. Then, m − 100 should be greater than 60 to avoid corrupting
+the frequency component below 60 Hz. Hence,
+m − 100 > 60 (3)
+m > 160 (4)
+The minimum sampling frequency should be 160 Hz.
+--- p5 ---
+page 5
+Figure 4 . Signal histogram - Gaussian distribution N (0, 0. 5)
+Figure 5 . Signal histogram - Uniform distribution U[− 4, 4]
+Figure 6 . Signal histogram - Uniform distribution U[− 6, 5]
+--- p6 ---
+page 6
+2. (a) Consider an LTI system with transfer function h[n] = 0 . 5δ[n] − 2δ[n − 2] + δ[n −
+3] + 5δ[n + 4]
+• [5] You need to ﬁnd the output at n = 10, i.e., y[10], for an input sequence
+x[n]. The values of x[n] are stored in a database, and you can request one
+value of x[n] at a time, e.g., get x[2]. If you want to minimize the number of
+requests from the database to calculate y[10], what are the values of x[n] you
+need to request?
+Answer:
+x[10], x[8], x[7], x[14]
+• [6] What is the value of y[15] for x[n] = u[n] + 3u[n − 13] − u[n − 16]?
+Answer:
+y[15] = 0 . 5x[15] − 2x[13] + x[12] + 5x[19] (5)
+= 0 . 5 ∗ 4 − 2 ∗ 4 + 1 + 5 ∗ 3 (6)
+= 2 − 8 + 1 + 15 (7)
+= 10 (8)
+(b) Consider the following diﬀerence equation:
+y[n] − y[n − 2] = 2 x[n] (9)
+i. [4] Find y[3] for x[n] = 2 δ[n − 1] with y[0] = − 1 and y[− 1] = 2.
+Answer:
+y[3] = y[1] + 2x[3] (10)
+y[1] = y[− 1] + 2x[1] = 2 + 4 = 6 (11)
+y[3 = = 6 + 0 = 6 (12)
+ii. [4] If y[500] = 30 for x[n] = 2 δ[n − 1] with y[0] = a and y[− 1] = a. What is
+the value of y[501]? Justify your answer.
+Answer:
+y[500] = y[0] (13)
+y[501] = y[− 1] + 2x[1] = y[500] + 4 (14)
+y[3 = = 30 + 4 = 34 (15)
+(c) Consider a LTI system with the following impulse response:
+h[n] = δ[n − 1] + 0. 5u[n + 1] (16)
+--- p7 ---
+page 7
+i. [3] Is this system causal? Justify your answer.
+Answer:
+It is not causal since h[− 1] is not zero.
+ii. [3] Is this system stable? Justify your answer.
+Answer:
+It is not stable since sum of h[n] is ∞ .
+--- p8 ---
+page 8
+3. (a) A continuous time signal x(t) = sin(2 π50t − π/ 4) is sampled at a sampling rate
+200 samples/s.
+i. [2] Find the discrete time signal x[n].
+Answer:
+x[n] = sin
+(100π
+200 n − π/ 4
+)
+= sin(π/ 2n − π/ 4) (17)
+ii. [3] Plot the magnitude of DTFT (i.e., |H(ω )|) of the sampled signal.
+Answer:
+x[n] = sin( πn/ 2 − π/ 4) (18)
+= 1
+2j
+(
+ej(π/ 2n− π/ 4) − e− j(π/ 2n+π/ 4))
+(19)
+= e− jπ/ 2
+2
+(
+ej(π/ 2n− π/ 4) − e− j(π/ 2n− π/ 4))
+(20)
+= 1
+2
+(
+ej(π/ 2n− 3π/ 4) − e− j(π/ 2n+π/ 4))
+(21)
+= 1
+2
+(
+ej(π/ 2n− 3π/ 4) + ejπ e− j(π/ 2n+π/ 4))
+(22)
+= 1
+2
+(
+ejπ/ 2n− j3π/ 4) + e− jπ/ 2n+j3π/ 4))
+(23)
+|X(ω )|=
+
+
+
+π, ω = π/ 2
+π, ω = − π/ 2
+0, otherwise
+(24)
+iii. [3] Plot the phase of DTFT (i.e., ∠ H(ω )) of the sampled signal.
+Answer:
+∠ X(ω ) =
+
+
+
+− 3π/ 4, ω = π/ 2
+3π/ 4, ω = − π/ 2
+0, otherwise
+(25)
+Hint: 1 /j = − j = e− j π
+2 and x(t) is a real signal.
+(b) Consider an LTI system deﬁned by the diﬀerence equation
+y[n] = 2 x[n] + 0. 5x[n − 2] + x[n − 4] (26)
+i. [3] Determine the impulse response, h[n], of this system.
+Hint: Substitute δ[n] for x[n].
+Answer:
+h[n] = 2 δ[n] + 0. 5δ[n − 2] + δ[n − 4] (27)
+--- p9 ---
+page 9
+ii. [3] Find the transfer function, H(ω ), of this system.
+Answer:
+H[ω ] = 2 + 0 . 5e− j2ω + e− j4ω (28)
+iii. [4] Suppose that the input to the system is x1[n] = 1+ e− j π
+4 n. Use the transfer
+function to determine the corresponding output y1[n].
+Answer:
+y1[n] = 1 ∗ H(0) + e− jπ/ 4nH(− π/ 4) (29)
+= 1 ∗ 3. 5 + e− jπ/ 4n(2 + 0. 5ej2π/ 4 + ej4π/ 4) (30)
+= 3 . 5 + e− jπ/ 4n(2 + 0. 5ejπ/ 2 + ejπ ) (31)
+(c) [7] DTFT of a discrete time signal, x[n] is
+X(ω ) =
+{ 6, |ω | ≤ 3π/ 4
+0, 3π/ 4 < |ω |< π (32)
+A downsampled signal xd[n] = x[3n] is obtained from the original signal x[n] with
+downsampling factor of 3. Sketch the magnitude plot of the DTFT of xd[n] for
+ω = [− π, π ]. Clearly mark the magnitude and frequency values.
+Answer:
+Xd(ω ) =
+{ 6, 0 < |ω |< π/ 4
+4, π/ 4 < |ω |< π (33)
+--- p10 ---
+page 10
+4. (a) What are the z-transforms of the following signals? Do not fo rget to include the
+ROC for each signal.
+i. [3] x[n] = 2 δ[n] + 3δ[n − 3] + 4δ[n + 5]
+Answer:
+X(z) = 2 + 3 z− 3 + 4z5 (34)
+with ROC = entire z-plane except 0 and ∞ .
+ii. [4] x[n] = 2 nu[n] + 3nu[− n − 1]
+Answer:
+X(z) = 1
+1 − 2z− 1 − 1
+1 − 3z− 1 (35)
+with ROC 2 < |z|< 3.
+(b) [4] z-transform of a signal x[n] is X(z) = 0. 5
+1− 0. 5z− 1 with ROC |z| < 0. 5. What is
+the DTFT of x[n] at ω = π
+4 ?
+Answer:
+Since the ROC does not include the unit circle, DTFT does not exist for this
+signal.
+(c) [6] Find the inverse z-transform of X(z) = 1
+z− 2 with ROC |z|> 2.
+Answer:
+X(z) = 1
+z − 2
+= z− 1
+1 − 2z− 1
+2nu[n] ↔ 1
+1 − 2z− 1 (36)
+Using the time shifting property,
+x[n] = 2 n− 1u[n − 1] (37)
+(d) Indicate whether the following LTI systems with the given trans fer functions are
+stable and/or causal. Justify your answer .
+i. [2] H1(z) with ROC |z|> 0. 5
+Answer:
+H1(z) is causal as it includes ∞ . It is stable as it includes the unit circle.
+ii. [2] H2(z) with ROC |z|> 1. 5
+Answer:
+H2(z) is not stable as it does not includes the unit circle. It is causal as it
+includes ∞
+--- p11 ---
+page 11
+iii. [2] H3(z) = H1(z) + 0. 5H2
+Answer:
+ROC of H3(z) is |z|> 1. 5
+H3(z) is not stable as it does not includes the unit circle. It is causal as it
+includes ∞
+End of examination
+Total pages: 11
+Total marks: 100
+--- p12 ---
+page 12
+Useful Facts
+1 Complex Numbers
+ej(ωn +φ ) = cos( ωn + φ) + j sin(ωn + φ)
+cos(ωn + φ) = 1
+2
+{
+ej(ωn +φ ) + e− j(ωn +φ )}
+sin(ωn + φ) = 1
+2j
+{
+ej(ωn +φ ) − e− j(ωn +φ )}
+2 Convolution
+x[n] ∗ h[n] =
+∞∑
+k=−∞
+x[k]h[n − k] Linear convolution
+3 DTFT
+X (ω ) =
+∞∑
+n=−∞
+x[n]e− jωn DTFT
+x[n] = 1
+2π
+∫ π
+− π
+X (ω ) ejωn dω Inverse DTFT
+4 z-Transform
+X(z) =
+∞∑
+n=−∞
+x[n]z− n z-transform
+x[n] = 1
+2πj
+∮
+X(z)zn− 1dz Inverse z-transform
+T able 2. DTFT Pairs
+Sequence x[n] Fourier Transform X(ω )
+δ[n] 1
+1 ( −∞ < n < ∞ ) ∑ ∞
+k=−∞ 2πδ(ω + 2πk )
+sin(ω cn)
+πn X(ω ) =
+{
+1, |ω |< |ω c|
+0, ω c < |ω | ≤ π
+x[n] =
+{
+1, 0 ≤ n ≤ M
+0, otherwise
+sin(ω (M +1)/ 2)
+sin(ω/ 2) e− jωM/ 2
+ejω 0n ∑ ∞
+k=−∞ 2πδ(ω − ω 0 + 2πk )
+--- p13 ---
+page 13
+T able 3. DTFT Properties
+Sequence x[n] Fourier Transform X(ω )
+a x[n] + b y[n] a X(ω ) + b Y (ω )
+x∗[n] X ∗(− ω )
+x∗[− n] X ∗(ω )
+x[n − m] e− jωm X(ω )
+ejνn x[n] X(ω − ν)
+x[− n] X(− ω )
+n x[n] j dX(ω )
+dω
+x[n] ∗ h[n] X(ω )H(ω )
+x[n]w[n] 1
+2π
+∫ π
+− π X(ν)W (ω − ν) dν
+∑ ∞
+n=−∞ |x[n]|2 1
+2π
+∫ π
+− π |X(ω )|2 dω
+T able 4. z-Transform Pairs
+Sequence x[n] Z-Transform X(z) ROC
+δ[n] 1 All z
+δ[n − m] z− m all z except 0 (if m > 0) or ∞ (if m < 0)
+anu[n] 1
+1− az− 1 |z|> |a|
+− anu[− n − 1] 1
+1− az− 1 |z|< |a|{
+an 0 ≤ n ≤ N − 1
+0 otherwise
+1− aN z− N
+1− az− 1 |z|> 0
+T able 5. z-Transform Properties
+Sequence z-Transform X(z) ROC
+ax1[n] + bx2[n] aX1(z) + bX2(z) ROC = ROC x1 ∩ ROCx2
+x[n − m] z− mX(z) ROC = ROC x except for
+possible addition/deletion of 0 or ∞
+zn
+0 x[n] X(z/z 0) ROC = |z0| ROCx
+x[− n] X(1/z ) ROC = 1/ROC x
+nx[n] − z dX(z)
+dz ROC = ROC x
+x1[n] ∗ x2[n] X1(z)X2(z) ROC = ROC x1 ∩ ROCx2

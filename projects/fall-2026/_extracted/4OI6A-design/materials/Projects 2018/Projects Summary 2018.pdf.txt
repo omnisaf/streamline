@@ -1,0 +1,315 @@
+--- p1 ---
+Group # 
+preceeded 
+by S 
+(Shirani), L 
+(Li) or B 
+(4BI6)
+Name  of Project Brief Description of Project
+B03 Zen Band
+A wearable band geared toward 
+Autistic children to detect anxiety and 
+calm them down using Binaural Beats.
+B05 Zeez Sleep and Environment 
+Monitor
+Zees is a dual device solution to poor sleep 
+quality. With a sleep monitor which tracks 
+heart rate and movement, and an 
+environment monitor to detect light intensity 
+and temperautre, Zees is able to identify the 
+quality of a night's sleep along with a "sleep-
+ability" rating.
+B06 red-I
+Eye tracking device using infrared light 
+to create a quantitative test for 
+concussion diagnosis.
+B01 Parachute
+An infromation access portal and vitals 
+tracking system for emergency first 
+responders.
+B02
+Automated Seizure Detector: 
+The Future of Machine 
+Learning in Medicine
+A device that detects seizures using 
+machine learning in hospital EEG data.  
+Also has an output GUI that includes a 
+timestamped video of a siezure.
+B04 NaviGait Wireless gait analysis insole.
+--- p2 ---
+S01 Electric Vehicle Power Flow 
+Controller & Regulator
+A converter that is able to control 
+power flow from a battery and a 
+supercapacitor to the vehicle's motor to 
+increase overall vehicle efficiency.
+B06 red-I
+Eye tracking device using infrared light 
+to create a quantitative test for 
+concussion diagnosis.
+B07 VisioAid
+VisioAid is a system for the visually impaired 
+to navigate Cross Walks.  It detects walk and 
+stop signs, and relays the information to the 
+user through vibration or audio output, 
+depending on the users' preference.  It also 
+provides an obstacle detection sensor, which 
+will notify the user of an obstruction when they 
+are in motion.
+B09
+B08 TED: Tremor Eliminating 
+Device
+A device designed to help patients who are 
+suffering from medium and/or high severity 
+tremors, by applying a counteractive vibration 
+force to suppress and stabilize the 
+physiological tremor thus allowing patients to 
+do simple daily activities they were 
+experiencing difficulties in.
+B10 DrowseAlert
+A device that detects when somebody 
+is becoming drowsy.  The system 
+measures EEGs from a subject and 
+detects in real time when they become 
+drowsy via the EEGs. 
+B11 Prescription Buddy
+This device reads in prescription drug 
+labels; reminds the patient to take the 
+required doses; and notifies the patient 
+when the prescription needs to be 
+refilled.
+--- p3 ---
+S03 A-Maze-Bot
+A-Maze-Bot is a custom built robot 
+capable of navigating dynamic mazes 
+in real time by integrating hardware 
+and software components.
+S01 Electric Vehicle Power Flow 
+Controller & Regulator
+A converter that is able to control 
+power flow from a battery and a 
+supercapacitor to the vehicle's motor to 
+increase overall vehicle efficiency.
+S04 A-Eye
+A-Eye is a wearable device which uses 
+computer vision algorithms to identify 
+everyday objects with auditory 
+feedback for the visually impaired.
+S05 Funance
+Mobile application for classroom 
+learning on investing in the stock 
+market.
+S02 Secure Beat
+Secure Beat is an innovative solution to 
+create a new level of security using the user's 
+unique heartbeat.  With our device embedded 
+in a smartwatch, the user will be able to 
+unlock their laptop (or other electronic 
+devices) with their heart rhythm by simply 
+wearing the smart-watch.
+S06 Project Stargazer
+Real-time video transmission from a land 
+rover that is controlled by a PlayStation Vita, 
+modified to interface with a Raspberry Pi. The 
+controller is able to view what the rover is 
+seeing, control where it goes and which 
+direction the camera is pointing.
+S07 Chi Tea Maker
+The Chi Tea Maker is an automated tea brewing 
+station that can dispense a quality cup of tea on 
+demand.  The station offers 4 different blends of 
+teas, adjusting the brewing process for each type 
+to ensure each cup is of high quality.  Designed for 
+tea enthusiasts, the Chi Tea Maker delivers quality, 
+efficiency, and consistency to the end user.
+--- p4 ---
+Project Mercury
+Project Mercury is a vehicle modelling tool 
+to help a user pick the optimum powertrain 
+for their daily drive.  It will factor in 
+commute length, type, style of driving, and 
+cost, among other things to help a user 
+choose the best vehicle for their daily 
+drive.
+S10
+S13
+AutoScribe
+S08 RePose A low-profile, non-intrusive, wearable 
+technology to correct your posture.
+S09
+dupe group with Biomed - 
+remove from Shirani, have in 
+Biomed only
+Facial Recognition Door 
+Lock
+Completely autonomous home security 
+system, implemented with facial 
+recognition.
+S11
+A music program that will read music 
+from a computer's microphone and 
+output the corresponding sheet music.
+S12 WeCharge
+A device, independent from utility 
+power, that charges a cell phone while 
+the user is walking.
+S14 NAV X
+This safety system for vehicles allows drivers 
+to be given a smooth inflow of information 
+without having to take their eyes off the road 
+or hands off the wheel.  It incorporates live 
+GPS navigation, object detection and safety 
+suggestions on a head-up display.
+--- p5 ---
+L01
+S17 The Queue Link The intelligent waiting line that saves 
+you time.
+GestureAim
+A video game controlled by a wearable 
+device which collects data from the 
+user's arm.  It also adjusts its difficulty 
+according to user's distance from the 
+sensor.  Scores are rewarded when the 
+user lands a good hit.
+S18 Micro Controller Aquaponics 
+System
+Demonstratoin of pH and dissolved 
+oxygen balancing system. With an 
+experimental of plant Image 
+Recognition.
+S16 Air and Sound Pollution 
+Monitoring System
+A smart system that captures levels of harmful 
+gases and sounds in the atmosphere, then 
+wirelessly transmits the data to an online display.  If 
+dangerous levels of a gas or sound are met, the 
+alerting system beeps and produces critical graphs 
+online. It's targeted use is for corporations to meet 
+government regulations.  It can be implemented 
+almost anywhere.
+S19 Speech Buddy
+A natural language processing web application 
+designed to help users improve their public 
+speaking skills.  The app will utilize a speech 
+recognition API, signal processing, and deep 
+learning techniques to measure several aspects of 
+the user’s speech in order to track progress and 
+provide feedback based on established public 
+speaking guidelines. 
+S14 NAV X
+This safety system for vehicles allows drivers 
+to be given a smooth inflow of information 
+without having to take their eyes off the road 
+or hands off the wheel.  It incorporates live 
+GPS navigation, object detection and safety 
+suggestions on a head-up display.
+S15 Canadian Currency Counter
+This project uses Image Processing 
+Technology to identify the number of 
+bills and coins in an image.  Once the 
+bills and coins have been identified, it 
+will count and display the amount of 
+money in the image.
+--- p6 ---
+L08 Smart Bookfinder
+A system which collects the target book 
+name as an input, and finds its location 
+on the bookshelf, pointing to it with a 
+laser light beam.
+L01 GestureAim
+A video game controlled by a wearable 
+device which collects data from the 
+user's arm.  It also adjusts its difficulty 
+according to user's distance from the 
+sensor.  Scores are rewarded when the 
+user lands a good hit.
+L05 Lean and Go
+A weight distribution sensing 
+skateboard that is controlled by 
+physical athletic movement of the user 
+rather than a remote control.  The 
+desired output will be achieved by the 
+combination of Arduino and sensors.
+A head-mounted device that aims to 
+assist people with visual impairment to 
+read text.  This device features real 
+time optical character recognition with 
+robust performance and minimal delay.
+L07 Smart Door Entrance 
+Security System
+Innovative door security that utilizes 
+Bluetooth technology and an intuitive 
+user interface.  It also demonstrates a 
+more cost effective way to construct 
+the system than the current products 
+on the market.
+L04 360  Mirror
+A hand-free device that can give user a 
+360 degree view of their appearance 
+by using Real-Time pupil tracking as 
+input to control a quadcopter drone for 
+the back view.
+L03 Spark In The Dark
+L02 King's Command
+Voice activated chess game. Play by 
+making your physical piece move with 
+only your voice.
+L06 MindRx
+A smart and easy to use device that, 
+based on brain activity, predicts the 
+user's keyboard input.  This will aid the 
+physically impaired and improve the 
+general population's use of a keyboard.
+--- p7 ---
+L10 Smart Sign Language 
+Communicator
+Bidirectional translation between sign 
+language and audio speech.
+L08 Smart Bookfinder
+A system which collects the target book 
+name as an input, and finds its location 
+on the bookshelf, pointing to it with a 
+laser light beam.
+L12 V.I. Vest Guide
+A wearable sensor guide system for the 
+visually impaired.  The vest is designed to let 
+the user know if an object/person is within 
+close proximity.  Using ultrasonic sensors to 
+detect the object, it then notifies the user by 
+vibrating in the direction of the detected 
+object. 
+L11 Vehicle Telemetry System
+A system that monitors and transmits 
+vehicle diagnostics in real-time from a 
+moving Formula Electric Vehicle to a 
+stationary mission control centre.
+L09 Drive Awareness System 
+(DAS)
+Aftermarket system to provide modern 
+safety features to older vehicles.
+L13 Auto House 5.0
+A smart house! An automated house 
+which will self regulate both it's lighting 
+and internal temperature.
+L14 BackGuard - Smart Lumbar 
+Support
+A dynamic lumbar support designed to reduce 
+strain on the lower back and promote better 
+seated posture.  It is capable of both adjusting 
+itself real-time through the use of pressure 
+sensors and via user input through a 
+smartphone app.   
+--- p8 ---
+L15 ThinkLock
+EEG headset detects brain signals and 
+transmits them to open a lock, 
+empowering people with disabilities in 
+their everyday lives.
+L14 BackGuard - Smart Lumbar 
+Support
+A dynamic lumbar support designed to reduce 
+strain on the lower back and promote better 
+seated posture.  It is capable of both adjusting 
+itself real-time through the use of pressure 
+sensors and via user input through a 
+smartphone app.   

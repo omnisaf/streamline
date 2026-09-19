@@ -1,0 +1,742 @@
+--- p1 ---
+ENG 4A03 – Ethics, Equity, and Law in Engineering
+L10 – Tort Law
+10.0 Intro to Tort Liability – Unit Farm
+10.1 Principles and Purpose of Tort Law
+10.2 Development of Tort Law
+10.3 Disclaimers in Tort
+10.4 Damages in Tort 
+10.5 Duty to Warn
+--- p2 ---
+2
+10.0 Intro to Tort Liability
+→Unit Farm (or “the Canama Case”)
+• 1983 by Ontario Supreme Court: Unit Farm Concrete Products Ltd. v. Eckerlea Acres Ltd. et al.; 
+Canama Contracting Ltd. v. Huffman et al.
+• Contractor (Canama) puts construction plans for a barn on Huffman’s desk (an engineer they’d 
+worked with before who worked for the Ontario dept of Agriculture helping farmers and 
+contractors work out their plans).  
+• The two never discuss this set of plans in person, the contractor doesn’t hire the engineer, and 
+the engineer later argued he didn’t realize he was being consulted.  
+• Still, Huffman sent a message to the contractor reading “Good set of plans.  I like the detail.  Wish 
+I could spend that amount of time on each project.  Keep up the good work.”
+• The plans were actually deficient, and when the barn collapsed the court found the engineer 50% 
+responsible for the damages.
+• The contractor appealed the case, and the Ontario Court of Appeals found the engineer 75% 
+responsible!
+--- p3 ---
+3
+10.0 Intro to Tort Liability
+→Unit Farm (or “the Canama Case”)
+• 1983 by Ontario Supreme Court: Unit Farm Concrete Products Ltd. v. Eckerlea Acres Ltd. et al.; 
+Canama Contracting Ltd. v. Huffman et al.
+• Takeaway:
+• You’re implicitly responsible for your statements in engineering, even when you’re not paid for 
+them and have no contract guaranteeing that you’ll be careful (or even acknowledging that you’re 
+aware you’re being consulted!)
+• As a professional, you need to assume that you’re always being consulted – the default is that 
+you’re responsible for your engineering statements.
+--- p4 ---
+4
+10.1 Purpose & Principles of Tort Law
+→Principles of Tort Law
+• If the plaintiff can establish all 3 of the following as true, then the defendant is liable in tort to 
+compensate the plaintiff for the value of the plaintiff’s injury:
+1. The defendant owed the plaintiff a duty of care,
+2. The defendant’s conduct breached this duty, and
+3. The defendant’s conduct caused injury to the plaintiff
+→Purpose of Tort Law
+• The fundamental purpose of tort law is to protect victims of torts
+• That is, punishing negligent wrongdoers is not the purpose (No injury → no liability in tort)
+• This also explains why employers are often “vicariously liable” for their employees even when 
+they’re less directly at fault – because they have more ability to compensate.
+• Note: vicarious liability is an example of strict liability – plaintiff doesn’t need to prove their 
+negligence, rather, the defendant can only avoid damages if they can prove due diligence.
+--- p5 ---
+5
+10.1 Purpose & Principles of Tort Law
+→Classifying Torts (some examples)
+• Intentional Torts – breach of duty of care requires action
+• Trespass - Uninvited entering & interfering with private property, or doing so beyond the scope of 
+an invitation.
+• Fraud - Knowingly (or recklessly) lying, with intent to deceive
+• Unintentional Torts – breach of duty of care can be committed with inaction
+• Negligent Misrepresentation - Making statements (e.g., giving advice) without reasonable care 
+(but without intent to deceive, otherwise it’s fraud)
+• Negligence (AKA “pure negligence”) - Not living up to your due diligence requirements in a way 
+that doesn’t qualify as another more-specific tort.
+The type of tort can impact the type of damages that the plaintiff can recover (e.g., can they recover 
+pure economic loss or only actual damage to person or property?) and the type of liability for the 
+defendant (i.e., normal vs. strict liability).
+--- p6 ---
+6
+10.2 Development of Tort Law
+→Donoghue v. Stevenson (1932 decision by the English House of Lords)
+• Circumstances:
+• Donoghue was injured by drinking a bottle of ginger beer which contained a decayed snail.
+• The bottle was given to Donoghue by a friend who bought it from a shop that originally purchased 
+it from Stevenson, the manufacturer.  Therefore, Donoghue had no contract with Stevenson, and 
+no guarantee (prior to the decision in this case)
+• Result:
+• English House of Lords (England equivalent of our supreme court) created the rules for tort (i.e., 
+the “law of negligence”) stating: “You must take reasonable care to avoid acts or omissions which 
+you can reasonably foresee would be likely to injure your neighbour [...] – persons who are so 
+closely and directly affected by your act that you ought reasonably to have them in contemplation 
+as being so affected when you are directing your mind to the acts or omissions which are called 
+into question.”
+• Development / Lesson:
+• No contract needed for liability – can owe duty of care implicitly under the right circumstances.
+--- p7 ---
+7
+10.2 Development of Tort Law
+→Hedley Byrne & Co v. Heller & Partners Ltd (1964 decision by the English House of Lords)
+• Circumstances:
+• Ad agents (Hedley Byrne & Co) asked bankers (Heller & Partners Ltd) about the credit rating of 
+some company they wanted to do business with.
+• Bankers said the credit rating was good, but that this advice was “without responsibility”
+• In fact the credit rating was terrible, and the ad agents lost a lot of money, so sued the bankers to 
+try to recover it since they relied on this negligent advice.
+• Result:
+• English House of Lords argued that if the bankers hadn’t expressly disclaimed responsibility, then 
+they would’ve been required to compensate the ad agents’ losses.
+• Development / Lesson:
+• Professionals (e.g., bankers) recognized as having special skill and implied duties of care
+• Negligent misrepresentation allows recovering pure economic loss (i.e., lost money rather 
+than physical damage).
+--- p8 ---
+8
+10.2 Development of Tort Law
+→Edgeworth Construction Ltd v ND Lea & Associates Ltd (1993 decision by the Supreme Court)
+• Circumstances:
+• Engineering firm (ND Lea & Associates Ltd) negligently prepared drawings & specs for a BC provincial 
+government [road construction] project.
+• Disclaimer said the documents were “furnished merely for the general information of bidders and [were not] 
+guaranteed by or on behalf of the Minister”
+• Successful bidder (Edgeworth Construction, who had no contract with the Engineering Firm) realized 
+afterwards that the drawings & specs wouldn’t work, and they’d need to spend a lot more money to 
+redesign and build the contract than the price they agreed to.
+• Result:
+• Supreme Court argued that the disclaimer protected the province from liability, but not the engineering firm,
+• Engineers ought to have known their plans would be relied on by contractors to come up with their bid 
+prices, since that was the purpose of them providing these plans & specs.
+• Allowed the contractor to recover pure economic loss from them (i.e., extra costs to redesign & construct 
+due to the added complexity of the design not indicated by the initial faulty design the firm made).
+• Development / Lesson:
+• Engineering plans constitute negligent advice, even when the person using the plans isn’t your client (but 
+someone you should’ve expected would rely on them under the circumstances).
+--- p9 ---
+9
+10.2 Development of Tort Law
+→Wolverine Tube v. Noranda Metal Industries (1994 Supreme Court decision)
+• Circumstances:
+• Environmental consultant negligently prepares soils reports for Noranda with the disclaimer: 
+• “This report was prepared by Arthur D. Little of Canada, Limited for the account of Noranda, 
+Inc.  The material in it reflects Arthur D. Little’s best judgement in light of the information 
+available to it at the time of preparation.  Any use which a third party makes of this report, or 
+any reliance on or decision to be made based on it, are the responsibilities of such third 
+parties.  Arthur D. Little accepts no responsibility for damages, if any, suffered by any third 
+party as a result of decisions made or actions based on this report.”
+• Noranda later sells the property to Wolverine and tells them they can rely on the report.
+• Result:
+• Supreme Court rules that the disclaimer is effective at protecting the consultant from liability for 
+his negligent advice in the report.
+• Development: 
+• You can disclaim responsibility specifically to third parties.
+--- p10 ---
+10
+10.3 Disclaimers in Tort
+→Disclaimers in Tort
+• In tort, disclaimers often take the form of removing an otherwise-implied duty of care
+• “this statement is without responsibility” (as in Hedley Byrne)
+• Or even removing it only for some people
+• “this statement is without responsibility to any third party” (as in Wolverine Tube)
+• Tort disclaimers are often found in contract statements.  Either way, disclaimers in tort are enforceable 
+on the same basic principle as contract.
+Recap: SCC’s clarified True Construction Approach from Tercon in L09
+1. Apply the rule of contra proferentem – if clause is ambiguous, it doesn’t work.
+2. Use the true construction approach – determine what the parties must have intended with the 
+clause, considering the context of the entire contract.  i.e., it will hold as-written, unless it would:
+1. violate public policy (i.e., the clause’s interpretation would allow illegal behaviour), and/or
+2. be unconscionable (i.e., allow a morally wrong outcome)
+--- p11 ---
+11
+10.3 Disclaimers in Tort
+→Can you remove your implied duty of care for engineering services?
+• It depends on the circumstances.
+• e.g., the disclaimer in Wolverine Tube was effective at removing the professional’s implied duty of 
+care for the reports if they were used by anyone other than Noranda for its own purposes.
+• However, if you’re the engineer signing off on plans in a situation where statute law mandates an 
+engineer do this (e.g., for structural work prior to construction) then a disclaimer allowing you to be 
+negligent would “violate public policy”.
+• So, disclaimers saying “This inspection is only for X purpose – get another opinion if you want to use 
+it for Y purpose (or anything else)” can generally work to remove otherwise-implied duties of care, but 
+in some contexts they might be contradicted (e.g., if you simultaneously seal the design and approve 
+it for Y in the same document).
+--- p12 ---
+12
+10.3 Disclaimers in Tort
+→Case example Zhu v. Merrill Lynch (2002)
+• In May 2001, Zhu was using NetTrader to trade stocks from his $250,000 portfolio.
+• Zhu issued a sale order for 4000 shares at 14:47 on May 23 rd 2001, then within a minute issued a 
+cancellation order for that order.
+• NetTrader indicated that 200 of the shares had already been sold, but confirmed the trade 
+cancellation for the remaining 3800 shares.
+• 5 minutes later Zhu changed his mind again and issued an order to sell the remaining 3800 shares.
+• In fact, the cancellation hadn’t been completed, so the 3800 share sale was duplicated putting him in 
+a “short” position.
+• When NetTrader later made him fix the short position, the price had increased so he was out $10k.
+--- p13 ---
+13
+10.3 Disclaimers in Tort
+→Case example Zhu v. Merrill Lynch (2002)
+• NetTrader had disclaimers reading:
+• “Although we endeavour to maintain the accuracy of the above information, we cannot be held 
+responsible for errors or omissions”
+• “[We cannot] be held liable to the customer or anyone else for ... any inaccuracy, error, delay, 
+interruption, or omission of information ... or ... any loss or injury caused in whole or in part by 
+either negligence or contingencies beyond [our] control in procuring, interpreting, compiling, 
+writing, editing, reporting, or delivering any information or services through the service. ... The 
+customer agrees [our liability, if any] arising out of any kind of legal claim (whether in contract, 
+tort, or otherwise) in any way connected with the service shall not exceed the amount the 
+customer paid...”
+--- p14 ---
+14
+10.3 Disclaimers in Tort
+→Case example Zhu v. Merrill Lynch (2002)
+• Court ruled these disclaimers didn’t work!
+• The court said the disclaimer “virtually eliminates liability for inaccuracy in the performance of the 
+services contracted for”, “exonerating the broker from acts of gross negligence” (and even 
+reserving the right to be grossly negligent!)
+• This (allowing yourself to be grossly negligent at a service you’re being paid to provide that 
+you know they’re relying on) is unconscionable, so the court found it to be unenforceable.
+--- p15 ---
+15
+10.3 Disclaimers in Tort
+Recap: SCC’s clarified True Construction Approach from Tercon in L09
+1. Apply the rule of contra proferentem – if clause is ambiguous, it doesn’t work.
+2. Use the true construction approach – determine what the parties must have intended with the clause, considering the 
+context of the entire contract.  i.e., it will hold as-written, unless it would:
+1. violate public policy (i.e., the clause’s interpretation would allow illegal behaviour), and/or
+2. be unconscionable (i.e., allow a morally wrong outcome)
+Case Disclaimer Result
+Hedley Byrne & Co v. Heller 
+& Partners Ltd
+This advice [about some company’s credit rating] is “without responsibility” Disclaimer effective – default is you’re responsible if 
+a professional, but can remove it with disclaimer
+Edgeworth Construction Ltd 
+v ND Lea & Associates Ltd 
+the documents were “furnished merely for the general information of bidders and [were not] guaranteed by or on 
+behalf of the Minister”
+Disclaimer ineffective – eng firm liable for damages 
+to contractor relying on these plans & specs to bid.
+Wolverine Tube v. Noranda 
+Metal Industries 
+This report was prepared by Arthur D. Little of Canada, Limited for the account of Noranda, Inc.  The material in it 
+reflects Arthur D. Little’s best judgement in light of the information available to it at the time of preparation.  Any use 
+which a third party makes of this report, or any reliance on or decision to be made based on it, are the responsibilities 
+of such third parties.  Arthur D. Little accepts no responsibility for damages, if any, suffered by any third party as a 
+result of decisions made or actions based on this report.”
+Disclaimer effective – Arthur D. Little not liable to 
+3rd party (Wolverine Tube) relying on the report
+Zhu v. Merrill Lynch “[We cannot] be held liable to the customer or anyone else for ... any inaccuracy, error, delay, interruption, or omission 
+of information ... or ... any loss or injury caused in whole or in part by either negligence or contingencies beyond [our] 
+control in procuring, interpreting, compiling, writing, editing, reporting, or delivering any information or services through
+the service. ... The customer agrees [our liability, if any] arising out of any kind of legal claim (whether in contract, tort, 
+or otherwise) in any way connected with the service shall not exceed the amount the customer paid...”
+Disclaimer ineffective – as-written, would grant 
+ability to be negligent at the service you’re 
+contracted to provide, which is unconscionable in 
+the circumstances
+--- p16 ---
+16
+Example Quiz Question
+→Rick, P .Eng., works at the Ontario department of agriculture and has been a long-time friend of Jerry, a contractor 
+who works in the agriculture sector.  One evening Jerry and Rick are having a drink and Jerry asks Rick what he 
+thinks of a design for a new barn he’s putting together, passing Rick his phone with a pdf of the plans open.  Rick 
+looks through it for a few seconds and says “wow, this looks great Jerry!  I wish I had this much time to spend on a 
+project, keep up the good work!”  Later, Jerry builds the barn according to the plans he showed Rick but shortly 
+afterwards the barn collapses.  Subsequent investigation reveals that the plans were grossly deficient and did not 
+satisfy regulatory requirements, and that they were certainly responsible for the collapse of the barn.  Prior to the 
+collapse, the client had paid Jerry $80,000 for the design & construction of the barn, while Rick was not paid 
+anything related to this barn design, didn’t give any written opinion or seal any drawing, but for whatever reason 
+took a video of his conversation with Jerry complimenting the plans and sent it to Jerry shortly afterwards.  Under 
+these circumstances, 
+• a) Jerry would likely be solely responsible for the collapse regardless of whether Rick sealed the design because 
+Jerry was the one the client had a contract with. 
+• b) Jerry would likely be solely responsible for the collapse in this case, but if Rick had sealed the design then Rick 
+would have likely been mostly responsible instead. 
+• c) Both of the above
+• d) None of the above
+--- p17 ---
+17
+Example Quiz Question
+→Rick, P .Eng., works at the Ontario department of agriculture and has been a long-time friend of Jerry, a contractor 
+who works in the agriculture sector.  One evening Jerry and Rick are having a drink and Jerry asks Rick what he 
+thinks of a design for a new barn he’s putting together, passing Rick his phone with a pdf of the plans open.  Rick 
+looks through it for a few seconds and says “wow, this looks great Jerry!  I wish I had this much time to spend on a 
+project, keep up the good work!”  Later, Jerry builds the barn according to the plans he showed Rick but shortly 
+afterwards the barn collapses.  Subsequent investigation reveals that the plans were grossly deficient and did not 
+satisfy regulatory requirements, and that they were certainly responsible for the collapse of the barn.  Prior to the 
+collapse, the client had paid Jerry $80,000 for the design & construction of the barn, while Rick was not paid 
+anything related to this barn design, didn’t give any written opinion or seal any drawing, but for whatever reason 
+took a video of his conversation with Jerry complimenting the plans and sent it to Jerry shortly afterwards.  Under 
+these circumstances, 
+• a) Jerry would likely be solely responsible for the collapse regardless of whether Rick sealed the design because 
+Jerry was the one the client had a contract with. 
+• b) Jerry would likely be solely responsible for the collapse in this case, but if Rick had sealed the design then Rick 
+would have likely been mostly responsible instead. 
+• c) Both of the above
+• d) None of the above  Engineers have implied duties of care in tort that tend to make them responsible when they 
+negligently recommend designs, e.g., in ways where they have reason to believe their recommendation will be relied 
+on and could cause public injury.  This implied duty of care exists even without a contract or written 
+recommendation from the engineer.
+--- p18 ---
+18
+Example Quiz Question
+→Which of the following judgements in a tort action would be consistent with the fundamental purpose of tort law? 
+• a) An instance where the defendant is ordered to pay more damages to penalize their particularly egregious breach 
+of their duty of care. 
+• b) An instance where the plaintiff recovers more damages from the defendant not because the defendant was more 
+negligent, but because the plaintiff was particularly unlucky and suffered more than a plaintiff typically would in 
+similar circumstances. 
+• c) Both of the above 
+• d) None of the above 
+--- p19 ---
+19
+Example Quiz Question
+→Which of the following judgements in a tort action would be consistent with the fundamental purpose of tort law? 
+• a) An instance where the defendant is ordered to pay more damages to penalize their particularly egregious breach 
+of their duty of care. 
+Answer: False – punishing negligent wrongdoers is not the fundamental purpose of tort law, protecting victims is.
+• b) An instance where the plaintiff recovers more damages from the defendant not because the defendant was more 
+negligent, but because the plaintiff was particularly unlucky and suffered more than a plaintiff typically would in 
+similar circumstances. 
+Answer: True – the fundamental purpose of tort law is to protect victims (not punish negligent wrongdoers); for this 
+reason, the damages awarded has more to do with the amount of damages suffered by the plaintiff than it has to do 
+with the exact degree of egregiousness of the defendant’s negligence.
+• c) Both of the above 
+Answer: False – at least one of the above is false.
+• d) None of the above 
+Answer: False – at least one of the above is true.
+--- p20 ---
+20
+Example Quiz Question
+→In doing design work for a project, an engineer fails to maintain the standards that a reasonable practitioner would 
+in the circumstances and makes a critical error that compromises the project.  The engineer doesn’t check the 
+design and notice this, instead stamping it and turning it over to their client.  However, prior to the client 
+implementing the design, a separate engineer who happened to be visiting the client’s site by pure luck had a look 
+at the plans, noticed the error, and pointed it out to the client.  The client contacted the engineer who on having a 
+look noticed it as well and apologized profusely for the mistake, which could have caused millions of dollars of 
+damages if it wasn’t fixed.  The fix itself is extremely simple, so the engineer quickly reissued a remedied design 
+right away which did live up to expected standards.  In this situation,
+• a) The first engineer is liable in tort to the client for millions of dollars of damages
+• b) The first engineer is guilty of professional misconduct 
+• c) Both of the above
+• d) None of the above
+--- p21 ---
+21
+Example Quiz Question
+→In doing design work for a project, an engineer fails to maintain the standards that a reasonable practitioner would 
+in the circumstances and makes a critical error that compromises the project.  The engineer doesn’t check the 
+design and notice this, instead stamping it and turning it over to their client.  However, prior to the client 
+implementing the design, a separate engineer who happened to be visiting the client’s site by pure luck had a look 
+at the plans, noticed the error, and pointed it out to the client.  The client contacted the engineer who on having a 
+look noticed it as well and apologized profusely for the mistake, which could have caused millions of dollars of 
+damages if it wasn’t fixed.  The fix itself is extremely simple, so the engineer quickly reissued a remedied design 
+right away which did live up to expected standards.  In this situation,
+• a) The first engineer is liable in tort to the client for millions of dollars of damages
+Answer: False – without any actual injury suffered, there is no liability in tort that can result.
+• b) The first engineer is guilty of professional misconduct 
+Answer: True – the situation described amounts to clear professional misconduct under item a) negligence for 
+failing to maintain the standards of a reasonable and prudent practitioner under the circumstances.  It does not 
+however also amount to tort liability, because there was no actual injury (due to luck).
+• c) Both of the above
+• d) None of the above
+--- p22 ---
+22
+Example Quiz Question
+→An engineer who gives engineering advice in a social setting without any pay or without sealing anything,
+• a) Would not be liable in tort if the advice was negligent because there would be no implication of a duty of care
+• b) Would not be liable in tort if the advice was negligent if they gave a blanket disclaimer (e.g., “this advice is without 
+responsibility”)
+• c) Both of the above
+• d) None of the above
+--- p23 ---
+23
+Example Quiz Question
+→An engineer who gives engineering advice in a social setting without any pay or without sealing anything,
+• a) Would not be liable in tort if the advice was negligent because there would be no implication of a duty of care
+Answer: False – as Hedley Byrne and other cases like Unit Farm ( “the Canama Case”) show us, professionals like 
+engineers have an implied duty of care to anyone using their advice.
+• b) Would not be liable in tort if the advice was negligent if they gave a blanket disclaimer (e.g., “this advice is without 
+responsibility”)
+Answer: True – as Hedley Byrne and other cases like Unit Farm ( “the Canama Case”) show us, professionals like 
+engineers have an implied duty of care to anyone using their advice.  However, engineers also have the ability to
+remove the presumption of a duty of care for their statements with clear disclaimers, as long as the circumstances 
+wouldn’t make the disclaimer illegal or unconscionable.  As the engineer is not being paid for this service and just 
+giving informal advice, blanket disclaimers of responsibility for it are likely to be successful.
+• c) Both of the above
+Answer: False – at least one of the above is false.
+• d) None of the above
+Answer: False – at least one of the above is true.
+--- p24 ---
+24
+Example Quiz Question
+→An engineer provides engineering service (as required by law under the circumstances) to review, approve, and 
+stamp a structural design prior to it being built.  However, shortly after it is built the structural design fails and the 
+client suffers substantial damage.  In this circumstance,
+• a) The engineer would not be liable in tort to someone other than their client who also built the design on a separate 
+site and also had it collapse if the engineer gave the design with a clear third party disclaimer like “this design is only 
+for [their client] - I have no liability to any third party for actions they take or decisions they make on the basis of this 
+design. ”
+• b) Would not be liable in tort if they gave a blanket disclaimer (e.g., “this design is without responsibility”)
+• c) Both of the above
+• d) None of the above
+--- p25 ---
+25
+Example Quiz Question
+→An engineer provides engineering service (as required by law under the circumstances) to review, approve, and 
+stamp a structural design prior to it being built.  However, shortly after it is built the structural design fails and the 
+client suffers substantial damage.  In this circumstance,
+• a) The engineer would not be liable in tort to someone other than their client who also built the design on a separate 
+site and also had it collapse if the engineer gave the design with a clear third party disclaimer like “this design is only 
+for [their client] - I have no liability to any third party for actions they take or decisions they make on the basis of this 
+design. ”  Answer: True – specific disclaimers like this are effective at limiting the scope where designs (or reports) 
+can be used or applied, as in the Wolverine Tube case.
+• b) Would not be liable in tort if they gave a blanket disclaimer (e.g., “this design is without responsibility”)
+Answer: False – Because law requires engineers to approve this kind of design, a disclaimer to their own client in 
+this circumstance would be contrary to public policy, unconscionable, or both, and so would fail the Tercon
+requirements.
+• c) Both of the above  Answer: False – at least one of the above is false.
+• d) None of the above  Answer: False – at least one of the above is true.
+--- p26 ---
+26
+10.4 Damages in Tort
+→Damages in Tort
+• As with contract, damages recoverable in a tort action are subject to limits from:
+• failure of the plaintiff’s duty to mitigate,
+• failure of the plaintiff to quantify damages beyond pure speculation, and
+• failure of the plaintiff to show the damages should’ve been foreseeable by a reasonable person
+• Unlike contract, tort does not follow the Hadley v. Baxendale principle – owing a duty of care 
+typically implies significant foreseeability for potential damages that could result.
+• One notable difference is that not all torts allow recovering of pure economic loss – e.g., causing lost 
+profits (or lost money more generally) without damaging any property or injuring anyone.
+--- p27 ---
+27
+10.4 Damages in Tort
+→Pure economic loss recoverable:
+• Breach of contract
+• Tort of negligent misrepresentation
+• Tort of pure negligence resulting in risk of bodily harm or property damage (can recover to remove the 
+risk).
+--- p28 ---
+28
+10.4 Damages in Tort
+→Pure economic loss possibly recoverable:
+• Pure negligence if defendant should’ve expected plaintiff to rely on them (more likely if plaintiff has 
+sufficient proximity to some actual physical injury or damage caused by the defendant)
+• e.g., Bethlehem Steel v. St. Lawrence Seaway Authority (1977 Federal Court, Trial Division)
+• Ship ran into a lift bridge over a canal destroying the bridge and obstructing the canal.  Other 
+ships that were delayed were not successful in suing for lost profits from the delay.
+• e.g., CNR vs. Norsk Pacific Steamship Co (1990, Supreme Court)
+• Ship crashed into a bridge that CNR doesn’t own, but CNR owns tracks on each side of it and 
+had to reroute & delay trains, so was successful in suing Norsk for pure economic loss, 
+because Supreme Court argued CNR had sufficient proximity to the bridge.
+--- p29 ---
+29
+10.4 Damages in Tort
+→Pure economic loss possibly recoverable:
+• In CNR v. Norsk, the SCC set up 5 categories of tort where pure economic loss is recoverable:
+1. Independent liability of statutory public authority
+• arises from government’s unique power to convey discretionary benefits, e.g., with bylaw 
+enforcement or road or home inspection
+2. Negligent misrepresentation
+3. Negligent performance of a service (e.g., of a specialist or professional)
+• e.g., Ross v. Caunters [1980] – solicitor negligently drafts a will causing plaintiff to lose part of 
+her inheritance.
+4. Negligent supply of shoddy structures
+5. Relational economic loss
+• “defendant causes personal injury or property damage to a 3 rd party, and the plaintiff suffers 
+pure economic loss by virtue of some relationship (usually contractual) it has with the injured 
+3rd party or the damaged property.” –This was the one applicable in CNR v. Norsk
+--- p30 ---
+30
+10.4 Damages in Tort
+→Example: 1982 decision by the House of Lords in Junior Books v Veitchi Co
+• Veitchi was a subcontractor laying a floor in Junior Books’ building.
+• Veitchi laid the floor negligently in a way that made it defective, but wasn’t dangerous to the health or 
+safety of anyone and didn’t have a risk of further property damage if not fixed.
+• House of Lords pointed out:
+• Veitchi was a specialist subcontractor that Junior Books relied on, so owed a duty of care in tort to 
+the ultimate owner (Junior Books) through their contractual relationship with the contractor.
+• Negligently installing the floor breached this duty of care, causing damages.
+• Result:
+• Veitchi had to compensate Junior Books for: 
+• Direct damages of floor replacement cost, and
+• All foreseeable indirect damages which were consequences of the breach:
+• cost to remove, store, and return books to allow remedial work, 
+• lost profits, 
+• lost wages, and 
+• overhead costs.
+--- p31 ---
+31
+10.4 Damages in Tort
+→Example: Design Services ltd. v. Canada (SCC 2008)
+• Public Works and Government Services Canada (“Public Works”) breached Contract A with O (and 
+possibly with the plaintiff, who were subcontractors of O) by awarding Contract B to a non-compliant 
+bidder.  
+• The plaintiff (Design Services) only suffered pure economic loss, but unlike in CNR v. Norsk:
+• The party injured (O, which was the lowest compliant bidder and should’ve been given the 
+contract by Public Works) only suffered pure economic loss themselves and did not have actual 
+property damage, and
+• The plaintiff didn’t have a contractual relationship with O
+• Result:
+• Court states that of the 5 categories of tort where pure economic loss is recoverable setup by 
+CNR v Norsk [1992], relational economic loss is closest but not satisfied, therefore does not order 
+the defendant to pay damages to cover the plaintiff’s lost profits.
+--- p32 ---
+32
+10.4 Damages in Tort
+→Example: 1688782 Ontario v. Maple Leaf Foods Inc (SCC 2020)
+• Background: (from Bennett Jones)
+• Maple Leaf Foods had an agreement with Mr. Sub to be the exclusive supplier for some meat 
+products for their franchises.  Franchisees didn’t have direct contracts with Maple Leaf, either 
+from this or from purchasing meats (i.e., purchasing was done by the Mr. Sub corporation then 
+distributed to franchisees).
+• In 2008, Maple Leaf learned of a potential listeria outbreak at one of their plants:
+• The Canadian Food Inspection Agency ordered Maple Leaf to recall one product that tested 
+positive.
+• Maple Leaf voluntarily recalled two other ready-to-eat meat products which were used in Mr. 
+Sub franchised restaurants.
+• This case:
+• The plaintiff was a franchisee who was suing Maple Leaf for lost profits from business disturbance 
+due to the recall announcement.
+--- p33 ---
+33
+10.4 Damages in Tort
+→Example: 1688782 Ontario v. Maple Leaf Foods Inc (SCC 2020)
+• Result:
+• SCC rules Maple Leaf owed a duty of care in tort to provide meat fit for human consumption only 
+to the customers of the franchisees and not to the franchisees themselves.
+• Maple Leaf owed no duty of care in negligence to franchisees to protect them from pure 
+economic loss allegedly resulting from voluntary recall of meat products.
+• SCC clarifies that the “5 categories of tort where pure economic loss is recoverable”:
+• don’t create automatic right to recovery for pure economic loss, and instead 
+• are only analytical tools to help assess the thing that does determine whether it’s recoverable 
+(and the potential scope of recovery): “whether the parties are in a relationship of sufficient 
+proximity to justify imposing a duty of care”
+--- p34 ---
+34
+10.4 Damages in Tort
+→Example: 1688782 Ontario v. Maple Leaf Foods Inc (SCC 2020)
+• The SCC’s majority opinion gave these examples of applying these analytical tools:
+• Negligent misrepresentation or negligent provision of service: 
+• Maple Leaf had a duty to ensure its food was safe to consume by Mr. Sub’s customers; 
+• “this was directed to customers to protect their safety, not to Mr. Sub franchisees to protect 
+their commercial interests.”
+• Negligent supply of shoddy goods or services: 
+• Under this, plaintiff’s right to recover for pure economic loss is limited to recovery needed to 
+avoid danger to property or risk of bodily harm.
+• Because Maple Leaf bore the cost of the voluntary recall, they’d already paid this recovery 
+themselves
+--- p35 ---
+35
+Example Quiz Question
+→In which of these circumstances would an engineer likely be responsible to compensate lost profits?
+• a) The lost profits resulted from negligent misstatements given by the engineer to the plaintiff
+• b) The lost profits resulted from negligent misstatements given by the engineer to a third party, who had to shut 
+down their business as a result, and though no formal relationship yet existed between the plaintiff and that third 
+party, the plaintiff was planning to work with that third party in the future.
+• c) Both of the above
+• d) None of the above
+--- p36 ---
+36
+Example Quiz Question
+→In which of these circumstances would an engineer likely be responsible to compensate lost profits?
+• a) The lost profits resulted from negligent misstatements given by the engineer to the plaintiff
+Answer: True – this amounts to negligent misrepresentation.  As for option b being false, there is not enough 
+proximity in that situation between the plaintiff and the third party for the plaintiff to claim pure economic loss –
+there’s not even an existing contract.  Therefore, claiming damages there is unlikely to be successful, as indicated 
+by the Design Services case.
+• b) The lost profits resulted from negligent misstatements given by the engineer to a third party, who had to shut 
+down their business as a result, and though no formal relationship yet existed between the plaintiff and that third 
+party, the plaintiff was planning to work with that third party in the future.
+Answer: False – There is not enough proximity in this situation between the plaintiff and the third party for the 
+plaintiff to claim pure economic loss – there’s not even an existing contract.  Therefore, claiming damages here is 
+unlikely to be successful, as indicated by the Design Services case.
+• c) Both of the above
+Answer: False – at least one of the above is false.
+• d) None of the above
+Answer: False – at least one of the above is true.
+--- p37 ---
+37
+Example Quiz Question
+→In which of these circumstances would an engineer likely be responsible to compensate lost profits?
+• a) The loss resulted from a negligent design given by the engineer to a municipality, and the plaintiff bid on this 
+project relying on the designs being legitimate, but then found out it had to spend substantial additional cost re-
+designing after the designs turned out to be code breaking.
+• b) The engineer was a subcontractor who designed a series of robots for their client’s client.  Prior to starting 
+production, inspection revealed the robots were extremely dangerous and needed significant costs to redesign 
+before trusting them with power tools.
+• c) Both of the above
+• d) None of the above
+--- p38 ---
+38
+Example Quiz Question
+→In which of these circumstances would an engineer likely be responsible to compensate lost profits?
+• a) The loss resulted from a negligent design given by the engineer to a municipality, and the plaintiff bid on this 
+project relying on the designs being legitimate, but then found out it had to spend substantial additional cost re-
+designing after the designs turned out to be code breaking.
+• b) The engineer was a subcontractor who designed a series of robots for their client’s client.  Prior, to starting 
+production, inspection revealed the robots were extremely dangerous and needed significant costs to redesign 
+before trusting them with power tools.
+• c) Both of the above
+Answer: True – In the first case, this amounts to negligent performance of a service, and it is likely the engineer will 
+be responsible, as in the very similar case of Edgeworth Construction v ND Lea & Associates.  In the second case, 
+there is sufficient proximity between the engineer and the ultimate user of the robots to expect compensation for 
+the redesign, especially given that they pose danger as-is.  
+• d) None of the above
+--- p39 ---
+39
+Example Quiz Question
+→Due to negligence of the shipping company’s ship captain, a ship collides with and destroys a bridge.  The shipping 
+company would likely be liable in tort to compensate:
+• a) Another shipping company which lost profits from needing to take a longer route around as a result of the closed 
+seaway from the crash.
+• b) A rail company which doesn’t own the tracks on the bridge, but does own the tracks on either side of the bridge 
+which are only useful for going over the bridge, and had to redirect or cancel trains and suffer lost profits as a result.
+• c) Both of the above
+• d) None of the above
+--- p40 ---
+40
+Example Quiz Question
+→Due to negligence of the shipping company’s ship captain, a ship collides with and destroys a bridge.  The shipping 
+company would likely be liable in tort to compensate:
+• a) Another shipping company which lost profits from needing to take a longer route around as a result of the closed 
+seaway from the crash.
+Answer: False – This is pure economic loss without sufficient proximity to the injury sustained, and likely wouldn’t 
+meet the bar for relational economic loss, as was the case in the similar case of Bethlehem Steel v. St. Lawrence 
+Seaway Authority.
+• b) A rail company which doesn’t own the tracks on the bridge, but does own the tracks on either side of the bridge 
+which are only useful for going over the bridge, and had to redirect or cancel trains and suffer lost profits as a result.
+Answer: True – This is pure economic loss with sufficient proximity to the injury sustained, so likely would meet the 
+bar for relational economic loss, as was the case in the similar case of CNR v Norsk.
+• c) Both of the above
+• d) None of the above
+--- p41 ---
+41
+10.5 Duty to Warn
+→Duty to Warn
+• Manufacturers of a dangerous product have an obligation to warn users of the consequences of 
+improper use.
+• This is separate from telling them:
+• to use it properly, and
+• how to use it properly.
+--- p42 ---
+42
+10.5 Duty to Warn
+→Example: Lambert v. Lastoplex Chemicals (SCC 1971)
+• Circumstances:
+• Plaintiff used defendant’s fast-drying lacquer sealant to paint a floor in his basement.
+• Fumes from the sealant accumulated and reached a nearby utility room with a natural gas furnace 
+& water heater, ignited on contacting one of their pilot lights, and caused a fire that did substantial 
+damage.
+• The warning labels on the product said “inflammable”, “keep away from fire and open flame 
+lights”, and “use only in well-ventilated area”
+• Ruling:
+• The court found the warning labels inadequate at fulfilling the defendant’s duty to warn, because 
+they could reasonably be read as only meaning the liquid was flammable and fumes were toxic.
+• To help draw a contrast, the court compared to a competitor’s product whose warning label 
+read “all flame and spark producing devices (including pilot lights) must be eliminated in or 
+near working area”
+--- p43 ---
+43
+10.5 Duty to Warn
+→Example: Lambert v. Lastoplex Chemicals (SCC 1971)
+• Side note:
+• In this case, Lambert was a professional engineer with a background in mechanical engineering, 
+and Lastoplex was able to prove that he should’ve known better, in an attempt to establish 
+contributory negligence.
+• However, this didn’t change the fact that Lastoplex had breached their duty to warn and that this 
+was responsible for the fire.
+--- p44 ---
+44
+Example Quiz Question
+→Which of the following situations likely represents a manufacturer fulfilling their duty to warn?
+• a) A battery pack reads “may explode when heated, punctured, over-charged or over-discharged, or immersed in 
+water”
+• b) A plastic bag has a label that reads “warning, not a toy, keep away from unsupervised children. ”
+• c) Both of the above
+• d) None of the above
+--- p45 ---
+45
+Example Quiz Question
+→Which of the following situations likely represents a manufacturer fulfilling their duty to warn?
+• a) A battery pack reads “may explode when heated, punctured, over-charged or over-discharged, or immersed in 
+water”
+Answer: True – Because this warning label clarifies the consequences of inappropriate use, it is an example of duty 
+to warn.
+• b) A plastic bag has a label that reads “warning, not a toy, keep away from unsupervised children. ”
+Answer: False – this does not explain the consequences of inappropriate use.
+• c) Both of the above
+Answer: False – at least one of the above is false.
+• d) None of the above
+Answer: False – at least one of the above is true.
+--- p46 ---
+46
+10 Tort – final points
+→Example: Tectonic Infrastructure v. Middlesex Centre (Township) (Ontario Superior Court 2004)
+• Circumstances
+• Township of Middlesex Centre awards a contract to a numbered company (756949 Ontario Inc) in 
+1995 after a competitive tendering process.
+• Later, Tectonic Infrastructure learns (under freedom of information legislation) that the numbered 
+company’s bid was noncompliant – it had uncalled for additions and credits for extending the 
+tender validity period past the deadline, and as a result was not clear or compliant with respect to 
+its price.
+• The Township had decided to award this contract to the numbered company on the 
+recommendation of their consulting engineer.
+--- p47 ---
+47
+10 Tort – final points
+→Example: Tectonic Infrastructure v. Middlesex Centre (Township) (Ontario Superior Court 2004)
+• Result
+• The court decided Tectonic was entitled to recover $554k from the defendant for breach of 
+Contract A, but further that the engineering firm was liable in tort to the plaintiff for this and would 
+have to indemnify the township for the damages and pay Tectonic this money themselves, plus 
+pay the township an additional $107k for costs!
+--- p48 ---
+48
+Example Quiz Question
+→A municipality invites bidders for a new water treatment facility in a formal tendering process.  To aid in preparing 
+the tendering documents and advising the city, the city retains an engineering firm.  Bids are required to be sealed 
+& irrevocable for 60 days following the deadline for bid submission, and the documents state that “the owner is 
+not obligated to accept the lowest or any tender” .  Prior to the engineering firm recommending which bidder to 
+recommend, the engineering firm is approached by a member of the city council who expresses concern that the 
+lowest bidder isn’t a “local bidder” .  Even though there was no preference shown for local bidders in the tender 
+documents, the council member strongly feels that the lowest local bidder should be accepted instead.  If the 
+engineering firm recommends awarding the contract to the lowest local bidder and the city follows their advice, 
+then
+• a) This city will be in breach of contract A to the true lowest bidder
+• b) The engineering firm will be liable in tort to the true lowest bidder
+• c) Both of the above
+• d) None of the above
+--- p49 ---
+49
+Example Quiz Question
+→A municipality invites bidders for a new water treatment facility in a formal tendering process.  To aid in preparing 
+the tendering documents and advising the city, the city retains an engineering firm.  Bids are required to be sealed 
+& irrevocable for 60 days following the deadline for bid submission, and the documents state that “the owner is 
+not obligated to accept the lowest or any tender” .  Prior to the engineering firm recommending which bidder to 
+recommend, the engineering firm is approached by a member of the city council who expresses concern that the 
+lowest bidder isn’t a “local bidder” .  Even though there was no preference shown for local bidders in the tender 
+documents, the council member strongly feels that the lowest local bidder should be accepted instead.  If the 
+engineering firm recommends awarding the contract to the lowest local bidder and the city follows their advice, 
+then
+• a) This city will be in breach of contract A to the true lowest bidder
+• b) The engineering firm will be liable in tort to the true lowest bidder
+• c) Both of the above – Courts have ruled in similar cases (like Chinook Aggregates) that Contract A implies an 
+obligation on the owner to select the lowest compliant bidder unless the tender documents expressly indicate that 
+bids will be evaluated on other criteria (i.e., give a preference for local bidders).  Additionally, for recommending 
+otherwise, the engineering firm has breached its duty of care to those relying on the recommendation, which is not 
+only the city but also the lowest compliant bidder, and so will likely be liable to them in tort as in the Tectonic 
+Infrastructure case.

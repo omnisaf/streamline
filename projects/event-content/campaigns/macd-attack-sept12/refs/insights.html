@@ -1,0 +1,435 @@
+<title>Mac'd Attack Playbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..600&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  :root{
+    --paper:#E9E7E0;
+    --paper-2:#DFDCD3;
+    --card:#F3F1EB;
+    --ink:#15141B;
+    --ink-soft:#3A3844;
+    --mute:#6E6A78;
+    --rule:#C7C2B8;
+    --pink:#E02C8E;
+    --blue:#1B3BD6;
+    --good:#1E7A55;
+    --warn:#A8620B;
+    --crit:#B3241F;
+    --shadow:rgba(21,20,27,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#131218; --paper-2:#1B1A22; --card:#1D1C25;
+      --ink:#EDEAE3; --ink-soft:#C4C0BA; --mute:#918C9C;
+      --rule:#33313E; --pink:#FF61B4; --blue:#7E93FF;
+      --good:#4FC08A; --warn:#E0A44A; --crit:#FF7A72;
+      --shadow:rgba(0,0,0,.5);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#131218; --paper-2:#1B1A22; --card:#1D1C25;
+    --ink:#EDEAE3; --ink-soft:#C4C0BA; --mute:#918C9C;
+    --rule:#33313E; --pink:#FF61B4; --blue:#7E93FF;
+    --good:#4FC08A; --warn:#E0A44A; --crit:#FF7A72;
+    --shadow:rgba(0,0,0,.5);
+  }
+
+  *{box-sizing:border-box}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:"Newsreader",Georgia,"Times New Roman",serif;
+    font-size:17px; line-height:1.62; margin:0;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px; margin:0 auto; padding:0 24px 96px}
+  .spine{max-width:65ch}
+
+  h1,h2,h3,.slab{font-family:"Archivo Black","Arial Black",Impact,sans-serif; font-weight:400; text-wrap:balance; letter-spacing:-.015em}
+  .mono{font-family:"Space Mono",ui-monospace,Menlo,monospace}
+
+  /* ---------- hero ---------- */
+  header.hero{padding:64px 0 40px; border-bottom:3px solid var(--ink)}
+  .eyebrow{font-family:"Space Mono",monospace; font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--pink); margin:0 0 18px}
+  h1{
+    font-size:clamp(42px,8.5vw,88px); line-height:.92; margin:0 0 22px; text-transform:uppercase;
+    text-shadow:3px 3px 0 var(--pink);
+  }
+  .standfirst{font-size:clamp(18px,2.2vw,21px); color:var(--ink-soft); max-width:60ch; margin:0 0 28px}
+  .factbar{display:flex; flex-wrap:wrap; gap:0; border:1px solid var(--rule); border-radius:2px; overflow:hidden}
+  .factbar div{flex:1 1 150px; padding:12px 16px; border-right:1px solid var(--rule); background:var(--card)}
+  .factbar div:last-child{border-right:0}
+  .factbar dt{font-family:"Space Mono",monospace; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--mute); margin:0 0 4px}
+  .factbar dd{margin:0; font-family:"Archivo Black",sans-serif; font-size:15px}
+
+  /* ---------- sections ---------- */
+  section{padding-top:64px}
+  .sechead{display:flex; align-items:baseline; gap:14px; border-bottom:1px solid var(--ink); padding-bottom:10px; margin-bottom:28px}
+  .sechead h2{font-size:clamp(24px,3.4vw,34px); margin:0; text-transform:uppercase; flex:1}
+  .sechead .tag{font-family:"Space Mono",monospace; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--mute); white-space:nowrap}
+  h3{font-size:19px; margin:34px 0 10px; text-transform:uppercase; letter-spacing:.01em}
+  p{margin:0 0 16px; max-width:65ch}
+  a{color:var(--blue)}
+  strong{font-weight:600}
+  .lede{font-size:19px; color:var(--ink-soft)}
+
+  /* ---------- scoreboard ---------- */
+  .score{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:1px; background:var(--rule); border:1px solid var(--rule)}
+  .score .cell{background:var(--card); padding:20px 18px}
+  .score .n{font-family:"Archivo Black",sans-serif; font-size:clamp(28px,4.6vw,40px); line-height:1; font-variant-numeric:tabular-nums; display:block}
+  .score .n.hot{color:var(--pink)}
+  .score .k{font-family:"Space Mono",monospace; font-size:10.5px; letter-spacing:.13em; text-transform:uppercase; color:var(--mute); margin-top:10px; display:block}
+  .score .s{font-size:14px; color:var(--ink-soft); margin-top:6px; display:block; line-height:1.4}
+
+  /* ---------- pull quote ---------- */
+  blockquote{
+    margin:26px 0; padding:20px 24px; background:var(--card);
+    border-left:4px solid var(--pink); font-size:19px; line-height:1.5;
+  }
+  blockquote p:last-child{margin-bottom:0}
+  blockquote cite{display:block; font-family:"Space Mono",monospace; font-style:normal; font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); margin-top:12px}
+
+  /* ---------- tables ---------- */
+  .scroller{overflow-x:auto; margin:22px 0; border:1px solid var(--rule)}
+  table{border-collapse:collapse; width:100%; min-width:600px; background:var(--card); font-size:15px}
+  th,td{text-align:left; padding:10px 14px; border-bottom:1px solid var(--rule); vertical-align:top}
+  thead th{font-family:"Space Mono",monospace; font-size:10.5px; letter-spacing:.13em; text-transform:uppercase; color:var(--mute); background:var(--paper-2); white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  td.num{font-family:"Space Mono",monospace; font-variant-numeric:tabular-nums; white-space:nowrap; font-weight:700}
+  td.num.hot{color:var(--pink)}
+  td.h{font-family:"Space Mono",monospace; font-size:13px; white-space:nowrap}
+
+  /* ---------- mapping cards ---------- */
+  .map{display:grid; gap:1px; background:var(--rule); border:1px solid var(--rule); margin:22px 0}
+  .map .row{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--rule)}
+  .map .asset,.map .fmt{background:var(--card); padding:18px}
+  .map .asset{background:var(--paper-2)}
+  .map h4{font-family:"Archivo Black",sans-serif; font-weight:400; font-size:14px; text-transform:uppercase; margin:0 0 8px; letter-spacing:.01em}
+  .map .asset h4{color:var(--blue)}
+  .map .fmt h4{color:var(--pink)}
+  .map p{font-size:14.5px; margin:0; line-height:1.5}
+  .map .receipt{font-family:"Space Mono",monospace; font-size:11.5px; color:var(--mute); margin-top:8px; display:block; line-height:1.45}
+  @media (max-width:720px){ .map .row{grid-template-columns:1fr} }
+
+  /* ---------- board ---------- */
+  ol.board{list-style:none; counter-reset:d; padding:0; margin:22px 0}
+  ol.board li{counter-increment:d; display:grid; grid-template-columns:78px 1fr; gap:18px; padding:16px 0; border-bottom:1px solid var(--rule)}
+  ol.board li:last-child{border-bottom:0}
+  ol.board .day{font-family:"Space Mono",monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); padding-top:3px}
+  ol.board h4{font-family:"Archivo Black",sans-serif; font-weight:400; font-size:15px; margin:0 0 5px; text-transform:uppercase}
+  ol.board p{font-size:14.5px; margin:0; color:var(--ink-soft)}
+
+  /* ---------- callouts ---------- */
+  .note{border:1px solid var(--rule); border-top:4px solid var(--blue); background:var(--card); padding:20px 22px; margin:24px 0; border-radius:2px}
+  .note.stop{border-top-color:var(--crit)}
+  .note.pick{border-top-color:var(--good)}
+  .note h4{font-family:"Archivo Black",sans-serif; font-weight:400; font-size:13px; text-transform:uppercase; letter-spacing:.06em; margin:0 0 10px}
+  .note.stop h4{color:var(--crit)} .note.pick h4{color:var(--good)} .note h4{color:var(--blue)}
+  .note p:last-child{margin-bottom:0}
+  .note p{font-size:15.5px}
+
+  .pill{display:inline-block; font-family:"Space Mono",monospace; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; padding:3px 8px; border-radius:2px; border:1px solid currentColor; white-space:nowrap}
+  .pill.go{color:var(--good)} .pill.risk{color:var(--warn)} .pill.dead{color:var(--crit)}
+
+  .script{border:1px solid var(--rule); background:var(--card); margin:22px 0}
+  .script .beat{display:grid; grid-template-columns:96px 1fr; gap:16px; padding:14px 18px; border-bottom:1px solid var(--rule)}
+  .script .beat:last-child{border-bottom:0}
+  .script .t{font-family:"Space Mono",monospace; font-size:11.5px; color:var(--pink); padding-top:3px}
+  .script .l{font-size:16px}
+  @media (max-width:600px){ .script .beat{grid-template-columns:1fr; gap:4px} }
+
+  figure{margin:26px 0}
+  figure svg{width:100%; height:auto; display:block}
+  figcaption{font-family:"Space Mono",monospace; font-size:11.5px; color:var(--mute); margin-top:10px; line-height:1.5}
+
+  ul.tight{padding-left:20px; max-width:65ch}
+  ul.tight li{margin-bottom:9px}
+
+  footer{margin-top:80px; padding-top:24px; border-top:3px solid var(--ink); font-family:"Space Mono",monospace; font-size:11.5px; color:var(--mute); line-height:1.7}
+  :focus-visible{outline:2px solid var(--pink); outline-offset:2px}
+  @media (prefers-reduced-motion:no-preference){ .score .cell{transition:background .15s ease} }
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <p class="eyebrow">Mac'd Attack · Sat 12 Sept 2026 · Resonnce, 32 Hess St S</p>
+  <h1>Make them<br>care about<br>the b2b</h1>
+  <p class="standfirst">Everything below is measured, not guessed. Pulled from Instagram and TikTok on 7 September 2026 — your accounts, your ecosystem, and the outside creators whose formats transfer. Every claim carries the handle and the play count that proves it.</p>
+  <dl class="factbar">
+    <div><dt>Lineup</dt><dd>illocoss · kibe · omnisaf b2b thirdeye</dd></div>
+    <div><dt>Days out</dt><dd>5</dd></div>
+    <div><dt>Posts pulled</dt><dd>90+</dd></div>
+    <div><dt>Ceiling found</dt><dd>16.4M</dd></div>
+  </dl>
+</header>
+
+<section>
+  <div class="sechead"><h2>Where you actually stand</h2><span class="tag">Baseline · 7 Sep</span></div>
+  <p class="lede spine">Groundworks worked. One video did 17.8× what Mac'd normally does, and it beat the account's previous best by more than three times. That is the number every idea below has to be measured against.</p>
+
+  <div class="score">
+    <div class="cell"><span class="n hot">58,900</span><span class="k">Mac'd best ever</span><span class="s">The Cotton Factory talking video, 3 Sept. 25× the follower count.</span></div>
+    <div class="cell"><span class="n">3,313</span><span class="k">Mac'd median</span><span class="s">What a normal post does. 2,313 followers.</span></div>
+    <div class="cell"><span class="n">3,861</span><span class="k">Resonnce best</span><span class="s">3,471 followers. Their ceiling is roughly their follower count.</span></div>
+    <div class="cell"><span class="n">21,172</span><span class="k">thirdeye best</span><span class="s">5,696 followers — the biggest name on the bill.</span></div>
+    <div class="cell"><span class="n">9,738</span><span class="k">illocoss best</span><span class="s">646 followers. A filmed warehouse set. <strong>15× followers.</strong></span></div>
+    <div class="cell"><span class="n">246</span><span class="k">Ecosystem on TikTok</span><span class="s">Resonnce 246 · omnisaf 15 · Mac'd none. The platform is empty.</span></div>
+  </div>
+
+  <div class="note">
+    <h4>The one sentence that did it</h4>
+    <p>The caption never mentioned Welcome Week. The <em>first spoken line</em> did. That is why the mechanism was invisible until the transcript was pulled.</p>
+    <blockquote style="margin-bottom:0">
+      <p>“<strong>McMaster Welcome Week ends this Friday, so</strong> we'd like to welcome you guys to Hamilton this Saturday.”</p>
+      <cite>@macdentertainment · 3 Sept · 58,900 plays</cite>
+    </blockquote>
+  </div>
+  <p class="spine">The word doing the work is <strong>so</strong>. You did not invite them. You attached your night to a calendar they already live by. Supercrawl is the next one, and it is bigger.</p>
+</section>
+
+<section>
+  <div class="sechead"><h2>The ceiling you have not touched</h2><span class="tag">The big finding</span></div>
+  <p class="lede spine">Your own words, from the brief:</p>
+  <blockquote>
+    <p>“moments where random pop tunes pulled out and mixed in perfectly change the air of the room.”</p>
+    <cite>Saf, 7 Sept</cite>
+  </blockquote>
+  <p class="spine">That is not a nice detail about the night. On TikTok it is the most shareable unit of content in all of dance music, and the gap is not close. A filmed transition does numbers your entire ecosystem has never seen.</p>
+
+  <figure>
+    <svg viewBox="0 0 860 400" role="img" aria-label="Log-scale bar chart comparing best posts in the Hamilton ecosystem against filmed DJ transition clips">
+      <text x="0" y="20" fill="var(--ink)" font-family="Space Mono, monospace" font-size="12" letter-spacing="1.6">BEST SINGLE POST · PLAYS · LOG SCALE</text>
+      <g stroke="var(--rule)" stroke-width="1">
+        <line x1="335.9" y1="46" x2="335.9" y2="356"/><line x1="456.8" y1="46" x2="456.8" y2="356"/>
+        <line x1="577.7" y1="46" x2="577.7" y2="356"/><line x1="698.6" y1="46" x2="698.6" y2="356"/>
+      </g>
+      <line x1="215" y1="46" x2="215" y2="356" stroke="var(--ink)" stroke-width="1.5"/>
+      <g font-family="Space Mono, monospace" font-size="11" fill="var(--ink-soft)" text-anchor="end">
+        <text x="205" y="78">@itsresonnce</text><text x="205" y="116">@illocoss</text>
+        <text x="205" y="154">@thirdeye.wav</text><text x="205" y="192">@aleegy7163</text>
+        <text x="205" y="230">@macdentertainment</text><text x="205" y="268">@loverhousemusic</text>
+        <text x="205" y="306">@queensinthegame</text><text x="205" y="344">@dj.kila</text>
+      </g>
+      <g>
+        <rect x="215" y="60" width="70.9" height="26" fill="var(--blue)"/>
+        <rect x="215" y="98" width="119.5" height="26" fill="var(--blue)"/>
+        <rect x="215" y="136" width="160.3" height="26" fill="var(--blue)"/>
+        <rect x="215" y="174" width="210.8" height="26" fill="var(--pink)"/>
+        <rect x="215" y="212" width="214.0" height="26" fill="var(--blue)"/>
+        <rect x="215" y="250" width="374.3" height="26" fill="var(--pink)"/>
+        <rect x="215" y="288" width="400.8" height="26" fill="var(--pink)"/>
+        <rect x="215" y="326" width="509.8" height="26" fill="var(--pink)"/>
+      </g>
+      <g font-family="Space Mono, monospace" font-size="11.5" font-weight="700" fill="var(--ink)" text-anchor="end">
+        <text x="855" y="78">3,861</text><text x="855" y="116">9,738</text>
+        <text x="855" y="154">21,172</text><text x="855" y="192">55,446</text>
+        <text x="855" y="230">58,900</text><text x="855" y="268">1,248,102</text>
+        <text x="855" y="306">2,064,653</text><text x="855" y="344">16,466,357</text>
+      </g>
+      <g font-family="Space Mono, monospace" font-size="10.5" fill="var(--mute)" text-anchor="middle">
+        <text x="215" y="374">1K</text><text x="335.9" y="374">10K</text><text x="456.8" y="374">100K</text>
+        <text x="577.7" y="374">1M</text><text x="698.6" y="374">10M</text>
+      </g>
+      <g font-family="Space Mono, monospace" font-size="10.5">
+        <rect x="215" y="386" width="10" height="10" fill="var(--blue)"/><text x="232" y="395" fill="var(--ink-soft)">YOUR ECOSYSTEM</text>
+        <rect x="380" y="386" width="10" height="10" fill="var(--pink)"/><text x="397" y="395" fill="var(--ink-soft)">FORMATS WORTH STEALING</text>
+      </g>
+    </svg>
+    <figcaption>Log scale — each gridline is 10× the last. Pink bars are formats you are not using. @aleegy7163 is a Hamilton street-interview account; the other three pink bars are filmed DJ moments.</figcaption>
+  </figure>
+
+  <h3>Why a transition beats an event post</h3>
+  <p class="spine">An event post asks a stranger to trust that a night will be good. <strong>A transition clip shows them the good part.</strong> It is proof instead of a promise, and it lands in six seconds.</p>
+
+  <div class="scroller">
+  <table>
+    <thead><tr><th>Plays</th><th>Shares</th><th>Account</th><th>What it is</th></tr></thead>
+    <tbody>
+      <tr><td class="num hot">16,466,357</td><td class="num">15,743</td><td class="h">@dj.kila</td><td>One transition, filmed close.</td></tr>
+      <tr><td class="num hot">4,567,292</td><td class="num">61,800</td><td class="h">@lowkeyh0lic</td><td>The moment the track lands.</td></tr>
+      <tr><td class="num hot">2,714,989</td><td class="num">45,182</td><td class="h">@mosiah.h</td><td>“Tag THAT DJ” — posted 1 Sept. The format is hot right now.</td></tr>
+      <tr><td class="num hot">2,215,611</td><td class="num">113,064</td><td class="h">@albertruff28</td><td>“The DJ does this every time I try to use the bathroom.”</td></tr>
+      <tr><td class="num hot">2,064,653</td><td class="num">—</td><td class="h">@queensinthegame</td><td>“made me wanna go feral, shoutout to <strong>Young Teesh</strong>” <span class="mono">#djtransition</span></td></tr>
+      <tr><td class="num">1,631,039</td><td class="num">—</td><td class="h">@boilerroomtv</td><td><strong>Young Teesh, Boiler Room Toronto.</strong></td></tr>
+      <tr><td class="num hot">1,481,506</td><td class="num">4,898</td><td class="h">@baddiejuice</td><td>A <strong>b2b between two women</strong>, filmed.</td></tr>
+      <tr><td class="num hot">1,248,102</td><td class="num">46,682</td><td class="h">@loverhousemusic</td><td>“those 45 seconds are worth the entire night” <span class="mono">#thatonetrack</span></td></tr>
+      <tr><td class="num">334,099</td><td class="num">5,791</td><td class="h">@margo_aml</td><td>“brat autumn we said” <span class="mono">#bratclubnight</span></td></tr>
+      <tr><td class="num">239,629</td><td class="num">2,468</td><td class="h">@jordanchaseee</td><td>“Charlixcx b2b2b2b2b2b” <span class="mono">#charlixcx #b2b</span></td></tr>
+      <tr><td class="num">208,092</td><td class="num">402</td><td class="h">@djstargirl</td><td>“Going from <strong>Grime to Hard Drums</strong>” — a genre-fluid transition, named.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="note pick">
+    <h4>The account to copy, exactly</h4>
+    <p><strong>@queensinthegame</strong> posts nothing but clips of women DJs' transitions, with the DJ tagged: 2,064,653 · 776,799 · 454,671. Two of its biggest reference <strong>Young Teesh</strong> — the same Toronto scene, the same lineage as your b2b, and the exact energy you described from the Resonnce home opener.</p>
+    <p>Nobody in Hamilton is doing this. <strong>@illocoss already proved it locally</strong> — a filmed warehouse set did 9,738 on 646 followers, 15× his following, his best post ever. One person is doing it and nobody copied him.</p>
+  </div>
+
+  <h3>The three rules of the format</h3>
+  <ul class="tight">
+    <li><strong>The unit is the moment, not the night.</strong> One transition. Not a recap, not a highlights reel.</li>
+    <li><strong>The caption is the feeling, never the event.</strong> Nobody in the top ten mentions a date, a venue or a ticket link.</li>
+    <li><strong>Name the genres on screen.</strong> “UKG → hyperpop”. Naming it teaches the viewer what they just heard — which is already Mac'd's stated mission, in Mac'd's own words.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="sechead"><h2>The thirdeye problem</h2><span class="tag">Theme 2</span></div>
+  <p class="lede spine">You named the hard part yourself: she is a big deal to you and to everyone who was at the February show, and that is not the same as the general public caring. Here is the good news — she has already solved the narrative for you.</p>
+
+  <blockquote>
+    <p>genre::fluid 🧿<br>toronto</p>
+    <cite>@thirdeye.wav — her entire Instagram bio</cite>
+  </blockquote>
+
+  <p class="spine">The genre-fluid angle is not a story you have to sell. <strong>It is her own two-word self-description</strong>, and Mac'd's announcement caption already uses the same phrase. You are not inventing a narrative. You are filming one that already exists.</p>
+
+  <div class="scroller">
+  <table>
+    <thead><tr><th>Fact</th><th>Number</th><th>What to do with it</th></tr></thead>
+    <tbody>
+      <tr><td>Followers</td><td class="num">5,696</td><td>Bigger than Mac'd (2,313), Resonnce (3,471) and omnisaf (714). <strong>She is the biggest account on the bill.</strong> Every post should be a collab post with her.</td></tr>
+      <tr><td>Her best post</td><td class="num">21,172</td><td>An event promo for her own party. Her ceiling is ~3.7× followers — she converts.</td></tr>
+      <tr><td>Her brand world</td><td class="h">Snack House · Cloud 8 · Glass Slipper Disco</td><td>Playful, sweet, femme-coded, aesthetic-led. This is exactly the room you said loved February.</td></tr>
+      <tr><td>Her TikTok</td><td class="num">none found</td><td>Her reach is Instagram. Put the b2b content there; put the campus content on TikTok.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="note stop">
+    <h4>Do not lead with the résumé</h4>
+    <p>FIFA World Cup, Budweiser Stage, Rogers Stadium, BTS — this is a credential list, and credential lists are event news. The measured pattern in your own ecosystem is blunt: <strong>personal stories beat event news even on event accounts.</strong> @jasonnwon's two best reels ever are both “I quit my 9-5”. @kibe.music's two best are Morocco and Boston, not parties.</p>
+    <p>The credentials are the <em>second</em> line, not the first. They answer the question — they are not the hook.</p>
+  </div>
+
+  <h3>The script that works</h3>
+  <p class="spine">Open with the part that costs <em>you</em> something: that you were first, and that you are small. That is move 2 of the hook formula, and it is the reason a booking announcement stops reading like an advert.</p>
+
+  <div class="script">
+    <div class="beat"><span class="t">0–5s</span><span class="l">“We booked a DJ for her <strong>first ever Hamilton show</strong> back in February.”</span></div>
+    <div class="beat"><span class="t">5–10s</span><span class="l">“This summer she played the World Cup events, Budweiser Stage, Rogers Stadium for BTS.”</span></div>
+    <div class="beat"><span class="t">10–14s</span><span class="l"><strong>“So why is she coming back to a room on Hess Street on Saturday?”</strong> ← the out-loud question. This is the whole video. Do not answer it in the caption.</span></div>
+    <div class="beat"><span class="t">14–35s</span><span class="l">Because February was the best room of the year. Cut the February footage in here, <em>no narration over it</em> — let the room be the argument. Then what the b2b actually is: rave, hyperpop, Charli, bass, UKG, pop records, one set.</span></div>
+    <div class="beat"><span class="t">Close</span><span class="l">Date, doors, and the way to reach you next time. Flat. Reported, not sold.</span></div>
+  </div>
+
+  <div class="note">
+    <h4>The better version, if you have any February footage at all</h4>
+    <p>Skip the talking video and post <strong>the transition itself</strong> from February, with “thirdeye · Feb · Hamilton” on screen and her tagged. The evidence says a six-second clip of the room going off outperforms a thirty-second explanation of why the room went off. If the footage does not exist, that is the single most expensive missing asset you have — and it is the argument for filming Saturday.</p>
+  </div>
+
+  <h3>Play the b2b as a format, not a booking</h3>
+  <p class="spine">Two DJs facing each other is itself a proven content object. @baddiejuice did <strong>1,481,506</strong> on a filmed b2b between two women. @jordanchaseee did 239,629 on “Charlixcx b2b2b2b2b2b”. DIALD are already testing the physical version — their “2 DJs locked in a cage, face to face, 360 stage” post is live right now.</p>
+  <p class="spine">And Resonnce already proved the genre-lineage post works on this exact audience: <em>“In the beginning there was New Beat 👾 Then there was Acid House 🧬 Then came loads of new genres… And now there is EURODANCE”</em> — one of their best-engaged posts of the summer. <strong>Build the lineage so it lands on Saturday.</strong> UKG → bass → hyperpop → whatever she pulls out. Same structure, your night as the last line.</p>
+</section>
+
+<section>
+  <div class="sechead"><h2>Your value, wired to a format</h2><span class="tag">Theme 1 + 3</span></div>
+  <p class="lede spine">You asked to take what Mac'd actually provides and fuse it with the frameworks. Left column is real, and every line of it came from your own captions or your own words. Right column is the format with the receipt.</p>
+
+  <div class="map">
+    <div class="row">
+      <div class="asset"><h4>Nobody is priced out</h4><p>“We never want ticket price to be the reason someone can't attend. If cost is a concern, DM us.”</p><span class="receipt">— your own Mac'd Attack caption, 7 Sept</span></div>
+      <div class="fmt"><h4>The quiet flex, said flat</h4><p>This is the most distinctive thing on your page and it is buried at the bottom of a caption. Say it out loud, to camera, in one line, with no music. Scarcity and generosity both work in this scene <em>only</em> when reported flatly — never as hype.</p><span class="receipt">DIALD's voice: “Presale, early bird, tier 1 GA are all SOLD OUT.” Reporting, not selling.</span></div>
+    </div>
+    <div class="row">
+      <div class="asset"><h4>Teaching the genres</h4><p>“introducing more people to underground music, its many genres, its history, and the scene that keeps it alive.”</p><span class="receipt">— your 17 Aug return post. <strong>30 comments, your most-commented ever.</strong></span></div>
+      <div class="fmt"><h4>Name the transition on screen</h4><p>@djstargirl did 208,092 on “Going from Grime to Hard Drums”. Teaching and the highest-ceiling format are the same move. Your mission statement is already a content format — you just have not filmed it.</p><span class="receipt">Resonnce's eurodance lineage post is one of their best of the summer.</span></div>
+    </div>
+    <div class="row">
+      <div class="asset"><h4>Clubs here have zero curation</h4><p>Your mentor's note, and your own read on 77, Gown and the rest.</p></div>
+      <div class="fmt"><h4>Street interviews — proven in this city</h4><p>@aleegy7163, a Hamilton account with 7,535 followers, has run “best and worst clubs in Hamilton and why?” three times: <strong>55,446 · 45,017 · 22,899</strong>. Their all-time best is “how old is too old to be a frequent flyer in the clubs?” at <strong>269,473 plays, 1,004 shares</strong>.</p><span class="receipt">Outside the city: an insider criticising their own scene is the highest comment rate found anywhere — @torontorunculture, 309,892 / 1,295.</span></div>
+    </div>
+    <div class="row">
+      <div class="asset"><h4>A collective, not a promoter</h4><p>Five co-authors on the announcement. A hiring post looking for photographers, videographers, editors and DJs.</p></div>
+      <div class="fmt"><h4>Collab posts are free reach</h4><p>Every co-author's audience sees it. The Groundworks location reveal hit 146,958 as a shared post. <strong>Every single Mac'd Attack post should list thirdeye as co-author</strong> — she is the biggest account on the bill.</p><span class="receipt">Your 7 Sept announcement already does this. Keep doing it.</span></div>
+    </div>
+    <div class="row">
+      <div class="asset"><h4>Unusual rooms</h4><p>Warehouses, a church, Hess Village. International bookings into a university city.</p></div>
+      <div class="fmt"><h4>Talk to camera, in the room</h4><p>Measured three times now. The 58,900 winner is one unbroken phone take at the venue, and the take runs past the end and is left in. Polish is not the variable — the cinematic version of the same event did 5.4× worse.</p><span class="receipt">@macdentertainment 58,900 · DIALD 146,958 · both phone video.</span></div>
+    </div>
+    <div class="row">
+      <div class="asset"><h4>Students in their best years</h4><p>“especially for the students who are living the most transformative and precious years of their university lives here.”</p><span class="receipt">— your own caption</span></div>
+      <div class="fmt"><h4>The campus hashtag, on TikTok</h4><p>@clippingevery1 did <strong>113,025 plays on 263 followers</strong> with a crowd clip, one line of plain text, and university hashtags. #mcmaster is still hot after Welcome Week — a dorm tour did 154,619 on 6 Sept. There is still <strong>zero</strong> going-out content in the cluster.</p><span class="receipt">Blocked: Mac'd has no TikTok account. Third campaign running.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><h2>Supercrawl, and the honest catch</h2><span class="tag">Theme 1</span></div>
+  <p class="spine">The handoff hook is the one thing that is already proven on your own account, so it is the safest bet on the board. But be accurate about the geography: <strong>Supercrawl is on James St North. Resonnce is 32 Hess St S.</strong> That is a real walk, not “ten minutes from the grounds”. The handoff only reads as true when your night is genuinely next in <em>time and place</em> — so lead with the time, not the distance.</p>
+
+  <div class="script">
+    <div class="beat"><span class="t">0–4s</span><span class="l">“Supercrawl shuts down at <em>[check the time]</em> on Saturday. <strong>So</strong> we're keeping it going.”</span></div>
+    <div class="beat"><span class="t">4–8s</span><span class="l">“You've been on James all day. Where's everyone actually going after?” — say the viewer's question out loud before you answer it.</span></div>
+    <div class="beat"><span class="t">8–25s</span><span class="l">The room, the system, the b2b. One idea. No list.</span></div>
+    <div class="beat"><span class="t">25–35s</span><span class="l">“This city puts on the best free festival in Ontario and then everyone goes home. That's the part we're fixing.” — the claim that costs you something, and it defends Hamilton, which this audience rewards every time.</span></div>
+  </div>
+
+  <p class="spine">Use the same person who fronted the 58,900 video. She is a proven asset and swapping her out changes the one variable you know worked.</p>
+
+  <div class="note">
+    <h4>Two audiences means two videos</h4>
+    <p>Supercrawl people are already out and need somewhere to go. Students who do not care about Supercrawl need to be told a night exists at all. One video that serves both ends up dismissing one of them — and your own hashtag set already admits this, since it carries <span class="mono">#supercrawl</span> and <span class="mono">#froshweek</span> in the same post.</p>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><h2>The callout — one decision</h2><span class="tag">Theme 3</span></div>
+  <p class="lede spine">The format is proven, in this city, on this exact topic. The only open question is who takes the hit.</p>
+
+  <div class="note pick">
+    <h4><span class="pill go">Recommended</span> &nbsp;Let the street name names</h4>
+    <p>Take a mic down James or Hess during Supercrawl and ask: <em>“worst club in Hamilton, and why?”</em> Strangers name 77, Gown, whoever. You close with one line of your own — <em>“nobody ever says the music. that's the whole problem.”</em> — and your night as the answer.</p>
+    <p><strong>The crowd names names. You name the problem.</strong> Same heat, and no venue can be angry at you for what a stranger said on camera.</p>
+  </div>
+
+  <div class="note stop">
+    <h4><span class="pill risk">Higher risk</span> &nbsp;Name them yourself</h4>
+    <p>Bigger ceiling, and it is what your mentor suggested. But it burns venues in a small city you still have to work in, and the evidence does not actually support it: every winning example criticises a <em>scene</em> or a <em>category</em>, not a named competitor.</p>
+  </div>
+
+  <p class="spine"><strong>Either way, attack the curation, never the people.</strong> “Zero event curation” is your framing and it is the right one. Never punch at someone's night out — the whole appeal of this brand is that it is for people, not against them.</p>
+</section>
+
+<section>
+  <div class="sechead"><h2>Five days</h2><span class="tag">Sorted by friction</span></div>
+  <p class="lede spine">Ordered by how easy each is to shoot, not by how good it might be. Last campaign, everything that needed a script or a new account died, and everything that needed one person and a phone shipped. That is the honest constraint, not laziness.</p>
+
+  <ol class="board">
+    <li><span class="day">Mon 8</span><div><h4>The 17 minutes <span class="pill dead">blocking</span></h4><p>Make the Mac'd TikTok (5 min). Put a contact — a number, a link, a Close Friends ask — in the bio and on every caption (10 min). Check what time Supercrawl ends Saturday (2 min).</p></div></li>
+    <li><span class="day">Mon 8</span><div><h4>Supercrawl handoff</h4><p>Same presenter, at the venue, one take. 20 min. Highest confidence on the board.</p></div></li>
+    <li><span class="day">Tue 9</span><div><h4>Campus clip, TikTok</h4><p>Crowd clip + one plain line + the hashtag stack. “supercrawl ends at 11. mac has nowhere to go after.” 10 min. This is the experiment that has been written twice and run zero times.</p></div></li>
+    <li><span class="day">Tue 9</span><div><h4>thirdeye</h4><p>The February transition if the footage exists. The talking script if it does not. Collab post with her. 25 min.</p></div></li>
+    <li><span class="day">Wed 10</span><div><h4>The callout</h4><p>Street interviews, Option A. 45 min and the widest spread of anything here.</p></div></li>
+    <li><span class="day">Thu 11</span><div><h4>Re-cut the winner</h4><p>Whatever is above 3× median by Wednesday night gets re-cut and posted again. Dropspot ran one sale five times in ten days and the fifth was the biggest. The 58,900 video ran <em>once</em> — the largest thing you left on the table last time.</p></div></li>
+    <li><span class="day">Fri 12</span><div><h4>Campus variant 2 + day-of</h4><p>New clip, new line, same stack. Then: “supercrawl's done. we're not.”</p></div></li>
+    <li><span class="day">Sat 13</span><div><h4>Film everything</h4><p>One camera on the DJs, one on the crowd. The reaction shot is the whole format and nobody in Hamilton is getting it. This is next month's content and it costs one person's attention.</p></div></li>
+  </ol>
+</section>
+
+<section>
+  <div class="sechead"><h2>What you cannot see yet</h2><span class="tag">Meta analytics</span></div>
+  <p class="spine">Everything above is built on <strong>public</strong> numbers — plays, comments, shares. Useful, but it is the outside of the account. Four things decide whether a campaign actually worked, and none of them are public:</p>
+  <ul class="tight">
+    <li><strong>Reach split — followers vs non-followers.</strong> The only real measure of whether you reached McMaster or just re-reached your friends.</li>
+    <li><strong>Follows from post.</strong> Which video actually grew the brand.</li>
+    <li><strong>Saves.</strong> The strongest intent signal on Instagram, and completely invisible from outside.</li>
+    <li><strong>Audience age, gender and city.</strong> Whether the room that loved February is who you are reaching.</li>
+  </ul>
+  <p class="spine">Connecting this needs an Instagram professional account linked to a Facebook Page, a Meta app with <span class="mono">instagram_manage_insights</span>, and a long-lived token stored beside the existing scraper key. It is a one-time setup and then the loop runs on real numbers instead of proxies.</p>
+  <div class="note">
+    <h4>Also still missing</h4>
+    <p>Likes are unreliable from outside — the API returns <span class="mono">like_count: 3</span> wherever likes are hidden, so nothing here is scored on them. And Mac'd still has no owned channel: no list, no number, no link. Instagram reach is rented. Every campaign so far has ended and started again from zero.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Pulled 7 September 2026 — 90+ posts across @macdentertainment, @omnisaf, @dialdentertainment, @groundworksfestival, @itsresonnce, @dropspotvtg, @thirdeye.wav, @illocoss, @kibe.music, plus 9 TikTok keyword searches and 3 reel transcripts.<br>
+  Predictions for this campaign were written before launch and get scored on 14 September. Nothing here is scored on likes.<br>
+  STREAMLINE · projects/event-content/campaigns/macd-attack-sept12</p>
+</footer>
+
+</div>

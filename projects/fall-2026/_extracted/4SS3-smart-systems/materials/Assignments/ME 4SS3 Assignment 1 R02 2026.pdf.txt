@@ -1,0 +1,53 @@
+--- p1 ---
+ME 4SS3 – Assignment #1 
+Wu (ver. 2) 
+Page 1 of 3 
+ 
+ME 4SS3 – Smart Systems 
+Assignment #1 
+  
+Deadline: Midnight on Thursday, Oct 1, 2026 
+Submission: Online (Avenue to Learn) as PDF 
+Weight: 6.25% of final grade 
+Content: L01 through L10 (inclusive) 
+Notes: 
+• Completed individually (a grade of 0 will be assigned for inappropriate collaboration). 
+• There are two questions worth 25 marks each. 
+• Submit your solutions (PDF) and relevant code (.m) online in the relevant Dropbox folder. 
+• You do not have to type your solutions. You can take a picture of your work on a piece of paper 
+and combine it into a PDF. 
+• Please contact us if you have any questions or concerns. 
+• Hint: The questions can be answered by following the lecture material in sequence and making 
+use of code we developed in class. 
+  
+--- p2 ---
+ME 4SS3 – Assignment #1 
+Wu (ver. 2) 
+Page 2 of 3 
+ 
+1. For the following translational mechanical system, find the equations of motion and solve for 
+the transfer function 𝐺(𝑠) = 𝑋2(𝑠)/𝐹(𝑠). Finally, find the state space representation for the 
+system where 𝑥2 is the output. [25 Marks] 
+ 
+Note that 𝑀1 = 𝑀2 = 𝑀3 = 1 kg, 𝑐1 = 𝑐2 = 𝑐3 = 1 N-s/m, 𝑘1 = 3 N/m and 𝑘2 = 𝑘3 = 𝑘4 = 1 N/m. 
+All three displacements are measured downward from the static equilibrium position, so the weight of 
+each mass is already carried by the initial spring deflections and gravity does not appear in your 
+equations. 
+Hint: the algebra is much shorter if you write each diagonal impedance in terms of 𝑢 = 𝑠2 + 𝑠 before 
+taking the determinant. 
+  
+
+--- p3 ---
+ME 4SS3 – Assignment #1 
+Wu (ver. 2) 
+Page 3 of 3 
+ 
+2. Simulate the state space system found in Question #1 (previously) in Matlab. Do not forget to 
+convert it to discrete-time first (or it will blow up!). Deliverables: i) plot the true position (𝑥1,  
+NOT 𝑥2) with time, ii) calculate the percent overshoot (if any), and iii) include your code in your 
+submission. Assume the following: [25 Marks] 
+i) Sample rate of 1 ms 
+ii) Final simulation time of 20 sec 
+iii) Constant input force F of 2 N 
+iv) Initialize states and measurements to zero 
+v) No system or measurement noise 

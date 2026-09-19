@@ -1,0 +1,704 @@
+--- slide 1 ---
+ 
+                                             ENG 4A03 – Ethics, Equity, and Law in Engineering       
+  
+                                   L08 – Contract Law            8.1	Essential Elements of Contract          8.2	Discharge &amp; Breach of Contract     
+      8.3	Damages in Contract            8.4	       Consideration, Gratuitous Promise, and Equitable Estoppel        
+                
+--- slide 2 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              What is a Contract?  
+       A contract is any        legally enforceable agreement     
+       agreement:        two people agree to a set of terms (“I’ll do this in exchange for you doing that”)  
+       *One or both of the “people” could be a corporation rather than a “natural person”  
+       The people (or corporation) forming a contract are called the        parties        to the contract (anyone else is a        third party       )  
+       legally enforceable       :        if one of the parties        doesn’t        do what they promised, then the legal system will force them to.  
+       Specifically, the innocent person will sue the guilty one and then the judge will order the guilty one to comply (or pay “damages”), and if the guilty person        still        doesn’t comply       ,        eventually they’ll get arrested for this and put into jail until they cooperate.  
+     
+                
+--- slide 3 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              5 Elements of Contract  
+       Any contract must have all 5 of        thes       e elements – if any one is missing, then it’s not a contract.  
+       Offer &amp; acceptance  
+       One person must finally offer the deal and the other must accept.  
+       Mutual intent  
+       Both must have intended to enter this contract  
+       Consideration     
+       Both must get some benefit (some “consideration”) from the agreement  
+       Exception:        the person who doesn’t have any consideration can “seal” the agreement to make it a contract anyway.  
+       Capacity  
+       Both must have power of attorney     
+       Lawful purpose  
+       No one must be required to do something illegal     
+     
+                
+--- slide 4 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Offer &amp; Acceptance  
+       One person must finally        offer        the deal and the other must        accept       .  
+       Offers lapse (i.e., expire) naturally if they’re not accepted in a reasonable period of time.  
+       As soon as the offeree rejects the offer it’s gone and they can’t change their mind and accept it later.  
+       Presenting a        counteroffer        counts as rejecting the first and making your own offer  
+       After presenting a counteroffer, you can no longer accept the original offer (unless the other party re-offers it)  
+       Unless the offeror makes the offer “irrevocable” in advance, the offeror can        revoke        the offer any time        before        the        offeree        accepts it  
+       After it’s accepted, it’s too late to revoke, and neither person can unilaterally end the contract  
+     
+                
+--- slide 5 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Offer &amp; Acceptance – Tricky Timing and The Mailbox Rule  
+       Sometimes (especially with snail mail) there’s been problems with timing when someone mails an acceptance then the offeror revokes it        prior        to receiving this acceptance – the        posting rule        (AKA        mailbox rule       ) says that offers are accepted when the acceptance is        sent       , not when it’s        received       .  
+       The only        exception to the mailbox rule is if the offeror gets the second message first and then relies on it (e.g., you mail an acceptance and then change your mind and communicate a rejection that they receive first rely on when they make an offer to someone else).  
+     
+       Note: the        mailbox rule only applies to        accepting        an offer – rejecting or revoking an offer happens when the communication is        received        rather than dispatched.  
+       Note: Even for accepting an offer, it’s possible to override these implied rules by specifying terms in the offer.  e.g., saying “this offer will only be considered accepted when the acceptance communication is received” would remove the mailbox rule for the purpose of that offer’s acceptance.  
+                
+--- slide 6 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Mutual Intent  
+       Contracts only count if you        meant        to enter them; they don’t count if you were coerced or entered by mutual mistake.  
+       A        letter of intent        (promising to work together in the future without specifying the details) is legally meaningless.     
+                
+--- slide 7 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Mutual Intent – Duress   
+       Dur       ess  
+       threatened or actual violence or imprisonment to persuade you to enter a contract  
+       Economic duress  
+       like duress but with threatened or actual        fi       nancial        losses instead of        physical        ones.  
+       If you’ve entered a contract under duress (or economic duress) then the contract is        voidable       , meaning that you’re entitled to cancel it (but could also keep going with it if you like).  
+       Undue Influence  
+       occurs when one party dominates the free will of the other to the point of being able to enforce an unfair agreement (e.g., contract between you and your boss, or between spouses or family members).  
+       Like duress, this can also result in a voidable contract, but without any threats or actions to persuade this unfair agreement.  
+                
+--- slide 8 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Consideration  
+       Consideration is the benefit you get from entering a contract – each person must get        some        benefit by the agreement or it’s not enforceable (because it probably indicates fraud or coercion).  
+       There’s a huge legal difference between agreeing to do something for free and agreeing to do it for $1.  
+       e.g., Hamilton enters a contract with XYZ Construction to complete some road work for $500,000.  
+       Hamilton is “the owner” and XYZ is “the contractor”  
+       Hamilton’s consideration = XYZ doing the        roa       d work  
+       XYZ’s consideration = Hamilton paying them $500,000.  
+                
+--- slide 9 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                                   Consideration – Seals  
+       If you        seal        the contract, then it’s binding even if you get no consideration from it.  
+       This is        not        talking about a       n engineering seal;   
+       rather, this means one of these seals:  
+       a wax personal seal   
+       mechanically-imprinted corporate seal             (e.g., using an embosser).  
+     
+       Sealing a contract shows that you’re        really        sure you want to enter it – so sure that you acknowledge you get nothing but want to be legally forced to keep this agreement anyway.  
+       Why might you want to do this?  
+                                                               Example wax seal         (by “           OlivaDesignCrafts     ” on        Etsy     )   
+                                                               Embosser &amp; Corporate Seal        ( “           Trodat            Ideal Seal     ” from        Canadian Office Supplies     )   
+                                                                                                                                         
+--- slide 10 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Capacity  
+       You need power of attorney to enter contract (i.e., “capacity to contract”).    
+       Capacity to contract means you need   
+       to be at least 18 years old,   
+       not be severely inebriated, and  
+       not have had your power of attorney taken away by the court (it might be if you’re suffering from a severe physical or mental condition).  
+       You can also lose capacity to contract if you’re severely inebriated, but it’s a high bar (some courts have said that “you need to have been so drunk that you didn’t realize you were entering an agreement.”)  
+       Contract law is part of private law, so any disputes are handled “on the balance of probabilities”.  
+                
+--- slide 11 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Capacity – What if you had no capacity?  
+       If you enter an agreement that would’ve been a contract but for your lack of capacity, then it’s voidable by you (but not by the other party)  
+       i.e., you can keep going with it but can also        repudiate        it if you want to.  
+       This is how employment “contracts” work with minors – you can agree to work at Taco Bell as a 16       -       year-old but you can at any point decide you don’t want the        agreement anymore and cancel it unilaterally (i.e., without Taco Bell needing to agree to cancel it)     
+                
+--- slide 12 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Lawful Purpose  
+       “contract” = an agreement the legal system will force you to keep.    
+       No agreement to do illegal things is a contract   
+       (since to enforce it the government would need to force you to break the law!)  
+       e.g.,        if you agree to illegally do engineering work for a client without a        CofA        then you can’t sue for breach of contract if they don’t pay you because your agreement wasn’t a contract due to lack of lawful purpose.     
+                
+--- slide 13 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Verbal vs. Written     
+       “Being in writing” is        not        essential for an agreement to be a contract –verbal agreements are equally capable of being contracts as written ones!  
+       Written contracts are usually preferable because:  
+       it’s often easier to prove that the contract existed, and  
+       it’s often easier to prove what the terms of the agreement were.  
+       But remember:  
+       you only need to prove contract existence        &amp; terms “on the balance of probabilities”  
+                
+--- slide 14 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                                   Ways to prove existence &amp; details of a verbal contract:  
+       Witnesses  
+       Notetaking after the fact  
+       Evidence of later behaviour of parties  
+       Video &amp; audio recordings  
+      Audio Recordings (       1- vs. 2-party consent systems)  
+       Section 184 of the Criminal Code of Canada is the part that criminalizes recording a private conversation (or intercepting it with any device)        but   
+       exceptions include having the consent of [at least]      one      of the        parties to the conversation  
+       Some US states require the consent of        both        parties to make such a recording, but not Canada   
+        In Canada,  
+         secretly recording         other people’s conversations         is         illegal  
+         secretly recording         your own         conversations         is         legal     
+                
+--- slide 15 ---
+ 
+                                                  8.1        Essential Elements of Contract   
+                              Verbal vs. Written – The Statute of Frauds     
+       The        Statute of Frauds        is an act (i.e., “statute”) that says certain kinds of contracts        must        be written:  
+       Examples of contracts that must be in writing  
+       Land contracts  
+       e.g., contracts selling land  
+       Loans  
+       e.g., contracts saying someone owes money to another person     
+     
+                 A               verbal        agreement to loan money or sell land is        not a contract        because it violates the statute of frauds.  
+                
+--- slide 16 ---
+ 
+                                                Example Quiz Question  
+                                      Suppose you have a deal with XYZ Security for them to protect your factory.  One day a rep from XYZ Security calls you to explain that some terrorists are at the gates of your factory and are planning to destroy it.  The agent tells you that they easily have the power to stop these terrorists, but that they won’t do it unless you give them a $50,000 bonus. Given the much higher price of the factory, you agree to this deal even though your existing security contract already required them to intervene and protect your factory.  Under the circumstances,       
+          a) You will likely not need to pay XYZ the $50,000 because the new agreement lacked consideration.       
+        
+          b) You will likely not need to pay XYZ the $50,000 bonus because the new agreement lacked mutual intent.       
+        
+          c) Both of the above       
+        
+          d) None of the above        
+                
+--- slide 17 ---
+ 
+                                                Example Quiz Question  
+                                      Suppose you have a deal with XYZ Security for them to protect your factory.  One day a rep from XYZ Security calls you to explain that some terrorists are at the gates of your factory and are planning to destroy it.  The agent tells you that they easily have the power to stop these terrorists, but that they won’t do it unless you give them a $50,000 bonus. Given the much higher price of the factory, you agree to this deal even though your existing security contract already required them to intervene and protect your factory.  Under the circumstances,       
+          a) You will likely not need to pay XYZ the $50,000 because the new agreement lacked consideration.                
+          b) You will likely not need to pay XYZ the $50,000 bonus because the new agreement lacked mutual intent.       
+        
+          c) Both of the above                 Answer:           True           – This new agreement won’t be a valid contract due to problems with both intent and consideration.  The intent problem is that XYZ has put you under economic duress by threatening to allow substantial financial losses to your factory in order to get a better deal, and as such the new agreement should not be enforceable, while the consideration problem is that you got nothing new by the agreement for them to defend your factory because they were already required to do this without a bonus by the existing contract.       
+        
+          d) None of the above                
+                
+--- slide 18 ---
+ 
+                                                Example Quiz Question  
+                                      Global Tetrahedron contacts Mega Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, R. Epp from Mega Engineering makes an offer to Global Tetrahedron to complete the engineering services for an extremely competitive $5 million.  N. E.           Gotiator           from Global Tetrahedron says that price is too high and counter-offers to hire Mega Engineering for only $4 million.  After R. Epp rejects this offer, N. E.           Gotiator           communicates an acceptance of the original $5 million offer for services, but R. Epp and Mega Engineering, now extremely offended by the low counter-offer, refuse to agree to their original $5 million offer.  In this situation,       
+          a) The two companies likely do not have a contract for $5 million, but would’ve if R. Epp and Mega Engineering had in the end agreed to the original $5 million offer instead of refusing to agree to it.       
+        
+          b) In this situation, the two companies do not have a contract because of a problem with mutual intent, since N. E.           Gotiator           is not negotiating in good faith.  
+        
+          c) Both of the above       
+        
+          d) None of the above                
+                
+--- slide 19 ---
+ 
+                                                Example Quiz Question  
+                                      Global Tetrahedron contacts Mega Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, R. Epp from Mega Engineering makes an offer to Global Tetrahedron to complete the engineering services for an extremely competitive $5 million.  N. E.           Gotiator           from Global Tetrahedron says that price is too high and counter-offers to hire Mega Engineering for only $4 million.  After R. Epp rejects this offer, N. E.           Gotiator           communicates an acceptance of the original $5 million offer for services, but R. Epp and Mega Engineering, now extremely offended by the low counter-offer, refuse to agree to their original $5 million offer.  In this situation,       
+          a) The two companies likely do not have a contract for $5 million, but would’ve if R. Epp and Mega Engineering had in the end agreed to the original $5 million offer instead of refusing to agree to it.                  Answer: True           – this would have amounted to accepting the reiteration of the first offer by the Global Tetrahedron.       
+        
+          b) In this situation, the two companies do not have a contract because of a problem with mutual intent, since N. E.           Gotiator           is not negotiating in good faith.                  Answer: False           – intent is not the limiting factor here, lack of acceptance is.  
+        
+          c) Both of the above       
+        
+          d) None of the above                
+                
+--- slide 20 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  The next day, National mails Super a letter rejecting the offer.  One day after this, prior to Super receiving the rejection, National reconsiders so emails Super and accepts the offer.  However, in strange twist of fate, by the time they hear this Super has itself reconsidered and within 5 minutes responds by saying they no longer want to do the contract for this price, but National insists that they must because National accepted the offer before this protest, and tells Super to ignore their rejection letter when they receive it.  One day after that, Super finally receives the original rejection letter that national sent, along with its post date clearly showing it was mailed prior to their original acceptance email.  In this situation,       
+          a) The two companies likely do not have a $10 million contract because Super’s rejection response was immediate.  
+        
+          b) The two companies likely do not have a $10 million contract due to the mailbox rule.  
+        
+          c) Both of the above       
+        
+          d) None of the above        
+                
+--- slide 21 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  The next day, National mails Super a letter rejecting the offer.  One day after this, prior to Super receiving the rejection, National reconsiders so emails Super and accepts the offer.  However, in strange twist of fate, by the time they hear this Super has itself reconsidered and within 5 minutes responds by saying they no longer want to do the contract for this price, but National insists that they must because National accepted the offer before this protest, and tells Super to ignore their rejection letter when they receive it.  One day after that, Super finally receives the original rejection letter that national sent, along with its post date clearly showing it was mailed prior to their original acceptance email.  In this situation,       
+          a) The two companies likely do not have a $10 million contract because Super’s rejection response was immediate.                
+          b) The two companies likely do not have a $10 million contract due to the mailbox rule.               
+          d) None of the above                  Because the acceptance of the offer was received before the rejection was received OR Super attempted to revoke their offer the acceptance will take priority over the others.  Note that the mailbox rule only applies to acceptance, not revocation or rejection.        
+                
+--- slide 22 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  The next day, National mails Super a letter accepting the offer.  One day after this, prior to Super receiving the acceptance, National reconsiders so emails Super and rejects the offer.  On receiving this email, Super immediately commits to working on another contract.  However, two days after this, National changes their mind a second time and emails Super an acceptance of the offer, to which Super responds by protesting that they’ve already started working on another contract.  One day after that, Super finally receives the original acceptance letter that National sent, along with its post date clearly showing it was mailed prior to their original rejection email.  In this situation,       
+          a) The two companies likely do not have a contract because of the exception to the mailbox rule.       
+        
+          b) The two companies likely do not have a contract because Super relied on the rejection email.       
+        
+          c) Both of the above       
+        
+          d) None of the above        
+                
+--- slide 23 ---
+ 
+                                                Example Quiz Question  
+                                     National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  The next day, National mails Super a letter accepting the offer.  One day after this, prior to Super receiving the acceptance, National reconsiders so emails Super and rejects the offer.  On receiving this email, Super immediately commits to working on another contract.  However, two days after this, National changes their mind a second time and emails Super an acceptance of the offer, to which Super responds by protesting that they’ve already started working on another contract.  One day after that, Super finally receives the original acceptance letter that National sent, along with its post date clearly showing it was mailed prior to their original rejection email.  In this situation,      
+         a) The two companies likely do not have a contract because of the exception to the mailbox rule.  
+         b) The two companies likely do not have a contract because Super relied on the rejection email.      
+          c) Both of the above                  Answer: True           – Because Super relied on the acceptance email, it is too late for National to later reject the offer, and this situation is an exception to the mailbox rule that would otherwise give priority to National’s original mailed rejection.        
+                
+--- slide 24 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  The next day, National mails Super a letter rejecting the offer.  One day after this, prior to Super receiving the rejection, National reconsiders so emails Super and accepts the offer.  On receiving this email, Super immediately begins working on this contract and makes a number of non-refundable purchases of equipment &amp; licenses towards it.  However, two days after this, National changes their mind a second time and emails Super a rejection of the offer, to which Super responds by protesting that they’ve already started working.  One day after that, Super finally receives the original rejection letter that National sent, along with its post date clearly showing it was mailed prior to their original acceptance email.  In this situation,       
+          a) The two companies likely have a contract because of the exception to the mailbox rule.       
+        
+          b) The two companies likely have a contract because Super relied on the acceptance email.       
+        
+          c) Both of the above       
+        
+          d) None of the above        
+                
+--- slide 25 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  The next day, National mails Super a letter rejecting the offer.  One day after this, prior to Super receiving the rejection, National reconsiders so emails Super and accepts the offer.  On receiving this email, Super immediately begins working on this contract and makes a number of non-refundable purchases of equipment &amp; licenses towards it.  However, two days after this, National changes their mind a second time and emails Super a rejection of the offer, to which Super responds by protesting that they’ve already started working.  One day after that, Super finally receives the original rejection letter that National sent, along with its post date clearly showing it was mailed prior to their original acceptance email.  In this situation,       
+          a) The two companies likely have a contract because of the exception to the mailbox rule.       
+          b) The two companies likely have a contract because Super relied on the acceptance email.       
+          d) None of the above                  There is no mailbox rule for reje         ction.  Therefore, Super and National have a contract, but it’s not because of the mailbox rule or because Super relied on the acceptance email.  Rather, it’s simply because Super received the acceptance prior to receiving any of the attempted rejections.        
+                
+--- slide 26 ---
+ 
+                                                  8.2        Discharge and Breach of Contract   
+                              Di       scharge        of Contracts  
+       Though offers can be revoked or rejected unilaterally by either party, once you have a contract you usually can’t unilaterally reject it (except, for example, if it’s voidable for you)  
+       Ways to discharge a contract:  
+       Performance  
+       Everyone does what they promised  
+       Agreement  
+       Both parties agree to terminate it     
+       Express Terms  
+       Contract has a term that says it terminates if X happens, then X happens  
+       Frustration  
+       Court orders the contract discharged because unexpected circumstances wildly changed your obligations     
+                
+--- slide 27 ---
+ 
+                                                  8.2        Discharge and Breach of Contract   
+                              Breach        of Contracts  
+       When someone        doesn’t        do what they promised in contract they’ve        breached               the contract       .  
+       This entitles the other party (the “innocent” or “non-breaching” party) to sue them for a remedy.  
+       e.g.,	  
+       Suppose        TelCo        hires        ConCo        to construct a cell tower for $5 M.  
+       If        TelCo        doesn’t make a payment to        ConCo        by the deadline they’ve        breached        the contract  
+       ConCo        could sue them to recover the money (or perhaps recover costs they suffered from the late payment if        TelCo        paid later).  
+       If        ConCo        doesn’t perform work up to contract requirements by contract deadlines, they’ve        breached        the contract  
+       TelCo        could sue them for losses suffered by the delay, or perhaps costs to get someone else to fix the problems, depending on the circumstances and what happened next.  
+                
+--- slide 28 ---
+ 
+                                                  8.2        Discharge and Breach of Contract   
+                              Breach        of Contracts – Simple vs. Fundamental Breach  
+       Simple breach:   
+       breach of a term that wasn’t critical to the contract  
+       Fundamental breach:          
+       breach of a term that is essential to the contract; a term that, if removed, makes the whole contract not make sense (e.g., by having no consideration for one of the parties).  
+     
+       The remedies are different depending on the type of breach.  e.g., for a fundamental breach, the innocent party has the option to treat the contract as discharged and stop performing their own obligations, but doesn’t have this option for a simple breach.  
+                
+--- slide 29 ---
+ 
+                                                  8.2        Discharge and Breach of Contract   
+                              Breach        of Contracts – Simple vs. Fundamental Breach  
+       e.g., in the        ConCo’s        contract with        TelCo        to build the cell tower:  
+                               {5C22544A-7EE6-4342-B048-85BDC9FD1C3A}                             Term  
+             Simple vs. Fundamental  
+                    ConCo        will build a tower that complies with applicable law  
+             Fundamental  
+                    ConCo        will build a tower that can be used as a cell tower  
+             Fundamental  
+                    TelCo        will pay        ConCo        the agreed upon amount  
+             Fundamental  
+                    TelCo        will conduct weekly site visits and communicate concerns within 24 hours  
+             Simple  
+                    ConCo        will have reps meet with        TelCo        to facilitate site visits  
+             Simple  
+                    ConCo        will complete construction by July 10       th          
+             Probably Simple, but could be Fundamental if        TelCo        specifically needs this cell tower for an event (e.g., construction for the Olympics)  
+                           
+--- slide 30 ---
+ 
+                                                  8.2        Discharge and Breach of Contract   
+                              Breach        of Contracts – Repudiation and Anticipatory Breach  
+       Besides not performing your obligations, it’s also possible to breach the contract by        indicating        you won’t perform them.  
+       Anticipatory breach:          
+       Announcing that you don’t intend to perform one of your obligations in contract  
+       OR indicating by your actions (considering your past performance, financial situation, ability, etc.) that you won’t perform your obligations  
+       Repudiation:     
+       Announcing (or indicating, e.g. by your actions) that you don’t intend to perform        any of        your obligations in contract (or any of your obligations which are fundamental terms)  
+       i.e., anticipatory breach of one or more        fundamental terms        is        repudiation  
+       Like with other fundamental breach, with breach by repudiation the contract is only discharged if the innocent party decides to treat it as discharged in response.  
+                
+--- slide 31 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepts the offer by email.  One day later, Omega emails again and says that the price is actually too high and counter-offers to hire Super Engineering for only $4 million.  Alpha rejects this offer and insists that the original price will hold as-agreed, and begins working on the contract even after Omega communicates that they refuse to honour these original terms.  In this situation,       
+          a) The two companies likely do not have a $10 million contract because Omega has breached it.               
+          b) The two companies likely do not have a $10 million contract due to the mailbox rule.               
+          c) Both of the above       
+        
+          d) None of the above        
+                
+--- slide 32 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepts the offer by email.  One day later, Omega emails again and says that the price is actually too high and counter-offers to hire Super Engineering for only $4 million.  Alpha rejects this offer and insists that the original price will hold as-agreed, and begins working on the contract even after Omega communicates that they refuse to honour these original terms.  In this situation,       
+          a) The two companies likely do not have a $10 million contract because Omega has breached it.                  Answer: False           – Although Omega has breached the contract (breach by repudiation by announcing that they refuse to honour its terms when they were not entitled to), it still exists because the innocent party (Super Engineering) does not intend to treat it as discharged.  
+       
+          b) The two companies likely do not have a $10 million contract due to the mailbox rule.                  Answer: False           –          The mailbox rule doesn’t apply to email communication, only snail mail.  Even if it did apply, t          he email accepting the offer was sent before the later rejection &amp; counteroffer so the mailbox rule would say they           do           have a contract.       
+        
+          c) Both of the above       
+          d) None of the above - True        
+                
+--- slide 33 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepts the offer by email.  Which of the following would result in this contract being discharged?       
+          a) Super announces to National that they intend to repudiate the contract, but National refuses to treat it as discharged.                
+          b) Super announces to National that they will not be able to submit a progress report this week, which breaches a simple term in the contract.  As a result of this announcement, National treats the contract as discharged.                
+          c) Both of the above               
+          d) None of the above        
+                
+--- slide 34 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepts the offer by email.  Which of the following would result in this contract being discharged?       
+          a) Super announces to National that they intend to repudiate the contract, but National refuses to treat it as discharged.                  Answer: False           – Repudiation doesn’t result in discharge unless the innocent party (National) decides to treat the contract as discharged.       
+        
+          b) Super announces to National that they will not be able to submit a progress report this week, which breaches a simple term in the contract.  As a result of this announcement, National treats the contract as discharged.                  Answer: False           – Anticipatory or regular breach of a simple term in the contract doesn’t give the innocent party grounds to treat it as discharged, only breach of fundamental terms does this.       
+        
+          c) Both of the above               
+          d) None of the above           Answer: True        
+                
+--- slide 35 ---
+ 
+                                                  8.3        Damages   
+                              Remedies for Breach of Contract  
+       Courts may award several remedies in response to breach of contract:  
+       Specific performance:  
+       Court orders a party to do something   
+       e.g., hand over the deed to the property you contracted to sell.  
+       e.g., finish the construction like you promised  
+       Injunction:  
+       Court orders a party to not do something  
+       e.g., refrain from taking your materials away from the site  
+       Damages:  
+       Court orders a party to pay money to the other  
+       This is by far the most common of the 3 remedies  
+                
+--- slide 36 ---
+ 
+                                                  8.3        Damages   
+                              Damages  
+       Courts generally order that the guilty party pays damages to the innocent party to put them back into the position they would’ve been if not for the breach.  
+       Limits to awarding damages:  
+       Failing to fulfill your        Duty to Mitigate  
+       Parties who suffer a loss have an obligation to minimize it – to the extent that you fail to mitigate damages, you won’t be compensated for what you could’ve avoided by being reasonable.  
+       Failing to quantify damages beyond pure        speculation  
+       You need to quantify the damages you’ve suffered; if it’s purely speculation you won’t be compensated.  
+       Failing to show that the damages were        foreseeable     
+       Guilty parties in contract won’t need to pay damages that weren’t foreseeable by a reasonable person in their circumstances (see next slide)  
+     
+     
+     
+                
+--- slide 37 ---
+ 
+                                                  8.3        Damages   
+                              Hadley v. Baxendale (1854 England Exchequer Court Precedent)  
+       Plaintiff: Hadley, a mill owner  
+       Defendant: Baxendale, a courier (delivery guy)  
+       Background:  
+       Hadley’s mill had a broken crank shaft so he arranged to send it to engineers to ensure the replacement one would fit.  
+       To this end, Hadley hired Baxendale to deliver the crankshaft to the engineers by a certain date for £2.  
+       Baxendale failed to deliver in time, resulting in Hadley’s mill staying shut down longer waiting for the replacement crankshaft.  
+       Hadley sued Baxendale for £50 from lost profits during the extra time the mill was shut down because of this delay.  
+       Baxendale had no idea Hadley’s mill was shut down waiting for this delivery.  
+     
+     
+     
+     
+     
+                
+--- slide 38 ---
+ 
+                                                  8.3        Damages   
+                              Hadley v. Baxendale (1854 England Exchequer Court Precedent)  
+       Result:  
+       Court rules that because Baxendale couldn’t        forsee        the damages this delay would cause, he only had to pay nominal damages (e.g., some of the £2 delivery fee he had collected because he didn’t deliver by the time he promised).  
+       Established the        Hadley v. Baxendale Principle:     
+       Damages in contract must be reasonably foreseeable at the time you entered into contract.  
+       i.e., a reasonable person in your position at the time you entered contract would’ve foreseen that these damages would result from this breach.  
+     
+     
+     
+     
+     
+                
+--- slide 39 ---
+ 
+                                                  8.3        Damages   
+                              Types of Damage – Direct, Indirect, and Liquidated  
+       Direct damages:     
+       Money to get back what you originally contracted to get which you lost from the breach.  
+     
+       e.g., Suppose        ConCo        was supposed to build the tower for $4 M, but after they’ve already been paid $2 M it becomes clear they won’t be able to complete this successfully, so        TelCo        has to hire another contractor to finish the job, paying them $3 M.    
+              direct damages = the amount        TelCo        had to pay for the tower (to either contractor)            			- the amount the were supposed to pay by the original contract  
+         		= $2 M (they paid        ConCo       ) + $3 M (they paid the second contractor)            			- $4 M  (       ConCo        promised to get it done for in the orig. contract)            		=$5 M - $4 M = $1 M  
+       
+     
+                
+--- slide 40 ---
+ 
+                                                  8.3        Damages   
+                              Types of Damage – Direct, Indirect, and Liquidated  
+       Indirect damages:     
+       Money to compensate for losses or injuries that were a consequence of the breach beyond the direct damage.  
+     
+       e.g., Suppose because of        ConCo’s        failure to complete the tower successfully,        TelCo        was in breach of its obligations to its own clients and suffered lost profits equal to $1 M.  
+              Indirect Damages = non-direct consequential damages of the breach = $1 M            		(subject to        TelCo        fulfilling its duty to mitigate,             		being able to quantify this loss without unreasonable speculation, and            		       ConCo        being in a position to foresee this loss at the time they entered contract.)  
+       
+     
+                
+--- slide 41 ---
+ 
+                                                  8.3        Damages   
+                              Types of Damage – Direct, Indirect, and Liquidated  
+       Liquidated damages:     
+       Pre-agreed damage in contract.  
+       Because of the Hadley vs. Baxendale Principle, damages are only payable if they were foreseeable.  To assist in meeting this requirement, parties often write in the contract what the damages will be for things that would otherwise result in damages (e.g., delays)   
+       e.g., Suppose because of        TelCo        and        ConCo’s        contract states that for each week late        ConCo        is in finishing they will need to pay        TelCo        liquidated damages of $100,000, and then        ConCo        is 2 weeks late.  
+       Liquidated Damages = $100,000/       wk        * 2        wks        = $200,000  
+     
+                
+--- slide 42 ---
+ 
+                                                  8.3        Damages   
+                              Types of Damage – Direct, Indirect, and Liquidated  
+       Liquidated damages:     
+       Liquidated damages are only valid if they are intended to quantify actual expected damages (otherwise, they’re an illegal        penalty clause       )  
+       When liquidated damages provisions hold, they replace other damages for the specific loss they cover (they’re not additional damages, but replacement ones - “liquidated” refers to putting existing damage into monetary terms)  
+       Like any contract term, liquidated damages need to follow the        rule of contra proferentem        – wherever the contract is ambiguous, courts will interpret it in favour of the party who didn’t write that part.  
+                
+--- slide 43 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepts the offer by email.  However, Super is unable to complete the engineering services they promised and ultimately breaches the contract.  If National is successful in suing super, it is likely the court will:       
+          a) Require Super to complete a specific performance remedy  
+       
+          b) Impose an injunction on Super  
+       
+          c) Both of the above               
+          d) None of the above        
+                
+--- slide 44 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacts Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering makes an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepts the offer by email.  However, Super is unable to complete the engineering services they promised and ultimately breaches the contract.  If National is successful in suing super, it is likely the court will:       
+          a) Require Super to complete a specific performance remedy                  Answer: False –           The most likely result is damages.  
+       
+          b) Impose an injunction on Super                  Answer: False –           The most likely result is damages.  
+       
+          c) Both of the above  
+       
+          d) None of the above                   – Answer: True        
+                
+--- slide 45 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering made an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepted the offer by email.  The contract required the production line to improve efficiency by 100% over baseline levels by the deadline of June 1          st          .  However, due to a series of organizational challenges on Super’s part, Super was unable to reach the required level of efficiency by the deadline, ultimately having delivered only a 60% improvement by June 30          th          .  Once it became clear Super would not be able to meet its performance requirements even with extra time, National hired another firm, Mega Engineering, who for a contract price of $15 million were able to meet the level of performance originally promised by Super by August 1          st          .  Prior to this, National had already paid Super $7 million towards this contract.  As a result of the delay, National failed to satisfy strict supply contracts for a number of its clients and ended up paying liquidated damages, amounting to $8 million of lost profits on them. The contract between National and Super made no reference to liquidated damages, either its own or in National’s existing contracts, and Super was not aware that the efficiency improvements would have resulted in lost profits anywhere close to this amount.  Hiring Mega was the most economical option for National at the time they did it to ensure the lost profits did not increase further.  Which of the following are likely damages that the court would order Super to pay?       
+          a) Direct damages of $12 million       
+        
+          b) Indirect damages of $8 million       
+                
+--- slide 46 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering made an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepted the offer by email.  The contract required the production line to improve efficiency by 100% over baseline levels by the deadline of June 1          st          .  However, due to a series of organizational challenges on Super’s part, Super was unable to reach the required level of efficiency by the deadline, ultimately having delivered only a 60% improvement by June 30          th          .  Once it became clear Super would not be able to meet its performance requirements even with extra time, National hired another firm, Mega Engineering, who for a contract price of $15 million were able to meet the level of performance originally promised by Super by August 1          st          .  Prior to this, National had already paid Super $7 million towards this contract.  As a result of the delay, National failed to satisfy strict supply contracts for a number of its clients and ended up paying liquidated damages, amounting to $8 million of lost profits on them. The contract between National and Super made no reference to liquidated damages, either its own or in National’s existing contracts, and Super was not aware that the efficiency improvements would have resulted in lost profits anywhere close to this amount.  Hiring Mega was the most economical option for National at the time they did it to ensure the lost profits did not increase further.  Which of the following are likely damages that the court would order Super to pay?       
+          a) Direct damages of $12 million           Answer: True –           These direct damages match the difference in price from what they ended up paying directly to get this work and what they originally contracted with Super to pay.         
+        
+          b) Indirect damages of $8 million           Answer: False –           As per the Hadley v. Baxendale principle Super will likely not have to pay these because they were not foreseeable.       
+                
+--- slide 47 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering made an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepted the offer by email.  The contract required the production line to improve efficiency by 100% over baseline levels by the deadline of June 1          st          .  However, due to a series of organizational challenges on Super’s part, Super was unable to reach the required level of efficiency by the deadline, ultimately having delivered only a 60% improvement by June 30          th          .  Once it became clear Super would not be able to meet its performance requirements even with extra time, National hired another firm, Mega Engineering, who for a contract price of $15 million were able to meet the level of performance originally promised by Super by August 1          st          .  Prior to this, National had already paid Super $7 million towards this contract.  As a result of the delay, National failed to satisfy strict supply contracts for a number of its clients and ended up paying liquidated damages, amounting to $8 million of lost profits on them. The contract between National and Super made no reference to              its own liquidated damages, but did mention the amounts in National’s existing contracts, and Super was well aware that delaying the efficiency improvements would have resulted in lost profits of this amount.            Hiring Mega was              not           the most economical option for National at the time they did it,              as another engineering firm Ultra Engineering was willing to promise to meet the same performance &amp; deadline as Mega for only $11 million          .  Which of the following are likely damages that the court would order Super to pay?  
+              a) Direct damages of $12 million       
+        
+          b) Indirect damages of $8 million       
+                
+--- slide 48 ---
+ 
+                                                Example Quiz Question  
+                                      ...contract required the production line to improve efficiency by 100% over baseline levels by the deadline of June 1          st          ... Once it became clear Super would not be able to meet its performance requirements even with extra time, National hired another firm, Mega Engineering, who for a contract price of $15 million were able to meet the level of performance originally promised by Super by August 1          st          .  Prior to this, National had already paid Super $7 million towards this contract.  As a result of the delay, National failed to satisfy strict supply contracts for a number of its clients and ended up paying liquidated damages, amounting to $8 million of lost profits on them. The contract between National and Super made no reference to              its own liquidated damages, but did mention the amounts in National’s existing contracts, and Super was well aware that delaying the efficiency improvements would have resulted in lost profits of this amount.            Hiring Mega was              not           the most economical option for National at the time they did it,              as another engineering firm Ultra Engineering was willing to promise to meet the same performance &amp; deadline as Mega for only $11 million          .  Which of the following are likely damages that the court would order Super to pay?  
+              a) Direct damages of $12 million           False:           DD = amt paid – amt           orig           contracted to pay = ($7M+$15M)-($10M)=$12M, however National has failed in its duty to mitigate $4M of its damages by not hiring the most economical option available at the time, Ultra Engineering (who was willing to promise the same quality &amp; timing of work as Mega but for $4M cheaper).  Therefore, Super was actually only responsible for $8M of DD to National.        
+        
+          b) Indirect damages of $8 million          True:           Super will likely need to pay these because they were foreseeable (no problems with Hadley v Baxendale principle) and pretty clear to quantify under the circumstances.        
+                
+--- slide 49 ---
+ 
+                                                  8.4        Gratuitous Promise and Equitable Estoppel   
+                              Gratuitous Promise  
+       If enter an agreement without getting any consideration, then it’s not a contract (unless you seal it), and is instead called a        gratuitous promise       .  
+       Normally, gratuitous promises aren’t enforceable (because they’re not contracts)  
+       However,        in some situations courts have forced people to keep their gratuitous promise once the other person has relied on it  
+     
+      Equitable Estoppel  
+       Equitable estoppel occurs when a court forces someone to keep their gratuitous promise to create a more equitable result.  
+       (“Estoppel” means “stopping” or “stoppage”)  
+       (Specifically, they “equitably estop” you from        breaking        your gratuitous promise)  
+     
+     
+     
+     
+     
+     
+                
+--- slide 50 ---
+ 
+                                                  8.4        Gratuitous Promise and Equitable Estoppel   
+                              “Irrevocable” Offers  
+       Recall:   
+       Offerors have a right to revoke their offers any time before the offeree accepts, since there’s no contract until that point.  
+       Agreements lacking consideration aren’t enforceable  
+       This makes it challenging to make someone an        irrevocable offer         - an offer that the offeree can’t take back until some date in the future (e.g., “This Offer Valid and Irrevocable Until June 1       st       ”)  
+       The agreement that it’s irrevocable is giving up your revocation right in exchange for no consideration yourself, so is a gratuitous promise  
+     
+     
+     
+     
+                
+--- slide 51 ---
+ 
+                                                  8.4        Gratuitous Promise and Equitable Estoppel   
+                              Option Contracts  
+       An        option contract        is a        binding agreement        to make an irrevocable        offer for        some        other        contract     
+       You’re contracting away your        option        to revoke your offer of the other contract  
+       The other party is contracting to obtain the        option        to decide later whether to accept the other contract, without fear that you’ll revoke that offer.  
+       e.g.,   
+       “I’ll build you a hockey arena for $30 M.  This offer will be firm and irrevocable until June 1       st       , in exchange for you letting me borrow your golf cart in the meantime.”  
+       The        option contract        here is exchanging the golf cart use for the irrevocability of the arena offer.  
+       (“building a hockey arena for $30 M” is        not        the option contract, it’s the second contract at play here; the contract whose offer’s irrevocability the option contract is about).  
+     
+     
+     
+                
+--- slide 52 ---
+ 
+                                                  8.4        Gratuitous Promise and Equitable Estoppel   
+                              Conwest        Exploration v        Letain        (SCC 1963)  
+       Conwest        is working to complete a survey of        Letain’s        land by the deadline in order to exercise a mining option on it.  
+       i.e.,        Letain        has given up his        option        to revoke an offer to let        Conwest        mine precious metals on the land at a certain rate in exchange for        Conwest        completing surveys by the deadline to exercise that option.  
+       Conwest        falls behind and tells        Letain        they won’t be able to finish in time.  
+       Letain        lets        Conwest        know they can have extra time   
+       Since        Letain        got nothing new from this extension, this is a gratuitous promise  
+       Conwest        finished in the extended time, but then        Letain        refused to let them exercise their option.  
+       Letain        was        equitably estopped        by the supreme court.  
+     
+     
+     
+     
+     
+                
+--- slide 53 ---
+ 
+                                                  8.4        Gratuitous Promise and Equitable Estoppel   
+                              John Burrows v Subsurface Surveys (SCC 1968)  
+       Background:	  
+       John Burrows had loaned money to Subsurface Surveys.    
+       The terms of the loan required Subsurface Surveys to make regular installment payments, and if they miss a payment deadline, allow John Burrows to trigger a default clause making the remaining principle due immediately.  
+       John Burrows let Subsurface Surveys pay late a number of times without saying anything.  
+       After one payment was 36 days late, John Burrows notified Subsurface Surveys that they were enacting the default clause.  
+       Subsurface Surveys argued that:  
+       by allowing late payments before, John Burrows made an “       implied gratuitous promise       ” that they wouldn’t insist on the strict contract terms requiring on-time payments.  
+     
+     
+     
+     
+     
+                
+--- slide 54 ---
+ 
+                                                  8.4        Gratuitous Promise and Equitable Estoppel   
+                              John Burrows v Subsurface Surveys (        SCC 1968       )  
+       Ruling  
+       The SCC disagreed.  Justice Ritchie stated, in part:  
+         “It is not enough to show that one party has taken advantage of indulgences granted to him by the other for if this were so in relation to commercial transactions, such as promissory notes, it would mean that the holders of such notes would be required to insist on the very letter being enforced in all cases for fear that any indulgences granted and acted upon could be translated into a waiver of their rights to enforce the contract according to its terms.”     
+     
+     
+     
+     
+     
+     
+                
+--- slide 55 ---
+ 
+                                                  8.4        Gratuitous Promise and Equitable Estoppel   
+                              Equitable Estoppel  
+       Summary:  
+       if you        explicitly        gratuitously promise the other party that you won’t insist on the strict contract terms, then   
+       you        can’t        retroactively take this promise back after they’ve acted on it (i.e., they’ve relied on it); if you        do       , you’ll be equitably estopped (as in        Conwest       )  
+       but if instead you simply        don’t enforce the rules        (without any explicit statement that you won’t enforce them), then   
+       this        doesn’t        by itself make a gratuitous promise to        never        enforce them in the future, so you likely        won’t        be estopped if you eventually do enforce them (just like John Burrows wasn’t estopped for enforcing the default clause on Subsurface Surveys).  
+     
+     
+     
+     
+     
+     
+     
+     
+                
+--- slide 56 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering made an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepted the offer by email on February 1st.  The contract required Super to submit monthly invoices for expenses incurred in pursuit of this contract on the 1          st           of each month, and required National to pay each invoice within 15 days of receiving it.  The contract additionally specified that if National did not meet this payment deadline, then Super would be entitled to consider National to have repudiated the contract and optionally terminate it.  Shortly after starting work on the contract, Super realized that had made significant errors in judgement in arriving on their bid price, and stood to incur a major loss on the project by working on it.  Furthermore, they learned that their price was very low compared to other bidders, and in fact they had left more than $5 million “on the table”.  On May 3          rd          , Omega approached Alpha for an explanation of part of the invoice that Super had submitted on May 1          st          , which appeared to have been made in error, and asked if they could provide an explanation prior to expecting the payment.  Nothing in the signed contract required Super to provide this kind of explanation for their invoices, but Alpha did verbally agree that they would provide one.  However, Super never did so.  Instead, 16 days after submitting the May invoice, Super notified National that they were terminating the contract because National had not paid the invoice within 15 days, as per the requirements of the strict wording of the contract. In this situation,       
+          a) Alpha’s statement that they would explain the invoice amounted to engaging in a new contract between Super and National, which Super is in breach of by not providing the explanation.       
+          b) The court would likely rule that Super was not entitled to terminate the contract under the circumstances.               
+                
+--- slide 57 ---
+ 
+                                                Example Quiz Question  
+                                      ...The contract required Super to submit monthly invoices for expenses incurred in pursuit of this contract on the 1          st           of each month, and required National to pay each invoice within 15 days of receiving it.  The contract additionally specified that if National did not meet this payment deadline, then Super would be entitled to consider National to have repudiated the contract and optionally terminate it.  Shortly after starting work on the contract, Super realized that had made significant errors in judgement in arriving on their bid price, and stood to incur a major loss on the project by working on it.  Furthermore, they learned that their price was very low compared to other bidders, and in fact they had left more than $5 million “on the table”.  On May 3          rd          , Omega approached Alpha for an explanation of part of the invoice that Super had submitted on May 1          st          , which appeared to have been made in error, and asked if they could provide an explanation prior to expecting the payment.  Nothing in the signed contract required Super to provide this kind of explanation for their invoices, but Alpha did verbally agree that they would provide one.  However, Super never did so.  Instead, 16 days after submitting the May invoice, Super notified National that they were terminating the contract because National had not paid the invoice within 15 days, as per the requirements of the strict wording of the contract. In this situation,       
+          a) Alpha’s statement that they would explain the invoice amounted to engaging in a new contract between Super and National, which Super is in breach of by not providing the explanation.                  Answer: False –           The promise to offer an explanation by Alpha was a Gratuitous promise rather than a new contract because Super did not obtain anything new by offering to provide this explanation.       
+        
+          b) The court would likely rule that Super was not entitled to terminate the contract under the circumstances.                  Answer: True –           The promise to offer an explanation by Alpha was a Gratuitous promise rather than a new contract because Super did not obtain anything new by offering to provide this explanation.  Nevertheless, Super will likely be equitably estopped for breaking it, as in the very similar precedent set by the SCC in           Conwest           Exploration.               
+                
+--- slide 58 ---
+ 
+                                                Example Quiz Question  
+                                      National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a large production line overhaul.  After discussing the situation, Alpha from Super Engineering made an offer to National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  Omega from National Tetrahedron accepted the offer by email on February 1st.  The contract required Super to submit monthly invoices for expenses incurred in pursuit of this contract on the 1          st           of each month, and required National to pay each invoice within 15 days of receiving it.  The contract additionally specified that if National did not meet this payment deadline, then Super would be entitled to consider National to have repudiated the contract and optionally terminate it.  Despite this language, National paid invoices 2, 4, and 3 days past the 15 day deadline in March, April, and May, respectively.  In late May, Super realized that had made significant errors in judgement in arriving on their bid price, and stood to incur a major loss on the project by working on it.  Furthermore, they learned that their price was very low compared to other bidders, and in fact they had left more than $5 million “on the table”.  On June 25          th          , when National had not yet paid their June 1          st           invoice, Super notified National that they were terminating the contract because National had not paid the invoice within 15 days, as per the requirements of the strict wording of the contract. In this situation,       
+          a) Super’s actions are likely to be equitably estopped on the basis of Subsurface Surveys               
+          b) The situation would be very different if Super had explicitly indicated to National that paying this late would be OK.               
+                
+--- slide 59 ---
+ 
+                                                Example Quiz Question  
+                                      ... The contract ...required National to pay each invoice within 15 days of receiving it.  The contract additionally specified that if National did not meet this payment deadline, then Super would be entitled to consider National to have repudiated the contract and optionally terminate it.  Despite this language, National paid invoices 2, 4, and 3 days past the 15 day deadline in March, April, and May, respectively.  In late May, Super realized that had made significant errors in judgement in arriving on their bid price, and stood to incur a major loss on the project by working on it.  Furthermore, they learned that their price was very low compared to other bidders, and in fact they had left more than $5 million “on the table”.  On June 25          th          , when National had not yet paid their June 1          st           invoice, Super notified National that they were terminating the contract because National had not paid the invoice within 15 days, as per the requirements of the strict wording of the contract. In this situation,       
+          a) Super’s actions are likely to be equitably estopped on the basis of Subsurface Surveys           Answer: False –           In fact, this situation matches Subsurface Surveys very closely, and it’s on the basis of that precedent that they would NOT be estopped – simply not insisting on strict enforcement of contract terms does not make a strong implied gratuitous promise that the terms won’t ever be enforced in the future.  The situation would’ve been different if Super had made any explicit promise they wouldn’t be enforced, and perhaps even if the final late payment was no later than the previous ones.       
+        
+          b) The situation would be very different if Super had explicitly indicated to National that paying this late would be OK.                  Answer: True –           In fact, this situation matches Subsurface Surveys very closely, and it’s on the basis of that precedent that they would NOT be estopped – simply not insisting on strict enforcement of contract terms does not make a strong implied gratuitous promise that the terms won’t ever be enforced in the future.  The situation would’ve been different if Super had made any explicit promise they wouldn’t be enforced, and perhaps even if the final late payment was no later than the previous ones.       
+                

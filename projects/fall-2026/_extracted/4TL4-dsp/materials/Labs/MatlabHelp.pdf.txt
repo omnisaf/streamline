@@ -1,0 +1,220 @@
+--- p1 ---
+COMP ENG 4TL4
+McMaster University
+September 26, 2024
+MATLAB
+R. Tharmarasa (Thamas)
+--- p2 ---
+COMP ENG 4TL4 2
+● Function name should start with an alphabetic character.
+● Cannot start with a number.
+● Name of the file must match the name of the function.
+● Use the end keyword to indicate the end of the function.
+● Can have a function without any input or output arguments.
+● Call the function as 
+Function
+function [output1, output2] = testFunction(input1, input2) 
+ 
+output_1 = 1; 
+output_1 = [2 3 4]; 
+ 
+end 
+ 
+[O1, O2] = testFunction(x, y); 
+--- p3 ---
+COMP ENG 4TL4 3
+●  A script is a file that contains multiple sequential lines of MATLAB 
+commands and function calls.
+Script
+ 
+output_1 = 1; 
+output_1 = [2 3 4]; 
+ 
+testFunction() 
+ 
+--- p4 ---
+COMP ENG 4TL4 4
+Function Inside a Function
+function nestedFunction() 
+ 
+localVariable = 1; 
+x = 1:10; 
+n = length(x); 
+avg = mymean(x,n); 
+ 
+    function a = mymean(v,n) 
+        a = sum(v)/n; 
+ 
+ 
+    end 
+ 
+    function nestedfun2 
+        localVariable = 0; 
+    end 
+ 
+end 
+ 
+--- p5 ---
+COMP ENG 4TL4 5
+● Nested functions can access variables that are defined in their parent 
+function.
+● Nested functions cannot be called from outside of this file.
+● All functions in the file must use an end statement.
+Function Inside a Function (2)
+--- p6 ---
+COMP ENG 4TL4 6
+Function Inside a Script
+x = 1:10; 
+n = length(x); 
+avg = mymean(x,n); 
+local = 1; 
+fun2(); 
+disp(local) 
+ 
+function a = mymean(v,n) 
+    a = sum(v)/n; 
+end 
+ 
+function fun2 
+   %local += 1; % cannot access the workspace variable 
+   local2 = 2; 
+end 
+ 
+--- p7 ---
+COMP ENG 4TL4 7
+● Functions must be at the end of the file. 
+● Script files cannot have the same name as a function in the file.
+● Local functions are only visible within the file.
+● Local functions cannot access variables in the workspace, unless you 
+pass them as arguments.
+Function Inside a Script (2)
+--- p8 ---
+COMP ENG 4TL4 8
+● Vector: separate the elements with either a comma (,) or a space.
+● a = [3, 2, 4, 5];
+● a = [3 2 4 5];
+● Column vector:
+● a = [3, 2, 4, 5]’;
+● a = [3; 2; 4; 5];
+● Matrix: separate the rows with semicolons.
+● a = [1 3 5; 2 4 6; 7 8 10]
+● Useful commands:
+● a = zeros(1,5)   =>   a = [0 0 0 0 0]
+● a = ones(1,5);   =>   a = [1 1 1 1 1]
+● a = 2:9               =>   a = [2 3 4 5 6 7 8 9]
+● a = 2:3:9            =>   a = [2 5 8]
+● length(a)            =>   a = [ 2 5 8], length(a) = 3
+Array
+separate the elements with either a comma (,) or a space. 
+--- p9 ---
+COMP ENG 4TL4 9
+● Add two vectors with the same size:
+● a = [ 2 3 5];   b = [ 2 2 2];
+● (a + b)
+● [4 5 6]
+●  Element-wise square
+● a =[ 2 3 4]
+● a.^2
+● [4 9 16]
+Array Operations
+separate the elements with either a comma (,) or a space. 
+--- p10 ---
+COMP ENG 4TL4 10
+For Loop
+for i=1:10 
+    disp(i) 
+end 
+ 
+for v = [1 5 8 17] 
+   disp(v) 
+end 
+ 
+for v = 1:-0.2:0 
+   disp(v) 
+end 
+ 
+for c = 1:s 
+    for r = 1:s 
+        H(r,c) = r+s; 
+    end 
+end 
+ 
+--- p11 ---
+COMP ENG 4TL4 11
+If Condition
+          If r == 1 
+            x = 2; 
+        elseif abs(r) == 2 
+            x = -1; 
+      y = 2; 
+     elseif (r > 3) && (r <= 10) 
+            x = -1; 
+        else 
+            x = 0; 
+        end 
+ 
+--- p12 ---
+COMP ENG 4TL4 12
+Switch
+switch(result) 
+   case 52 
+      disp('result is 52') 
+   case {52, 78} 
+      disp('result is 52 or 78') 
+end 
+ 
+● The MATLAB break statement ends execution of a for or while loop, but 
+does not end the execution of a switch statement. 
+● This behavior is different than the behavior of break and switch in C.
+--- p13 ---
+COMP ENG 4TL4 13
+Plot
+x = 0:10:150; 
+y = cos(5*x); 
+ 
+figure('DefaultAxesFontSize',14) 
+plot(x,y,'r', 'LineWidth', 4) 
+hold on 
+plot(x,y.^2,'b', 'LineWidth', 4) 
+ 
+title('2-D Line Plot') 
+xlabel('x', 'FontSize', 20) 
+ylabel('cos(5x)', 'FontSize', 20) 
+grid on 
+legend('cos(5x)', 'cos(5x)^2') 
+ 
+
+--- p14 ---
+COMP ENG 4TL4 14
+Plot (2)
+figure 
+tiledlayout(2,2); 
+ 
+n=1:20; 
+ 
+nexttile 
+plot(sin(n*pi/4), 'r') 
+ 
+nexttile 
+plot(sin(n*pi/4), 'b') 
+ 
+nexttile 
+plot(sin(n*pi/4), 'k') 
+ 
+nexttile 
+plot(sin(n*pi/4), 'g') 
+ 
+
+--- p15 ---
+COMP ENG 4TL4 15
+● Run to here
+● F10
+● Breakpoint
+● Pause on errors
+● Display output by removing semicolons
+● View variable value while debugging
+● place your cursor over the variable, or
+● type the variable name in the Command Window
+● Pause
+● Use to see the progress while it takes too long to run
+Debugging

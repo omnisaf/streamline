@@ -1,0 +1,599 @@
+--- slide 1 ---
+ 
+                                             ENG 4A03 – Ethics, Equity, and Law in Engineering       
+  
+                                   L06 – Resolving Ethical Dilemmas          6.0	Recap: Engineering Ethical Dilemma Strategy            6.1	Environmental Obligations          6.2	Whistleblowing Dilemmas            6.3	Conflict of Interest Dilemmas            6.4	Other Dilemmas     
+                
+--- slide 2 ---
+ 
+                                                  6       .0	Resolving Ethical Dilemmas        – Recap from 5.2   
+                              What is an engineering ethical dilemma?  
+            An “engineering ethical dilemma” is a situation in the course of engineering work where a practitioner has conflicting ethical obligations under the             CoE            .  
+            To resolve an engineering ethical dilemma, take the following steps:  
+            1. Understand your duties to relevant stakeholders (under the             CoE             and PM), and assess how well each possible course of action fulfills each of these duties  
+            (i.e., How well does option A fulfill your duties under 72.2(a)? 72.2(b)? ...             CoE             77.1.i? etc.)  
+            2. The most ethical course of action is the one that both:  
+            Doesn’t commit PM, AND  
+            Is most in line with the             CoE             (considering relative priorities of             CoE             entries, e.g., that your duties to public welfare are paramount).  
+                
+--- slide 3 ---
+ 
+                                                  6       .0	Resolving Ethical Dilemmas        – Recap from 5.2   
+                                   On item 77.2.i: [You shall regard your duty to the public welfare as paramount]  
+            2.i of the             CoE             is often misunderstood – it             doesn’t             give you new duties to the public welfare itself, rather, it tells you to prioritize fulfilling your duties to the public welfare above your other duties when you can’t fulfill all of them (i.e., it             strengthens             your duties towards the public welfare).  
+            So, what             are             your duties to the public welfare?    
+            To fulfill 77.1 towards the public,  
+            To not commit PM under 72.2(a), (b), (c), etc.  
+            and, at least indirectly, every other section (since enhancing and protecting the public welfare is the core reason PEO does anything).  
+                
+--- slide 4 ---
+ 
+                                                  6       .1	Environmental Obligations   
+                                   Engineers have obligations to meet or exceed environmental laws  
+            Besides the penalties for breaking these laws themselves, the obligation to meet the laws stems directly from our obligations under 72.2(d) (comply with applicable statutes etc.)  
+            Additionally, engineers have obligations to             exceed             environmental law wherever merely following             it             wouldn’t be putting the public welfare as paramount (or even be maintaining the standards of a reasonably prudent practitioner)  
+         
+                
+--- slide 5 ---
+ 
+                                                  6       .1	Environmental Obligations   
+                                   E            ngineers             must include             environmental costs                         when assessing             economic viability                         of a project  
+            “Assessing economic viability” means doing a cost-benefit analysis (CBA) to see if the benefits of a project outweigh the costs (including opportunity cost – the cost of forgoing the next best use of resources)  
+            Environmental costs are often             negative externalities             - bad impacts on people other than the ones making the decision  
+            To include environmental costs means both that:  
+              Engineers need to account for the cost of damaging the environment, and  
+              Engineers need to consider the broader societal perspective when doing CBA.  
+            e.g., include the social cost of carbon when evaluating projects  
+            
+          
+         
+                
+--- slide 6 ---
+ 
+                                                Social Cost of Carbon for CBA  
+                                 ECCC Guidelines on SCC  
+     In late 2022, Environment and Climate Change Canada (ECCC) published a guideline        document      in which they presented estimates of the social cost of carbon emissions (SCC or SC-CO     2     ) to use during CBA for federal assessment of major projects or regulatory proposals (CBA for these has included SCC since 2010).  
+     This gives the numbers (based on the EPA assessment and numbers at the time) listing estimated social costs of CO     2     , CH     4     , and N     2     O emissions, depending on when they happen between 2020 and 2080.  
+                
+--- slide 7 ---
+ 
+                                                Social Cost of Carbon for CBA [in C$2024]  
+                                      The numbers increase year-over-year for two reasons (neither of which are to do with TVM, so you’ll still need to account for that to do CBA with this over multiple years)  
+         “a) there are larger incremental damages from future emissions as physical and economic systems become more stressed from greater climatic change, and   
+         b) income grows over time, meaning future impacts affect more wealth, and as income grows there is a higher willingness to pay to avoid economic damages.”   
+                               {5C22544A-7EE6-4342-B048-85BDC9FD1C3A}                                          Year  
+            SCC/        SC-CO     2        (Social cost of         carbon dioxide)   
+     [C$2024/tonne]   
+            SCM/        SC-CH     4         (Social cost of         methane)        [C$2024/tonne]   
+            SCN/        SC-N     2     O        (Social cost of         nitrous oxide)  
+     [C$2024/tonne]   
+                   2021  
+                  $283  
+                  $2,472  
+                  $79,441  
+                     2022  
+                  $287  
+                  $2,581  
+                  $81,200  
+                     2023  
+                  $293  
+                  $2,689  
+                  $82,959  
+                     2024  
+                  $298  
+                  $2,799  
+                  $84,717  
+                     2025  
+                  $304  
+                  $2,905  
+                  $86,476  
+                     2026  
+                  $309  
+                  $3,015  
+                  $88,234  
+                     2027  
+                  $314  
+                  $3,123  
+                  $89,994  
+                     2028  
+                  $320  
+                  $3,232  
+                  $91,752  
+                     2029  
+                  $324  
+                  $3,339  
+                  $93,510  
+                     2030  
+                  $330  
+                  $3,448  
+                  $95,270  
+                           
+--- slide 8 ---
+ 
+                                          Example – Gas Tax  
+                              Do you pay carbon tax for driving a car?  
+    According to the        EPA     : car      CO     2      Emissions from gasoline are about 8.9 kg CO     2     /gallon  
+     (will depend on your vehicle.  e.g., will be worse if your catalytic converter is broken)  
+                   8.9               kg                                       CO             2                /              gallon           =2.35               kg                          C                           O             2                /              L           
+           Converting this to dollars using $80/tonne of CO         2      (Federal minimum carbon tax from 1 Apr 2024 through 1 Apr 2025, when it was removed entirely)        
+                                2.35                            kg                          CO             2                  L                          gasoline             ×                        $80             1000                            kg                          CO             2               =                        $0.188               L                        gasoline            
+    Actual gas tax in Ontario is $0.09/L.  
+     (It was $0.147/L, but reduced to $0.09/L in 2022, planned to be effective until 30 June 2025 as a temporary inflation reduction measure.  However, in May 2025 this was made permanent after the removal of the federal minimum consumer carbon tax)  
+     Running this calculation backwards, $0.09/L works out to          $38.30       /tonne of      CO     2   
+                                        
+                  
+--- slide 9 ---
+ 
+                                                  6       .1	Environmental Obligations   
+                                   Recap:  
+            ECCC’s             guidelines for CBA state SCC is $304/tonne of CO2eq  
+            Prior to being axed, the federal minimum             carbon tax in Apr 2024 - Mar 2025 was $80/tonne of CO2eq  
+            (was intended to rise by $15/tonne per year, eventually reaching $170 by 2030)  
+            (There is still an “industrial carbon tax”, which is more complicated and varies province to province or follows the default federal output-based pricing system, but is closer to the former federal minimum rate than it is to the SCC.)  
+            Ontario            ’s current gas tax ($0.09/L) is equivalent to about $38.30/tonne of CO2eq  
+           Which should you use when             determining whether your client’s project creates more benefit than cost?	  
+          
+          
+         
+                
+--- slide 10 ---
+ 
+                                                  6       .1	Environmental Obligations   
+                                   SCC = $304/tonne &gt;&gt; carbon tax = $80/tonne          
+            This puts engineers in an awkward position:  
+            Since the SCC is much higher than the carbon tax, it means we’ll have different conclusions for the project’s impact depending on whether we look from our society’s or our client’s perspective.  
+            Ideally, out of duty to honesty, present calculations from             both             perspectives to the client.  
+            Engineers need to consider the public welfare as paramount so can’t support a project that has negative net value from society’s perspective.  
+           Engineers’ lives are easier when government policy puts incentives in place to internalize externalities  
+            e.g., if the carbon tax equaled the SCC (and similarly for other externalities), then whether the client cares about maximizing profit or helping society they’ll do the same thing  
+            Until that point though, you’ve still got to consider the broader impact on society (e.g., account for the SCC), and try to hold your clients &amp; employers to acting in society’s best interest (or at least hold them to not make society worse off by their actions).  
+                
+--- slide 11 ---
+ 
+                                                Example Quiz Question  
+                                              Engineer Jamie’s company is considering an operations change that will cost them $330k per year, but reduce their CO          2           output by 1000 tonnes annually.  If the carbon tax is $80/tonne and the social cost of carbon is $304/tonne, then Jamie should advise the company:        
+                 a) Not to make the operations change.                
+                 b) That the operations change would be a net benefit from a societal perspective, but that they’d lose money on it because the tax they’d save wouldn’t offset the cost to them.                
+                 c) Both of the above                
+                 d) None of the above                
+                
+--- slide 12 ---
+ 
+                                                Example Quiz Question  
+                                              Engineer Jamie’s company is considering an operations change that will cost them $330k per year, but reduce their CO          2           output by 1000 tonnes annually.  If the carbon tax is $80/tonne and the social cost of carbon is $304/tonne, then Jamie should advise the company:        
+                 a) Not to make the operations change.                  Answer: True        
+                 b) That the operations change would be a net benefit from a societal perspective, but that they’d lose money on it because the tax they’d save wouldn’t offset the cost to them.                  Answer: False        
+                 c) Both of the above                  Answer: False        
+                 d) None of the above                  Answer: False   
+                 The operations change has a negative net value impact from society’s perspective – it costs $330k per year to offset cost of $304k from society’s perspective; this isn’t a good use of resources as a whole, as we’d want a positive net value impact at a minimum before going into opportunity cost.  It’s even worse from the perspective of maximizing the company’s profit, where it only offsets $80k worth of carbon tax.        
+                
+--- slide 13 ---
+ 
+                                                Example Quiz Question  
+                                                 In assessing economic viability of a project, engineers must:        
+                    a) Include the cost of externalities from the client’s perspective when evaluating overall social cost        
+                    b) Present CBAs from both societies’ and their client’s perspective, but recommend and support only projects that have a positive net value from society’s perspective.        
+                    c) Both of the above        
+          d) None of the above                
+                
+--- slide 14 ---
+ 
+                                                Example Quiz Question  
+                                                 In assessing economic viability of a project, engineers must:        
+                    a) Include the cost of externalities from the client’s perspective when evaluating overall social cost                  Answer: False           – engineers do have to do this, but it’s not the only right answer here.        
+                    b) Present CBAs from both societies’ and their client’s perspective, but recommend and support only projects that have a positive net value from society’s perspective.                  Answer: False           – engineers do have to do this, but it’s not the only right answer here.        
+                    c) Both of the above                  Answer: True           – Engineers have obligations to do cost-benefit-analysis from both perspectives for transparency (and include externalities to determine it from society’s perspective) and make recommendations on the basis of positive net value projects for society.        
+          d) None of the above                  Answer: False –           at least one of the above is true        
+                
+--- slide 15 ---
+ 
+                                                  6.2	Whistleblowing Dilemmas   
+                                   Typical Case for Society’s Best Interest  
+            Putting public welfare as paramount             doesn’t             mean forcing your employer to give away all of their assets to the poor - Most of the time, you best serve the interests of society in the long term by doing a good job serving the interests of your client and/or employer:  
+            Society functions well if people hire engineers, and they’ll do that if engineers create value for them  
+            Society relies on people keeping agreements, including the agreements you made with your employer or client to represent their interests  
+            Employers and clients are part of society, what’s good for society is probably good for them too  
+            Business motivations to maximize profit often means engineers strive for efficient use of resources and improving productivity, both of which mean creating more value for a given input  
+            Productivity isn’t everything, but in the long run, it’s almost everything  
+          
+              However...  
+                
+--- slide 16 ---
+ 
+                                                  6.2	Whistleblowing Dilemmas   
+                                   Conflicting Obligations  
+            Sometimes your employer or client             doesn’t             plan to act in society’s best interest.  e.g., in pursuit of value for themselves or their shareholders,   
+            they’re not following environmental regulations  
+            they’re breaching privacy laws and using data for purposes other than they’ve stated  
+            they’re engaging in predatory pricing or other malicious business practices  
+            they’re pursuing business objectives that in any other way put human effort towards making humanity worse off  
+          
+                
+--- slide 17 ---
+ 
+                                                  6.2	Whistleblowing Dilemmas   
+                                   Conflicting Obligations – when serving your employer is bad for society  
+            In these situations, you have a dilemma; for example:  
+            Duties to your employer include:  
+            CoE             1.i requires you to be fair and loyal to your employer  
+            CoE             3 requires you to be a faithful agent to your employer’s interests and keep their information confidential.  
+            Duties to the public include:  
+            CoE             1.ii requires you to act with fidelity to public needs  
+            CoE             1.iii requires you to act honestly  
+            PM (d) requires you to comply with statutes, regulations, standards, etc.  
+            PM (c) requires you to report something endangering the safety or welfare of the public  
+            CoE             2.i requires you consider your duty to the public as paramount  
+          
+                
+--- slide 18 ---
+ 
+                                                  6.2	Whistleblowing Dilemmas   
+                                   Protection for Whistleblowers – How and when does the              criminal code             help?  
+              Threats and retaliation against employees          
+              425.1             (1) No employer or person acting on behalf of an employer or in a position of authority in respect of an employee of the employer shall take a disciplinary measure against, demote, terminate or otherwise adversely affect the employment of such an employee, or threaten to do so,                      (No employer’s agent can adversely affect your job (or threaten to))  
+              (a) with the intent to compel the employee to abstain from providing information to a person whose duties include the enforcement of federal or provincial law, respecting an offence that the employee believes has been or is being committed contrary to this or any other federal or provincial Act or regulation by the employer or an officer or employee of the employer or, if the employer is a corporation, by one or more of its directors                      (to get you to not tell the government about the employer’s law breaking)            ; or  
+              (b) with the intent to retaliate against the employee because the employee has provided information referred to in paragraph (a) to a person whose duties include the enforcement of federal or provincial law.                      (as revenge because you told the government about the employer’s law breaking)  
+            
+                
+--- slide 19 ---
+ 
+                                                  6.2	Whistleblowing Dilemmas   
+                                   Protection for Whistleblowers – How and when does the              criminal code             help?  
+              Punishment  
+              (2) Any one who contravenes subsection (1) is guilty of  
+              (a) an indictable offence and liable to imprisonment for a term not exceeding five years; or  
+              (b) an offence punishable on summary conviction.          
+           Notice that:  
+            “Whistleblowing” here is limited to             “            providing information to a person whose duties include the enforcement of             federal or provincial             law            ,             respecting an offence that the employee believes             has been or is being             committed contrary to this             or any other federal or provincial Act or regulation            ”  
+            i.e., it only applies if:  
+            you’re             reporting believed law breaking            , and           
+            who you tell is someone who enforces the law   
+            (or any other federal or provincial law)  
+                
+--- slide 20 ---
+ 
+                                                  6.2	Whistleblowing Dilemmas   
+                                           This whistleblower protection isn’t as good as it might sound, because of the high burden of proof required before a criminal court can determine your employer is guilty.  
+           Burden of Proof in Criminal Law  
+            In most cases, prosecutors in a criminal case must prove             beyond a reasonable doubt             that both:  
+            the defendant did the thing (the             actus reus             – guilty act            )                         and   
+            did it knowing they were committing a crime in the process (had             mens             rea             – guilty mind            ).  
+          
+            This is a much higher burden of proof than private law (e.g., discipline committee hearings, suing for tort or breach of contract, etc.), where instead of “beyond a reasonable doubt” the burden of proof is only             on the balance of probabilities                         (i.e., more likely than not)  
+          
+            This means if you negligently design something that kills someone, it’s possible you’ll be acquitted in criminal court (i.e., no prison) but found liable for damages in civil court (i.e., you have to pay the person’s family money to compensate for killing them), even though the courts had the same opinion of whether you actually did it (e.g., both are 75% sure it was your negligence that killed them).  
+                
+--- slide 21 ---
+ 
+                                                  6.2	Whistleblowing Dilemmas   
+                                        Chain of reporting  
+            Considering your engineering duties together with the protections for whistleblowers under the Criminal Code, in general you should try to resolve situations that warrant whistleblowing in the following order:  
+            First, try to resolve the problem yourself if it’s your responsibility, or with the one responsible if it’s someone else’s  
+            If that doesn’t work, escalate it to higher authority in the company  
+            If that doesn’t work, keep escalating it higher in the company as best as you can  
+            If that doesn’t work, tell someone who’s duties include enforcing federal or provincial law (ideally the specific law you see being broken here)  
+            Note that at each step, you should:  
+            Explain the consequences when your technical advice is overruled by nontechnical authority, as per PM item f, and   
+            Explain that your duties to the public require you to not let it go, but that out of your duty of loyalty to them it would be better if they facilitated fixing or reported the issue.  
+          
+                
+--- slide 22 ---
+ 
+                                                  6.2	Whistleblowing Dilemmas   
+                                        Standard chain of reporting - Summary  
+            At each step explain consequences and note that you need to get it resolved:  
+            Source  
+            Manager  
+            Higher Management  
+            Government  
+           Exceptions to the Chain of Reporting  
+            Remember that this chain of reporting is ultimately there to             protect the public welfare            , so you’ll need to deviate from it in a situation where necessary for this goal.  
+            e.g.,                         if it seems that telling the company about your need to report it to the government would risk your own safety or the safety of the public, then you should go directly to the government first.          
+            Also,             keep in mind that you’ll need a lot of proof for whistleblower protections in the criminal code (beyond a reasonable doubt)  
+                
+--- slide 23 ---
+ 
+                                                Example Quiz Question  
+                                           Terry, P.Eng., is concerned that his company Global Industrial is not following environmental regulations with its production line.  Though the company has equipment to ensure emissions are kept low, the equipment slows down the line and so is frequently not used.  Terry points this out to his boss, Honcho, MBA, and explains that if the procedures aren’t followed the company will be exceeding legal emissions limits, damaging the environment, and potentially face a government fine if this is discovered.  Honcho seems to brush this off, and so Terry explains that he’ll have to report the company to the government if it doesn’t comply with environmental law.  Honcho tells Terry that if he goes down that road he’ll be out of a job.  Terry is taken aback by this, but decides to back down and keep quiet about it, fearing job loss.                  In this situation,        
+                 a) Terry will be guilty of professional misconduct for not reporting or correcting the situation.        
+                 b) Honcho is guilty of a criminal offense.        
+                 c) Both of the above        
+                 d) None of the above        
+                
+--- slide 24 ---
+ 
+                                                Example Quiz Question  
+                                              Terry, P.Eng., is concerned that his company Global Industrial is not following environmental regulations with its production line.  Though the company has equipment to ensure emissions are kept low, the equipment slows down the line and so is frequently not used.  Terry points this out to his boss, Honcho, MBA, and explains that if the procedures aren’t followed the company will be exceeding legal emissions limits, damaging the environment, and potentially face a government fine if this is discovered.  Honcho seems to brush this off, and so Terry explains that he’ll have to report the company to the government if it doesn’t comply with environmental law.  Honcho tells Terry that if he goes down that road he’ll be out of a job.  Terry is taken aback by this, but decides to back down and keep quiet about it, fearing job loss.                  In this situation,        
+                 a) Terry will be guilty of professional misconduct for not reporting or correcting the situation.                  Answer: False        
+                 b) Honcho is guilty of a criminal offense.                  Answer: False  
+                 c) Both of the above                  Answer: True            – Though Terry did report the initial situation of the production line problems to Honcho, after Honcho refuses to do anything there is now a           new           situation that’s endangering the safety or welfare of the public which Terry doesn’t report: the fact that the production line is endangering public welfare AND Honcho refuses to do anything about it.  Additionally, Honcho has threatened to adversely affect Terry’s job (fire him) to persuade Terry not to tell the government about the law breaking of the company, and this is a criminal offense by 425.1 of the criminal code.          
+                 d) None of the above                  Answer: False        
+                
+--- slide 25 ---
+ 
+                                                Example Quiz Question  
+                                           Terry, P.Eng., is concerned that his company Global Industrial is not following environmental regulations with its production line.  Though the company has equipment to ensure emissions are kept low, the equipment slows down the line and so is frequently not used.  Terry points this out to his boss, Honcho, MBA, and explains that if the procedures aren’t followed the company will be exceeding legal emissions limits, damaging the environment, and potentially face a government fine if this is discovered.  Honcho seems to brush this off, and so Terry explains that he’ll have to report the company to the government if it doesn’t comply with environmental law.  Honcho tells Terry that if he goes down that road he’ll be out of a job.  Terry is taken aback by this, but decides to back down and keep quiet about it, fearing job loss.                  In this situation,        
+                 a) If PEO’s discipline committee is barely convinced on the balance of probabilities that this happened as-described, then Terry will be guilty of professional misconduct.        
+                 b) If the criminal court is barely convinced on the balance of probabilities that this happened as-described, then Honcho will be guilty of a criminal offense.        
+                 c) Both of the above        
+              d) None of the above        
+                
+--- slide 26 ---
+ 
+                                                Example Quiz Question  
+                                              Terry, P.Eng., is concerned that his company Global Industrial is not following environmental regulations with its production line.  Though the company has equipment to ensure emissions are kept low, the equipment slows down the line and so is frequently not used.  Terry points this out to his boss, Honcho, MBA, and explains that if the procedures aren’t followed the company will be exceeding legal emissions limits, damaging the environment, and potentially face a government fine if this is discovered.  Honcho seems to brush this off, and so Terry explains that he’ll have to report the company to the government if it doesn’t comply with environmental law.  Honcho tells Terry that if he goes down that road he’ll be out of a job.  Terry is taken aback by this, but decides to back down and keep quiet about it, fearing job loss.                  In this situation,        
+                 a) If PEO’s discipline committee is barely convinced on the balance of probabilities that this happened as-described, then Terry will be guilty of professional misconduct.                  Answer: True           – Though Terry did report the initial situation of the production line problems to Honcho, after Honcho refuses to do anything there is now a           new           situation that’s endangering the safety or welfare of the public which Terry doesn’t report: the fact that the production line is endangering public welfare AND Honcho refuses to do anything about it.  This means Terry is guilty of misconduct by section c, and the burden of proof for misconduct is only “on the balance of probabilities”, so this amount of proof is sufficient.        
+                 b) If the criminal court is barely convinced on the balance of probabilities that this happened as-described, then Honcho will be guilty of a criminal offense.                  Answer: False           – Honcho has threatened to adversely affect Terry’s job (fire him) to persuade Terry not to tell the government about the law breaking of the company, and this is a criminal offense by 425.1 of the criminal code.  However, the degree of proof required for criminal offenses is “beyond a reasonable doubt”, which is quite a bit more than “on the balance of probabilities”.        
+                 c) Both of the above                  Answer: False           – At least one of the above is false          
+              d) None of the above                  Answer: False –           at least one of the above is true        
+                
+--- slide 27 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                        Conflict of Interest (            CoI            ) recap  
+            Recall that a “conflict of interest” means that you have interests (i.e., motivations) to act in competing ways, and usually refers to an             inappropriate             CoI            : one where your interests are (or would appear to be)   
+              prejudicing your engineering judgement in ways that are             unknown             to the people relying on those judgements, OR  
+              influencing how you decide in a situation where you’re making that decision on behalf of others (whether your             CoI             is known or not).  
+            In the first of these cases,   
+            “prompt, voluntary, and complete”             disclosure             of the             CoI             typically resolves the problem (because then the people relying on your advice can account for your potential bias), but   
+            in the second situation,   
+            disclosure is insufficient and you must completely             avoid             the             CoI             (by asking someone else to make the decision instead).  
+                
+--- slide 28 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                        PM Obligations Related to             CoI            :  
+            72.2(            i            ) requires you to make “            prompt, voluntary and complete disclosure of an interest, direct or indirect, that might in any way be, or be construed as, prejudicial to the professional judgment of the practitioner in rendering service to the public, to an employer or to a client            ”  
+           CoE             Obligations Related to             CoI            :  
+            77.3 requires that you “            avoid or disclose (to your employer) a conflict of interest that might influence the practitioner’s actions or judgment (when acting in professional engineering matters for your employer)”          
+            77.4 requires that you “            disclose immediately to [your] client any interest, direct or indirect, that might be construed as prejudicial in any way to [your] professional judgment ... in rendering service to the client.            ”  
+            77.5 requires that in any situation where you have an engineering employer             and             take engineering clients in your own name, you must disclose this to both of them, and convince yourself that it won’t interfere with your duties to your employer.  
+                
+--- slide 29 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                        CoIs             Inherent in Business Leadership Roles  
+            As you progress through your career, you might find yourself in a business leadership role – engineers are often managers after few years, and you could be in charge of a company immediately if you launch a start-up.  
+            Business leadership roles put you in a position where you’re making decisions on behalf of others, which give you obligations related to             CoIs             beyond those typical in regular engineering work, especially for partnerships or corporations.  
+           Business Forms  
+            Sole Proprietorship  
+            Business is the same as you for tax &amp; liability purposes; profit = your income.  
+            Partnership  
+            Business is shared by multiple individuals (or corporations), and they split the profit &amp; liability between them (the default is “equally”, but they can change it with a partnership agreement).  
+            At least one partner must be a “general partner”, with unlimited liability.  
+            Corporation  
+            Business is a distinct entity from its owners (shareholders) and controllers (directors &amp; officers).  
+                
+--- slide 30 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                        Business Form             CoIs          
+            Partners’ Duty of Care:             Business partners have obligations to act in the best interest of the business; this means avoiding &amp; disclosing conflicts of interest when it comes to making business decisions.  
+            Directors’ Duty of Care:             A corporation’s board of directors have obligations to act in the best interest of the corporation (i.e., faithfully represent the interests of the shareholders they’re making decisions on behalf of), with the care, diligence, and skill of a reasonably prudent person in that circumstance.  This includes obligations to disclose conflicts of interest:  
+            Directors’ Disclosure of Conflicts:                         directors must disclose             CoIs             they have in business dealings of a corporation and not vote in approval of those transactions.  If they do, they’re obligated to surrender any profits they personally realize from those transactions to the corporation.  
+           What            ’s a Corporate Officer?  
+            Officers are the top employees of a corporation (e.g., CEO, CFO, CTO, etc.).  
+            Unlike directors (which are volunteers), officers are paid by the corporation, and aren’t necessarily shareholders themselves (but often are).  
+            Directors usually direct the corporation             indirectly            , e.g.,                         by hiring and firing the CEO.  
+                
+--- slide 31 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                        Example             CoI             Situation  
+            Gabriella is an engineer working for the City as head of their procurements department, evaluating bidders on major municipal construction projects.  Prior to starting this job, Gabriella was a partner in a successful engineering consulting company.  After Gabriella left the partnership, Gabriella’s former partner Gabe sold the partnership to             EngCo            , and is now an officer of             EngCo            .  What are Gabriella’s obligations pursuant to the Professional Engineers’ Act and its Regulations when she is asked to approve a major engineering contract for             EngCo            ?          
+                
+--- slide 32 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                                 Gabriella is an engineer working for the City as head of their procurements department, evaluating bidders on major municipal construction projects.  Prior to starting this job, Gabriella was a partner in a successful engineering consulting company.  After Gabriella left the partnership, Gabriella's former partner Gabe sold the partnership to           EngCo          , and is now an officer of           EngCo          . Now in the course of her work, Gabriella has been asked to evaluate a contractors bidding to do a major engineering project for the city, including one who will be working with           EngCo          .  In this situation, considering all of her obligations, her best course of action (of the options presented) to do next is to:        
+     a) Be as impartial as she can when evaluating whether this bid should be approved with the care, diligence, and skill, of a reasonably prudent practitioner.      
+     b) Disclose to the city that she used to be a business partner with an officer of      EngCo     , and only then proceed as per item a.      
+     c) First proceed as per item a,      then      disclose to the city that she used to be a business partner with an officer of      EngCo     .      
+     d) Disclose to the city that she used to be a business partner with an officer of      EngCo     , and ask that a neutral 3     rd      party step in and assess bids in this project instead of her if possible.  
+   
+           
+                
+--- slide 33 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                                 Gabriella is an engineer working for the City as head of their procurements department, evaluating bidders on major municipal construction projects.  Prior to starting this job, Gabriella was a partner in a successful engineering consulting company.  After Gabriella left the partnership, Gabriella's former partner Gabe sold the partnership to           EngCo          , and is now an officer of           EngCo          . Now in the course of her work, Gabriella has been asked to evaluate a contractors bidding to do a major engineering project for the city, including one who will be working with           EngCo          .  In this situation, considering all of her obligations, her best course of action (of the options presented) to do next is to:        
+     a) Be as impartial as she can when evaluating whether this bid should be approved with the care, diligence, and skill, of a reasonably prudent practitioner.      
+     b) Disclose to the city that she used to be a business partner with an officer of      EngCo     , and only then proceed as per item a.      
+     c) First proceed as per item a,      then      disclose to the city that she used to be a business partner with an officer of      EngCo     .      
+     d) Disclose to the city that she used to be a business partner with an officer of      EngCo     , and ask that a neutral 3     rd      party step in and assess bids in this project instead of her if possible.  
+       True - Section 72.2(     i     ) requires that engineers also disclose interests that could be perceived as prejudicial to their judgement, and 77.3 further argues for avoiding those      CoIs      where possible.  In this situation, given the perception of a potential      CoI     , it is not appropriate for Gabriella to still evaluate and select proposals on behalf of the city.  
+                
+--- slide 34 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                                 In which of the following situations do you have an obligation to disclose a           CoI           in business?        
+                    a) As a sole proprietor, you have an opportunity to act in a way that would benefit you personally but damage the business.        
+                    b) As a partner in a consulting firm, you have an opportunity to act in a way that would benefit you personally but damage the business.        
+                    c) Both of the above        
+          d) None of the above          
+                
+--- slide 35 ---
+ 
+                                                  6.       3       	Conflict of Interest Dilemmas   
+                                                 In which of the following situations do you have an obligation to disclose a           CoI           in business?        
+                    a) As a sole proprietor, you have an opportunity to act in a way that would benefit you personally but damage the business.                  Answer: False           – Sole proprietors are legally equivalent to their business, so damaging their business interest is damaging themselves.        
+                    b) As a partner in a consulting firm, you have an opportunity to act in a way that would benefit you personally but damage the business.                  Answer: True           – Partners are obligated to act in the best interests of the partnership, and not take profits only for themselves, for example.        
+                    c) Both of the above                  Answer: False           – At least one of the above is false          
+          d) None of the above                  Answer: False           – At least one of the above is true           
+                
+--- slide 36 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Besides whistleblowing and             CoI             dilemmas, a number of other ethical dilemmas might arise in engineering work  
+            Bribery  
+            Asked to redesign at lower costs  
+            Logging hours differently?  
+            Asked to make shorter estimates  
+            Can you do work for free for a charity?  
+            Should you review the work of another practitioner if they oppose this review?  
+            What if you notice another engineer is doing tests improperly?  
+            What if you notice a competitor is about to release an unsafe product?  
+          
+              We’ll explore some of these in the following slides.  
+                
+--- slide 37 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Bribery  
+            Example Situation: Suppose your engineering firm is doing work in a foreign country and need to get regulatory approval from the city for the work to start.  Your manager notes that in this region, it’s culturally insensitive to not bring the city official a gift while he’s considering your approval, and notes that without “greasing the wheels” the approval often never happens.  Bribery is technically illegal in this jurisdiction, but this is very rarely enforced.  What are your obligations pursuant to The Professional Engineers Act and its Regulations?  
+          
+                
+--- slide 38 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Relevant Background -              Corruption of Foreign Public Officials Act          
+              Bribing a foreign public official  
+            3 (1) Every person commits an offence who, in order to obtain or retain an advantage in the course of business, directly or indirectly gives, offers or agrees to give or offer a loan, reward, advantage or benefit of any kind to a foreign public official or to any person for the benefit of a foreign public official  
+            (a) as consideration for an act or omission by the official in connection with the performance of the official’s duties or functions; or  
+            (b) to induce the official to use his or her position to influence any acts or decisions of the foreign state or public international organization for which the official performs duties or functions.  
+              Punishment  
+            (2) Every person who contravenes subsection (1) is guilty of an indictable offence and liable to imprisonment for a term of not more than 14 years.          
+                
+--- slide 39 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Relevant Background -              Corruption of Foreign Public Officials Act          
+              Saving provision  
+            (3) No person is guilty of an offence under subsection (1) if the loan, reward, advantage or benefit  
+            (a) is permitted or required under the laws of the foreign state or public international organization for which the foreign public official performs duties or functions; or  
+            (b) was made to pay the reasonable expenses incurred in good faith by or on behalf of the foreign public official that are directly related to  
+            (            i            ) the promotion, demonstration or explanation of the person’s products and services, or  
+            (ii) the execution or performance of a contract between the person and the foreign state for which the official performs duties or functions.  
+            (4) and (5) [Repealed, 2013, c. 26, s. 3]          
+                
+--- slide 40 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        What did subsections (4) &amp; (5) say before they were repealed in 2013?  
+              Facilitation payments  
+            (4) For the purpose of subsection (1), a payment is not a loan, reward, advantage or benefit to obtain or retain an advantage in the course of business, if it is made to expedite or secure the performance by a foreign public official of any act of a routine nature that is part of the foreign public official’s duties or functions, including  
+            (a) the issuance of a permit,             licence             or other document to qualify a person to do business;  
+            (b) the processing of official documents, such as visas and work permits;  
+            (c) the provision of services normally offered to the public, such as mail pick-up and delivery, telecommunication services and power and water supply; and  
+            (d) the provision of services normally provided as required, such as police protection, loading and unloading of cargo, the protection of perishable products or commodities from deterioration or the scheduling of inspections related to contract performance or transit of goods.  
+              Greater certainty  
+            (5) For greater certainty, an “act of a routine nature” does not include a decision to award new business or to continue business with a particular party, including a decision on the terms of that business, or encouraging another person to make any such decision.          
+                
+--- slide 41 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        What if the bribe was to the Canadian government?              Then it’s just part of the              criminal code             directly, e.g., section 121:   
+              121 (1) Every one commits an offence who  
+            (a) directly or indirectly  
+            (            i            ) gives, offers or agrees to give or offer to an official or to any member of his family, or to any one for the benefit of an official, or  
+            (ii) being an official, demands, accepts or offers or agrees to accept from any person for himself or another person,  
+            a loan, reward, advantage or benefit of any kind as consideration for cooperation, assistance, exercise of influence or an act or omission in connection with  
+            (iii) the transaction of business with or any matter of business relating to the government, or  
+            (iv) a claim against Her Majesty or any benefit that Her Majesty is authorized or is entitled to bestow,  
+            whether or not, in fact, the official is able to cooperate, render assistance, exercise influence or do or omit to do what is proposed, as the case may be;  
+            (b) having dealings of any kind with the government, directly or indirectly pays a commission or reward to or confers an advantage or benefit of any kind on an employee or official of the government with which the dealings take place, or to any member of the employee’s or official’s family, or to anyone for the benefit of the employee or official, with respect to those dealings, unless the person has the consent in writing of the head of the branch of government with which the dealings take place;  
+            (c) being an official or employee of the government, directly or indirectly demands, accepts or offers or agrees to accept from a person who has dealings with the government a commission, reward, advantage or benefit of any kind for themselves or another person, unless they have the consent in writing of the head of the branch of government that employs them or of which they are an official;  
+            …  
+                
+--- slide 42 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        What if the bribe was to the Canadian government?              Then it’s just part of the              criminal code             directly, e.g., section 121:   
+              …  
+            (d) having or pretending to have influence with the government or with a minister of the government or an official, directly or indirectly demands, accepts or offers or agrees to accept, for themselves or another person, a reward, advantage or benefit of any kind as consideration for cooperation, assistance, exercise of influence or an act or omission in connection with  
+            (            i            ) anything mentioned in subparagraph (a)(iii) or (iv), or  
+            (ii) the appointment of any person, including themselves, to an office;  
+            (e) directly or indirectly gives or offers, or agrees to give or offer, to a minister of the government or an official, or to anyone for the benefit of a minister or an official, a reward, advantage or benefit of any kind as consideration for cooperation, assistance, exercise of influence, or an act or omission, by that minister or official, in connection with  
+            (            i            ) anything mentioned in subparagraph (a)(iii) or (iv), or  
+            (ii) the appointment of any person, including themselves, to an office; or  
+            (f) having made a tender to obtain a contract with the government,  
+            (            i            ) directly or indirectly gives or offers, or agrees to give or offer, to another person who has made a tender, to a member of that person’s family or to another person for the benefit of that person, a reward, advantage or benefit of any kind as consideration for the withdrawal of the tender of that person, or  
+            (ii) directly or indirectly demands, accepts or offers or agrees to accept from another person who has made a tender a reward, advantage or benefit of any kind for themselves or another person as consideration for the withdrawal of their own tender.  
+                
+--- slide 43 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Bribery  
+            Example Situation: Suppose your engineering firm is doing work in a foreign country and need to get regulatory approval from the city for the work to start.  Your manager notes that in this region, it’s culturally insensitive to not bring the city official a gift while he’s considering your approval, and notes that without “greasing the wheels” the approval often never happens.  Bribery is technically illegal in this jurisdiction, but this is very rarely enforced.  What are your obligations pursuant to The Professional Engineers Act and its Regulations?  
+            Most-relevant sections:  
+            72.2(d) – because bribing foreign public officials is illegal (even when it’s for facilitation) this is PM by item d.  
+            If the manager is an engineer, you have an obligation to report them to PEO under 77.8  
+            You still have obligations to be loyal to the company under 77.1.i., and suggests you try to resolve this within the company if possible (i.e., following the whistleblowing chain of reporting).  
+          
+                
+--- slide 44 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Asked to redesign at lower costs  
+            Example Situation: Suppose your engineering firm completed a successful automation project for Corporation X last year.  This year, a competitor of Corporation X contacts you and asks to hire your company to do a similar automation project for them.  They argue that because you could re-use most of the previous project, you additionally should offer them a substantial discount related to the much lower amount of time you could spend on this.  What are your obligations pursuant to The Professional Engineers Act and its Regulations?  
+          
+                
+--- slide 45 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Asked to redesign at lower costs  
+            Example Situation: Suppose your engineering firm completed a successful automation project for Corporation X last year.  This year, a competitor of Corporation X contacts you and asks to hire your company to do a similar automation project for them.  They argue that because you could re-use most of the previous project, you additionally should offer them a substantial discount related to the much lower amount of time you could spend on this.  What are your obligations pursuant to The Professional Engineers Act and its Regulations?  
+            77.1.i – it’s not very fair to Corporation X that they had to pay more for this system than their competitor does, and additionally took on the higher risk inherent with being an earlier adopter of this service from your firm.  
+            77.7.v – assuming your fee to Corporation X was fair compensation, then agreeing to work for a substantially-reduced fee would not be insisting on fair compensation for engineering services.  They get just as much benefit this time so you shouldn’t charge less just because your company is more skilled and can now do this faster.  
+            72.2(a) – you take on just as much liability for the new service as you did for the original one with Corporation X, and spending less time might mean you end up not acting with the care and skill of a reasonably prudent practitioner in the circumstances.  
+                
+--- slide 46 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Logging hours differently?  
+            Example Situation: Suppose you’re working for             EngCo            , a holder of a             CofA            , on a project for the City of Hamilton.  You notice a colleague at your engineering firm is logging hours on your project, but you know they haven’t actually been working with you on this so ask them about it.  The colleague notes that their project is for a not-for-profit company that can’t afford to pay the full rate that the city can, so             EngCo             typically gets work done for this sort of endeavour by assigning some of the hours for this project to government projects instead that have more resources to absorb them. What are your obligations pursuant to The Professional Engineers Act and its Regulations?  
+                
+--- slide 47 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Useful background info:              Criminal Fraud          
+            Fraud  
+            380 (1) Every one who, by deceit, falsehood or other fraudulent means, whether or not it is a false             pretence             within the meaning of this Act, defrauds the public or any person, whether ascertained or not, of any property, money or valuable security or any service,  
+            (a) is guilty of an             indictable offence                         (i.e., a more serious crime with more serious penalties and procedure than a “summary offence”)             and liable to a term of imprisonment not exceeding fourteen years, where the subject-matter of the offence is a testamentary instrument or the value of the subject-matter of the offence exceeds five thousand dollars; or  
+            (b) is guilty  
+            (            i            ) of an indictable offence and is liable to imprisonment for a term not exceeding two years, or  
+            (ii) of an offence punishable on summary conviction,  
+            where the value of the subject-matter of the offence does not exceed five thousand dollars.          
+                
+--- slide 48 ---
+ 
+                                                  6.       4       	Other Ethical Dilemmas   
+                                        Asked to make shorter estimates  
+            Example Situation: Suppose your engineering firm is working with the government to put together a project proposal and you prepare an estimate of how long the project will take to complete.  Before presenting it to the government, your manager adjusts your hours estimate to one that’s 40% lower in the report.  When you ask about this, the manager notes that the project will never be approved with that many hours, and that it’s typical to underestimate time for this kind of project.  In particular, the manager brings up a competing project proposal that the government is considering being worked on by a different engineering firm who he knows is also underestimating hours.  The manager argues that if you don’t similarly underestimate hours, the public will be making choices between projects that aren’t on level playing fields. What are your obligations pursuant to The Professional Engineers Act and its Regulations?  
+                
+--- slide 49 ---
+ 
+                                                Example Quiz Question  
+                                                 In which of the following situations would an engineer be guilty of an offense in Canada?        
+                    a) The engineer is late in submitting project documents to the city, so offers to buy the reviewer at the city dinner if they agree to expedite the city’s approval.        
+                    b) An engineer working for a Canadian engineering firm offers an official in Libya a substantial amount of personal money to select their firm for a large public contract.        
+                    c) Both of the above        
+          d) None of the above        
+                
+--- slide 50 ---
+ 
+                                                Example Quiz Question  
+                                                 In which of the following situations would an engineer be guilty of an offense in Canada?        
+                    a) The engineer is late in submitting project documents to the city, so offers to buy the reviewer at the city dinner if they agree to expedite the city’s approval.                  Answer: False        
+                    b) An engineer working for a Canadian engineering firm offers an official in Libya a substantial amount of personal money to select their firm for a large public contract.                  Answer: False        
+                    c) Both of the above                  Answer: True           – Bribing a foreign public official is an offense by the Corruption of Foreign Public Officials Act, while offering any personal benefit to a government official in exchange for assistance is an offense under the Criminal Code, section 121(1)        
+          d) None of the above                  Answer: False        
+                
+--- slide 51 ---
+ 
+                                                Example Quiz Question  
+                                                 Suppose your engineering firm is doing work in a foreign country and need to get regulatory approval from the city for the work to start.  Your manager notes that in this region, it’s culturally insensitive to not bring the city official a gift while he’s considering your approval, and notes that without “greasing the wheels” the approval often never happens.  Bribery is technically illegal in this jurisdiction, but this is very rarely enforced.  In this situation,         
+                    a) Your best course of action is to do as the manager suggests                
+                    b) You have an obligation under section 72.2(d) to not agree to offer the bribe in this circumstance.                
+                    c) Both of the above                
+          d) None of the above                
+                
+--- slide 52 ---
+ 
+                                                Example Quiz Question  
+                                                 Suppose your engineering firm is doing work in a foreign country and need to get regulatory approval from the city for the work to start.  Your manager notes that in this region, it’s culturally insensitive to not bring the city official a gift while he’s considering your approval, and notes that without “greasing the wheels” the approval often never happens.  Bribery is technically illegal in this jurisdiction, but this is very rarely enforced.  In this situation,         
+                    a) Your best course of action is to do as the manager suggests                  Answer: False            – because bribing foreign public officials is illegal (even when it’s for facilitation) this is PM by item d.        
+                    b) You have an obligation under section 72.2(d) to not agree to offer the bribe in this circumstance.                  Answer: True –           because bribing foreign public officials is illegal (even when it’s for facilitation) this is PM by item d.        
+                    c) Both of the above                  Answer: False           – At least one of the above is false        
+          d) None of the above                  Answer: False           – At least one of the above is true.        
+                

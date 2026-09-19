@@ -1,0 +1,110 @@
+--- p1 ---
+CoE 4TL4 Midterm
+Duration of Test: 1-1/2 Hours Instructor: Dr. Jim Reilly
+October 31, 2017
+This paper includes 4 pages and 3 questions (including the fact sheet at the end) . You are
+responsible for ensuring that your copy of the paper is complete. Bring any discrepancy to the
+attention of your invigilator.
+Special Instructions
+(a) The McMaster Standard Calculator (Casio FX991) is the only calculator approved for this
+exam. No other aids are permitted.
+(b) Attempt all 3 questions.
+(c) You must show your work to get full marks.
+(d) All major questions are out of 10.
+(e) Make sure you look at the fact sheet at the end!
+1. Question 1.
+Consider a linear, time–invariant system whose transfer functionH(z) is given by the expression
+H(z) = z
+(z− 0.9j)(z + 0.9j) (1)
+An input signal x(n) = cos[2 π(0.25)n] is applied to the system. Give an expression for the
+corresponding output y(n).
+2. Question 2 .
+Consider the hypothetical system H(ej2πf ) whose magnitude and phase responses are shown.
+An input signal x(n) = x1(n) +x2(n) is applied to the system. The spectra X1(ej2πf ) and
+X2(ej2πf ) corresponding to x1(n) and x2(n) respectively are also shown. Give an expression for
+the corresponding output signal y(n).
+Continued on Page 2
+--- p2 ---
+Page 2 of 4
+Figure 1: Figure for Question 2.
+3. Question 3 .
+(a) A continuous–time signal x1(t) =AW sinc(Wt ) is to be converted into a discrete-time signal
+x(n). Explain how to sample x1(t) so that no aliasing error is encountered. (4 marks)
+(b) Now consider the continuous-time signal x2(t) =Arect(t/T ), where rect(·) is a rectangular
+function in the time with duration 1 sec. Discuss the sampling procedure in this case. (6
+marks)
+Continued on Page 3
+--- p3 ---
+Page 3 of 4
+1 Useful Facts and Figures
+1.1 Deﬁnitions
+H(z) =
+∞∑
+k=−∞
+h(k)z−k
+H(ej2πf ) =
+∞∑
+k=−∞
+h(k)e−j2πfk
+h(n) =
+∫ 1
+2
+− 1
+2
+H(ej2πf )ej2πfndf
+1.2 Formulas
+cos(θ) = ejθ +e−jθ
+2
+sin(θ) = ejθ−e−jθ
+2j
+The sum of the inﬁnite geometric series:
+S∞ =a
+∞∑
+k=0
+rk = a
+1−r
+where r< 1 is the common ratio and a is the initial value. The ﬁnite sum SN of N terms is
+SN =a
+N∑
+k=0
+rk = a
+1−r− arN +1
+1−r = a
+1−r[1−rN +1]
+1.3 z-transform pairs
+z
+z−p = 1
+1−pz−1 ⇌ u(n)pn
+k ⇌ kδ(n), k∈ R
+z
+z− 1 ⇌ u(n)
+1
+(z−p1)(z−p2) ⇌ u(n) [(2a)bncos(nθ +φ)]
+The last relation holds only when the poles are complex. Here α1,2 = ae±jφ are the residues
+(multipliers) of the partial fraction expansion, and p1,2 =be±jθ.
+Continued on Page 4
+--- p4 ---
+Page 4 of 4
+1.4 Fourier transform pairs
+These transform pairs apply to continuous time.
+1.
+rect(f/W ) ⇌W sinc(Wt )
+where rect(f/W ) is a rectangular function in the frequency domain of unit amplitude, centred
+at 0 Hz, and total width W (in Hz). t is the continuous time variable.
+2.
+T sinc(fT ) ⇌ rect(t/T ) (2)
+where T is the width of the rectangular pulse in the time domain.
+1.5 DTFT pairs
+1. 1
+2 [δ(f−fo) +δ(f +fo)] ⇌cos(2πfon) (3)
+2.
+rect(f/W ) ⇌W sinc(Wn )
+Note that this same relation holds when the time domain is both continuous and discrete.
+3.
+sin(πfN )
+sin(πf ) ⇌ rect(n
+N )
+where rect( n
+N ) a rectangular sequence x(n) in the time domain of N symmetrically–spaced
+samples about zero.
+The End!

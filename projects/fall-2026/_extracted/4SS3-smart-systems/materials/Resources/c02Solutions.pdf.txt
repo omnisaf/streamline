@@ -1,0 +1,3873 @@
+--- p1 ---
+ 
+ 
+ 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+T  W  O 
+ 
+Modeling in the  
+Frequency Domain 
+ 
+SOLUTIONS TO CASE STUDIES CHALLENGES  
+ 
+        Antenna Control: Transfer Functions 
+   Finding each transfer function: 
+   Pot: 
+Vi(s)
+θi(s)  = 10
+π    ;  
+   Pre-Amp: 
+Vp(s)
+Vi(s)  = K;  
+   Power Amp: 
+Ea(s)
+Vp(s)  = 150
+s+150  
+    Motor: Jm = 0.05 + 5( 50
+250 )
+2
+ = 0.25 
+              Dm =0.01 + 3( 50
+250 )
+2
+ = 0.13 
+             
+Kt
+Ra   = 1
+5  
+             
+KtKb
+Ra   = 1
+5   
+    Therefore:  
+θm(s)
+Ea(s)   = 
+Kt
+RaJm
+s(s+ 1
+Jm(Dm+
+KtKb
+Ra ))
+   = 0.8
+s(s+1.32)   
+     And: 
+θo(s)
+Ea(s)   = 1
+5 
+θm(s)
+Ea(s)   = 0.16
+s(s+1.32)    
+ 
+            Transfer Function of a Nonlinear Electrical Network 
+ 
+             Writing the differential equation, d(i0 + δi)
+dt + 2(i0 +δi)
+2
+− 5 = v(t) . Linearizing i2 about i0, 
+              
+(i0+δi)2 -i 0
+2 =2 i ⎮
+i=i
+0
+δi=2 i 0δi.. Thus, ( i0+δi)2 =i 0
+2 +2 i0δi.
+ 
+--- p2 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-2 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Substituting into the differential equation yields, dδi
+dt   + 2i02 + 4i0δi - 5 = v(t). But, the  
+resistor voltage equals the battery voltage at equilibrium when the supply voltage is zero since    
+the voltage across the inductor is zero at dc. Hence, 2i02 = 5, or i0 = 1.58. Substituting into the linearized 
+differential equation, dδi
+dt   + 6.32δi  = v(t). Converting to a transfer function, δi(s)
+V(s)  = 1
+s+6.32   . Using the 
+linearized i about i0, and the fact that vr(t) is 5 volts at equilibrium, the linearized vr(t) is vr(t) = 2i2 = 
+2(i0+δi)2 = 2(i02+2i0δi) = 5+6.32δi. For excursions away from equilibrium, vr(t) - 5 = 6.32δi = δvr(t). 
+Therefore, multiplying the transfer function by 6.32, yields, 
+δVr(s)
+V(s)   = 6.32
+s+6.32   as the transfer function 
+about v(t) = 0.  
+ 
+ANSWERS TO REVIEW QUESTIONS 
+ 
+1. Transfer function 
+2. Linear time-invariant 
+3. Laplace 
+4. G(s) = C(s)/R(s), where c(t) is the output and r(t) is the input. 
+5. Initial conditions are zero 
+6. Equations of motion 
+7. Free body diagram 
+8. There are direct analogies between the electrical variables and components and the mechanical variables 
+and components. 
+9. Mechanical advantage for rotating systems 
+10. Armature inertia, armature damping, load inertia, load damping 
+11. Multiply the transfer function by the gear ratio relating armature position to load position. 
+12. (1) Recognize the nonlinear component, (2) Write the nonlinear differential equation, (3) Select the 
+equilibrium solution, (4) Linearize the nonlinear differential equation, (5) Take the Laplace transform of 
+the linearized differential equation, (6) Find the transfer function. 
+ 
+SOLUTIONS TO PROBLEMS 
+ 
+1. 
+a. F(s) = e
+− st
+dt
+0
+∞
+∫ =− 1
+s e
+−st
+0
+∞
+= 1
+s
+ 
+ 
+b. F(s) = te
+− st
+dt
+0
+∞
+∫ = e−st
+s
+2 (−st −1)0
+∞
+= −(st +1)
+s
+2
+e
+st
+0
+∞
+ 
+--- p3 ---
+Solutions to Problems   2-3 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Using L'Hopital's Rule 
+ 
+F(s)t →∞ = −s
+s
+3
+e
+st
+t →∞
+= 0. Therefore,  F(s) = 1
+s
+2 . 
+c. F(s) = sinωt e
+− st
+dt
+0
+∞
+∫ = e− st
+s
+2
++ ω
+2 (−ssinωt − ω cosωt)
+0
+∞
+= ω
+s
+2
++ω
+2  
+d. F(s) = cosωt e
+− st
+dt
+0
+∞
+∫ = e− st
+s
+2
++ ω
+2 (−scosωt + ω sinωt)
+0
+∞
+= s
+s
+2
++ω
+2  
+2.  
+a. Using the frequency shift theorem and the Laplace transform of sin ωt, F(s) = ω
+(s+a)2+ω2  . 
+b. Using the frequency shift theorem and the Laplace transform of cos ωt, F(s) = (s+a)
+(s+a)2+ω2  . 
+c. Using the integration theorem, and successively integrating u(t) three times, ⌡⌠dt  = t; ⌡⌠tdt  = t2
+2  ; 
+⌡
+⌠t2
+2dt  = t3
+6  , the Laplace transform of t3u(t), F(s) = 6
+s4  . 
+3. 
+a. The Laplace transform of the differential equation, assuming zero initial conditions,   
+is, (s+7)X(s) = 5s
+s2+22  . Solving for X(s) and expanding by partial fractions,  
+ 
+Or,  
+ 
+  
+Taking the inverse Laplace transform, x(t) = - 35
+53  e-7t + (35
+53  cos 2t + 10
+53  sin 2t). 
+b. The Laplace transform of the differential equation, assuming zero initial conditions, is,  
+ 
+(s2+6s+8)X(s) = 
+15
+s
+2
++ 9
+. 
+Solving for X(s)  
+X(s) = 15
+(s
+2
++ 9)(s
+2
++ 6s + 8)
+ 
+and expanding by partial fractions, 
+ 
+X(s) =− 3
+65
+6s + 1
+9 9
+s
+2
++ 9 − 3
+10
+1
+s + 4 + 15
+26
+1
+s + 2
+ 
+--- p4 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-4 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Taking the inverse Laplace transform, 
+ 
+x(t) =− 18
+65 cos(3t) − 1
+65sin(3t) − 3
+10 e
+−4t
++ 15
+26 e
+−2t
+ 
+c. The Laplace transform of the differential equation is, assuming zero initial conditions, 
+(s2+8s+25)x(s) = 
+10
+s
+. Solving for X(s)  
+Xs = 10
+ss 2 +8s+2 5  
+and expanding by partial fractions, 
+Xs = 2
+5
+1
+s - 2
+5
+1s + 4 + 4
+9 9
+s+4 2 +9  
+Taking the inverse Laplace transform, 
+ 
+x(t) = 2
+5 − e
+−4t 8
+15 sin(3t) + 2
+5 cos(3t )⎛ 
+⎝ 
+⎞ 
+⎠  
+4.  
+a. Taking the Laplace transform with initial conditions, s2X(s)-4s+4+2sX(s)-8+2X(s) = 2
+s2+22  . 
+Solving for X(s),  
+X(s) = 
+32
+22
+4 4 16 18
+(4 ) (2 2 )
+ss s
+ss s
++ ++
++ ++
+. 
+Expanding by partial fractions 
+ 
+22 2
+1s21 1 21(s 1) 22X(s) 5s 2 5 ( s1 ) 1
++ + +⎛⎞ ⎛⎞=− +⎜⎟ ⎜⎟ + ++⎝⎠ ⎝⎠
+ 
+Therefore, 12 1() 2 1 c o s s i n s i n 2 c o s 252 1 2
+ttx te t e tt t −−⎡⎤=+ − −⎢⎥⎣⎦
+ 
+ 
+b. Taking the Laplace transform with initial conditions, s2X(s)-4s-1+2sX(s)-8+X(s) = 5
+s+2   + 1
+s2  . 
+Solving for X(s),  
+432
+22
+41 72 3 2() (1 ) (2 )
+sss sXs ss s
++ ++ += ++
+ 
+ 
+22
+12 1 1 1 5() (1 ) (1 ) (2 )Xs sss s s=− + + + + ++
+ 
+Therefore 2() 2 1 1 5 tt tx tt t e e e − −−=− + + + . 
+c. Taking the Laplace transform with initial conditions, s2X(s)-s-2+4X(s) =  2
+s3  . Solving for X(s),  
+--- p5 ---
+Solutions to Problems   2-5 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+43
+32
+232() (4 )
+ssXs ss
++ += +
+ 
+23
+17 3 *2 1/2 1/882() 4
+s
+Xs ss s
++
+=+ − +
+ 
+ 
+Therefore 217 3 1 1() c o s 2 s i n 282 4 8xt t t t=+ + − . 
+5.  
+Program: 
+syms t 
+'a' 
+theta=45*pi/180 
+f=8*t^2*cos(3*t+theta); 
+pretty(f) 
+F=laplace(f); 
+F=simple(F); 
+pretty(F) 
+'b' 
+theta=60*pi/180 
+f=3*t*exp(-2*t)*sin(4*t+theta); 
+pretty(f) 
+F=laplace(f); 
+F=simple(F); 
+pretty(F) 
+ 
+Computer response: 
+ 
+ans = 
+ 
+a 
+ 
+ 
+theta = 
+ 
+    0.7854 
+ 
+ 
+     2    / PI       \ 
+  8 t  cos| -- + 3 t | 
+          \  4       / 
+ 
+     1/2           2 
+  8 2    (s + 3) (s  - 12 s + 9) 
+  ------------------------------ 
+               2     3 
+             (s  + 9) 
+ 
+ans = 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- p6 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-6 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+b 
+ 
+ 
+theta = 
+ 
+    1.0472 
+ 
+ 
+         / PI       \ 
+  
+ 3 t sin| -- + 4 t | exp(-2 t) 
+         \  3       / 
+ 
+                                 1/2  2 
+            1/2         1/2   3 3    s 
+  12 s + 6 3    s - 18 3    + --------- + 24 
+                                  2 
+  ------------------------------------------ 
+                 2            2 
+               (s  + 4 s + 20) 
+ 
+6.  
+Program: 
+syms s 
+'a' 
+G=(s^2+3*s+10)*(s+5)/[(s+3)*(s+4)*(s^2+2*s+100)]; 
+pretty(G) 
+g=ilaplace(G); 
+pretty(g) 
+'b' 
+G=(s^3+4*s^2+2*s+6)/[(s+8)*(s^2+8*s+3)*(s^2+5*s+7)]; 
+pretty(G) 
+g=ilaplace(G); 
+pretty(g) 
+ 
+Computer response: 
+ans = 
+ 
+a 
+ 
+ 
+                 2 
+       (s + 5) (s  + 3 s + 10) 
+  -------------------------------- 
+                    2 
+  (s + 3) (s + 4) (s  + 2 s + 100) 
+ 
+                                            /                    1/2         1/2    \ 
+                                            |         1/2      11    sin(3 11    t) | 
+                               5203 exp(-t) | cos(3 11    t) - -------------------- | 
+  20 exp(-3 t)   7 exp(-4 t)                \                          57233        / 
+  ------------ - ----------- + ------------------------------------------------------ 
+       103            54                                5562 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- p7 ---
+Solutions to Problems   2-7 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ans = 
+ 
+b 
+ 
+ 
+            3      2 
+           s  + 4 s  + 2 s + 6 
+  ------------------------------------- 
+            2              2 
+  (s + 8) (s  + 8 s + 3) (s  + 5 s + 7) 
+ 
+               /                        1/2        1/2    \ 
+               |        1/2      4262 13    sinh(13    t) | 
+1199 exp(-4 t) | cosh(13    t) - ------------------------ | 
+               \                           15587          / 
+----------------------------------------------------------- - 
+                            417 
+ 
+                   /                             /  1/2   \ \ 
+                   |                      1/2    | 3    t | | 
+                   |    /  1/2   \   131 3    sin| ------ | | 
+         /   5 t \ |    | 3    t |               \    2   / | 
+   65 exp| - --- | | cos| ------ | + ---------------------- | 
+         \    2  / \    \    2   /             15           /   266 exp(-8 t) 
+   ---------------------------------------------------------- - ------------- 
+                              4309                                    93 
+ 
+ 
+7.  
+The Laplace transform of the differential equation, assuming zero initial conditions, is,  
+ 
+(s3+3s2+5s+1)Y(s) = (s3+4s2+6s+8)X(s). 
+Solving for the transfer function,  Y(s)
+X(s)
+= 
+s3 + 4s2 + 6s + 8
+s
+3
++3s
+2
++ 5s +1
+. 
+8.  
+a. Cross multiplying, (s2+5s+10)X(s) = 7F(s). 
+ Taking the inverse Laplace transform, 
+d2 x
+dt
+2 + 5
+dx
+dt
++ 10x = 7f. 
+b. Cross multiplying after expanding the denominator, (s2+21s+110)X(s) = 15F(s). 
+ Taking the inverse Laplace transform, 
+d2 x
+dt
+2 + 21
+dx
+dt
++ 110x =15f. 
+c. Cross multiplying, (s3+11s2+12s+18)X(s) = (s+3)F(s). 
+Taking the inverse Laplace transform, 
+d3 x
+dt
+3 + 11
+d2 x
+dt
+2 + 12
+dx
+dt
++ 18x = dft/dt + 3f. 
+9.   
+The transfer function is C(s)
+R(s)
+= 
+543 2
+6543 2
+24 4
+732 5
+sss s
+ssss s
++++ +
++ +++ +
+. 
+Cross multiplying, (s6+7s5+3s4+2s3+s2+5)C(s) = (s5+2s4+4s3+s2+4)R(s). 
+Taking the inverse Laplace transform assuming zero initial conditions,  
+d6c
+dt
+6 + 7
+d5c
+dt
+5 + 3
+d 4c
+dt
+4 + 2
+d3c
+dt
+3 + 
+d2c
+dt
+2 + 5c =  
+d5r
+dt
+5 + 2
+d 4r
+dt
+4 + 4
+d3r
+dt
+3 + 
+d2r
+dt
+2 + 4r. 
+10.  
+The transfer function is C(s)
+R(s)
+= 
+s4 + 2s3 + 5s2 + s +1
+s
+5
++ 3s
+4
++ 2s
+3
++ 4s
+2
++ 5s + 2
+. 
+--- p8 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-8 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Cross multiplying, (s5+3s4+2s3+4s2+5s+2)C(s) = (s4+2s3+5s2+s+1)R(s). 
+Taking the inverse Laplace transform assuming zero initial conditions,  
+ 
+d5c
+dc
+5 + 3
+d 4c
+dt
+4 + 2
+d3c
+dt
+3 + 4
+d2c
+dt
+2 + 5
+dc
+dt
++ 2c =  
+d 4r
+dt
+4 + 2
+d3r
+dt
+3 + 5
+d2r
+dt
+2 + 
+dr
+dt
++ r. 
+ 
+Substituting r(t) = t3, 
+d5c
+dc
+5 + 3
+d 4c
+dt
+4 + 2
+d3c
+dt
+3 + 4
+d2c
+dt
+2 + 5
+dc
+dt
++ 2c  
+ 
+= 18δ(t) + (36 + 90t + 9t2 + 3t3) u(t). 
+11.   
+Taking the Laplace transform of the differential equation, s2X(s)-s+1+2sX(s)-2+3x(s)=R(s). 
+Collecting terms,  (s2+2s+3)X(s) = R(s)+s+1.  
+Solving for X(s), X(s) = 
+R(s)
+s
+2
++ 2s +3
++ 
+s +1
+s
+2
++ 2s +3
+. 
+The block diagram is shown below, where R(s) = 1/s. 
+ 
+ 
+12. 
+Program: 
+'Factored' 
+Gzpk=zpk([-15 -26 -72],[0 -55 roots([1 5 30])' roots([1 27 52])'],5) 
+'Polynomial' 
+Gp=tf(Gzpk) 
+      
+Computer response: 
+ans = 
+ 
+Factored 
+ 
+Zero/pole/gain: 
+           5 (s+15) (s+26) (s+72) 
+-------------------------------------------- 
+s (s+55) (s+24.91) (s+2.087) (s^2 + 5s + 30) 
+  
+ans = 
+ 
+Polynomial 
+ 
+Transfer function: 
+                 5 s^3 + 565 s^2 + 16710 s + 140400 
+-------------------------------------------------------------------- 
+s^6 + 87 s^5 + 1977 s^4 + 1.301e004 s^3 + 6.041e004 s^2 + 8.58e004 s 
+ 
+13. 
+Program: 
+'Polynomial' 
+Gtf=tf([1 25 20 15 42],[1 13 9 37 35 50]) 
+--- p9 ---
+Solutions to Problems   2-9 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+'Factored' 
+Gzpk=zpk(Gtf) 
+ 
+Computer response: 
+ans = 
+ 
+Polynomial 
+ 
+Transfer function: 
+    s^4 + 25 s^3 + 20 s^2 + 15 s + 42 
+----------------------------------------- 
+s^5 + 13 s^4 + 9 s^3 + 37 s^2 + 35 s + 50 
+  
+ans = 
+ 
+Factored 
+ 
+Zero/pole/gain: 
+      (s+24.2) (s+1.35) (s^2 - 0.5462s + 1.286) 
+------------------------------------------------------ 
+(s+12.5) (s^2 + 1.463s + 1.493) (s^2 - 0.964s + 2.679) 
+14. 
+Program: 
+numg=[-5 -70]; 
+deng=[0 -45 -55 (roots([1 7 110]))' (roots([1 6 95]))']; 
+[numg,deng]=zp2tf(numg',deng',1e4); 
+Gtf=tf(numg,deng) 
+G=zpk(Gtf) 
+[r,p,k]=residue(numg,deng) 
+ 
+Computer response: 
+ 
+Transfer function: 
+                        10000 s^2 + 750000 s + 3.5e006 
+------------------------------------------------------------------------------- 
+s^7 + 113 s^6 + 4022 s^5 + 58200 s^4 + 754275 s^3 + 4.324e006 s^2 + 2.586e007 s 
+  
+  
+Zero/pole/gain: 
+               10000 (s+70) (s+5) 
+------------------------------------------------ 
+s (s+55) (s+45) (s^2 + 6s + 95) (s^2 + 7s + 110) 
+  
+ 
+r = 
+ 
+  -0.0018           
+   0.0066           
+   0.9513 + 0.0896i 
+   0.9513 - 0.0896i 
+  -1.0213 - 0.1349i 
+  -1.0213 + 0.1349i 
+   0.1353           
+p = 
+ 
+ -55.0000           
+ -45.0000           
+  -3.5000 + 9.8869i 
+  -3.5000 - 9.8869i 
+  -3.0000 + 9.2736i 
+  -3.0000 - 9.2736i 
+        0           
+k = 
+ 
+     [] 
+--- p10 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-10 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+15. 
+Program: 
+syms s 
+'(a)' 
+Ga=45*[(s^2+37*s+74)*(s^3+28*s^2+32*s+16)]... 
+/[(s+39)*(s+47)*(s^2+2*s+100)*(s^3+27*s^2+18*s+15)]; 
+'Ga symbolic' 
+pretty(Ga) 
+[numga,denga]=numden(Ga); 
+numga=sym2poly(numga); 
+denga=sym2poly(denga); 
+'Ga polynimial' 
+Ga=tf(numga,denga) 
+'Ga factored' 
+Ga=zpk(Ga) 
+'(b)' 
+Ga=56*[(s+14)*(s^3+49*s^2+62*s+53)]... 
+/[(s^2+88*s+33)*(s^2+56*s+77)*(s^3+81*s^2+76*s+65)]; 
+'Ga symbolic' 
+pretty(Ga) 
+[numga,denga]=numden(Ga); 
+numga=sym2poly(numga); 
+denga=sym2poly(denga); 
+'Ga polynimial' 
+Ga=tf(numga,denga) 
+'Ga factored' 
+Ga=zpk(Ga) 
+ 
+ 
+ 
+Computer response: 
+ans = 
+ 
+(a) 
+ 
+ans = 
+ 
+Ga symbolic 
+ 
+                      2                3       2 
+                    (s  + 37 s + 74) (s  + 28 s  + 32 s + 16) 
+        45 ----------------------------------------------------------- 
+                               2                3       2 
+           (s + 39) (s + 47) (s  + 2 s + 100) (s  + 27 s  + 18 s + 15) 
+ 
+ans = 
+ 
+Ga polynimial 
+ 
+Transfer function: 
+  
+         45 s^5 + 2925 s^4 + 51390 s^3 + 147240 s^2 + 133200 s + 53280 
+-------------------------------------------------------------------------------- 
+s^7 + 115 s^6 + 4499 s^5 + 70700 s^4 + 553692 s^3 + 5.201e006 s^2 + 3.483e006 s  
+                                                                                 
+                                                                      + 2.75e006 
+                                                                                  
+ans = 
+ 
+Ga factored 
+ 
+Zero/pole/gain: 
+     45 (s+34.88) (s+26.83) (s+2.122) (s^2 + 1.17s + 0.5964) 
+----------------------------------------------------------------- 
+(s+47) (s+39) (s+26.34) (s^2 + 0.6618s + 0.5695) (s^2 + 2s + 100) 
+  
+--- p11 ---
+Solutions to Problems   2-11 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+ans = 
+ 
+(b) 
+ 
+ans = 
+ 
+Ga symbolic 
+ 
+                                   3       2 
+                        (s + 14) (s  + 49 s  + 62 s + 53) 
+         56 ---------------------------------------------------------- 
+              2                2                3       2 
+            (s  + 88 s + 33) (s  + 56 s + 77) (s  + 81 s  + 76 s + 65) 
+ 
+ans = 
+ 
+Ga polynimial 
+ 
+Transfer function: 
+ 
+  
+                56 s^4 + 3528 s^3 + 41888 s^2 + 51576 s + 41552 
+-------------------------------------------------------------------------------- 
+s^7 + 225 s^6 + 16778 s^5 + 427711 s^4 + 1.093e006 s^3 + 1.189e006 s^2           
+                                                                                 
+                                                             + 753676 s + 165165 
+                                                                                 
+ans = 
+ 
+Ga factored 
+ 
+Zero/pole/gain: 
+                56 (s+47.72) (s+14) (s^2 + 1.276s + 1.111) 
+--------------------------------------------------------------------------- 
+(s+87.62) (s+80.06) (s+54.59) (s+1.411) (s+0.3766) (s^2 + 0.9391s + 0.8119) 
+16.  
+a. Writing the node equations, 
+Vo − Vi
+s + Vo
+s + Vo = 0. Solve for 
+Vo
+Vi
+= 1
+s + 2
+. 
+ 
+ 
+ 
+b. Thevenizing,  
+ 
+ 
+ 
+ 
+Using voltage division, Vo (s) = Vi (s)
+2
+1
+s
+1
+2
++ s + 1
+s
+. Thus, 
+Vo (s)
+Vi (s) = 1
+2s
+2
++ s + 2
+ 
+
+--- p12 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-12 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+17. 
+a. 
+ 
+ 
+ 
+ 
+ 
+Writing mesh equations 
+(2s+2)I1(s) –2 I2(s) = Vi(s) 
+-2I1(s) + (2s+4)I2(s) = 0 
+But from the second equation, I1(s) = (s+2)I2(s). Substituting this in the first equation yields, 
+(2s+2)(s+2)I2(s) –2 I2(s) = Vi(s) 
+or 
+I2(s)/Vi(s) = 1/(2s2 + 4s + 2) 
+ 
+But, VL(s) = sI2(s). Therefore, VL(s)/Vi(s) = s/(2s2 + 4s + 2). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+b.  
+i1(t) i2(t)
+ 
+2
+2
+2
+2
+2
+2 2
+--- p13 ---
+Solutions to Problems   2-13 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+12
+1
+21(4 ) ( ) (2 ) ( ) ( )
+11(2 ) ( ) (4 2 ) 0
+I sI s V sss
+Is sss
++− +=
+−+ + ++ =
+ 
+Solving for I2(s):  
+2 2
+2
+42 ()
+(2 1) 0 ()() 42 ( 21 ) 46 1
+(2 1) (2 4 1)
+s Vss
+s
+sV ssIs ss ss
+ss
+ss s
+ss
++
+−+
+== +− + + +
+−+ + +
+ 
+ 
+Therefore, 
+2
+2
+2
+() 2 () 2
+() () 4 6 1
+LVs s Is s
+Vs Vs s s== + +
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+18.  
+a.  
+ 
+ 
+ 
+ 
+Writing mesh equations, 
+(2s + 1)I1(s) – I2(s) = Vi(s) 
+-I1(s) + (3s + 1 + 2/s)I2(s) = 0 
+Solving for I2(s), 
+
+--- p14 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-14 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+I2 (s) =
+2s +1 Vi (s)
+−10
+2s + 1 −1
+−1 3s2 + s + 2
+s
+ 
+Solving for I2(s)/Vi(s), 
+I2 (s)
+Vi (s) = s
+6s
+3
++ 5s
+2
++ 4s + 2
+ 
+But Vo(s) = I2(s)3s. Therefore , G(s) = 3s2/(6s3 + 5s2 +4s + 2). 
+b. Transforming  the network yields,  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Writing the loop equations,  
+ 
+(s + s
+s
+2
++1)I1(s) − s
+s
+2
++1 I2 (s) − sI3(s) = Vi (s) 
+− s
+s
+2
++1 I1(s) + ( s
+s
+2
++1 +1 + 1
+s)I2 (s) − I3 (s) = 0   
+ −sI1(s) − I2 (s) +(2s +1)I3 (s) = 0 
+Solving for I2(s),  
+I2 (s) = s(s2 + 2s + 2)
+s
+4
++ 2s
+3
++ 3s
+2
++ 3s + 2 Vi (s) 
+ 
+But, Vo(s) = 
+I2(s)
+s   = 
+(s2 + 2s + 2)
+s
+4
++ 2s
+3
++ 3s
+2
++ 3s + 2 Vi (s). Therefore,  
+ 
+Vo (s)
+Vi (s) = s2 + 2s + 2
+s
+4
++ 2s
+3
++ 3s
+2
++ 3s + 2
+ 
+ 
+19.  
+a. Writing the nodal equations yields,  
+
+--- p15 ---
+Solutions to Problems   2-15 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+VR(s) −Vi (s)
+2s
++ VR(s)
+1
++ VR (s) − VC (s)
+3s
+= 0
+− 1
+3s VR(s) + 1
+2 s + 1
+3s
+⎛ 
+⎝ 
+⎞ 
+⎠ VC (s) = 0
+ 
+Rewriting and simplifying, 
+ 
+6s + 5
+6s
+VR(s) − 1
+3s
+VC (s) = 1
+2s
+Vi (s)
+− 1
+3s VR(s) + 3s2 + 2
+6s
+⎛ 
+⎝ 
+⎜ ⎞ 
+⎠ VC (s) = 0
+ 
+Solving for VR(s) and VC(s), 
+ 
+VR(s) =
+1
+2sVi (s) − 1
+3s
+0 3s2 + 2
+6s
+6s + 5
+6s
+− 1
+3s
+− 1
+3s
+3s
+2
++ 2
+6s
+; VC (s) =
+6s + 5
+6s
+1
+2s Vi (s)
+− 1
+3s 0
+6s + 5
+6s
+− 1
+3s
+− 1
+3s
+3s
+2
++ 2
+6s
+ 
+Solving for Vo(s)/Vi(s) 
+ 
+Vo (s)
+Vi (s) = VR(s) − VC (s)
+Vi (s) = 3s2
+6s
+3
++ 5s
+2
++ 4s + 2
+  
+ 
+ 
+b. Writing the nodal equations yields,  
+ 
+(V1(s) − Vi (s))
+s
++ (s2 +1)
+s
+V1(s) +(V1(s) − Vo (s)) = 0
+(Vo (s) − V1(s)) + sVo(s) + (Vo (s) − Vi (s))
+s = 0
+ 
+Rewriting and simplifying, 
+ 
+(s + 2
+s
++1)V1(s) − Vo (s) = 1
+s
+Vi (s)
+V1(s) + (s + 1
+s + 1)Vo (s) = 1
+s Vi (s)
+ 
+--- p16 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-16 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Solving for Vo(s) 
+ 
+Vo(s) = 
+(s2 + 2s + 2)
+s
+4
++ 2s
+3
++ 3s
+2
++ 3s + 2 Vi (s). 
+Hence,  
+ 
+Vo (s)
+Vi (s) = (s2 + 2s + 2)
+s
+4
++ 2s
+3
++ 3s
+2
++ 3s + 2
+ 
+ 
+ 
+20. 
+a. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Mesh:  
+(4+4s)I1(s) - (2+4s)I2(s) - 2I3(s) = V(s) 
+- (2+4s)I1(s) + (14+10s)I2(s) - (4+6s)I3(s) = 0 
+-2I1(s) - (4+6s)I2(s) + (6+6s+ 9
+s )I3(s)  = 0 
+Nodal:   
+ 
+111 (( ) ( ) )(( ) ( ) ) ( ) 022 4 4 6
+oVs VsVs Vs Vs
+ss
+−− ++ =++
+ 
+1(( ) ( ) ) ( ) (( ) ( ) ) 046 8 9 /
+oo oVs Vs Vs Vs V s
+ss
+−− ++ =+
+ 
+ 
+or 
+ 
+1/9 
+2 4 6
+2
+4
+8
+--- p17 ---
+Solutions to Problems   2-17 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+2
+12
+6s  + 12s + 5 1 1 () () ()12s 14 4 6 4 2
+oVs Vs Vsss
+⎡⎤ ⎡⎤−=⎢⎥ ⎢⎥++ + ⎣⎦⎣⎦
+ 
+2
+1
+1 24s  + 43s + 54() () ()6 4 216 144 9
+o
+sVs Vs Vsss
+⎡⎤⎡⎤−+ = ⎢⎥⎢⎥ ++⎣⎦ ⎣⎦
+ 
+b. 
+ 
+Program: 
+syms s V                      %Construct symbolic object for frequency 
+                              %variable 's' and V. 
+'Mesh Equations' 
+A2=[(4+4*s) V -2 
+-(2+4*s) 0 -(4+6*s) 
+-2 0 (6+6*s+(9/s))]           %Form Ak = A2. 
+A=[(4+4*s) -(2+4*s) -2 
+-(2+4*s) (14+10*s) -(4+6*s) 
+-2 -(4+6*s) (6+6*s+(9/s))]    %Form A. 
+I2=det(A2)/det(A);            %Use Cramer's Rule to solve for I2. 
+Gi=I2/V;                      %Form transfer function, Gi(s) = I2(s)/V(s). 
+G=8*Gi;                       %Form transfer function, G(s) = 8*I2(s)/V(s). 
+G=collect(G);                 %Simplify G(s). 
+'G(s) via Mesh Equations'     %Display label. 
+pretty(G)                     %Pretty print G(s) 
+                               
+'Nodal Equations' 
+A2=[(6*s^2+12*s+5)/(12*s^2+14*s+4) V/2 
+-1/(6*s+4) s*(V/9)]           %Form Ak = A2. 
+A=[(6*s^2+12*s+5)/(12*s^2+14*s+4) -1/(6*s+4) 
+-1/(6*s+4) (24*s^2+43*s+54)/(216*s+144)]     
+                              %Form A. 
+Vo=simple(det(A2))/simple(det(A));             
+                              %Use Cramer's Rule to solve for Vo. 
+G1=Vo/V;                      %Form transfer function, G1(s) = Vo(s)/V(s). 
+G1=collect(G1);               %Simplify G1(s). 
+'G(s) via Nodal Equations'    %Display label. 
+pretty(G1)                    %Pretty print G1(s) 
+ 
+ 
+Computer response: 
+--- p18 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-18 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ans = 
+ 
+Mesh Equations 
+ 
+  
+A2 = 
+  
+[   4*s + 4, V,            -2] 
+[ - 4*s - 2, 0,     - 6*s - 4] 
+[        -2, 0, 6*s + 9/s + 6] 
+  
+  
+A = 
+  
+[   4*s + 4, - 4*s - 2,            -2] 
+[ - 4*s - 2, 10*s + 14,     - 6*s - 4] 
+[        -2, - 6*s - 4, 6*s + 9/s + 6] 
+  
+ 
+ans = 
+ 
+G(s) via Mesh Equations 
+ 
+ 
+       3       2 
+   48 s  + 96 s  + 112 s + 36 
+  ---------------------------- 
+      3        2 
+  48 s  + 150 s  + 220 s + 117 
+ 
+ans = 
+ 
+Nodal Equations 
+ 
+  
+A2 = 
+  
+[ (6*s^2 + 12*s + 5)/(12*s^2 + 14*s + 4),     V/2] 
+[                           -1/(6*s + 4), (V*s)/9] 
+  
+  
+A = 
+  
+[ (6*s^2 + 12*s + 5)/(12*s^2 + 14*s + 4),                       -1/(6*s + 4)] 
+[                           -1/(6*s + 4), (24*s^2 + 43*s + 54)/(216*s + 144)] 
+  
+ 
+ans = 
+ 
+G(s) via Nodal Equations 
+ 
+ 
+       3       2 
+   48 s  + 96 s  + 112 s + 36 
+  ---------------------------- 
+      3        2 
+  48 s  + 150 s  + 220 s + 117 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- p19 ---
+Solutions to Problems   2-19 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+21. 
+a. 
+ 
+5
+1 6
+5
+2 6
+1() 51 0 21 0
+1() 1 0 21 0
+Zs x x s
+Zs x s
+−
+−
+=+
+=+
+ 
+Therefore,  
+ 
+()
+()
+2
+1
+5() 1
+() 5 1
+sZs
+Zs s
++−= − +
+ 
+b.  
+55
+1
+5( 5 )() 1 0 1 1 0 sZs ss
++⎛⎞=+ =⎜⎟⎝⎠
+  
+()
+55
+2
+5 ( 10)() 1 0 1 1 0 55
+sZs ss
++⎛⎞=+ =⎜⎟ ++⎝⎠
+   
+ Therefore,  
+ 
+()
+()
+2
+2
+1
+10()
+() 5
+ssZs
+Zs s
++−= −
++
+ 
+22. 
+a. 
+5
+1 6
+5
+2 6
+1() 41 0 41 0
+1() 1 . 11 0 41 0
+Zs x x s
+Zs x x s
+−
+−
+=+
+=+
+ 
+Therefore,  
+12
+1
+() () ( 0 . 9 8 )( ) 1.275 ( ) ( 0.625)
+Zs Zs sGs Zs s
+++== +
+ 
+b. 
+11
+5
+1 6
+5
+9
+5
+2 6
+3
+10
+() 41 0 0.25 1041 0
+1027.5
+() 61 0 0.25 10110 10
+sZs x xx s
+sZs x xx s
+=+
++
+=+
++
+ 
+Therefore, 
+ 
+2
+12
+2
+1
+( ) ( ) 2640 8420 4275
+( ) 1056 3500 2500
+Zs Zs s s
+Zs s s
+++ + = ++
+ 
+--- p20 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-20 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+23.  
+Writing the equations of motion, where x2(t) is the displacement of the right member of springr,  
+(5s2+4s+5)X1(s)  -5X2(s) = 0 
+          -5X1(s) +5X2(s) = F(s) 
+Adding the equations,  
+(5s2+4s)X1(s)  = F(s) 
+ 
+From which,  1X( s ) 1 1 / 5
+F(s) s(5s 4) s(s 4 / 5)== ++
+. 
+24.  
+Writing the equations of motion,  
+(s
+2
++ s +1)X1 (s) − (s +1)X2 (s) = F(s)
+−(s +1)X1(s) + (s2 + s +1)X2(s) = 0
+ 
+Solving for X2(s),  
+X2 (s) =
+(s
+2
++ s + 1) F(s)
+−(s +1) 0
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+(s
+2
++ s +1) −(s +1)
+−(s +1) ( s
+2
++ s +1)
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+= (s +1)F(s)
+s
+2
+(s
+2
++ 2s + 2)
+ 
+From which,  
+ X2 (s)
+F(s) = (s +1)
+s
+2
+(s
+2
++ 2s + 2)
+. 
+25.  
+Let X1(s) be the displacement of the left member of the spring and X3(s) be the displacement  of the 
+mass.  
+ 
+Writing the equations  of motion 
+ 
+2x1(s) − 2x2 (s) = F(s)
+−2X1(s) + (5s + 2)X2(s) − 5sX3(s) = 0
+−5sX2 (s) + (10s2 + 7s)X3(s) = 0
+ 
+ 
+Solving for X2(s),  
+ X2(s) = 
+ ⎪
+⎪
+⎪
+5s2+10 -10
+-10 5
+1 s+10
+ ⎪
+⎪
+⎪
+ ⎪
+⎪
+⎪
+5s2+10 F(s)
+-10 0
+ ⎪
+⎪
+⎪  = 
+s(s2+50s+2)
+10F(s)
+ 
+--- p21 ---
+Solutions to Problems   2-21 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Thus,  X2 (s)
+F(s) = 1
+10
+(10s + 7)
+s(5s +1)
+ 
+26. 
+2
+12
+2
+12
+( 6 9 ) () ( 3 5 ) () 0
+(3 5) ( ) (2 5 5) ( ) ( )
+ssX s sX s
+sX s ssX s F s
+++ − + =
+−+ + + + =
+ 
+ 
+Solving for X1(s); 
+2
+1 43 22
+2
+0( 3 5 )
+() ( 2 5 5 ) (3 5) ( )() 21 74 44 5 2 0(6 9 ) ( 3 5 )
+(3 5) (2 5 5)
+s
+Fs s s sF sXs ssssss s
+ss s
+−+⎡⎤
+⎢⎥ ++ +⎣⎦== ++ + +⎡⎤ ++ − +
+⎢⎥ −+ + +⎣⎦
+ 
+Thus G(s) = X1(s)/F(s) = 43 2
+(3 5)
+21 74 44 5 2 0
+s
+ssss
++
+++ + +
+ 
+27.  
+Writing the equations of motion,  
+ 
+2
+12
+2
+12 3
+2
+23
+(4 2 6) ( ) 2 ( ) 0
+2( ) ( 4 46 ) ( ) 6 ( ) ( )
+6( ) ( 4 2 6 )( ) 0
+ssX ss X s
+sX s s s X s X s F s
+Xs s s Xs
+++ − =
+−+ + + −=
+−+ + + =
+ 
+Solving for X3(s),  
+ 
+2
+2
+3 322
+2
+2
+(4 2 6) 2 0
+2( 4 4 6 ) ( )
+06 0 3( )() (8 12 26 18)(4 2 6) 2 0
+2( 4 4 6 ) 6
+06 ( 4 2 6 )
+ss s
+ss s F s
+FsXs ss s sss s
+ss s
+ss
+++ −
+−+ +
+−
+== ++ +++ −
+−+ + −
+−+ +
+ 
+ 
+From which, 3
+32
+() 3
+( ) (8 12 26 18)
+Xs
+Fs s s s s= ++ +
+. 
+28.  
+a. 
+ 
+2
+12 3
+2
+12 3
+12 3
+(4s 8s 5)X (s) 8sX (s) 5X (s) F(s)
+8sX (s) (4s 16s)X (s) 4sX (s) 0
+5X (s) 4sX (s) (4s 5)X (s) 0
+++ − − =
+−+ + − =
+−− + + =  
+ 
+Solving for X3(s), 
+ 
+--- p22 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-22 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+2
+2 2
+3
+(4s 8s 5) -8s F(s)
+8s (4s 16s) 0 8s (4s 16s)F(s)5- 4 s 0 54X( s ) s
+++
+−+ −+
+− −−== ΔΔ  
+or, 
+ 
+3
+32
+X( s ) 13s 20
+F(s) 4s(4s 25s 43s 15)
++= ++ +  
+ 
+b. 
+ 
+2
+12 3
+2
+12 3
+12 3
+(8s 4s 16) X (s) (4s 1) X (s) 15X (s) 0
+(4s 1) X (s) (3s 20s 1) X (s) 16sX (s) F(s)
+15X (s) 16sX (s) (16s 15) X (s) 0
+++ − + − =
+−+ + + + − =
+−− + + =
+ 
+Solving for X3(s),  
+ 
+2
+2 2
+3
+(8s 4s 16) -(4s+1) 0
+(4s+1) (3s 20s+1) F(s) (8s 4s 16) -(4s+1)-F(s)15 -16s 0 15 16X( s ) s
+++
+−+ ++
+− −−== ΔΔ
+ 
+or 
+ 
+X3(s)
+F(s)   =
+32
+54 3 2
+128 64 316 15
+384 1064 3476 165
+ss s
+sss s
++++
++++
+ 
+ 
+ 
+ 
+29. 
+ Writing the equations of motion,  
+ 
+2
+12 3
+2
+12 3
+2
+12
+(4 4 8) ( ) 4 ( ) 2 ( ) 0
+4( ) ( 5 3 4 ) ( ) 3 ( ) ( )
+2( ) 3( ) ( 5 5 5 ) 0
+ssX sX ss X s
+X ss s X s s X s F s
+sX s sX s s s
+++ − − =
+−+ + + − =
+−− + + + =
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- p23 ---
+Solutions to Problems   2-23 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+30.  
+a. 
+ Writing the equations of motion,  
+ 
+ 
+2
+12
+2
+12
+(5 9 9) ( ) ( 9) ( ) 0
+( 9) ( ) (3 12) ( ) ( )
+ss s s s
+ss s s s T s
+θθ
+θθ
+++ − + =
+−+ + + + =
+ 
+ 
+ 
+b. 
+ 
+Defining 
+ 
+θ1(s) =  rotation of J1
+θ2 (s) =  rotation between K1 and D1
+θ3(s) =  rotation of J3
+θ4 (s) =  rotation of right - hand side of K2
+ 
+the equations of motion are 
+ 
+(J1s2 + K1)θ1(s) − K1θ2 (s) = T(s)
+−K1θ1(s) + (D1s + K1 )θ2 (s) − D1sθ3(s) = 0
+−D1sθ2 (s) + (J2s2 + D1s + K2 )θ3(s) − K2θ4(s) = 0
+−K2θ3(s) + (D2s + (K2 + K3))θ4 (s) = 0
+ 
+ 
+31.  
+Writing the equations of motion, 
+ 
+(s
+2
++ 2s +1)θ1 (s) − (s +1)θ2 (s) = T(s)
+−(s +1)θ1(s) + (2s +1)θ2(s) = 0
+ 
+ 
+Solving for θ2 (s)  
+ 
+θ2 (s) =
+(s
+2
++ 2s +1) T(s)
+−(s +1) 0
+(s
+2
++ 2s +1) −(s +1)
+−(s +1) (2 s +1)
+= T(s)
+2s(s +1)
+ 
+Hence,  
+ 
+θ2 (s)
+T(s) = 1
+2s(s + 1)
+ 
+32.  
+Reflecting impedances to θ3, 
+--- p24 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-24 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+(Jeqs2+Deqs)θ3(s) = T(s) (
+N4 N2
+N3N1
+) 
+Thus,  
+ 
+θ3(s)
+T(s)
+= 
+N4N2
+N3 N1
+Jeq s
+2
++ Deqs
+ 
+where 
+Jeq = J4+J5+(J2+J3) N4
+N3
+⎛ 
+⎝ 
+⎜ ⎜ 
+⎞ 
+⎠ 
+⎟ ⎟ 
+2
+ + J1
+N4 N2
+N3 N1
+⎛ 
+⎝ 
+⎜ ⎜ 
+⎞ 
+⎠ 
+⎟ ⎟ 
+2
+, and 
+Deq = (D4 + D5 ) + (D2 + D3)( N4
+N3
+)
+2
++ D1( N4N2
+N3N1
+)
+2
+  
+33.  
+Reflecting all impedances to θ2(s),  
+ 
+{[J2+J1(
+N2
+N1 )
+2
++J3 (N3
+N4 )
+2
+]s2 + [f2+f1(
+N2
+N1 )
+2
++f3(
+N3
+N4  )
+2
+]s + [K(
+N3
+N4 )
+2
+]}θ2(s) = T(s)
+N2
+N1  
+Substituting values,  
+{[1+2(3)2+16(1
+4 )
+2
+]s2 + [2+1(3)2+32(1
+4 )
+2
+]s + 64(1
+4 )
+2
+}θ2(s) = T(s)(3) 
+ 
+Thus,  
+θ2(s)
+T(s)   = 3
+20s2+13s+4    
+34.  
+Reflecting impedances to θ2,  
+200 + 3 50
+5
+⎛ 
+⎝ ⎜ ⎞ 
+⎠ ⎟ 
+2
++ 200 5
+25 x 50
+5
+⎛ 
+⎝ ⎜ ⎞ 
+⎠ ⎟ 
+2⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ s
+2
++ 1000 5
+25 x 50
+5
+⎛ 
+⎝ ⎜ ⎞ 
+⎠ ⎟ 
+2⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ s + 250 + 3 50
+5
+⎛ 
+⎝ ⎜ ⎞ 
+⎠ ⎟ 
+2⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ = 50
+5
+⎛ 
+⎝ ⎜ ⎞ 
+⎠ ⎟ T(s)
+ 
+Thus, 
+θ2 (s)
+T(s) = 10
+1300s
+2
++ 4000s + 550  
+35.  
+Reflecting impedances and applied torque to respective sides of the spring yields the following  
+ 
+equivalent circuit: 
+ 
+--- p25 ---
+Solutions to Problems   2-25 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+Writing the equations of motion,  
+2θ2(s) -2 θ3(s) = 4.231T(s) 
+-2θ2(s) + (0.955s+2)θ3(s) = 0 
+Solving for θ3(s), 
+()
+3
+2 4.231 ( )
+20 8.462 ( ) 4.43 ( )() 22 1.91
+2 0.955 2
+Ts
+Ts Tss ss
+s
+θ −== = −
+−+
+ 
+ 
+Hence, 3 () 4.43
+()
+s
+Ts s
+θ = . But, 43( ) 0.192 ( )ssθ θ= . Thus, 4 ( ) 0.851
+()
+s
+Ts s
+θ = . 
+36.  
+Reflecting impedances and applied torque to respective sides of the viscous damper yields the 
+following  
+equivalent circuit: 
+ 
+ 
+ 
+ 
+ 
+Writing the equations of motion,  
+ 
+2
+23
+23 4
+34
+(2 ) ( ) 2 ( ) 3 ( )
+2( ) ( 23 ) ( ) 3 ( ) 0
+3( )( 3 )( ) 0
+ss ss sT s
+ss s s s
+ss s
+θθ
+θθ θ
+θθ
++− =
+− ++ − =
+−+ + =
+ 
+Solving for θ4 (s) , 
+ 
+2 0.955 
+--- p26 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-26 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+4 2
+(2 ) 2 3 ( )
+2( 2 3 ) 0
+03 0 18 ( )() (2 ) 2 0 (2 9 6)
+2( 2 3 )3
+03 ( 3 )
+ss s Ts
+ss
+Tss ss s ss s
+ss
+s
+θ
++−
+−+
+−== +− + +
+−+ −
+−+
+ 
+But, θ L (s) = 5θ4 (s) . Hence, 
+ 
+4
+2
+() 9 0
+() ( 2 9 6 )
+s
+Ts s s s
+θ = + +
+ 
+37. 
+Reflect all impedances on the right to the viscous damper and reflect all impedances and torques on the  
+left to   the spring and obtain the following equivalent circuit: 
+ 
+ 
+Writing the equations of motion, 
+ 
+(J1eqs2+K)θ2(s) -Kθ3(s) = Teq(s) 
+-Kθ2(s)+(Ds+K)θ3(s) -Dsθ4(s) = 0 
+-Dsθ3(s) +[J2eqs2 +(D+Deq)s]θ4(s) = 0 
+where: J1eq = J2+(Ja+J1)(
+N2
+N1 )
+2 
+; J2eq = J3+(JL+J4)(
+N3
+N4 )
+2 
+; Deq = DL(
+N3
+N4 )
+2 
+ ; θ2(s) = θ1(s) 
+N1
+N2   . 
+--- p27 ---
+Solutions to Problems   2-27 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 38.  
+Reflect impedances to the left of J5 to J5 and obtain the following equivalent circuit: 
+ 
+ 
+Writing the equations of motion,  
+ [Jeqs2+(Deq+D)s+(K2+Keq)]θ5(s)            -[Ds+K2]θ6(s) = 0 
+                          -[K2+Ds]θ5(s) + [J6s2+2Ds+K2]θ6(s) = T(s) 
+ 
+From the first equation, 
+θ6(s)
+θ5(s)  = 
+Jeqs2+(Deq+D)s+ (K2+Keq)
+Ds+K2    . But, 
+θ5(s)
+θ1(s)   = 
+N1N3
+N2N4   . Therefore, 
+  
+θ6(s)
+θ1(s)  = 
+N1N3
+N2N4 ⎝⎜⎛
+⎠⎟⎞ 
+Jeqs2+(Deq+D)s+ (K2+Keq)
+Ds+K2     , 
+ 
+where Jeq = [J1(
+N4N2
+N3N1 )
+2
+ + (J2+J3)(
+N4
+N3 )
+2
+  + (J4+J5)], Keq = K1(
+N4
+N3 )
+2
+ , and  
+ 
+Deq = D[(
+N4N2
+N3N1 )
+2
+  + (
+N4
+N3 )
+2
+ + 1]. 
+39.  
+Draw the freebody diagrams,  
+ 
+ 
+--- p28 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-28 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+Write the equations of motion from the translational and rotational freebody diagrams,  
+(Ms2+2fv s+K2)X(s)          -fvrsθ(s) = F(s) 
+                -fvrsX(s) +(Js2+fvr2s)θ(s) = 0 
+Solve for θ(s),  
+θ(s) = 
+Ms2+2fvs+K 2 F(s)
+-fvrs 0
+Ms2+2fvs+K 2 -fvrs
+-fvrs Js 2+fvr2s
+ = 
+fvrF(s)
+JMs3+(2Jf v+Mfvr2)s2+(JK 2+fv
+2r2)s+K 2fvr2
+ 
+ 
+From which, θ(s)
+F(s)   = 
+fvr
+JMs3+(2Jfv+Mfvr2)s2+(JK2+fv2r2)s+K2fvr2   . 
+40.  
+Draw a freebody diagram of the translational system and the rotating member connected to the 
+translational system. 
+ 
+ 
+ 
+From the freebody diagram of the mass, F(s) = (2s2+2s+3)X(s). Summing torques on the rotating 
+member, 
+(Jeqs2 +Deqs)θ(s) + F(s)2 = Teq(s). Substituting F(s) above, (Jeqs2 +Deqs)θ(s) + (4s2+4s+6)X(s) = 
+Teq(s). However, θ(s) = X(s)
+2   . Substituting and simplifying, 
+Teq = [(
+Jeq
+2   +4)s2 +(
+Deq
+2   +4)s+6]X(s)  
+But, Jeq = 3+3(4)2 = 51, Deq = 1(2)2 +1 = 5, and Teq(s) = 4T(s).  Therefore, 
+2 2 3 
+--- p29 ---
+Solutions to Problems   2-29 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ [ 59
+2
+ s2 + 13
+2
+s+6]X(s) = 4T(s). Finally,  X(s)
+T(s)   = 2
+8
+59 13 12ss + +
+. 
+41.  
+Writing the equations of motion,  
+ 
+(J1s2+K1)θ1(s)                   - K1θ2(s)                            = T(s) 
+         -K1θ1(s) + (J2s2+D3s+K1)θ2(s) +F(s)r    -D3sθ3(s) = 0 
+                                         -D3sθ2(s) + (J2s2+D3s)θ3(s) = 0 
+where F(s) is the opposing force on J2 due to the translational member and r is the radius of J2. But, 
+for the translational member,  
+F(s) = (Ms2+fvs+K2)X(s) = (Ms2+fvs+K2)rθ(s) 
+Substituting F(s) back into the second equation of motion,  
+(J1s2+K1)θ1(s)                                                      - K1θ2(s)                            = T(s) 
+         -K1θ1(s) + [(J2 + Mr2)s2+(D3 + fvr2)s+(K1 + K2r2)]θ2(s)             -D3sθ3(s) = 0 
+                                                                            -D3sθ2(s) + (J2s2+D3s)θ3(s) = 0 
+ 
+Notice that the translational components were reflected as equivalent rotational components by the  
+ 
+square of the radius. Solving for θ2(s), θ2 (s) = K1(J3s2 + D3s)T(s)
+Δ , where Δ is the  
+ 
+determinant formed from the coefficients of the three equations of motion. Hence,  
+ 
+θ2 (s)
+T(s) = K1(J3s2 + D3s)
+Δ   
+Since  
+X(s) = rθ2 (s),  X(s)
+T(s) = rK1(J3s2 + D3s)
+Δ  
+42. 
+Kt
+Ra
+= 
+Tstall
+Ea
+= 
+100
+50
+= 2 ; Kb = 
+Ea
+ωno− load
+= 
+50
+150
+= 
+1
+3
+ 
+Also,  
+Jm = 5+18(1
+3 )
+2 
+= 7; Dm = 8+36(1
+3 )
+2
+= 12.  
+Thus, 
+θm (s)
+Ea (s)
+ = 2/7
+12(( 1 2 ) )73ss ++
+ = 2/7
+38() 21ss +
+ 
+ Since θL(s) = 
+1
+3
+θm(s),  
+--- p30 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-30 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+                                                    
+θL (s)
+Ea (s)
+= 
+2
+21
+38() 21ss +
+. 
+43.  
+The parameters are: 
+ 
+Kt
+Ra
+= 
+Ts
+Ea
+= 
+5
+5
+= 1; Kb = 
+Ea
+ω
+= 5
+600
+π
+2π 1
+60
+= 
+1
+4 ; Jm =16 1
+4
+⎛ 
+⎝ 
+⎞ 
+⎠ 
+2
++ 4 1
+2
+⎛ 
+⎝ 
+⎞ 
+⎠ 
+2
++1 = 3;  Dm = 32 1
+4
+⎛ 
+⎝ 
+⎞ 
+⎠ 
+2
+= 2  
+ 
+Thus,  
+θm (s)
+Ea (s)
+= 
+1
+3
+s(s + 1
+3
+(2 + (1)(1
+4
+)))
+= 
+1
+3
+s(s + 0.75)
+ 
+ Since θ2(s) = 
+1
+4
+θm(s),  
+θ2 (s)
+Ea (s)
+= 
+1
+12
+s(s + 0.75)
+. 
+44.  
+The following torque-speed curve can be drawn from the data given: 
+ 
+v
+T
+100
+50
+500 1000  
+ 
+Therefore, 
+Kt
+Ra
+= 
+Tstall
+Ea
+= 100
+12
+ ; Kb = 
+Ea
+ωno− load
+= 12
+1333.33
+. Also, Jm = 7+105( 1
+6 )
+2 
+= 9.92; Dm = 
+3. Thus,  
+ 
+θm (s)
+Ea (s)
+= 
+100 1
+12 9.92
+1( (3.075))9.92ss
+⎛⎞⎜⎟⎝⎠
++
+= 0.84
+(0 . 3 1 )ss +
+. Since θL(s) = 1
+6
+θm(s), 
+θL (s)
+Ea (s)
+ = 0.14
+(0 . 3 1 )ss +
+. 
+ 55 
+600 1333.33 
+--- p31 ---
+Solutions to Problems   2-31 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+ 
+ 
+45. 
+From Eqs. (2.45) and (2.46),  
+RaIa(s) + Kbsθ(s) = Ea(s)                                                     (1) 
+Also,  
+Tm(s) = KtIa(s) = (Jms2+Dms)θ(s). Solving for θ(s) and substituting into Eq. (1), and simplifying 
+yields 
+Ia (s)
+Ea (s)
+= 1
+Ra
+(s + Dm
+Jm
+)
+s + Ra Dm + KbKt
+RaJm
+                                             (2) 
+Using Tm(s) = KtIa(s) in Eq. (2),  
+Tm (s)
+Ea (s)
+= Kt
+Ra
+(s + Dm
+Jm
+)
+s + Ra Dm + KbKt
+RaJm
+ 
+46.  
+For the rotating load, assuming all inertia and damping has been reflected to the load,  
+ (JeqLs2+DeqLs)θL(s) + F(s)r = Teq(s), where F(s) is the force from the translational system, r=2 is 
+the radius of the rotational member, JeqL is the equivalent inertia at the load of the rotational load and 
+the armature, and DeqL is the equivalent damping at the load of the rotational load and the armature. 
+Since JeqL = 1(2)2 +1 = 5, and DeqL = 1(2)2 +1 = 5, the equation of motion becomes, (5s2+5s)θL(s) 
++ F(s)r = Teq(s). For the translational system, (s2+s)X(s) = F(s). Since X(s) = 2θL(s), F(s) = 
+(s2+s)2θL(s). Substituting F(s) into the rotational equation, (9s2+9s) θL(s)  = Teq(s). Thus, the 
+equivalent inertia at the load is 9, and the equivalent damping at the load is 9. Reflecting these back 
+to the armature, yields an equivalent inertia of  9
+4  and an equivalent damping of 9
+4  . Finally, 
+Kt
+Ra  = 1; 
+Kb = 1. Hence, 
+θm(s)
+Ea(s)  = 
+4
+9
+s(s+4
+9(9
+4+1))
+   = 
+4
+9
+s(s+13
+9 )
+   . Since θL(s) = 1
+2  θm(s), 
+θL(s)
+Ea(s)   = 
+2
+9
+s(s+13
+9 )
+   . But 
+X(s) = rθL(s) = 2θL(s). therefore, 
+X(s)
+Ea (s)
+= 
+4
+9
+s(s+13
+9 )
+   . 
+--- p32 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-32 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+47. 
+The equations of motion in terms of velocity are: 
+ 
+[M1s +( fv1 + fv 3) + K1
+s + K2
+s ]V1(s) − K2
+s V2(s) − fv 3V3(s) = 0
+− K2
+s V1(s) + [M2s + ( fv 2 + fv 4) + K2
+s ]V2 (s) − fv4V3 (s) = F(s)
+− fv3V1 (s) − fv4V2 (s) +[M3s + fV3 + fv4]V3(S) = 0
+ 
+ 
+For the series analogy, treating the equations of motion as mesh equations yields 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In the circuit, resistors are in ohms, capacitors are in farads, and inductors are in henries. 
+ 
+For the parallel analogy, treating the equations of motion as nodal equations yields 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In the circuit, resistors are in ohms, capacitors are in farads, and inductors are in henries. 
+48. 
+Writing the equations of motion in terms of angular velocity, Ω(s) yields 
+ 
+
+--- p33 ---
+Solutions to Problems   2-33 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+(J1s + D1 + K1
+s )Ω1(s) − (D1 + K1
+s )Ω2 (s) = T(s)
+−(D1 + K1
+s
+)Ω1(s) + (J2s + D1 + (K1 + K2 )
+s
+)Ω2 (s) = 0
+− K2
+s Ω2(s) − D2Ω3(s) + (D2 + K2
+s )Ω4 (s) = 0
+(J3s + D2 + K3
+s )Ω3(s) − D2Ω4 (s) = 0
+ 
+ 
+For the series analogy, treating the equations of motion as mesh equations yields 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In the circuit, resistors are in ohms, capacitors are in farads, and inductors are in henries. 
+ 
+For the parallel analogy, treating the equations of motion as nodal equations yields 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In the circuit, resistors are in ohms, capacitors are in farads, and inductors are in henries. 
+ 
+49.  
+An input r1 yields c1 = 5r1+7. An input r2 yields c2 = 5r2 +7. An input r1 +r2 yields, 5(r1+r2)+7 = 
+5r1+7+5r2 = c1+c2-7. Therefore, not additive. What about homogeneity? An input of Kr1 yields c = 
+5Kr1+7 ≠ Kc1. Therefore, not homogeneous. The system is not linear. 
+50.  
+a. Let x = δx+0. Therefore,  
+
+--- p34 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-34 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+    δx
+..
++3 δx
+.
++2 δx =sin (0+ δx) 
+But, sin (0+ δx) = sin 0 + d sinx
+dx ⎮
+x=0
+δx = 0+cosx ⎮
+x=0
+δx = δx
+Therefore, δx
+..
++3 δx
+.
++2 δx = δx. Collecting terms, δx
+..
++3 δx
+.
++δx = 0 . 
+b. Let x = δx+π. Therefore,  
+δx
+..
++3δx
+.
++2δx =sin (π+δx) 
+But,  sin (π+δx) = sin π + d si nx
+dx ⎮x=π
+δx = 0+cosx ⎮x=π
+δx = −δx
+Therefore, δx
+..
++3δx
+.
++2δx = -δx. Collecting terms, δx
+..
++3δx
+.
++3δx = 0 . 
+51.  
+If x = 0 + δx,  
+δx
+...
+ + 10 δx
+..
+ + 31 δx
+.
+ + 30 δx = e-(δx)
+But  e-(δx) = e-0 + de-x
+dx ⎮
+x=0
+δx = 1 - e-x
+⎮
+x=0
+δx = 1 - δx
+Therefore, δx
+...
+ + 10 δx
+..
+ + 31 δx
+.
+ + 30 δx =1 - δx, or,   δx
+...
+ + 10 δx
+..
+ + 31 δx
+.
+ + 31 δx =1.  
+52.  
+The given curve can be described as follows: 
+f(x) = -6 ; -∞<x<-3;  
+f(x) = 2x; -3<x<3; 
+f(x) = 6; 3<x<+∞ 
+Thus,  
+ 
+a . 17 50 6
+b. 17 50 2  or 17 48 0
+c. 17 50 6
+xxx
+xxx x xxx
+xxx
+++ = −
+++ = ++ =
+++ =
+&& &
+&& & && &
+&& &
+ 
+53.  
+The relationship between the nonlinear spring’s displacement, xs(t) and its force, fs(t) is 
+xs (t) = 1 − e
+− fs (t)
+ 
+Solving for the force, 
+fs (t) = −ln(1 − xs (t))                                                           (1) 
+Writing the differential equation for the system by summing forces, 
+ 
+d2 x(t)
+dt
+2 + dx(t)
+dt − ln(1− x(t)) = f (t)                                       (2) 
+--- p35 ---
+Solutions to Problems   2-35 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Letting x(t) = x0 + δx and f(t) = 1 + δf, linearize ln(1 – x(t)). 
+ln(1− x) − ln(1− x0 ) = d ln(1− x)
+dx x =x 0
+δx  
+Solving for ln(1 – x), 
+ln(1− x) = ln(1− x0 ) − 1
+1 − x x= x0
+δx = ln(1− x0) − 1
+1− x0
+δx                  (3) 
+When f = 1, δx = 0. Thus from Eq. (1), 1 = -ln(1 – x0 ). Solving for x0, 
+ 
+1 – x0 = e-1 , or x0 = 0.6321. 
+Substituting x0 = 0.6321 into Eq. (3), 
+ln(1- x) =  ln(1 –  0.6321) -  1
+1- 0.6321  δx = -1 - 2.718δx  
+Placing this value into Eq. (2) along with x(t) = x0 + δx and f(t) = 1 + δf, yields the linearized 
+differential equation, 
+d2δx
+dt
+2 + dδx
+dt + 1+ 2.718δx = 1 +δf  
+or  
+d2δx
+dt
+2 + dδx
+dt + 2.718δx = δf  
+Taking the Laplace transform and rearranging yields the transfer function, 
+δx(s)
+δf (s) = 1
+s
+2
++ s + 2.718
+ 
+54.  
+First assume there are n plates without the top plate positioned at a displacement of y2(t) where  
+y2(t) = 0 is the position of the unstretched spring. Assume the system consists of mass M, where M is 
+the mass of the dispensing system and the n plates, viscous friction, fv, where the viscous friction 
+originates where the piston meets the sides of the cylinder, and of course the spring with spring 
+constant, K. Now, draw the freebody diagram shown in Figure (b) where Wn is the total weight of the 
+n dishes and the piston. If we now consider the current position, y2(0),  
+--- p36 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-36 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+ 
+ 
+Restaurant Plate Dispenser 
+ 
+the equilibrium point and define a new displacement, y1(t), which is measured from equilibrium, we 
+can write the force in the spring as Ky2(t) = Ky2(0) + Ky1(t). Changing variables from y2(t) to y1(t), 
+we sum forces and get,  
+M
+d2y1
+dt2   + fv
+dy1
+dt   + Ky1 + Ky2(0) + Wn = 0                                     (1) 
+where 
+d2y2
+dt2   = 
+d2y1
+dt2     and 
+dy2
+dt    = 
+dy1
+dt   . But, Ky2(0) =  -Wn , since it is the component of the spring 
+force that balances the weight at equilibrium when y1 = 0. Thus, the differential equation becomes,  
+ 
+ M
+d2y1
+dt2   + fv
+dy1
+dt   + Ky1 = 0                                                    (2) 
+When the top plate is added, the spring is further compressed by an amount, 
+WD
+K   ,  where WD is the 
+weight of the single dish, and K is the spring constant. We can think of this displacement as an initial 
+condition. Thus, y1(0-) = - 
+WD
+K    and 
+dy1
+dt  (0-)  =0, and y1(t) = 0 is the equilibrium position of the 
+spring with n plates rather than the unstretched position. Taking the Laplace transform of equation 
+(2), using the initial conditions,  
+ 
+--- p37 ---
+Solutions to Problems   2-37 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+M(s2Y1(s) + s
+WD
+K  ) + fv(sY1(s) + 
+WD
+K  ) + KY1(s) = 0                                 (3) 
+or 
+(Ms2 + fvs + K)Y1(s) = - WD
+K (Ms + fv )                                       (4) 
+Now define a new position reference, Y(s),  which is zero when the spring is compressed with the 
+initial condition,  
+Y(s) = Y1(s) + 
+WD
+Ks                                                              (5) 
+or 
+Y1(s) = Y(s) - 
+WD
+Ks                                                                (6) 
+Substituting Y1(s) in Equation (4),  we obtain, 
+(Ms2 + fvs + K)Y(s) = 
+WD
+s   = F(s)                                              (7) 
+a differential equation that has an input and zero initial conditions. The schematic is shown in Figure 
+(c). Forming the transfer function, Y(s)
+F(s) ,  we show the final result in Figure (d), where for the 
+removal of the top plate, F(s) is always a step, F(s) = 
+WD
+s   . 
+55. 
+We have ψφφφ &&&&& )(aJkbJ =++  
+Assuming zero initial conditions and obtaining Lapl ace transform on both sides of the equation we 
+obtain: 
+)()()()()(2 saJsksbssJs Ψ=Φ+Φ+Φ &&  
+From which we get: 
+kbsJs
+aJ
+s
+s
+++=Ψ
+Φ
+2)(
+)(
+&&  
+56.  
+a.  We choose Laplace transforms to obtain a soluti on. After substitution of numerical values the 
+equations become: 
+ 
+ )(7.0)(9.0)( tNtCdt
+tdC +−=  
+)()(02.0)(1.0)( tItNtCdt
+tdN +−−=  
+--- p38 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-38 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Obtaining Laplace transforms and substituting initial values we obtain: 
+)(7.0)(9.047000500)( sNsCssC +−=−  
+)()(02.0)(1.061100500)( sIsNsCssN +−−=−  
+Both equations are manipulated as follows: 
+9.0
+47000500
+9.0
+)(7.0)( +++= ss
+sNsC  
+02.0
+)(
+02.0
+61100500
+02.0
+)(1.0)( +++++
+−= s
+sI
+ss
+sCsN  
+Substituting the first equation into the second one gets: 
+ 
+)9.0)(02.0(
+088.092.0
+02.0
+)(
+02.0
+61100500
+)9.0)(02.0(
+4700050
+)9.0)(02.0(
+07.01
+02.0
+)(
+02.0
+61100500
+)9.0)(02.0(
+4700050
+)( 2
+++
+++
+++++++−
+=
++++
+++++++−
+=
+ss
+ss
+s
+sI
+sss
+ss
+s
+sI
+ssssN
+ 
+088.092.0
+4700050
+088.092.0
+)9.0(61100500)(088.092.0
+9.0
+222 ++−++
+++++
++= ssss
+ssIss
+s  
+ 
+From which we get the block diagram: 
+ 
+088.092.0
+)9.0(
+2 ++
++
+ss
+s
+9.0
+4700050
++s
+  
+ 
+b.  Letting 
+ssI
+6106)( ×=  and after algebraic manipulations one gets: 
+)1084.0)(8116.0(
+10545629040061100500
+)088.092.0(
+10545629040061100500)(
+52
+2
+52
+++
+×++=++
+×++= sss
+ss
+sss
+sssN  
+1084.0
+103.19
+8116.0
+107101354.6
+1084.08116.0
+447
++
+×−+
+×−×=++++= ssss
+C
+s
+B
+s
+A  
+--- p39 ---
+Solutions to Problems   2-39 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Obtaining the inverse Laplace transform: 
+tt eetN 1084.048116.047 103.19107101364.6)( −− ×−×−×=  
+57. 
+a.  
+‘Exact’: 
+From Figure (a) 
+ 
+ 
+() ()
+0.0050.005
+11 3 13188 8() () 11 1
+88 8
+ss
+oi n
+ee
+Vs V s sss ss
+−− −−
+== = ⎛⎞++ +⎜⎟⎝⎠
+ 
+Using Partial fraction expansions note that 
+1
+11
+)1(
+1
++−=+ ssss
+. Thus, applying partial fraction 
+expansion to Vo(s) and taking the inverse Laplace transform yields, 
+ 
+So 
+11 ( 0.005)88() 3 ( 1 ) () 3 ( 1 ) ( 0 . 0 0 5 )
+tt
+ovt e u t e u t
+−− −
+=− −− −  
+ ‘Impulse’: 
+11
+0.00187588( ) ( ) 0.01511 0.125
+88
+oi nVs V s sss
+=== +++
+ 
+In this case 0.125( ) 0.001875 t
+ovt e −=  
+b. 
+The following M-File will simulate both inputs: 
+syms s 
+s = tf('s'); 
+G=(1/8)/(s+(1/8)); 
+t=0:1e-4:10; 
+for i=1:max(size(t)), 
+    if(i*1e-4 <= 5e-3) 
+        vinexact(i) = 3; 
+    else 
+        vinexact(i) = 0; 
+    end 
+end 
+yexact = lsim(G,vinexact,t); 
+yimpulse = 0.001875*exp(-(1/8)*t); 
+plot(t,yexact,t,yimpulse) 
+--- p40 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-40 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+Resulting in the following figure: 
+0 1 2 3 4 5 6 7 8 9 10
+0
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+1.6
+1.8
+2
+x 10
+-3
+ 
+ 
+Both outputs are indistinguishable at this scale. However zooming closer to t=0 will show 
+differences. 
+58.  
+a. At equilibrium 
+02
+2
+=dt
+Hd . From which we get that 2
+2
+H
+Ikmg = or 
+mg
+kIH 00 =  
+b. Following the ‘hint’ procedure: 
+IHH
+HHIIkHHH
+HHIIkdt
+Hdm IHIH δδ
+δδδδ
+δδδ
+δδδδ 0,04
+0
+2
+00
+0,04
+0
+0
+2
+0
+2
+2
+)(
+)()(2
+)(
+)()(2
+====
++
+++−+
+++=
+After some algebraic manipulations this becomes: 
+ImH
+kIHmH
+kI
+dt
+Hdm δδδ
+2
+0
+0
+3
+0
+2
+0
+2
+2 22 −=  
+Obtaining Laplace transform on both sides of the equation one obtains the transfer function: 
+--- p41 ---
+Solutions to Problems   2-41 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+3
+0
+2
+02
+2
+0
+0
+2
+2
+)(
+)(
+mH
+kIs
+mH
+kI
+sI
+sH
+−
+−=δ
+δ  
+59. 
+The two differential equations for this system are: 
+0)()( =−+−+ wsawsasb xxCxxKxM &&&&  
+0)()()( =−+−+−+ rxKxxCxxKxM wtswaswawus &&&&  
+Obtaining Laplace transform on both sides gives 
+0)()( 2 =+−++ waasaab XsCKXKsCsM  
+tsaawtaaus RKXsCKXKKsCsM =+−+++ )())(( 2  
+Solving the first equation for sX and substituting into the second one gets 
+() 222
+2
+)()()(
+)()( sCKKsCsMKKsCsM
+KsCsMKsR
+X
+aaaabtaaus
+aabtw
++−+++++
+++=  
+60. 
+a.   The three equations are transformed into the Laplace domain: 
+SkCKkSSs S ψψ −=− ~
+0  
+)~( CKSkCs M−= ψ  
+CkPs 2=  
+The three equations are algebraically manipulated to give: 
+ 
+Cks
+Kk
+ks
+SS
+S
+ψ
+ψ
+ψ +++=
+~
+0  
+ 
+MKks
+SkC ~
+ψ
+ψ
++
+=  
+Cs
+kP 2=  
+By direct substitutions it is obtained that: 
+ 
+--- p42 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-42 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+022 )~~()~1(
+)~( S
+KKksKks
+KksS
+SMM
+M
+−+++
++=
+ψψ
+ψ
+ 
+022 ))~~()~1((
+S
+KKksKks
+kC
+SMM −+++
+=
+ψψ
+ψ
+ 
+022
+2
+))~~()~1((
+S
+KKksKkss
+kkP
+SMM −+++
+=
+ψψ
+ψ
+ 
+b.     
+  0)()(
+0
+==∞
+→
+ssSLimS
+s
+ 
+0)()(
+0
+==∞
+→
+ssCLimC
+s
+ 
+0
+2
+02
+2
+02
+0
+)~~()~~(
+)()( S
+Kk
+kKk
+Sk
+KKk
+SkkssPLimP
+SS
+SM
+s
+=
+−+
+=
+−
+==∞
+→
+ψ
+ψψ
+ψ
+ 
+61. 
+Eliminate balT  by direct substitution. This results in 
+)()()()(
+0
+2
+2
+tTdttJtJtkJdt
+dJ d
+t
++−−−= ∫θρθηθθ &  
+Obtaining Laplace transform on both sides of this equation and eliminating terms one gets that: 
+ρη +++=Θ
+ksss
+sJsTd
+23
+1
+)(  
+62.  
+a.  
+We have that 
+φgmxm LLaL =&&  
+LTLa xxx −=  
+φLxL =  
+ 
+From the second equation 
+φφ gLvxxx TLTLa =−=−= &&&&&&&&&  
+ 
+--- p43 ---
+Solutions to Problems   2-43 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Obtaining Laplace transforms on both sides of the previous equation 
+Φ=Φ− gLssVT  from which )( 2LsgsVT +Φ=  
+so that 
+2
+0
+2
+2
+2
+11)( ω+=
++
+=+=Φ
+s
+s
+L
+L
+gs
+s
+LLsg
+ssVT
+ 
+ 
+b. Under constant velocity 
+s
+VsVT
+0)( = so the angle is 
+2
+0
+2
+0 1)( ω+=Φ sL
+Vs  
+Obtaining inverse Laplace transform 
+)sin()( 0
+0
+0 tL
+Vt ωωφ = , the load will sway with a frequency 0ω  . 
+ 
+c.  From φgmfxm LTTT −−&&  and Laplace transformation we get 
+TLTTLTLTTT Xs
+s
+LgmFVs
+s
+LgmFsgmFsXsm 2
+0
+2
+2
+2
+0
+2
+2 11)()( ωω +−=+−=Φ−=  
+From which 
+)(
+1
+))(()1(
+1
+2
+0
+22
+2
+0
+2
+2
+0
+2
+0
+22
+2
+0
+2
+2
+0
+2
+2 ω
+ω
+ωω
+ω
+ω
+ass
+s
+mmsms
+s
+sL
+gmmsF
+X
+TLTL
+T
+T
+T
++
++=++
++=
+++
+=  
+Where 
+T
+L
+m
+ma += 1  
+d.  From part c 
+)(
+1
+2
+0
+2
+2
+0
+2
+ω
+ω
+ass
+s
+mF
+sX
+F
+V
+TT
+T
+T
+T
++
++==  
+Let 
+s
+FFT
+0= then 
+2
+0
+222
+0
+22
+2
+0
+2
+0
+)()( ωω
+ω
+as
+DCs
+s
+B
+s
+A
+ass
+s
+m
+FsV
+T
+T
++
++++=+
++=  
+After partial fraction expansions, so 
+)cos('')( 0 θω +++= taCBtAtvT  
+From which it is clear that ∞⎯⎯⎯→⎯ ∞⎯→⎯t
+Tv  
+ 
+--- p44 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-44 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+63. 
+a.  Obtaining Laplace transforms on both sides of the equation  
+)()( 0 sKNNssN =−  or 
+Ks
+NsN −= 0)(  
+By inverse Laplace transformation 
+KteNtN 0)( =  
+ 
+b. Want to find the time at which 
+00 2NeN Kt =  
+Obtaining ln on both sides of the equation 
+Kt 2ln=  
+ 
+64.  
+ 
+ 
+a. Converting each one of the impedances to its Laplace transform equivalent and applying the 
+voltage divider rule one gets 
+ZCs
+C
+sCZ
+sC
+Z
+SCZ 1
+1
+1
+1
++
+=
++
+=  
+ 
+)1()1(
+1
+1
+1
+1
+1
+)(
+2
+CLZCL
+RsZCL
+Rs
+LC
+ZCs
+CsLR
+ZCs
+C
+sPi
+Po
+++++
+=
++
+++
++
+=  
+--- p45 ---
+Solutions to Problems   2-45 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Since 
+Z
+PQ o=0 , 
+9.73550125.33
+0236.0
+)1()1(
+1
+)( 2
+2 ++=
+++++
+= ss
+CLZCL
+RsZCL
+Rs
+LCZsP
+Q
+i
+o
+ 
+  b.  The steady state circuit becomes 
+ 
+ 
+So that 6
+0 102.33081634176
+1 −=+=+= XZR
+PQ i  
+ 
+c. Applying the final value theorem 
+      
+6
+2
+0
+102.31
+9.73550125.33
+0236.0)( −
+⎯→⎯
+=++=∞ Xssssq Lim
+s
+o  
+65.    The laplace transform of the systems output is 
+ 
+22 2 22 2
+22{( ) } ( ) 4( ) 4
+ref ref refTT T af afTt Ts s s sf s ssf
+λππ
+λπ λ π== − + = + ++ + +£  
+Dividing by the input one gets 
+ 
+22 2
+2() 4ref
+Ta f ssUs T s f
+λ π
+λπ=+ ++
+ 
+ 
+66. 
+a.  By direct differentiation )()()( )1(
+0 tVeeeVdt
+tdV tet
+at
+αα
+λ
+α λαα
+λ −−− ==
+−
+ 
+b.  α
+λ
+α
+λ α
+eVeVLimtVLimV
+te
+tt 0
+)1(
+0)()( ===∞
+−−
+∞⎯→⎯∞⎯→⎯
+ 
+c.   
+--- p46 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-46 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Lambda = 2.5; 
+alpha = 0.1; 
+V0=50; 
+t=linspace(0,100); 
+V=V0.*exp(Lambda.*(1-exp(-alpha.*t))/alpha); 
+plot(t,V) 
+grid 
+xlabel('t (days)') 
+ylabel('mm^3 X 10^-3') 
+ 
+0 10 20 30 40 50 60 70 80 90 100
+0
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+4
+x 10
+12
+t (days)
+mm3 X 10-3
+ 
+ 
+d.  From the figure 12105.3)( XV ≈∞  mm3
+ X 10-3
+ 
+From part c 121.0
+5.2
+0 106.350)( XeeVV ===∞ α
+λ
+ mm3
+ X 10-3 
+ 
+67. 
+Writing the equations of motion, 
+ 
+ (17.2s2 + 160s + 7000)Yf(s)                – (130s + 7000)Yh(s)                      – 0Ycat(s) = Fup(s) 
+              - (130s+7000)Yf(s)   + (9.1ss + 130s + 89300)Yh(s)                 - 82300Ycat(s) = 0 
+--- p47 ---
+Solutions to Problems   2-47 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+                             - 0Yf(s)                           - 82300Yh(s)       + 1.6173 x106 Ycat(s) = 0 
+ 
+These equations are in the form AY=F, where det(A) =  2.5314 x 108  (s2  + 15.47 s + 9283) (s2  + 
+8.119 s + 376.3) 
+Using Cramer’s rule: 
+ 
+Ycat (s)
+Fup (s) = 0.04227(s + 53.85)
+(s
+2
++15.47s + 9283)(s
+2
++ 8.119s + 376.3)
+ 
+ 
+Yh(s)
+Fup (s) = 0.8306(s + 53.85)
+(s
+2
++15.47s + 9283)(s
+2
++ 8.119s + 376.3)
+ 
+ 
+Yh(s) − Ycat (s)
+Fup (s) = 0.7883(s + 53.85)
+(s
+2
++ 15.47s + 9283)(s
+2
++8.119s + 376.3)
+ 
+68. 
+a. The first two equations ar e nonlinear because of the Tv  products on their right hand side. 
+Otherwise the equations are linear. 
+b. To find the equilibria let 0
+*
+=== dt
+dv
+dt
+dT
+dt
+dT  
+Leading to 
+0=−− νβTdTs  
+0* =− TTv μβ  
+0* =− cvkT  
+The first equilibrium is found by direct substituti on. For the second equilibrium, solve the last two 
+equations for T* 
+ 
+μ
+βTvT =*
+ and 
+k
+cvT =* . Equating we get that 
+k
+cT β
+μ=  
+Substituting the latter into the first equation afte r some algebraic manipulations we get that 
+βμ
+d
+c
+ksv −= . It follows that 
+βμ k
+cds
+k
+cvT −==* . 
+69.     
+a. From 
+mk
+FFa
+m
+w
+•
+−= , we have: amkFFFamkFF mStLRmw O •••• ++++=+=  (1) 
+--- p48 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-48 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Substituting for the motive force, F, and the resistances FRo, FL, and Fst using the equations given 
+in the problem, yields the equation: 
+ 
+amkvvACgmgmfv
+PF mhwwtot ••⎟⎠
+⎞⎜⎝
+⎛•••••••••
+•
+++++== 25.0sincos ρααη  (2) 
+ 
+b. Noting that constant acceleration is assumed, the average values for speed and acceleration are: 
+aav = 20 (km/h)/ 4 s = 5 km/h.s = 5x1000/3600 m/s2 = 1.389 m/s2 
+vav = 50 km/h = 50,000/3,600 m/s = 13.89 m/s 
+The motive force, F (in N), and power, P (in kW) can be found from eq. 2: 
+Fav = 0.011 x 1590 x 9.8 + 0.5 x 1.2 x 0.3 x 2 x 13.892 + 1.2 x 1590 x 1.389 = 2891 N 
+Pav = Fav. v / η tot = 2891 x 13.89 / 0.9 = 44, 617 N.m/s = 44.62 kW 
+To maintain a speed of 60 km/h while climbing a hill with a gradient α = 5
+o
+, the car engine or 
+motor needs to overcome the climbing resistance: 
+13585sin8.91590sin == ••••= oαgmFSt N 
+Thus, the additional power, Padd, the car needs after reaching 60 km/h to maintain its speed while 
+climbing a hill with a gradient α = 5
+o 
+is: 
+η/vStFaddP •=  = 1358 x 60 x 1000/(3,600 x 0.9) = 25, 149 W = 25.15 kW 
+ 
+c. Substituting for the car parameters into equation 2 yields: 
+ 
+dtdvvF / 1590 x 1.2 2 x 0.3 x 1.2 x 0.5 9.8 x 1590 x 0.011 2 ++=  
+ 
+or  dtdvvtF / 1908 0.364.171)( 2 ++=   (3) 
+To linearize this equation about vo = 50 km/h = 13.89 m/s, we use the truncated taylor series: 
+--- p49 ---
+Solutions to Problems   2-49 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+)2)
+2
+22 (()(
+ooo
+vv
+o vvvvvdv
+vdvv
+o
+−−≈− •=
+=
+ (4), from which we obtain:  
+ 
+2222 89.1378.27 −=− ••= vvvvv oo  (5) 
+Substituting from equation (5) into (3) yields: 
+dtdvvtF / 190846.69 014.171)( +−+=  or 
+dtdvvtFFFtFtF oRoe / 1908 0146.694.171)()()( +=+−=+−=  (6) 
+Equation (6) may be represented by the following block-diagram: 
+ 
+d. Taking the Laplace transform of the left and right-hand sides of equation (6) gives, 
+(s) 1908(s) 01)( sVVsFe +=   (7) 
+Thus the transfer function, Gv(s), relating car speed, V(s) to the excess motive force, Fe(s), when the 
+car travels on a level road at speeds around vo = 50 km/h = 13.89 m/s under windless conditions is: 
+sF
+VsGv  1908 01
+1
+(s)
+(s))(
+e +==   (8) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Car Speed, 
+v(t) 
+ 
+Gv 
+ 
++ 
+Fo = 69.46 N
++ 
+Motive 
+Force, 
+F (t)  
+Excess 
+Motive 
+Force, 
+Fe(t)  
+FRo = 171.4 N 
+ 
+--- p50 ---
+ 
+Chapter 2:  Modeling in the Frequency Domain    2-50 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Founded in 1807, John Wiley & Sons, Inc. has been a valued source of knowledge and understanding 
+for more than 200 years, helping people around the world meet their needs and fulfill their 
+aspirations. Our company is built on a foundation of principles that include responsibility to the 
+communities we serve and where we live and work. In 2008, we launched a Corporate Citizenship 
+Initiative, a global effort to address the environmental, social, economic, and ethical challenges we 
+face in our business. Among the issues we are addressing are carbon impact, paper specifications and 
+procurement, ethical conduct within our business and among our vendors, and community and 
+charitable support. For more information, please visit our website:  www.wiley.com/go/citizenship. 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+  
+No part of this publication may be reproduced, stored in a retrieval system or transmitted in any form 
+or by any means, electronic, mechanical, photocopying recording, scanning or otherwise, except as 
+permitted under Sections 107 or 108 of the 1976 United States Copyright Act, without either the 
+prior written permission of the Publisher or authorization through payment of the appropriate per-
+copy fee to the Copyright Clearance Center, 222 Rosewood Drive, Danvers, MA 01923, (978) 750-
+8400, fax (978) 646-8600. Requests to the Publisher for permission should be addressed to the 
+Permissions Department, John Wiley & Sons, Inc., 111 River Street, Hoboken, NJ  07030-5774, (201) 
+748-6011, fax (201) 748-6008 or online at http://www.wiley.com/go/permissions.  
+ 
+Evaluation copies are provided to qualified academics and professionals for review purposes only, for 
+use in their courses during the next academic year.  These copies are licensed and may not be sold or 
+transferred to a third party. Upon completion of the review period, please return the evaluation copy 
+to Wiley.  Return instructions and a free of charge return shipping label are available at 
+www.wiley.com/go/returnlabel . Outside of the United States, please contact your local 
+representative.  
+ISBN 13    978-0470-54756-4  
+ 

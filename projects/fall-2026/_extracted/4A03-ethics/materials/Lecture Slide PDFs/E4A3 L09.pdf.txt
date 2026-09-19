@@ -1,0 +1,967 @@
+--- p1 ---
+ENG 4A03 – Ethics, Equity, and Law in Engineering
+L09 – Contract Law Part 2: Tendering & Disclaimers
+9.1 Irrevocable Offers
+9.2 Tendering & Bidder Unilateral Mistake
+9.3 Owner Obligations Under Contract A
+9.4 Disclaimers
+--- p2 ---
+2
+9.1 Irrevocable Offers
+→The Right to Revoke
+• Recall: 
+• “Contract” means “legally enforceable agreement”
+• Contract isn’t formed until the offer is accepted
+• By default, offeror can revoke the offer any time before acceptance
+• Contracts require mutual consideration 
+• (or at least a seal from the one without consideration)
+• Therefore
+• Merely promising that your offer is irrevocable isn’t enough to make it irrevocable
+• Because:
+• Making your offer irrevocable gives up your right to revoke it (consideration for the offeree), so 
+is a gratuitous promise unless you get consideration or seal the offer.
+• Reminder: contracting away your option to revoke an offer is called an option contract.
+--- p3 ---
+3
+9.1 Irrevocable Offers
+→How can you make your offer truly irrevocable?
+• Method 1: Get Consideration
+• Solves consideration problem by: you getting something in exchange for making the offer.
+• e.g., “I’ll build you an arena for $15 million – this offer is firm and irrevocable for 30 days in 
+exchange for $500 upfront.”
+• Method 2: Seal the Offer
+• Solves consideration problem by: eliminating the need for consideration
+• e.g., in writing, submit the offer with a seal: “I’ll build you an arena for $15 million – this offer is 
+firm and irrevocable for 30 days”
+• Note: a “seal” is not just a signature.
+• Note: an engineering seal is not the
+same as this type of seal, shouldn’t
+be used in this way, and wouldn’t be 
+effective for this.
+Example wax seal 
+(by “OlivaDesignCrafts” on Etsy)
+Embosser & Corporate Seal
+( “Trodat Ideal Seal” from Canadian Office Supplies)
+--- p4 ---
+4
+9.1 Irrevocable Offers
+→What isn’t a good way to make your offer irrevocable?
+• Just say it’s irrevocable and count on equitable estoppel
+• Recall: equitable estoppel occurs when the court stops a contract party from breaking their 
+gratuitous promise once the other person has relied on it.
+• Example situation:
+• Conwest exploration relied on Letain’s gratuitous promise that they could have an extension 
+on their deadline to complete work required to exercise a mining option, so Letain was 
+equitably estopped from revoking it 
+• Letain revoking his gratuitous promise at this point retroactively meant that Conwest had 
+breached their existing contract.
+• Revoking your gratuitous promise of an irrevocable offer is not likely to be equitably estopped if 
+the other party only “relied on it” by taking some time to consider the offer.  
+--- p5 ---
+5
+Example Quiz Question
+→National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a 
+large production line overhaul.  After discussing the situation, Super Engineering verbally made an offer to 
+National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  National 
+requested some time to think about it, and so Super stated that the offer would be “firm and irrevocable for 30 
+days. ”  
+One week later, Super notified National that they’ve changed their mind and hereby revoke the offer.  National 
+protested and stated that they accept the offer, arguing they were entitled to do so because the offer was 
+irrevocable for another 23 days.  In this situation,
+• a) Super was not entitled to revoke the offer.
+• b) The guarantee of irrevocability by Super was a gratuitous promise.
+• c) Both of the above
+• d) None of the above
+--- p6 ---
+6
+Example Quiz Question
+→National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a 
+large production line overhaul.  After discussing the situation, Super Engineering verbally made an offer to 
+National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  National 
+requested some time to think about it, and so Super stated that the offer would be “firm and irrevocable for 30 
+days. ”  
+One week later, Super notified National that they’ve changed their mind and hereby revoke the offer.  National 
+protested and stated that they accept the offer, arguing they were entitled to do so because the offer was 
+irrevocable for another 23 days.  In this situation,
+• a) Super was not entitled to revoke the offer.
+• b) The guarantee of irrevocability by Super was a gratuitous promise.
+• c) Both of the above
+• d) None of the above
+Because the irrevocability promise lacked consideration or a seal, it was a gratuitous promise and would not normally 
+be enforceable.  (Note: Despite cases like Conwest, gratuitous promises aren’t generally enforceable outside of 
+contexts where breaking the promise would retroactively mean the relying party would have breached an existing 
+contract - It’s difficult to argue that taking more time to think about the offer here would constitute sufficient reliance 
+on the gratuitous promise to warrant equitable estoppel.)
+--- p7 ---
+7
+Example Quiz Question
+→National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a 
+large production line overhaul.  After discussing the situation, Super Engineering verbally made an offer to 
+National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  National 
+requested some time to think about it, and so Super stated that the offer would be “firm and irrevocable for 30 
+days” if National agreed to endorse Super for a chamber of commerce award, and National agreed to this.  
+One week later, Super notified National that they’ve changed their mind and hereby revoke the offer.  National 
+protested and stated that they accept the offer, arguing they were entitled to do so because the offer was 
+irrevocable for another 23 days.  In this situation,
+• a) Super would be equitably estopped from revoking their offer
+• b) The guarantee of irrevocability by Super was a gratuitous promise.
+• c) Both of the above
+• d) None of the above
+--- p8 ---
+8
+Example Quiz Question
+→National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a 
+large production line overhaul.  After discussing the situation, Super Engineering verbally made an offer to 
+National Tetrahedron to complete the engineering services for an extremely competitive $10 million.  National 
+requested some time to think about it, and so Super stated that the offer would be “firm and irrevocable for 30 
+days” if National agreed to endorse Super for a chamber of commerce award, and National agreed to this.  
+One week later, Super notified National that they’ve changed their mind and hereby revoke the offer.  National 
+protested and stated that they accept the offer, arguing they were entitled to do so because the offer was 
+irrevocable for another 23 days.  In this situation,
+• a) Super would be equitably estopped from revoking their offer
+• b) The guarantee of irrevocability by Super was a gratuitous promise.
+• c) Both of the above
+• d) None of the above
+Because the agreement to make the offer irrevocable contained consideration for Super (National agreeing to endorse 
+them for the award), the irrevocability offer was not a gratuitous promise by Super but rather was an option contract.  
+As such, Super was not entitled to revoke the offer as it amounted to breaching this option contract (and not 
+because of any equitable estoppel rules, as there was a full contract rather than a gratuitous promise to break).
+--- p9 ---
+9
+Example Quiz Question
+→National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a 
+large production line overhaul.  After discussing the situation, Super Engineering made a sealed offer to National 
+Tetrahedron to complete the engineering services for an extremely competitive $10 million which stated that the 
+offer would be “firm and irrevocable for 30 days. ”  
+One week later, Super notified National that they’ve changed their mind and hereby revoke the offer.  National 
+protested and stated that they accept the offer, arguing they were entitled to do so because the offer was 
+irrevocable for another 23 days.  In this situation,
+• a) Super would be equitably estopped from revoking their offer
+• b) The guarantee of irrevocability by Super was a gratuitous promise.
+• c) Both of the above
+• d) None of the above
+--- p10 ---
+10
+Example Quiz Question
+→National Tetrahedron contacted Super Engineering to inquire about hiring them to complete engineering work for a 
+large production line overhaul.  After discussing the situation, Super Engineering made a sealed offer to National 
+Tetrahedron to complete the engineering services for an extremely competitive $10 million which stated that the 
+offer would be “firm and irrevocable for 30 days. ”  
+One week later, Super notified National that they’ve changed their mind and hereby revoke the offer.  National 
+protested and stated that they accept the offer, arguing they were entitled to do so because the offer was 
+irrevocable for another 23 days.  In this situation,
+• a) Super would be equitably estopped from revoking their offer
+• b) The guarantee of irrevocability by Super was a gratuitous promise.
+• c) Both of the above
+• d) None of the above
+Because Super sealed the agreement to make the offer irrevocable, the irrevocability offer was not a gratuitous 
+promise by Super but rather was a sealed contract not needing consideration.  As such, Super was not entitled to 
+revoke the offer as it amounted to breaching this option contract (and not because of any equitable estoppel rules, as 
+there was a full contract rather than a gratuitous promise to break).
+--- p11 ---
+11
+9.2 Tendering & Bidder Unilateral Mistake
+→Major public & private projects are usually handled by the Tendering Process
+• Parties in Tendering:
+• Owner: the party who wants to hire a contractor to complete the project
+• Bidders: any of the contractors trying to win the contract
+• Compliant Bidder: Any bidder who followed the rules (i.e., rules stated in the call for bids)
+• Noncompliant bidder: A bidder who didn’t follow the rules
+• Winning Bidder: The bidder that is finally awarded the contract
+• Lowest Bidder: The bidder who offered to do the work for the lowest price (and is likely* going to 
+win the contract, because the owner wants to spend as little money as possible to get the project 
+done)
+• *unless there is something preventing the owner from picking this bidder (e.g., they’re noncompliant), or making 
+their bid less favourable in other ways (e.g., the call for bids prioritized environmental sustainability and this 
+bidder had a much worse proposal in that regard than the second lowest bidder).  We’ll explore this later today.
+--- p12 ---
+12
+9.2.1 Overview of the Tendering Process
+→The Tendering Process (example)
+• Prior to start
+• The city (the “Owner”) wants to upgrade its water treatment facilities
+• Preparation of the tender documents (by owner or their consultant; e.g., an engineering firm)
+• The Owner prepares information about the project and the bidding process rules
+• Call for bids (by owner) (AKA, a request for proposals (RFP))
+• The Owner sends out the tender documents calling for potential bidders
+• Preparation of bids (by contractors)
+• Bidders prepare their offers explaining how they’ll complete the contract and their price
+• Bid submission (by contractors)
+• Bidders submit their bids to the owner, following the rules in the tender documents
+• Bid selection (by owner, with advice from their consultant)
+• The Owner decides which bidder to award the final contract to
+• Contract Signing (between owner & winning bidder)
+• Owner presents the winning bidder with the final contract to sign
+--- p13 ---
+13
+9.2.1 Overview of the Tendering Process
+→The Tendering Process (example)
+• Suppose the city (the “Owner”) wants to upgrade its water treatment facilities.  Before hiring a 
+company, the city must go through a competitive tendering process like the following:
+Stage Responsible Party Activity
+Preparation of the 
+tender documents 
+Owner or their consultant; 
+e.g., an engineering firm
+Prepare information about the project and the bidding process rules
+Call for bids (RFP) Owner Sends out the tender documents calling for potential bidders
+Preparation of bids Bidders Prepare offer explaining how they’ll complete the contract and their price
+Bid submission Bidders submit their bids to the owner, following the rules in the tender documents
+Bid selection Owner, with advice from 
+their consultant
+decide which bidder to award the final contract to
+Contract Signing owner & winning bidder Owner presents the winning bidder with the final contract to sign
+--- p14 ---
+14
+9.2.1 Overview of the Tendering Process
+→Sealed Bids and the Tender Deposit
+• Typically, tender documents require bidders to: 
+• submit their bid under seal, 
+• make it an irrevocable offer (e.g., for 60 days), and 
+• submit a tender deposit (AKA a “bid bond”) – a deposit of money (or a promise of money by a 
+bank or insurance company) that the owner gets to keep if the bidder breaches the bidding 
+contract (i.e., if they win but then refuse to sign the final contract).
+• The tender deposit is a type of liquidated damages provision, so:
+• replaces the direct damage the owner would otherwise be able to claim – the difference in the bid 
+price between this bidder and the next lowest bidder.
+• Usually, in circumstances where the owner can keep the deposit, they’ll only be allowed to keep 
+the part that brings them to the difference in bid price and not any more than this 
+--- p15 ---
+15
+9.2.1 Overview of the Tendering Process
+→Tender Deposit Example:
+• Suppose the lowest bidder, X, bids $200,000, the second lowest bidder, Y , bids $205,000, and the 
+tender deposit is $20,000.  
+• The owner first picks X (the lowest bidder), but X refuses to sign the final contract, so the owner then 
+picks Y, who signs the contract.
+• X has caused direct damages of $205,000 - $200,000 = $5,000, but this is covered by the 
+liquidated damages provision (i.e., the rules in the tender documents about the tender deposit)
+• The owner is likely entitled to keep only $5,000 of X’s $20,000 tender deposit and must return the 
+rest
+• However, it’s possible the owner could keep more, e.g., if evaluating X’s bid involved 
+substantial non-recovered costs for the owner, then based on the tender documents the 
+owner may be able to retain more of the deposit to cover these costs.
+• Y will get their tender deposit back, because they signed the contract when presented with it.
+--- p16 ---
+16
+9.2.2 Bidder Unilateral Mistake – Case History
+→Bidder Unilateral Mistake
+• Often, bidders submit their bids at the last minute before to the bid submission deadline.
+• Part of the reason is they’re waiting on subcontractors to give them prices and other info that will 
+form part of the bid, and subcontractors submit this at the last minute themselves (perhaps 
+because they don’t want general contractors to shop around for cheaper alternate subcontractors)
+• What if the bidder makes a unilateral mistake while bidding?  (i.e., a mistake that was entirely their 
+own fault and not partly the owner’s fault).
+• Are they allowed to withdraw their bid?
+• Can the owner still pick their bid?
+• Would they forfeit the tender deposit if they did withdraw (or refused to sign the contract)?
+--- p17 ---
+17
+9.2.2 Bidder Unilateral Mistake – Case History
+→Imperial Glass v. Consolidated Supplies (1960 decision by the BC Court of Appeals)
+• Circumstances:
+• The bidder made a mistake that favoured the owner (e.g., made their price lower than they 
+intended).
+• Owner noticed this and picked them anyway (since the price was so low as a result)
+• Result:
+• Court of Appeals ruled that Owner’s conduct may have been ethically questionable, but was not 
+fraudulent - it’s not the owner’s responsibility to correct the bidder’s mistakes.
+--- p18 ---
+18
+9.2.2 Bidder Unilateral Mistake – Case History
+→Belle River Community Arena v. Kaufmann Co (1977 decision by the Ontario High Court of Justice)
+• Circumstances:
+• The bidder made a mistake that favoured the owner
+• Specifically, they forgot to copy a $70,000 figure from a summary sheet when determining 
+their final price, making it that much lower than intended, and the lowest bid.
+• The bidder noticed this after the deadline while the owner was still evaluating bids
+• Both agreed it was a genuine error, but the owner refused to let the contractor fix it or withdraw 
+their bid, and awarded them the contract.
+• Result:
+• Court felt the specific mistake was a different enough circumstance than Imperial Glass to warrant 
+a different decision, and ruled in favour of the contractor, stating:
+• “A just and reasonable man will not insist on profiting from another’s mistake”
+• Court of appeals agreed in 1978, establishing the “Belle River Principle”:
+• “You cannot accept an offer if you know it was made by mistake in a way that affects a 
+fundamental term of the contract.”
+--- p19 ---
+19
+9.2.2 Bidder Unilateral Mistake – Case History
+→Ron Engineering v. The Queen in the right of Ontario (1979 decision by Ontario Court of Appeals)
+• Circumstances: 
+• Similar to Belle River, the contractor (Ron Engineering) omitted a $750,000 amount from its bid of 
+$2,750,000, and the owner (Ontario) picked them as a result.  Prior to this, Ron Engineering 
+notified them and attempted to withdraw its bid; both agreed it was genuine, but Ontario refused 
+and awarded them the contract.
+• Results:
+• Trial court 
+• applied Imperial Glass, ruling in favour of Ontario 
+• (was 4 months prior to the Court of Appeals establishing the “Belle River Principle” in 1978)
+• Court of Appeals 
+• applied the “Belle River Principle”, ruling in favour of Ron Engineering
+• However, now the disagreement of the trial and appeals courts and the amount of money involved 
+motivated appealing it further...
+--- p20 ---
+20
+9.2.2 Bidder Unilateral Mistake – Case History
+→Ron Engineering v. The Queen in the right of Ontario (1981 SCC decision)
+• Supreme court pointed out  that there are 2 separate contracts in bidding situations like this:
+• Contract A – the “Contract of Irrevocability”
+• Offer is when the owner calls for bids, terms are in the tender documents, acceptance is 
+when bidder submits a compliant bid.
+• Contract B – the actual project contract
+• The defendant had required bidders to submit a sealed irrevocable offer & tender deposit, stating:
+• The tenderer guarantees that if his tender is withdrawn for any reason or if the Commission does 
+not for any reason receive the signed final contract within seven days of being notified that they 
+have won, then the Commission may retain the tender deposit for its own use and accept any 
+other tender.
+• As a result, the SCC reversed the court of appeals decision, ruling that by refusing to sign the 
+contract, the plaintiff Ron Engineering was in breach of this “Contract A”, and as such the Commission 
+could keep the tender deposit (as per the liquidated damages provision in the tender documents).
+--- p21 ---
+21
+9.2.2 Bidder Unilateral Mistake – Case History
+→Summary:
+• 1960 Imperial Glass BC Court of Appeals decision:
+• Owner’s not responsible for correcting bidder’s mistake.
+• 1978 Belle River Ontario Court of Appeals decision:
+• Overruled Imperial Glass precedent
+• New rule: Owner can’t accept an offer if they know there’s a mistake in it.
+• 1981 Ron Engineering SCC decision:
+• Overruled Belle River precedent
+• Established that “Contract A” (the contract of irrevocability) is formed on bid submission between 
+the owner and each bidder
+• Contract A terms are in the tender documents the owner presents (or refers to) in the call for bids, 
+so if these say the bidder can’t withdraw [without facing consequences, e.g., forfeiting a tender 
+deposit] then that’s what happens – even if they withdraw because they made a genuine mistake!
+--- p22 ---
+22
+Example Quiz Question
+→The City of Hamilton invited competitive bids to build a new water treatment facility.  Super Engineering, the city’s 
+consultant on the project, prepared the plans and specs for bidders, an example of the contract the successful 
+bidder would be required to sign, and a number of other documents.  The tender documents specified that bids 
+were required to be submitted under seal along with a $20,000 tender deposit, and stated that “the bidder 
+guarantees that their bid will be firm and irrevocable for 50 days past the bid submission deadline, and that if they 
+are selected and the city does not receive the signed final contract from them within 7 days then the city can keep 
+the tender deposit for its own use to cover costs and select any other tender. ”  National Construction submitted a 
+bid on the project in accordance with the documents right before the deadline, but one day after submitting the 
+bid realized they’d made a significant mistake in coming up with their bid price, forgetting to copy a figure from a 
+summary sheet, and inadvertently bid $800,000 lower than intended.  National contacted the city who agreed the 
+error appeared genuine, but refused to let them withdraw their bid.  A few days after that, the City contacted 
+National and notified them that they were awarding them the contract because they were the lowest bidder, but 
+National refused to sign the contract.  The next lowest bidder bid $500,000 higher than National’s erroneous bid, 
+and this bidder signed the contract when the city subsequently offered it to them.  In this situation,
+• a) Because of the Belle River Principle, the city is not justified in awarding National the contract because they know 
+it contained a mistake that materially changed a fundamental term of the offer
+• b) The city will get to keep the tender deposit.
+--- p23 ---
+23
+Example Quiz Question
+→The City of Hamilton invited competitive bids to build a new water treatment facility.  Super Engineering, the city’s 
+consultant on the project, prepared the plans and specs for bidders, an example of the contract the successful 
+bidder would be required to sign, and a number of other documents.  The tender documents specified that bids 
+were required to be submitted under seal along with a $20,000 tender deposit, and stated that “the bidder 
+guarantees that their bid will be firm and irrevocable for 50 days past the bid submission deadline, and that if they 
+are selected and the city does not receive the signed final contract from them within 7 days then the city can keep 
+the tender deposit for its own use to cover costs and select any other tender. ”  National Construction submitted a 
+bid on the project in accordance with the documents right before the deadline, but one day after submitting the 
+bid realized they’d made a significant mistake in coming up with their bid price, forgetting to copy a figure from a 
+summary sheet, and inadvertently bid $800,000 lower than intended.  National contacted the city who agreed the 
+error appeared genuine, but refused to let them withdraw their bid.  A few days after that, the City Contacted 
+National and notified them that they were awarding them the contract because they were the lowest bidder, but 
+National refused to sign the contract.  The next lowest bidder bid $500,000 higher than National’s erroneous bid, 
+and this bidder signed the contract when the city subsequently offered it to them.  In this situation,
+• a) Because of the Belle River Principle, the city is not justified in awarding National the contract because they know 
+it contained a mistake that materially changed a fundamental term of the offer  Answer: False 
+  – The Belle River Principle was overruled by the Supreme Court’s decision in Ron Engineering.
+• b) The city will get to keep the tender deposit. Answer: True 
+ – On the basis of the SCC Ron Engineering decision, National is in breach of Contract A and the remedy listed in 
+the tender documents is that they forfeit their tender deposit.  As such, that’s exactly what will happen here.
+--- p24 ---
+24
+9.3 Owner Obligations under Contract A
+→Implied Terms in Contract A
+• As of the SCC Ron Engineering decision, Canadian courts recognize Contract A between the owner 
+and all compliant bidders.
+• Contract A typically stops bidders from revoking or withdrawing their bid (even due to a mistake), and 
+requires them to forfeit a tender deposit if they do (as in Ron Engineering).
+• Bidders must submit their bid under seal to make the irrevocability of their Contract B offer (and the 
+rest of Contract A) enforceable, in order to avoid problems with consideration
+• Contract A also puts requirements on owners to treat all compliant bidders fairly.  
+--- p25 ---
+25
+9.3 Owner Obligations under Contract A
+→Implied Terms in Contract A
+• As the owner, think of the bidding process like a sports competition you’re hosting with prize money:
+• The call for bids is where you clarify the rules (and need to be extremely clear about and draw 
+attention to any unusual rules)
+• The competition itself takes place when bidders prepare & submit their bids
+• Evaluating the bids is like the judges deliberating after the event
+• it’s way too late at this point to introduce new rules (the competition is over!) 
+• and if you don’t award the winner correctly the one that should’ve won has a claim for 
+damages (equal to the profit they would’ve realized if not for your breach of Contract A.)
+--- p26 ---
+26
+9.3 Owner Obligations under Contract A
+→Chinook Aggregates v. Abbotsford (1989 decision by BC Court of Appeals)
+• Circumstances:
+• Abbotsford had a secret preference to keep the bids in the municipality, so gave the contract not 
+to the true lowest bidder (Chinook), but to the bidder within 10% of the lowest bidder that had the 
+most local subcontractor use
+• Abbotsford didn’t put anything about this preference for “local bidders” in their call for bids, but did 
+have a “privilege clause” reading “the lowest or any tender will not necessarily be accepted”
+• Chinook realized the winner wasn’t the lowest bidder after looking at the bids under BC’s 
+Freedom of Information Act (other provinces and the federal govt have similar acts), so sued 
+Abbotsford
+• Result:
+• BC Court of Appeals ruled Abbotsford had breached Contract A, because it gave them an implied 
+duty to accept the lowest tender unless they expressly indicated that the bids would be evaluated 
+on other criteria
+--- p27 ---
+27
+9.3 Owner Obligations under Contract A
+→Chinook Aggregates v. Abbotsford (1989 decision by BC Court of Appeals)
+• Does the “privilege clause” reading “the lowest or any tender will not necessarily be accepted” mean 
+anything?
+• This wasn’t enough to let them have criteria other than “lowest price”.
+• Perhaps it could give them the ability to not accept any of the tenders, e.g., they could decide to 
+not do the project at all, e.g., if everyone bid too high
+--- p28 ---
+28
+9.3 Owner Obligations under Contract A
+→Implied Terms in Contract A
+• Owners will accept the lowest compliant bidder
+• Need to be clear about any criteria other than “lowest price”.
+• Owners will not accept non-compliant bidders
+• If you set up rules, you can’t accept bids that don’t follow them.
+• Owners will not delete items from the requirements
+• Can’t award a contract for one part in isolation (especially if it changes who would’ve won)
+• Owners will not negotiate with individual bidders in a way that doesn’t include others (e.g., “bid shop”)
+• Unfair to original winner by giving another bidder a chance to beat them like in an auction
+• No cancelling & rebidding with minor changes
+• Unfair to whoever should’ve won the first time
+These implied terms are strong in this context, but can still be overruled by clear enough statements
+--- p29 ---
+29
+9.3 Owner Obligations under Contract A
+→Sound Contracting v Nanaimo (2000 decision by BC Court of Appeals)
+• Circumstances:
+• Nanaimo (city) issued a construction call with privilege clauses reading:
+• the lowest tender will not necessarily be accepted
+• the contract will be awarded to the bid that delivers “the greatest value based on quality, 
+service, and price.”
+• Nanaimo then awarded the contract to the second lowest bidder, because they had worked with 
+the lowest bidder (Sound Contracting) before, and on those projects Sound Contracting tended to 
+perform poorly and sue the city to get paid on a technicality.
+• Factoring in Sound Contracting’s tendency to drag things to the court, Nanaimo reasoned that the 
+second lowest bidder was in fact the one that would deliver the project for the lowest price.
+• Because the city awarded the contract to the second lowest bidder, Sound Contracting sued the 
+city for lost profits.
+• “They didn’t pick us because they thought we’d sue them again?  Oh, they are so sued.”
+-Sound Contracting, probably.
+--- p30 ---
+30
+9.3 Owner Obligations under Contract A
+→Sound Contracting v Nanaimo (2000 decision by BC Court of Appeals) - Result
+• Court of Appeals rules in favour of the city, stating that:
+• The city was justified in considering Sound Contracting’s past performance when estimating the 
+true cost of their bid to determine which produced “the greatest value based on quality, service, 
+and price”, and awarding the contract on this basis (as-per their privilege clause).
+• Considering past performance was not an improper undisclosed criterion (like “local bidders” was 
+in Chinook Aggregates), because “past dealings are probably the best indicator of how a 
+proposed relationship will come to work out in practice”
+• Note:
+• The court also stated that the ruling would’ve been different if it appeared awarding to the second 
+lowest bidder was only to punish or get even at Sound Contracting; 
+• So:
+• Whenever awarding to a bidder other than the lowest, owners need to be able to show that this 
+decision was based on factors that were reasonable & relevant (considering the tendering 
+documents)
+--- p31 ---
+31
+9.3 Owner Obligations under Contract A
+→Rejecting on the basis that bidder is unqualified
+• Sometimes owners receive compliant bids from bidders that clearly have no capacity to take on the 
+project.  In those situations, owners may be able (or even be required) to reject the bidder as 
+ridiculous, even if they were the lowest.
+• However, often bidding takes place in a multi-stage process:
+• Approval & Qualification for Bidding: 
+• Bidders present materials to establish that they have the capability to take on the project, but 
+do not yet quote a price.  
+• Successful ones are “preapproved and qualified for bidding”
+• Price Bid:
+• Preapproved & qualified bidders put in their bids (including price) which are then evaluated 
+mainly on price.
+• Extremely tough (or even impossible) to reject a bidder because they are unqualified once it 
+gets to this step, and owner has next to no grounds to pick a bid other than the lowest without 
+very clear contract terms explaining the rules (as we’ve seen)
+--- p32 ---
+32
+9.3 Owner Obligations under Contract A
+→Additional Notes:
+• Not all big contracts are handled by a tendering process – tendering processes are typically used for 
+“design-bid-build” contracts (where the owner first has a consultant design the project in detail before 
+contractors bid on constructing it), but are less common (or at least less strict about lowest price) for 
+other contract delivery methods like “design-build” (where the owner presents only a general intent 
+and the chosen contractor designs the project and then builds and inspects it).
+• Canada is unique in treating bids in a tendering process as forming Contract A with the owner; other 
+jurisdictions like the US consider a call for bids as merely an “invitation to treat” (asking for offers) 
+rather than as an offer itself, so submitting a bid doesn’t form a contract in the US.
+• Canadian courts still consider less rigorous calls for offers like a request for proposals (RFP , 
+typical in design-build setups) as mere invitations to treat
+• Courts also look beyond the name of your call for bids to determine how to handle it; e.g., despite a 
+case calling itself an RFP , if it has a formal process with tendering rules (like the irrevocability 
+requirement), courts will hold that it forms Contract A and is subject to Contract A expectations.
+--- p33 ---
+33
+Example Quiz Question
+→The City of Hamilton invited competitive bids to build a new water treatment facility.  Super Engineering, the city’s 
+consultant on the project, prepared the plans and specs for bidders, an example of the contract the successful 
+bidder would be required to sign, and a number of other documents.  The tender documents specified that bidders 
+needed to be pre-approved and qualified for bidding, that bids were required to be submitted under seal along 
+with a $20,000 tender deposit, and stated that “the bidder guarantees that their bid will be firm and irrevocable for 
+50 days past the bid submission deadline, and that if they are selected and the city does not receive the signed 
+final contract from them within 7 days then the city can keep the tender deposit for its own use to cover costs and 
+select any other tender. ”  Six pre-approved and qualified contractors submitted price bids for the project: National 
+Construction bid the lowest at $5.7 million and the second lowest bidder was Hammer Contracting at $6.2 million.  
+Despite National being the lowest bidder, National was headquartered in Detroit and so Hamilton decided to give 
+the contract to the Hamilton-based Hammer Contracting to better support the local economy.  The tender 
+documents didn’t give any mention of a preference for local bidders or for local economy support, but did include 
+a privilege clause reading “The city is under no obligation to accept the lowest or any tender. ”  Shortly thereafter, 
+the city signed the final contract with Hammer who then started working on the project.  In this situation,
+• a) If National decides to sue the city for breach of contract, then they will not be successful.
+• b) The city’s privilege clause overrides their implied obligation to select the lowest bidder during the price bid and 
+gives them this kind of freedom.
+--- p34 ---
+34
+Example Quiz Question
+→...The tender documents specified that bidders needed to be pre-approved and qualified for bidding, that bids 
+were required to be submitted under seal along with a $20,000 tender deposit, and stated that “the bidder 
+guarantees that their bid will be firm and irrevocable for 50 days past the bid submission deadline, and that if they 
+are selected and the city does not receive the signed final contract from them within 7 days then the city can keep 
+the tender deposit for its own use to cover costs and select any other tender. ”  Six pre-approved and qualified 
+contractors submitted price bids for the project: National Construction bid the lowest at $5.7 million and the 
+second lowest bidder was Hammer Contracting at $6.2 million.  Despite National being the lowest bidder, National 
+was headquartered in Detroit and so Hamilton decided to give the contract to the Hamilton-based Hammer 
+Contracting to better support the local economy.  The tender documents didn’t give any mention of a preference 
+for local bidders or for local economy support, but did include a privilege clause reading “The city is under no 
+obligation to accept the lowest or any tender. ”  Shortly thereafter, the city signed the final contract with Hammer 
+who then started working on the project.  In this situation,
+• a) If National decides to sue the city for breach of contract, then they will not be successful.
+• b) The city’s privilege clause overrides their implied obligation to select the lowest bidder during the price bid and 
+gives them this kind of freedom.
+Answer: None of the above – As in the Chinook Aggregates case, this kind of privilege clause does not overrule the 
+city’s duty to award the contract to the lowest compliant bidder: The city was not entitled to have a secret criteria for 
+bid selection, such as a preference for local contractors.  Particularly due to the pre-approval and qualification 
+process the bidders went through, the city will be in breach of its implied terms in contract A if it selects a bid on a 
+basis other than price at this point (because the tender documents didn’t specify selection criteria other than price).
+--- p35 ---
+35
+Example Quiz Question
+→...The tender documents specified that bidders needed to be pre-approved and qualified for bidding, that bids 
+were required to be submitted under seal along with a $20,000 tender deposit, and stated that “the bidder 
+guarantees that their bid will be firm and irrevocable for 50 days past the bid submission deadline, and that if they 
+are selected and the city does not receive the signed final contract from them within 7 days then the city can keep 
+the tender deposit for its own use to cover costs and select any other tender. ”  Six pre-approved and qualified 
+contractors submitted price bids for the project: National Construction bid the lowest at $5.7 million and the 
+second lowest bidder was Hammer Contracting at $6.2 million.  Despite National being the lowest bidder, National 
+was headquartered in Detroit and so Hamilton decided to give the contract to the Hamilton-based Hammer 
+Contracting to better support the local economy.  The tender documents didn’t give any mention of a preference 
+for local bidders or for local economy support, but did include a privilege clause reading “The city is under no 
+obligation to accept the lowest or any tender. ”  Shortly thereafter, the city signed the final contract with Hammer 
+who then started working on the project.  In this situation,
+• a) One way Hamilton could select Hammer without breaching Contract A after receiving these bids would be to 
+award a contract with a lower scope (i.e., delete items from the requirements and do only part of the project with 
+this bid) if Hammer’s bid price for this new scope was the lowest overall.
+• b) One way Hamilton could select Hammer without breaching Contract A after receiving these bids would be to 
+negotiate separately with Hammer and get them to agree to do the contract for $5.6 million. 
+--- p36 ---
+36
+Example Quiz Question
+→...The tender documents specified that bidders needed to be pre-approved and qualified for bidding, that bids 
+were required to be submitted under seal along with a $20,000 tender deposit, and stated that “the bidder 
+guarantees that their bid will be firm and irrevocable for 50 days past the bid submission deadline, and that if they 
+are selected and the city does not receive the signed final contract from them within 7 days then the city can keep 
+the tender deposit for its own use to cover costs and select any other tender. ”  Six pre-approved and qualified 
+contractors submitted price bids for the project: National Construction bid the lowest at $5.7 million and the 
+second lowest bidder was Hammer Contracting at $6.2 million.  Despite National being the lowest bidder, National 
+was headquartered in Detroit and so Hamilton decided to give the contract to the Hamilton-based Hammer 
+Contracting to better support the local economy.  The tender documents didn’t give any mention of a preference 
+for local bidders or for local economy support, but did include a privilege clause reading “The city is under no 
+obligation to accept the lowest or any tender. ”  Shortly thereafter, the city signed the final contract with Hammer 
+who then started working on the project.  In this situation,
+• a) One way Hamilton could select Hammer without breaching Contract A after receiving these bids would be to 
+award a contract with a lower scope (i.e., delete items from the requirements and do only part of the project with 
+this bid) if Hammer’s bid price for this new scope was the lowest overall.
+Answer: False – Owners have implied duties under contract A to not delete items from the requirements like this.
+• b) One way Hamilton could select Hammer without breaching Contract A after receiving these bids would be to 
+negotiate separately with Hammer and get them to agree to do the contract for $5.6 million. 
+Answer: False – This is bid shopping - Negotiating separately with bidders after the bids are in breaches Hamilton’s 
+implied term in contract A to treat all compliant bidders fairly.
+--- p37 ---
+37
+Example Quiz Question
+→...The tender documents specified that bidders needed to be pre-approved and qualified for bidding, that bids 
+were required to be submitted under seal along with a $20,000 tender deposit, and stated that “the bidder 
+guarantees that their bid will be firm and irrevocable for 50 days past the bid submission deadline, and that if they 
+are selected and the city does not receive the signed final contract from them within 7 days then the city can keep 
+the tender deposit for its own use to cover costs and select any other tender. ”  Six pre-approved and qualified 
+contractors submitted price bids for the project: National Construction bid the lowest at $5.7 million and the 
+second lowest bidder was Hammer Contracting at $6.2 million.  Despite being the lowest bidder, National’s bid 
+was noncompliant – unlike Hammer’s bid, National’s did not strictly follow the requirements set out in the bidding 
+process.  Furthermore, National was headquartered in Detroit and so Hamilton decided to give the contract to the 
+Hamilton-based Hammer Contracting.  The tender documents didn’t give any mention of a preference for local 
+bidders or for local economy support, but did include a privilege clause reading “The city is under no obligation to 
+accept the lowest or any tender. ”  Shortly thereafter, the city signed the final contract with Hammer who then 
+started working on the project.  In this situation,
+• a) If National decides to sue the city for breach of contract, then they will not be successful. 
+• b) The city’s privilege clause overrides their implied obligation to select the lowest bidder during the price bid and 
+gives them this kind of freedom.  
+--- p38 ---
+38
+Example Quiz Question
+→...The tender documents specified that bidders needed to be pre-approved and qualified for bidding, that bids 
+were required to be submitted under seal along with a $20,000 tender deposit, and stated that “the bidder 
+guarantees that their bid will be firm and irrevocable for 50 days past the bid submission deadline, and that if they 
+are selected and the city does not receive the signed final contract from them within 7 days then the city can keep 
+the tender deposit for its own use to cover costs and select any other tender. ”  Six pre-approved and qualified 
+contractors submitted price bids for the project: National Construction bid the lowest at $5.7 million and the 
+second lowest bidder was Hammer Contracting at $6.2 million.  Despite being the lowest bidder, National’s bid 
+was noncompliant – unlike Hammer’s bid, National’s did not strictly follow the requirements set out in the bidding 
+process.  Furthermore, National was headquartered in Detroit and so Hamilton decided to give the contract to the 
+Hamilton-based Hammer Contracting.  The tender documents didn’t give any mention of a preference for local 
+bidders or for local economy support, but did include a privilege clause reading “The city is under no obligation to 
+accept the lowest or any tender. ”  Shortly thereafter, the city signed the final contract with Hammer who then 
+started working on the project.  In this situation,
+• a) If National decides to sue the city for breach of contract, then they will not be successful.  Answer: True – 
+Because National’s bid was noncompliant, the city could not actually accept it.
+• b) The city’s privilege clause overrides their implied obligation to select the lowest bidder during the price bid and 
+gives them this kind of freedom.  Answer: False – As in the Chinook Aggregates case, this kind of privilege clause 
+does not overrule the city’s duty to award the contract to the lowest compliant bidder – to do that, the contract 
+documents would need to expressly state that the bids would be evaluated on other criterion.  However, because 
+National’s bid was noncompliant, the city could not actually accept it.
+--- p39 ---
+39
+Example Quiz Question
+→... Six pre-approved and qualified contractors submitted price bids for the project: National Construction bid the 
+lowest at $5.7 million and the second lowest bidder was Hammer Contracting at $6.2 million.  Despite being the 
+lowest bidder, National was headquartered in Detroit so Hamilton decided to give the contract to Hamilton-based 
+Hammer Contracting to better support the local economy.  The tender documents included a preference for local 
+bidders and for local economy support, stating “The city is under no obligation to accept the lowest or any tender.  
+Bids will be evaluated not only on price, but on greatest value for the city and its economy.  As such, preference 
+will be given to bids from local contractors, specifically, bids from Hamilton-based companies will be evaluated 
+as if they were 10% lower while bids from non-Canadian companies will be evaluated as if they were 10% higher. ” 
+Shortly thereafter, the city signed the final contract with Hammer who then started working on the project.  In this 
+situation,
+• a) The city has breached Contract A with National
+• b) The city’s privilege clause overrides their implied obligation to select the lowest compliant bidder based on the 
+face value of the bids.  
+--- p40 ---
+40
+Example Quiz Question
+→... Six pre-approved and qualified contractors submitted price bids for the project: National Construction bid the 
+lowest at $5.7 million and the second lowest bidder was Hammer Contracting at $6.2 million.  Despite being the 
+lowest bidder, National was headquartered in Detroit so Hamilton decided to give the contract to Hamilton-based 
+Hammer Contracting to better support the local economy.  The tender documents included a preference for local 
+bidders and for local economy support, stating “The city is under no obligation to accept the lowest or any tender.  
+Bids will be evaluated not only on price, but on greatest value for the city and its economy.  As such, preference 
+will be given to bids from local contractors, specifically, bids from Hamilton-based companies will be evaluated 
+as if they were 10% lower while bids from non-Canadian companies will be evaluated as if they were 10% higher. ” 
+Shortly thereafter, the city signed the final contract with Hammer who then started working on the project.  In this 
+situation,
+• a) The city has breached Contract A with National  Answer: False – 
+• b) The city’s privilege clause overrides their implied obligation to select the lowest compliant bidder based on the 
+face value of the bids.  Answer: True – 
+The tender documents included a clear preference for local bidders, and under the rules they spelled out Hammer 
+contracting’s bid would really be the lowest one, since (1-10%)*$6.2M = $5.58M while (1+10%)*$5.7M = $6.27M.  In 
+deciding the Chinook Aggregates case the courts didn’t say that owners can never have such a preference, just that 
+they can’t have undisclosed criteria for evaluating bids other than price (and Hamilton’s tender documents have 
+clearly disclosed this different criteria).
+--- p41 ---
+41
+9.4 Disclaimers
+→Disclaimer (AKA “exemption clause”, AKA “liability-limiting provision”, AKA “exclusion clause”, 
+AKA “exculpatory provision”)
+• any term in a contract that tries to remove or limit your responsibility if something goes wrong.
+→Variations
+• Totally removing responsibility:
+• e.g., “we accept no responsibility for damages arising from our services under the contract”
+• Limiting responsibility to some non-zero amount:
+• e.g., “we accept no responsibility for damages beyond $5000.”
+• Removing responsibility for a specific type of damages:
+• e.g., “we accept no responsibility for indirect damages”
+• Limiting responsibility to a specific type of damages:
+• e.g., “the liquidated damages are your exclusive remedy for damages under this contract.”
+• Limiting time during which the other party may make a claim for damages
+• etc.
+--- p42 ---
+42
+9.4 Disclaimers
+→Enforceability
+• Should a disclaimer be enforceable?
+• What if it’s unclear, illegal, or under the circumstances would lead to an outcome that’s unfair?
+• Enforceability of disclaimers in the circumstances of a fundamental breach has a complicated history 
+in Canada, starting with enforcing an English court’s decision in Harbutt’s Plasticine and ending with 
+the SCC’s decision in Tercon
+→Recap: Fundamental term
+• any term that goes to the root purpose of the contract; without which the contract makes no sense
+→Recap: Fundamental Breach
+• any breach of a fundamental term of the contract
+• unlike a simple breach, this gives the innocent party the option to treat the contract as discharged
+--- p43 ---
+43
+9.4.2 Disclaimer Enforceability Case History
+→Harbutt’s Plasticine v Wayne Tank and Pump Co (1969 English court of appeals decision)
+• Circumstances:
+• Harbutt contracted Wayne to design & install storage tanks and a heating pipe to liquify stearine 
+and transport it within their factory.
+• The system Wayne installed failed and started a fire that gutted Harbutt’s factory
+• The contract had a provision limiting Wayne’s liability for any accidents or damage to £2300.
+• Ruling
+• Court found that Wayne had designed & installed a heating pipe & thermostat which was “wholly 
+unsuitable for its purpose, incapable of carrying it out unless drastically altered, and certain to 
+result not only in its own destruction but in considerable further destruction and damage”
+• The court ruled that under the circumstances of such a breach, it would not be equitable to apply 
+this kind of exemption clause, and awarded £170,000 in damages
+--- p44 ---
+44
+9.4.2 Disclaimer Enforceability Case History
+→The Doctrine of Fundamental Breach
+• Harbutt’s plasticine’s decision established the doctrine of fundamental breach: 
+your exemption clause doesn’t work if you fundamentally breach the contract
+• This was applied a number of times in Canada between the 1969 and 1980, including by the SCC in 
+1979
+• However, this doctrine was dramatically overturned in England by the House of Lords decision in 
+1980 in Photo Production
+• Later, the SCC effectively overturned it in Canada with Hunter Engineering in 1989, and officially 
+overturned it in Tercon in 2010 where they further clarified how to handle these cases.
+--- p45 ---
+45
+9.4.2 Disclaimer Enforceability Case History
+→Photo Production v Securicor Transport (1980 English House of Lords decision)
+• Circumstances:
+• Photo Production hired Securicor to guard one of their factories.
+• Due to “an impossible to solve mystery”, the factory guard started a fire that burnt down the 
+factory they were guarding.
+• Securicor had an exemption clause stating they would “under no circumstances be responsible 
+for an unforeseeable injurious act by an employee, unless that employee was negligent in acting 
+within the course of employment”.
+• Ruling
+• The House of Lords said “the whole foundation of the Harbutt’s Plasticine case was unsound.”
+• Because Securicor had exercised due diligence in selecting employees and the employee’s 
+actions were unforseable, their exemption clause should hold, even in the face of this 
+fundamental breach of contract.
+• → Doctrine of Fundamental Breach overruled in the UK in 1980 (but still existed in Canada)
+--- p46 ---
+46
+9.4.2 Disclaimer Enforceability Case History
+→Hunter Engineering Company v Syncrude (1989 SCC)
+• Background:
+• Ontario’s Sale of Goods Act provides a default 1-year warranty of fitness for non-perishable goods
+• Circumstances:
+• Syncrude contracted with Hunter to get gearboxes.
+• The contract specified only a short (e.g., 6-month) warranty for the gearboxes
+• “e.g., we’ll replace the gearboxes if they fail within 6 months of this sale; after that you’re on 
+your own”.
+• Since this warranty was shorter than the default warranty in the Sale of Goods Act, it’s actually an 
+exemption clause
+• The gearboxes failed after express warranty but before the statutory one (e.g., after 9 months)
+--- p47 ---
+47
+9.4.2 Disclaimer Enforceability Case History
+→Hunter Engineering Company v Syncrude (1989 SCC)
+• Ruling
+• SCC said the failure of the gearboxes at this time didn’t count as a fundamental breach
+• However, SCC clarified the rules for enforceability of exemption clauses anyway:
+• If the clause is ambiguous, then interpret it against the one who wrote it (i.e., apply the rule of 
+contra proferentem)
+• But if the clause is sufficiently clear that there’s no doubt about its meaning, then courts 
+should “construct it in its true form”, even in the event of a fundamental breach of contract.
+• That is, think about what the parties must have intended the clause to mean at the time they 
+entered the contract.  If the clause is sufficiently clear, and what happened is exactly the sort 
+of thing they must have intended it to cover, then it will hold (even in a fundamental breach).
+• However,
+• because the court didn’t explicitly overrule the doctrine of fundamental breach, and left some 
+space open to interpretation with what “true construction” means, some felt more clarification was 
+needed...
+--- p48 ---
+48
+9.4.2 Disclaimer Enforceability Case History
+→Tercon Contractors v British Columbia (2010 SCC)
+• Circumstances
+• BC issued an RFP from 6 prequalified bidders to build a highway in northern BC
+• The tender documents included this exclusion clause
+“except as expressly and specifically permitted in these instructions to proponents, no proponent 
+shall have any claim for compensation of any kind whatsoever, as a result of participating in this 
+RFP , and by submitting a proposal each proponent shall be deemed to have agreed that it has no 
+claim.”
+• BC then decided to give the contract to a noncompliant bidder, Brentwood
+• (Brentwood was noncompliant because their bid was from a joint venture between them and 
+another contractor who wasn’t prequalified.)
+• Tercon, the lowest compliant bidder, sued BC for $3.5M
+--- p49 ---
+49
+9.4.2 Disclaimer Enforceability Case History
+→Tercon Contractors v British Columbia (2010 SCC)
+• Ruling
+• The SCC stated that the doctrine of fundamental breach could be safely “laid to rest”:
+• Result: No more doctrine of fundamental breach in Canada, meaning that courts won’t totally 
+ignore exemption clauses protecting someone who fundamentally breaches the contract.
+• However, they also clarified the true construction approach from Hunter Engineering, and how to 
+deal with exemption clause enforceability in general:
+1. Apply the rule of contra proferentem – if clause is ambiguous, it doesn’t work.
+2. Use the true construction approach – determine what the parties must have intended 
+with the clause, considering the context of the entire contract.  This means it will generally 
+hold as-written, unless it would:
+1. violate public policy (i.e., the clause’s interpretation would allow illegal behaviour), 
+and/or
+2. be unconscionable (i.e., allow a morally wrong outcome)
+--- p50 ---
+50
+9.4.2 Disclaimer Enforceability Case History
+→Tercon Contractors v British Columbia (2010 SCC)
+• Ruling
+• In the particular case of Tercon, the SCC ruled that the clause wasn’t sufficient to allow BC to 
+commit this egregious breach of Contract A by awarding the contract to a noncompliant bidder
+• Clause recap: except as expressly and specifically permitted in these instructions to proponents, no 
+proponent shall have any claim for compensation of any kind whatsoever, as a result of participating 
+in this RFP , and by submitting a proposal each proponent shall be deemed to have agreed that it has 
+no claim.
+• Summary of SCC’s clarified True Construction Approach from Tercon:
+1. Apply the rule of contra proferentem – if clause is ambiguous, it doesn’t work.
+2. Use the true construction approach – determine what the parties must have intended with the 
+clause, considering the context of the entire contract.  i.e., it will hold as-written, unless it would:
+1. violate public policy (i.e., the clause’s interpretation would allow illegal behaviour), and/or
+2. be unconscionable (i.e., allow a morally wrong outcome)
+--- p51 ---
+51
+Example Quiz Question
+→National Tetrahedron invited competitive bids to overhaul its production line.  After the bidding process, they 
+selected and started working with the lowest bidder Super Engineering, who for a contract price of $1.2 million 
+promised to complete the work by June 1st and guaranteed that National’s production line would see a 50% 
+efficiency increase.  The contract specified liquidated damages that Super would have to pay for failing to deliver 
+the expected performance by the deadline, calculated as $30,000 per day late and $50,000 per percent short of the 
+target.  The contract further contained a term clearly limiting the maximum amount of liquidated damages 
+National would be entitled to claim to $800,000, and stating that the liquidated damages would be National’s only 
+possible claim for damages - Super accepted no responsibility for any direct or indirect damages resulting from 
+their actions on this contract other than those specified in the liquidated damages provision.  Unfortunately, due 
+to their inability to properly staff and manage their workforce, Super failed to deliver the promised performance by 
+the deadline, ultimately achieving only a 10% performance increase 30 days after the June 1st deadline.  As a 
+result, National failed to deliver on a series of supply contracts and was forced to pay damages to its clients 
+amounting to $450,000.  After it became clear that Super would not be able to deliver their promised level of 
+performance, National terminated its contract with Super and contracted with Ultra Engineering, who for an 
+additional $2 million was able to achieve the performance originally promised by Super.  The total amount that 
+National had paid to Super prior to terminating their services on the contract was $970,000.  In this situation,
+• a) Because Super has fundamentally breached the contract, on the basis of the Doctrine of Fundamental Breach 
+their exemption clause will not hold, and so they’ll be responsible to pay all the direct and indirect damages 
+suffered by National. 
+• b) If Super had instead not had a liquidated damages provision, then on the basis of the rule of contra proferentem 
+they could have avoided paying damages to National
+--- p52 ---
+52
+Example Quiz Question
+→... Super Engineering, who for a contract price of $1.2 million promised to complete the work by June 1st and 
+guaranteed that National’s production line would see a 50% efficiency increase.  The contract specified liquidated 
+damages that Super would have to pay for failing to deliver the expected performance by the deadline, calculated 
+as $30,000 per day late and $50,000 per percent short of the target.  The contract further contained a term clearly 
+limiting the maximum amount of liquidated damages National would be entitled to claim to $800,000, and stating 
+that the liquidated damages would be National’s only possible claim for damages - Super accepted no 
+responsibility for any direct or indirect damages resulting from their actions on this contract other than those 
+specified in the liquidated damages provision.  Unfortunately, due to their inability to properly staff and manage 
+their workforce, Super failed to deliver the promised performance by the deadline, ultimately achieving only a 10% 
+performance increase 30 days after the June 1st deadline.  As a result, National failed to deliver on a series of 
+supply contracts and was forced to pay damages to its clients amounting to $450,000.  After it became clear that 
+Super would not be able to deliver their promised level of performance, National terminated its contract with 
+Super and contracted with Ultra Engineering, who for an additional $2 million was able to achieve the performance 
+originally promised by Super.  The total amount that National had paid to Super prior to terminating their services 
+on the contract was $970,000.  In this situation,
+• a) Because Super has fundamentally breached the contract, on the basis of the Doctrine of Fundamental Breach 
+their exemption clause will not hold, and so they’ll be responsible to pay all the direct and indirect damages 
+suffered by National.  Answer: False – The doctrine of fundamental breach is no longer valid law in Canada.  Now 
+courts use the True Construction Approach as laid out in Tercon.
+• b) If Super had instead not had a liquidated damages provision, then on the basis of the rule of contra proferentem 
+they could have avoided paying damages to National  Answer: False – the ambiguity of the clause isn’t a problem 
+here, because as the question specifies the clause in the contract is quite clear.
+--- p53 ---
+53
+Example Quiz Question
+→National Tetrahedron invited competitive bids to overhaul its production line.  After the bidding process, they 
+selected and started working with the lowest bidder Super Engineering, who for a contract price of $1.2 million 
+promised to complete the work by June 1st and guaranteed that National’s production line would see a 50% 
+efficiency increase.  The contract specified liquidated damages that Super would have to pay for failing to deliver 
+the expected performance by the deadline, calculated as $30,000 per day late and $50,000 per percent short of the 
+target.  The contract further contained a term clearly limiting the maximum amount of liquidated damages 
+National would be entitled to claim to $800,000, and stating that the liquidated damages would be National’s only 
+possible claim for damages - Super accepted no responsibility for any direct or indirect damages resulting from 
+their actions on this contract other than those specified in the liquidated damages provision.  Unfortunately, 
+Super quickly demonstrated they should not have been trusted with the production line, and rather than improve 
+its efficiency, ended up reducing it to 0 by failing to follow applicable safety laws regarding hazardous materials 
+and through willful negligence caused a chemical fire that destroyed the line in question as well as several others, 
+ultimately amounting to $27 million in damages to the factory.  In this situation,
+• a) National will be able to make a claim against Super for only $800,000 liquidated damages.
+• b) Allowing Super’s exemption clause to hold as-written would likely breach the conscionability requirement under 
+Tercon
+--- p54 ---
+54
+Example Quiz Question
+→ ...Super Engineering, who for a contract price of $1.2 million promised to complete the work by June 1st and guaranteed 
+that National’s production line would see a 50% efficiency increase.  The contract specified liquidated damages that 
+Super would have to pay for failing to deliver the expected performance by the deadline, calculated as $30,000 per day 
+late and $50,000 per percent short of the target.  The contract further contained a term clearly limiting the maximum 
+amount of liquidated damages National would be entitled to claim to $800,000, and stating that the liquidated damages 
+would be National’s only possible claim for damages - Super accepted no responsibility for any direct or indirect 
+damages resulting from their actions on this contract other than those specified in the liquidated damages provision.  
+Unfortunately, Super quickly demonstrated they should not have been trusted with the production line, and rather than 
+improve its efficiency, ended up reducing it to 0 by failing to follow applicable safety laws regarding hazardous materials 
+and through willful negligence caused a chemical fire that destroyed the line in question as well as several others, 
+ultimately amounting to $27 million in damages to the factory. In this situation,
+• a) National will be able to make a claim against Super for only $800,000 liquidated damages.
+Answer: False – Although the contract limited damages to $800,000 due to the clearly worded exemption clause, it is 
+unlikely the parties intended to the clause to cover willful negligence of the kind & extent demonstrated here by Super.  
+Additionally, to argue the clause would apply to Super’s actions seems it would allow violating public policy or 
+unconscionability via exemption clauses, both of which are also limits to these clauses via the SCC’s 2010 Tercon 
+decision.
+• b) Allowing Super’s exemption clause to hold as-written would likely breach the conscionability requirement under Tercon
+Answer: True – Although the contract limited damages to $800,000 due to the clearly worded exemption clause, it is 
+unlikely the parties intended to the clause to cover willful negligence of the kind & extent demonstrated here by Super.  
+Additionally, to argue the clause would apply to Super’s actions seems it would allow violating public policy or 
+unconscionability via exemption clauses, both of which are also limits to these clauses via the SCC’s 2010 Tercon 
+decision.
+--- p55 ---
+55
+Example Quiz Question
+→The City of Hamilton invited competitive bids to build a new water treatment facility.  ...  Six pre-approved and 
+qualified contractors submitted price bids for the project: National Construction bid the lowest at $5.7 million and 
+the second lowest bidder was Hammer Contracting at $6.2 million.  Despite National being the lowest bidder, 
+National’s bid was noncompliant – unlike Hammer’s bid, National’s did not strictly follow the requirements set out 
+in the bidding process, and instead proposed an entirely different project to build a hockey arena instead.  
+However, the tender documents included a clause reading that “The city is under no obligation to accept the 
+lowest or any tender.  By bidding on this RFP , each bidder waives their right to sue the city for any breach, injury, or 
+loss resulting from the bidding process. ”  Shortly thereafter, the city signed the final contract with National who 
+then started working on the project.  In this situation,
+• a) Hammer would’ve been able to sue for lost profits on the basis of this breach of Contract A, but the city’s 
+exemption clause was enough to prevent this 
+• b) Hammer would’ve been able to sue for lost profits on the basis of this breach of Contract A, but the city’s 
+privilege clause was enough to prevent this
+--- p56 ---
+56
+Example Quiz Question
+→The City of Hamilton invited competitive bids to build a new water treatment facility.  ...  Six pre-approved and 
+qualified contractors submitted price bids for the project: National Construction bid the lowest at $5.7 million and 
+the second lowest bidder was Hammer Contracting at $6.2 million.  Despite National being the lowest bidder, 
+National’s bid was noncompliant – unlike Hammer’s bid, National’s did not strictly follow the requirements set out 
+in the bidding process, and instead proposed an entirely different project to build a hockey arena instead.  
+However, the tender documents included a clause reading that “The city is under no obligation to accept the 
+lowest or any tender.  By bidding on this RFP , each bidder waives their right to sue the city for any breach, injury, or 
+loss resulting from the bidding process. ”  Shortly thereafter, the city signed the final contract with National who 
+then started working on the project.  In this situation,
+• a) Hammer would’ve been able to sue for lost profits on the basis of this breach of Contract A, but the city’s 
+exemption clause was enough to prevent this  Answer: False – Because National’s bid was noncompliant, the city 
+could not actually accept it.  Doing so breached their contract A with Hammer, and their exemption clause is 
+unlikely to protect them in this case for the same reason as the very similar Tercon case – reasonable true 
+construction of the exemption clause doesn’t suggest that it was intended to let the city violate contract A so 
+egregiously by selecting a non-compliant bidder.
+• b) Hammer would’ve been able to sue for lost profits on the basis of this breach of Contract A, but the city’s 
+privilege clause was enough to prevent this  Answer: False – As in the Chinook Aggregates case, this kind of 
+privilege clause does not overrule the city’s duty to award the contract to the lowest compliant bidder.  Because 
+National’s bid was noncompliant, the city could not actually accept it.

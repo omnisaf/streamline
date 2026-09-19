@@ -1,0 +1,589 @@
+--- p1 ---
+Smart Systems
+ME 4SS3
+Yuandi Wu
+Department of Mechanical Engineering, McMaster University
+• L02.1 Project Overview
+--- p2 ---
+• Where are we?
+L02 - Smart Systems
+2
+Monday
+(12:30PM-1:20PM, ABB 162)
+Tuesday 
+(1:30PM-2:20PM, ETB 227)
+Thursday
+(12:30PM-1:20PM, TBD)
+Deliverables
+- - L01: Intro. to Course 09/08 L02: Intro. to Project / 
+Project components
+09/10 -
+L03: Introduction to 
+Smart Systems
+09/14 L04: System Modeling 
+I
+09/15 L05: Lagrangian 
+Mechanics
+09/17 -
+L06: System Modeling 
+Practice
+09/21 L07: System Modeling 
+II
+09/23 L08: System Model 
+Implementation
+09/24 -
+L09: System Modeling 
+programming I
+09/28 L10: System Modeling 
+programming II
+09/29 L11: Project Assembly / 
+Hardware Check 
+10/01 Assignment #1
+(10/01)
+L12: Control Theory 10/05 L13: Controller 
+Implementation
+10/06 L14: PID Tuning and 
+Examples
+10/09 -
+No Class
+(Thanksgiving 
+Monday)
+10/12 No Class
+(Break)
+10/13 No Class
+(Break)
+10/15 -
+L15: Midterm Review 10/19 L16: Signal 
+Conditioning
+10/20 L17: Midterm #1 
+(L01 – L15 Content)
+10/22 Midterm #1
+(10/20)
+L18: Introduction to 
+Estimation Theory
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters 
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters
+10/29 Assignment #2
+(10/19)
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Project Software 
+Check
+11/05 -
+L24: Kalman Filter 
+Programming
+11/09 L25: Introduction to 
+ML + NNs as Universal 
+Approximators
+11/10 L26: Project – TA 
+Consultations
+11/12 -
+L27: Supervised 
+Learning and Residual 
+Modelling
+11/16 L28: Reinforcement 
+Learning 
+11/17 L29: Project – TA 
+Consultations
+11/19 Assignments 
+#3 and #4 
+(11/19)
+L30: Midterm Review 11/23 L31: Project – TA 
+Consultations
+11/24 L32: Midterm #2
+(L17 – L29 Content)
+11/26 Midterm #2 
+(11/26)
+Virtual Office Hours on 
+MS Teams
+11/30 L33: Resume and 
+CL Workshop 
+(On MS Teams)
+12/01 L34: Project – TA 
+Consultations
+12/03 -
+Virtual Office Hours on 
+MS Teams
+12/07 L35: Project - 
+Demonstration Day
+12/08 No Class
+(Project Report and 
+Resume Asg. Due)
+12/10 Project Report, 
+Demo, Resume
+(12/10)
+--- p3 ---
+2.1 Project 
+Introduction
+Smart Systems
+• Classical control experiment where the objective is to 
+balance a ball at the center of a beam.
+• Please see project outline, uploaded on A2L
+L02 - Smart Systems
+3
+--- p4 ---
+L02 - Smart Systems
+4
+
+--- p5 ---
+2.1 Project Introduction
+Smart Systems
+• You will need to:
+1. Create a mathematical model of the mechanical system through first-order 
+equations and state-space representation
+2. Simulate the system in Matlab or Python
+3. Build the physical setup using components that will be provided to each group
+4. Implement and tune PID controllers in both a simulated environment (Matlab 
+or Python) and embedded system
+5. Apply the Kalman filter both in the simulation and in the physical setup to 
+mitigate noise
+6. Use machine learning to optimize conventional control parameters, system 
+model, or any other use cases you may find (optional and open-ended)
+L02 - Smart Systems
+5
+--- p6 ---
+2.1 Project Introduction
+Smart Systems
+• The project and reports will be carried out in 
+groups of up to 5
+• Each group will receive all the components 
+necessary to build and control the beam and ball 
+system
+• A groups section will be added next week on 
+Avenue to Learn, all the members of your group 
+must join the same group on A2L
+IMPORTANT: Please return the kits assigned 
+to you at the end of the term exactly as how 
+you have received them. 
+Failure to do so will result in grade 
+deductions to your final project!!
+L02 - Smart Systems
+6
+--- p7 ---
+• Next week on L05 (Thurs) each group will receive:
+ Mechanical components to assemble the system.
+ Electrical components to control the system including:
+ A servo motor to actuate the beam movement.
+ An Arduino Nano to control the system.
+ A soft potentiometer strip to sense the ball’s position
+ An IMU sensor to measure the beam acceleration.
+ A breadboard to wire sensors and actuators to the microcontroller.
+ A single group member will be responsible to sign out/in the items.
+L02 - Smart Systems
+7
+2.1 Project Introduction
+Smart Systems
+--- p8 ---
+2.1 Project Introduction
+Smart Systems
+• Breakdown of how the project report will be graded (a full rubric 
+with suggested report layout/structure will be made available 
+online):
+ Project (40% of final grade):
+ 10% - Structure, introduction, conclusion, and references
+ 5%   - Writing style, communication, and English grammar
+ 20% - Background and theoretical concepts
+ 25% - Methodology, development, and implementation
+ 25% - Results, discussion and analysis, limitations, and future work
+ 10% - Demonstration performance
+ 5%   - Teamwork evaluation
+L02 - Smart Systems
+8
+--- p9 ---
+2.2 Project Components
+Smart Systems
+• Project Outline and Objectives on Avenue!
+L02 - Smart Systems
+9
+--- p10 ---
+2.2 Project Components
+Smart Systems
+• Arduino microcontroller, IMU (MPU-6050 / GY-521), soft 
+potentiometer, and MG995 servo
+• Digital I/O, analog inputs, PWM
+• I2C basics for sensors
+• IMU (MPU-6050 / GY-521): registers, conversion, filtering
+• Soft potentiometer: wiring, ADC, linearization
+• MG995 servo: specs, wiring, PWM, power and decoupling
+• Example wiring and simple code structure
+L02 - Smart Systems
+10
+--- p11 ---
+2.2 Project
+Smart Systems
+L02 - Smart Systems
+11
+
+--- p12 ---
+2.2 Project
+Smart Systems
+• Arduino is a family of microcontroller development boards and a 
+software environment used to program them.
+• Typical workflow: write a sketch (C/C++), upload via USB, use the 
+Serial Monitor for simple I/O and debugging. Download the IDE:
+ https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-
+install-Arduino-IDE
+• Used here: Nano
+ Operating voltage: 5 V (logic), can accept 7–12 V via VIN
+ 22 digital I/O pins (14 digital + 8 analog inputs)
+ 6 PWM outputs
+L02- Smart Systems
+12
+--- p13 ---
+2.2 Project
+Smart Systems
+• Pinout Summary:
+ Digital pins D2 – D13 
+ Read or output either HIGH (5V) or LOW (0V).
+ PWM (~)
+•Analog pins A0–A7 (also usable as digital I/O)
+• Used to read continuous data Analog-to-Digital Converter 
+(ADC) translates 0V to 5V into a discrete range of numbers 
+from 0 to 1023.
+•I²C (Wire library): A4 (SDA), A5 (SCL)
+•(Inter-Integrated Circuit) communication, faster
+•Prevents the Arduino from lagging because the chip handles 
+the precise timing automatically instead of forcing the 
+software to manually toggle standard pins
+•V_in Powers the Arduino
+•Configure pins with pinMode
+•(pin, INPUT/OUTPUT) 
+•Use digitalRead/digitalWrite for logic-level signals.
+•Use analogRead(pin) to sample voltages on the analog input 
+pins
+L02 - Smart Systems
+13
+
+--- p14 ---
+2.2 Project
+Smart Systems
+L02 - Smart Systems
+14
+
+--- p15 ---
+2.2 Project
+Smart Systems
+• Pulse Width Modulation (PWM):
+ A method to simulate analog voltages using a digital 
+output pin
+ The pin rapidly switches between HIGH (5 V) and 
+LOW (0 V)
+ The duty cycle (percentage of time spent HIGH in a 
+cycle) determines the effective average voltage
+ Precise way to communicate the exact desired position 
+to the motor's internal control board
+ Single wire carries a repeating signal where the 
+duration (width) of the pulse tells the servo exactly 
+what angle to hold
+• On Arduino Nano, PWM is available on pins D3, D5, 
+D6, D9, D10, D11
+• Controlled in code with the analogWrite() function or 
+libraries (e.g., Servo.h)
+L02 - Smart Systems
+15
+
+--- p16 ---
+2.2 Project
+Smart Systems
+• Pulse Width Modulation (PWM):
+•The MG995 servo motor does not take a 
+continuous voltage, it expects control pulses 
+at specific widths:
+•Typical pulse repetition: every 20 ms (50 Hz)
+•Arduino’s Servo library uses PWM-capable 
+timers to generate these control signals 
+automatically
+•Servo position is set in code by 
+servo.write(angle); → internally this converts 
+the angle to the correct PWM pulse
+L02 - Smart Systems
+16
+
+--- p17 ---
+2.2 Project
+Smart Systems
+L02 - Smart Systems
+17
+
+--- p18 ---
+2.2 Project
+Smart Systems
+•SoftPot = thin, flexible linear potentiometer
+•Works as a variable resistor
+•Pressure applied at a point → voltage divider output 
+changes proportionally to position
+•Three terminals:
+•VCC (reference voltage, e.g. 5V)
+•GND (ground)
+•Wiper (signal pin) → outputs analog voltage proportional to 
+touch position
+•Acts as voltage divider:
+•Nano’s ADC converts 0–5 V analog signal into 10-bit 
+digital value (0–1023)
+•This gives resolution of ≈ 4.9 mV per step
+L02 - Smart Systems
+18
+
+--- p19 ---
+2.2 Project
+Smart Systems
+L02 - Smart Systems
+19
+
+--- p20 ---
+2.2 Project
+Smart Systems
+•I²C = Inter-Integrated Circuit
+•Serial communication protocol developed by Philips
+•Uses only two lines for communication:
+•SDA (Serial Data, Arduino Nano A4)
+•SCL (Serial Clock, Arduino Nano A5)
+•Leader Follower architecture:
+•Arduino Nano usually acts as the Leader
+•Sensors or peripherals (e.g., IMU) are Followers with unique 
+addresses
+•Supports multiple devices on the same two wires
+L02 - Smart Systems
+20
+--- p21 ---
+2.2 Project
+Smart Systems
+• In the ATmega328P, the hardware I²C peripheral (TWI: Two-Wire 
+Interface) is mapped internally to the A4 and A5 pins
+ A4 = SDA (Serial Data Line)
+ A5 = SCL (Serial Clock Line)
+• The Arduino Nano board labels these as analog pins, but in the microcontroller 
+hardware they are multiplexed for I²C functionality
+• This hardware mapping allows efficient communication with I²C devices, with 
+clock stretching and buffering handled by the MCU hardware
+• Software libraries (Wire.h) automatically configure and use these pins for I²C
+L02 - Smart Systems
+21
+--- p22 ---
+2.2 Project
+Smart Systems
+•In this Project:
+•The GY-521 (MPU6050 IMU) communicates over 
+I²C:
+•Arduino Nano acts as the I²C master
+•The IMU module is assigned a slave address (default 
+0x68)
+•Through I²C, the Arduino can read:
+•Accelerometer data (x, y, z axes)
+•Gyroscope data (x, y, z angular rates)
+•This sensor feedback is then used in the control loop 
+(PID → PWM → servo)
+•Advantage:
+•Only two wires (SDA, SCL) needed for six data 
+channels
+•Easier wiring and less pin usage compared to using 
+multiple analog pins
+L02 - Smart Systems
+22
+
+--- p23 ---
+2.2 Project
+Smart Systems
+• Code Setup:
+• Arduino programs are written as sketches (.ino files)
+• A project can also include:
+ Header files (.h) → declare functions, constants, macros
+ Source files (.cpp) → implement functions declared in .h
+•Arduino IDE automatically combines and compiles all files in the project folder
+•Servo.h → generates PWM signals for servo motor control
+•Wire.h (included indirectly via IMU code) → I²C communication for MPU6050
+•math.h → math functions (e.g., atan, sqrt)
+•Custom headers:
+•gy521.h → IMU functions (initialize, read data)
+•helpers.h → helper functions (PID, optional filters, etc.)
+L02 - Smart Systems
+23
+--- p24 ---
+2.2 Project
+Smart Systems
+• Declare variables / objects:
+ Pin assignments:
+ Example: const int SOFT_POT_PIN = A0;
+ Example: const int SERVO_PIN = 9;
+ Global variables:
+ Sensor readings (a[], gyro[], etc.)
+ Control variables (setpoint, u, Kp, Ki, Kd)
+ Timing variables (t0, t1, delta_t)
+ Objects:
+ Servo object → Servo servo;
+L02 - Smart Systems
+24
+• Setup: void_setup () {
+ Purpose: runs once at the start
+ Initialize serial communication: Serial.begin(9600);
+ Configure pins: pinMode(SOFT_POT_PIN, INPUT);
+ Initialize sensors: init_gy521();
+ Attach servo to control pin: servo.attach(SERVO_PIN);
+ Initialize timing: t0 = millis();
+• Loop: void_loop () {
+ Purpose: runs continuously
+ Read sensor inputs (SoftPot, MPU6050)
+ Compute error relative to setpoint
+ Apply PID function (from helpers.cpp) to calculate control 
+signal u
+ Map control signal to servo PWM range
+ Apply deadband logic and send command to servo
+ Run complementary filter for angle estimation
+ Update previous state Print outputs to Serial Monitor for 
+debugging
+--- p25 ---
+2.2 Project
+Smart Systems 
+FOR FUTURE REFERENCE
+• Complementary Filter: estimate orientation angle 𝜃 from noisy sensor data.
+• Inputs:
+ Gyroscope: angular velocity 𝜔, accurate short-term but drifts over time.
+ Accelerometer: angle estimate 𝜃𝑎𝑐𝑐 ,noisy short-term but stable long-term.
+• Complementary filter blends both:
+𝜃𝑒𝑠𝑡 𝑡 = 1 − 𝛼 𝜃𝑒𝑠𝑡 𝑡 − Δ𝑡 + 𝜔 ⋅ Δ𝑡 + 𝛼 𝜃𝑎𝑐𝑐
+ 𝜃𝑒𝑠𝑡 (𝑡)  filtered angle at current timestep
+ 𝜃𝑒𝑠𝑡 𝑡 − Δ𝑡  previous filtered angle
+ ω: angular velocity from gyro
+ 𝜃𝑎𝑐𝑐 angle from acceleromete
+ 𝛼  weighting factor
+•Gyroscope integration term → captures fast motion.
+•Accelerometer term → corrects long-term drift.
+•In this project:
+•Gyro: ω=gyro[0]
+•Accelerometer angle:
+L02 - Smart Systems
+25
+
+--- p26 ---
+L02 Summary
+Key Takeaways
+• Introduced what to expect for the project
+• Provided an overview of the project structure
+• Reviewed core components 
+• Reviewed pseudocode for control of system
+• Please contact Eddy Wu (wuy187@mcmaster.ca) with any questions 
+or comments regarding the tutorials and project
+L02 - Smart Systems
+26
+--- p27 ---
+• Where are we?
+L02 - Smart Systems
+27
+Monday
+(12:30PM-1:20PM, ABB 162)
+Tuesday 
+(1:30PM-2:20PM, ETB 227)
+Thursday
+(12:30PM-1:20PM, TBD)
+Deliverables
+- - L01: Intro. to Course 09/08 L02: Intro. to Project / 
+Project components
+09/10 -
+L03: Introduction to 
+Smart Systems
+09/14 L04: System Modeling 
+I
+09/15 L05: Lagrangian 
+Mechanics
+09/17 -
+L06: System Modeling 
+Practice
+09/21 L07: System Modeling 
+II
+09/23 L08: System Model 
+Implementation
+09/24 -
+L09: System Modeling 
+programming I
+09/28 L10: System Modeling 
+programming II
+09/29 L11: Project Assembly / 
+Hardware Check 
+10/01 Assignment #1
+(10/01)
+L12: Control Theory 10/05 L13: Controller 
+Implementation
+10/06 L14: PID Tuning and 
+Examples
+10/09 -
+No Class
+(Thanksgiving 
+Monday)
+10/12 No Class
+(Break)
+10/13 No Class
+(Break)
+10/15 -
+L15: Midterm Review 10/19 L16: Signal 
+Conditioning
+10/20 L17: Midterm #1 
+(L01 – L15 Content)
+10/22 Midterm #1
+(10/20)
+L18: Introduction to 
+Estimation Theory
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters 
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters
+10/29 Assignment #2
+(10/19)
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Project Software 
+Check
+11/05 -
+L24: Kalman Filter 
+Programming
+11/09 L25: Introduction to 
+ML + NNs as Universal 
+Approximators
+11/10 L26: Project – TA 
+Consultations
+11/12 -
+L27: Supervised 
+Learning and Residual 
+Modelling
+11/16 L28: Reinforcement 
+Learning 
+11/17 L29: Project – TA 
+Consultations
+11/19 Assignments 
+#3 and #4 
+(11/19)
+L30: Midterm Review 11/23 L31: Project – TA 
+Consultations
+11/24 L32: Midterm #2
+(L17 – L29 Content)
+11/26 Midterm #2 
+(11/26)
+Virtual Office Hours on 
+MS Teams
+11/30 L33: Resume and 
+CL Workshop 
+(On MS Teams)
+12/01 L34: Project – TA 
+Consultations
+12/03 -
+Virtual Office Hours on 
+MS Teams
+12/07 L35: Project - 
+Demonstration Day
+12/08 No Class
+(Project Report and 
+Resume Asg. Due)
+12/10 Project Report, 
+Demo, Resume
+(12/10)
+--- p28 ---
+Additional Resources
+Smart Systems
+• Slides (PDF) and relevant code will be found on the course page 
+within Avenue to Learn
+• Relevant textbooks and resources are referenced in the syllabus or 
+within the slides
+• Sample code will also be added to Avenue to Learn
+L02 - Smart Systems
+28

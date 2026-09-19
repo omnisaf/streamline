@@ -1,0 +1,913 @@
+--- slide 1 ---
+ 
+                                             ENG 4A03 – Ethics, Equity, and Law in Engineering       
+  
+                                 L03 –      Classical Ethical Frameworks        3.1	Intro: Morality and Ethics        3.2	Classical Ethical Frameworks        3.3	Reasoning Ethically in Professional Engineering Contexts   
+                
+--- slide 2 ---
+ 
+                                                3.1	      Intro – Morality and Ethics   
+                            3.1 Subtopics:  
+     Morality vs. Ethics  
+     Metaethics: Moral Realism vs. Antirealism  
+     Intent vs. Impact and Moral Luck  
+  
+    Morality vs. Ethics  
+     Your      morality      is what you personally believe is right and wrong – your principles.  
+     Ethics      are rules for right and wrong      behaviour      that are set or subscribed to by some external group, e.g., your profession, community, society.  
+     Both are concerned with right vs. wrong and how you ought to behave, and learning ethical frameworks can and does shape your personal morals  
+     ...But should it?  If you changed your moral principles after learning ethics, are your new principles better than your previous ones?  Are you acting more morally if you align with ethical principles than if you don’t, or is it just a matter of whether you follow your personal code, whatever that is?  
+                
+--- slide 3 ---
+ 
+                                                3.1.2 – Metaethics: Moral Realism   
+                            Metaethics: Moral Realism  
+     Consider the following:  
+     Is there such a thing as a universal rule for good and bad      behaviour     ?    
+     Does the morally right action depend on the culture or context?    
+     Is there no such thing as good &amp; bad and they’re purely opinions?  
+     Can we scientifically test &amp; determine a universally morally right action in some context?  
+     Different philosophical schools of thought have different answers to these types of questions.  
+                
+--- slide 4 ---
+ 
+                                                3.1.2 – Moral Realism &amp; Absolutism   
+                            Metaethics:  
+     Moral realism is the belief that some things      are      right or wrong, and it’s not entirely subjective  
+     Within that, you can further divide into absolutism or relativism based on whether what’s right is fixed &amp; universal, or can depend on the context (but not the individual’s internal morals).  
+                                               Moral Realism  
+     Morality is based on facts  
+     Any moral position is either right or wrong  
+                                                  Moral Antirealism  
+     There aren’t moral facts  
+     Morality is entirely subjective  
+                                                  Moral Absolutism  
+     Moral facts are universal and unchanging  
+                                                  Moral Relativism  
+     The morally right action depends on the context or culture  
+                                                  Moral Subjectivism  
+     Moral statements are entirely personal and subjective; the same belief in the same context &amp; culture can be morally right for you and wrong for me.  
+                                                                                                                                                          
+--- slide 5 ---
+ 
+                                                Example Quiz Question   
+                                                 The idea that there’s no such thing as moral facts, that nothing is absolutely right or wrong, even in a specific context, and it’s all a matter of perspective is:        
+                    a) Consistent with moral relativism.         
+                    b) Consistent with moral antirealism.         
+                    c) Consistent with moral absolutism.   
+                    d) Consistent with two of the above.                 
+                
+--- slide 6 ---
+ 
+                                                Example Quiz Question   
+                                            The idea that there’s no such thing as moral facts, that nothing is absolutely right or wrong, even in a specific context, and it’s all a matter of perspective is:        
+                    a) Consistent with moral relativism.                   Answer: False           – Moral relativism still holds that there are moral facts, just that they can vary depending on the context or culture.        
+                    b) Consistent with moral antirealism.                   Answer: True           – Moral antirealism espouses that there aren’t any absolute moral facts, and it’s all entirely subjective.        
+                    c) Consistent with moral absolutism.                   Answer: False           – Moral absolutism holds that not only are there moral facts, but that they’re universal and unchanging with context or culture.        
+          d) Consistent with two of the above.                   Answer: False           – only one of the above is true.        
+                
+--- slide 7 ---
+ 
+                                                3.1.3 – Moral Luck   
+                            With morality, is it your intent or your impact that matters?  
+     If you intended to do something harmful, but accidentally caused good things to happen instead, did you do a good deed?  
+     For example, suppose a villain poisons the water supply, but inadvertently exposes a major fraud ring in the city’s infrastructure and security, and the pathogen they introduced turns out to only give people mild stomach aches while being a great source of vitamin C.  Then when attacking the hero, instead of hurting them their attack only fixes the hero’s shoulder.  
+     Did this villain do good or evil?  
+     Do they deserve praise or punishment?  
+                
+--- slide 8 ---
+ 
+                                                3.1.3 – Moral Luck   
+                            Case study:  
+     Suppose you drive while intoxicated and through sheer luck arrive home without hurting anyone.  
+     Did you do any wrong?  
+     What if Steve who’s equally intoxicated as you were drives the same route as you 5 minutes later, but on his drive a child runs into the road, and because of his impaired reaction time, he strikes and kills them.  
+     Did Steve act less morally than you did by choosing to drive home?  
+     Could the action of Steve hitting the child itself be immoral if at that point Steve had no ability to avoid them?  
+   
+                
+--- slide 9 ---
+ 
+                                                     3.1.3 – Moral Luck Case Study   
+                                              Is it ever morally permissible to drink and drive?  
+              
+                                                               
+--- slide 10 ---
+ 
+                                                     3.1.3 – Moral Luck   
+                                              Case study:  
+              Suppose you drive while intoxicated and through sheer luck arrive home without hurting anyone.  
+              Did you do any wrong?  
+                                              
+--- slide 11 ---
+ 
+                                                     3.1.3 – Moral Luck   
+                                              Case study continued:  
+              What if Steve was equally intoxicated as you were and drives the same route as you 5 minutes later, but on his drive a child runs into the road, and because of his impaired reaction time, he strikes and kills them.  
+              Did Steve act less morally than you did by choosing to drive home?  
+              Could the action of Steve hitting the child itself be immoral if at that point Steve had no ability to avoid them?  
+              
+                                              
+--- slide 12 ---
+ 
+                                                3.1.3 – Moral Luck   
+                            Ought Implies Can:  
+     You can’t be      obligated           to do something      impossible      – to say that you      ought      to do something implies that you      can      do it. (moral or otherwise)   
+    Aside: On Free Will  
+     To the extent that ALL free will is an illusion, perhaps no one      ought      to do anything, so perhaps discussing morality requires us to first determine whether free will exists.  
+     It certainly      feels      like we have free will, which, you might point out, is also exactly how it would feel if free will is an illusion.  
+     Importantly then, whether we have free will or not makes no difference to our experience.  Since our experience is all we have to go by, then whether there’s free will isn’t a difference that makes any difference.  
+     The difference that makes no difference is no difference!  
+     So, let’s leave this philosophical rabbit hole and back to discussing obligations  
+                
+--- slide 13 ---
+ 
+                                                3.1.3 – Moral Luck   
+                            Ought Implies Can:  
+     You can’t be      obligated           to do something      impossible      – to say that you      ought      to do something implies that you      can      do it. (moral or otherwise)   
+    Application to the driving case study:  
+     When the child ran out in front of Steve’s car, it’s hard to say that Steve still had an obligation to not hit the child if Steve can’t react in time at that point due to his intoxication.  
+     This means      if           you feel Steve’s driving while intoxicated was      morally worse           than yours, then it’s not from any additional moral obligations that Steve failed; rather, you must have been      morally lucky     .  
+                
+--- slide 14 ---
+ 
+                                                3.1.3 – Moral Luck   
+                                 Ought Implies Can:  
+     You can’t be      obligated           to do something      impossible      – to say that you      ought      to do something implies that you      can      do it. (moral or otherwise)   
+    Application to the driving case study:  
+     When the child ran out in front of Steve’s car, it’s hard to say that Steve still had an obligation to not hit the child if Steve can’t react in time at that point due to his intoxication.  
+     This means      if           you feel Steve’s driving while intoxicated was      morally worse           than yours, then it’s not from any additional moral obligations that Steve failed; rather, you must have been      morally lucky     .  
+    Moral Luck  
+     Moral luck is the idea that factors outside of your awareness or control can influence how morally right your actions are - a bad outcome for a given action can make that action more evil while a good outcome can make it more good (even though you had no way of knowing about those external factors when you acted).  
+                
+--- slide 15 ---
+ 
+                                                3.1.3 – Does Criminal Law Subscribe to Moral Luck?   
+                            Where does Canadian Law fall regarding Moral Luck?  
+     Does the law in Canada act as if only your intent matters, only your results matter, or both matter?  
+     (this is also helpful at determining which ethical principles Canadian society agrees with, since the laws of a society tend to flow from its ethics)  
+      Criminal code      regarding      driving while intoxicated     :  
+     Section 320.14 says   
+     in subsection (1) that you commit an offence if you drive while intoxicated,   
+     in subsection (2) that you commit a further offence if as a result you cause bodily harm, and  
+     in subsection (3) that you commit a further offence if as a result you cause death.  
+     Sections 320.19-320.21 say that   
+     all three carry the same minimum penalty of a $1000 fine, 30 days prison if your second offense, and 120 days prison if a subsequent offense, but  
+     The maximum penalty depends on the outcome:  
+     Driving while intoxicated (no harm or death): 10 years prison  
+     Driving while intoxicated and causing bodily harm: 14 years prison  
+     Driving while intoxicated and causing death: life imprisonment  
+   
+                
+--- slide 16 ---
+ 
+                                                     3.1.3 – Does Criminal Law Subscribe to Moral Luck? #2   
+                              Criminal code      regarding      criminal negligence     :  
+     Section 220 &amp; 221 explain the penalties for criminal negligence (e.g., doing engineering in such a way that “shows wanton or reckless disregard for the lives or safety of other persons”)  
+     No mandatory minimum (unless criminal negligence causing death using a firearm where it’s 4 years imprisonment)  
+     Maximum penalty for criminal negligence causing death: life imprisonment  
+     Maximum penalty for criminal negligence causing bodily harm: 10 years of imprisonment  
+     (no [criminal] penalty for criminal negligence not causing bodily harm or death)  
+                
+--- slide 17 ---
+ 
+                                                Example Quiz Question   
+                                            The belief that the outcomes of your actions are irrelevant in determining whether you acted wrongly is        
+                    a) Consistent with the idea of moral luck.                 
+                    b) Inconsistent with Criminal Code of Canada.                 
+                    c) Inconsistent with the “ought implies can” principle.                 
+          d) None of the above.                
+                
+--- slide 18 ---
+ 
+                                                Example Quiz Question   
+                                            The belief that the outcomes of your actions are irrelevant in determining whether you acted wrongly is        
+                    a) Consistent with the idea of moral luck.                   Answer: False           – Moral luck is the idea that factors outside of your awareness or control can influence how morally right your actions are - a bad outcome for a given action can make that action more evil while a good outcome can make it more good (even though you had no way of knowing about those external factors when you acted).        
+                    b) Inconsistent with Criminal Code of Canada.                   Answer: True           to the extent that the Criminal Code is indeed making a judgement on right &amp; wrong, it definitely has different penalties based on outcomes.        
+                    c) Inconsistent with the “ought implies can” principle.                   Answer: False           – “Ought implies can” holds that you can’t have an obligation to do something that’s impossible for you to do.  If anything, strong buy-in into ought implies can would push you           more           towards saying only the actions (and not their outcomes) matter in determining right &amp; wrong, but either way there is a better answer.        
+          d) None of the above.                  Answer: False           – One of the above is true        
+                
+--- slide 19 ---
+ 
+                                                     3.2 – Classical Ethical Frameworks   
+                            Intro to Classical Ethical Frameworks (AKA “Ethical Theories”)  
+     Ethical frameworks are systems to determine what’s right and wrong  
+     Each has a      founding assumption:      Something they take as true regarding morality, from which they derive an ethical system outlining how we ought to behave (what’s right and what’s wrong)  
+     Ask yourself for each 1) What founding assumption is this based on, and 2) What does it say we should do to resolve ethical dilemmas?  
+    Ethical Theories to Explore:  
+     Divine Command Theory (~10000 B.C.E)  
+     Virtue Ethics (Aristotle, ~350 B.C.E.)  
+     Contractarianism (Hobbes, 1651)  
+     Duty Ethics (Kant, 1785)  
+     Utilitarianism (Mill, 1861)  
+   
+                
+--- slide 20 ---
+ 
+                                                     3.2.0 – Classical Ethical Frameworks   
+                                 Clarification of “ethical framework” meaning “system to determine right and wrong”  
+     Specifically, an      ethical framework      aims to answer   
+     which action is morally right (what      should      we do) and   
+     why it is morally right (how do we      know      it’s right)  
+    Ethical Framework Overview (simplified):  
+                               {5C22544A-7EE6-4342-B048-85BDC9FD1C3A}                                                Ethical Framework  
+           Date of first prominence  
+           Key Figure  
+           What is morally right?  
+           Why?  
+                  Divine Command Theory    
+           ~10000 B.C.E.  
+           Various prophets &amp; religious leaders  
+           What the gods command  
+           Because they command it  
+                  Virtue Ethics   
+           ~350 B.C.E.  
+           Aristotle  
+           What exercises your virtues  
+           It fulfills your function  
+                  Contractarianism  
+           1651  
+           Hobbes  
+           What you agreed to  
+           It’s rational to cooperate  
+                  Duty Ethics  
+           1785  
+           Kant  
+           What’s universalizable  
+           Avoid logical contradictions  
+                  Utilitarianism  
+           1861  
+           Mill  
+           What maximizes utility  
+           We’ll be better off on average  
+                           
+--- slide 21 ---
+ 
+                                                     3.2.1 – Divine Command Theory   
+                                 Divine Command Theory (~10000 B.C.E)  
+     Founding Assumption: The gods determine what’s right  
+     Metaethics Category: Realist absolutist  
+     How to resolve ethical dilemmas:  
+     Do what the gods command  
+    Challenges  
+     How can we determine what the commandments are?  
+     How can we know this is right; e.g.,      is           there a God?  
+     Dealing with prioritizing or ignoring commands, especially ones that appear to conflict or be outdated  
+     The Euthyphro problem  
+                                                               Gobeklitepe     , an 11,600 year old temple in Turkey, as illustrated in 2011 by Italian artist Fernando Baptista for National Geographic,        retrieved from        https://www.turkiyetoday.com/culture/gobekli-tepe-the-worlds-oldest-temple-in-turkiye-rewrites-ancient-history-24347/         
+                                 Disclaimer:      “divine command theory” is not synonymous with “being religious” – lots of religious people don’t follow divine command theory; e.g., Thomas Aquinas proposed a separate theory called “Natural Law Theory”  
+                
+--- slide 22 ---
+ 
+                                                     3.2.1 – Divine Command Theory – Which Commands?   
+                                 e.g., Why shouldn’t you steal?  
+     Divine command theory answer: Because the gods say not to, and that determines what’s right.  
+    Challenge:  
+     Given a big list of conflicting commandments, which ones do you follow?  
+    Picking and choosing?  
+     Problem: divine command theory says you      decide what’s good      by what the gods command, so on what basis do we determine what they command?  
+     If by divine command theory, then our only basis for “good” is “what the gods command”, so we’d need them to tell us which commands are the most good.  
+    Maybe it’s just the wrong set of commandments?  
+     Let’s go right to the source – what if Zeus appears and      tells you the commands directly     ?  
+     What if they’re crazy sounding commands – would you feel they’re      morally right      in this situation or still find them morally dubious?  
+                
+--- slide 23 ---
+ 
+                                                     3.2.1 – Divine Command Theory – The Euthyphro Problem   
+                                 Background to the Euthyphro problem [https://en.wikipedia.org/wiki/Euthyphro]  
+     As-described in Plato’s dialogue      Euthyphro     ,           Socrates posed this dilemma to Euthyphro in 399 B.C.E. outside the archon basileus (something like the high priest of the city state, who oversaw religious rites and trials for homicide).  
+     Essentially, Socrates is preparing to go on trial for corrupting the youth (an instance of      impiety     ), and Euthyphro is preparing to argue a homicide case      against      his own father, who had chained a worker who killed someone else and left the worker to die as retribution for that murder.  Socrates is surprised Euthyphro would argue this case against the wishes of his family who feel the father was in the right for this, but Euthyphro feels its his moral obligation because it’s pious (i.e., what the Gods command).  
+    The Euthyphro problem  
+     Socrates poses the following dilemma [paraphrased]:  
+     1) Does God command it      because      it is morally right     ,      or   
+     2) Is it morally right      because      God commands it?  
+                                                                     A photo of a marble head of Socrates found in the Louvre, which itself is a copy of a now lost bronze head by Lysippus, retrieved from             https://en.wikipedia.org/wiki/Socrates               
+                
+--- slide 24 ---
+ 
+                                                     3.2.1 – Divine Command Theory – The Euthyphro Problem   
+                                 In other words….  
+     Divine command theory says   
+       “the right thing to do is what God commands”  
+     
+    and the dilemma Socrates poses to Euthyphro (“The Euthyphro problem”) asks:  
+     Do you mean that:  
+     1) These things are right anyway, and God’s command is relaying the info about their rightness to us (i.e., it’s not the commanding that      makes      them right),         OR  
+     2) These things are      only      right      because      God has commanded them (i.e., it      is      the      commanding      that      makes them right     )?   
+                
+--- slide 25 ---
+ 
+                                                     3.2.1 – Divine Command Theory – The Euthyphro Problem    
+                                 The Euthyphro problem (or Euthyphro dilemma)  
+     This is a serious problem for divine command theory, since it seems to present a genuine dilemma between two alternatives, neither of which are easy to accept if you subscribe to this theory:  
+     If 1) God commands it      because      it’s morally right              it was right already for some other reason.  
+     This means God      commanding      it doesn’t      decide      morality, just      relays      it – this is a problem for divine command theory because it means there’s some more fundamental reason things are right or wrong  
+     If 2) it’s morally right      because      God commands it: Then      why      does God command it?   
+     If 2a) it’s      because of some reason      (e.g., it produces the greatest happiness for the greatest number of people?), then it sounds like that’s      why      it’s morally right, and we’re back to 1.  
+     If 2b) there’s      no further reason      (“God just commands what God commands”), then we’ve      redefined “     morally right” to mean only “what God commands”.  
+     This is hard to reconcile with any notions we had about “morally right” going into this, or with a thought experiment of God commanding something that      seems      wrong – if you can even      imagine      that something is wrong even though it’s commanded by God, then you must have a different concept for “moral good” than “what God commands”.  
+                
+--- slide 26 ---
+ 
+                                                     3.2.1 – Divine Command Theory – Concluding Thoughts   
+                                 False Dilemma?  
+     Socratees’ challenge in “the Euthyphro problem” is not           a false dilemma for divine command theory (“the morally right thing to do is what God commands”) because      if      divine command theory is true then the two horns of the problem are mutually exclusive and exhaustive:  
+     1) It’s      not      the commanding itself that makes the commands right (they      would      be right anyway)  
+     2) It      is      the commanding itself that makes           the commands right (they      wouldn’t      be right anyway)  
+   
+     However, “false dilemma” is an      in     formal fallacy, so we need the content and context to determine whether it’s a fallacy (it’s not inherently fallacious or not due to its form).    
+     FYI - Theological scholars have argued that at least some forms of the dilemma are false dichotomies (or at least not a problem) when viewed as an argument about theology instead:        https://en.wikipedia.org/wiki/Euthyphro_dilemma        
+     but that’s      not      what we’re doing here – we’re      only      assessing it as a response to divine command theory, where it does suggest we explore other attempts to determine what’s morally right.  
+                
+--- slide 27 ---
+ 
+                                                     3.2.2 – Virtue Ethics   
+                                 Virtue Ethics (Aristotle, ~350 B.C.E.)  
+     Founding Assumption:   
+     There’s a golden medium of every character trait where the trait is a      virtue  
+     If you express that level of the character trait, you’re      being virtuous   
+     Once you possess every virtue, you’re a virtuous person (you’ve achieved      eudaimonia      – human flourishing), and will      instinctively      know and do the morally right thing.  
+     Metaethics Category: Realist relativistic (the morally right action a given virtue suggests depends on the circumstances)  
+     How to resolve ethical dilemmas:  
+     If you’re already virtuous, go with your gut  
+     On your way to becoming virtuous, emulate a moral exemplar (someone who always seems to do the right thing, who’s already virtuous)  
+   
+   
+                
+--- slide 28 ---
+ 
+                                                     3.2.2 – Virtue Ethics   
+                                 Aristotle’s world view  
+     Aristotle believed that everything had a “nature” – something that determined what its function was, what it was supposed to do.  
+     Aristotle also believed a thing was made up of some combination of the 4 elements (earth, fire, wind, and water), but that these didn’t determine its nature – that was built-in.  
+     A thing that is good at fulfilling its function is      virtuous      (which is also      morally      good)  
+     e.g., a virtuous knife is good at cutting,   
+     a virtuous movie is entertaining,   
+     a virtuous keyboard facilitates transmitting keystroke information to the computer  
+    What’s the purpose of a human?  
+     To live a proper life, one filled with pursuit of and achieving human flourishing –      eudaimonia   
+     Eudaimonia is happiness, and Aristotle argues that is the ultimate      moral good      – because it’s the thing we desire for its own sake, rather than in pursuit of other means.  
+     Aristotle further argues that eudaimonia is achieved when we exercise      virtues      – perfect levels of character traits.   
+   
+   
+   
+                
+--- slide 29 ---
+ 
+                                                     3.2.2 – Virtue Ethics   
+                                 Virtuous  
+     Aristotle believed that the      virtuous      level of a character trait (the level that yields eudaimonia when you exercise it) was the golden medium between not enough of it and too much of it  
+   
+   
+   
+   
+   
+   
+   
+     Note: by definition, the virtuous level is the right one, the one that is the right amount of it exercised at the right time in the right place in the right way  
+     Note: it’s not just      having      the character trait that yields eudaimonia, but      exercising it –      you feel good when you get to act the with virtue of bravery, not when you just are brave but aren’t in the context to exercise it.  
+   
+   
+   
+   
+   
+   
+   
+  
+                               {5C22544A-7EE6-4342-B048-85BDC9FD1C3A}                                  Deficit (Bad Trait)  
+           Golden Medium (Virtue)  
+           Excess (Bad Trait)  
+                   Cowardice  
+            Bravery  
+            Recklessness  
+                   Humourless  
+            Witty  
+            Unserious  
+                   Boring  
+            Fun  
+            Crazy  
+                   Never studies  
+            Studies  
+            Only studies  
+                   Selfish  
+            Generous  
+            Self Destructively Generous  
+                           
+--- slide 30 ---
+ 
+                                                     3.2.2 – Virtue Ethics   
+                                 How to become virtuous?  
+     Find someone who already is (a “moral exemplar”), and emulate them  
+     (Aristotle believed we can instinctively recognize these people, even when we’re not yet virtuous ourselves).  
+    Challenges:	  
+     Finding the medium:  On what basis do we determine what the golden medium is?  
+     Is it just the      middle      of the biggest extremes we can think of?  Maybe the middle on a log scale?  
+     Do we need some other ethical framework to determine what the right level is?  
+     Do we truly instinctively know who and what is and isn’t virtuous?  
+     Different people have different opinions of which other people &amp; actions are good people and moral exemplars to follow – how can this be if it’s instinctive?  
+     Is pursuit of eudaimonia really the same as morally good?    
+     Aristotle argues pursuit of eudaimonia is moral good because exercising the virtues requires using rationality, and because rationality is uniquely human, that must be our function.  
+     But is fulfilling function really what we mean by moral good, and is our function necessarily unique?  
+                
+--- slide 31 ---
+ 
+                                                Example Quiz Question   
+                                            The Euthyphro problem is a problem for divine command theory because        
+                    a) It fails to show that God exists.                
+                    b) It makes it very unlikely that God exists, without presenting concrete proof one way or the other                
+                    c) It means either morality under divine command theory is vacuous or based on something else                
+          d) None of the above.                            
+                
+--- slide 32 ---
+ 
+                                                Example Quiz Question   
+                                            The Euthyphro problem is a problem for divine command theory because        
+                    a) It fails to show that God exists.                  Answer: False –           The Euthyphro problem does not have to do with whether God exists        
+                    b) It makes it very unlikely that God exists, without presenting concrete proof one way or the other                  Answer: False –           The Euthyphro problem does not have to do with whether God exists         
+                    c) It means either morality under divine command theory is vacuous or the theory is based on a more fundamental theory.                  Answer: True –           This is essentially the dilemma posed by Socrates in the Euthyphro problem        
+          d) None of the above.                   Answer: False            – One of the above is true.        
+                
+--- slide 33 ---
+ 
+                                                Example Quiz Question   
+                                            Which of the following is           not           a way to act morally according to virtue ethics?        
+                    a) Once you have become a virtuous person, go with what you instinctively feel you should do                
+                    b) Find someone who’s already virtuous and just do what they would do                
+                    c) Act always in the pursuit of a life of Eudaimonia                
+          d) All of the above are ways to act morally according to virtue ethics                
+                
+--- slide 34 ---
+ 
+                                                Example Quiz Question   
+                                            Which of the following is           not           a way to act morally according to virtue ethics?        
+                    a) Once you have become a virtuous person, go with what you instinctively feel you should do                  Answer: False –           This is in line with virtue ethics        
+                    b) Find someone who’s already virtuous and just do what they would do                  Answer: False –           This is in line with virtue ethics’ idea to emulate a moral exemplar        
+                    c) Act always in the pursuit of a life of Eudaimonia                  Answer: False –           This is another equivalent statement of moral-seeking behaviour under virtue ethics        
+          d) All of the above are ways to act morally according to virtue ethics                  Answer: True           – all of the above are         
+                
+--- slide 35 ---
+ 
+                                                     3.2.3 – Contractarianism   
+                            Contractarianism (Hobbes, 1651)  
+     Founding Assumption:   
+     There’s no morality unless we create it – the morality we have is consequence of rational individuals acting in their collective best interest by making agreements.  
+     What’s moral is what follows the social contracts you’ve explicitly or implicitly agreed to.  
+     Metaethics Category:   
+     Mostly realist relativistic - the right action depends on what you’ve agreed to  
+     Partly realist absolutist – universal principle:      don’t violate agreements you’ve freely entered  
+     How to resolve ethical dilemmas:  
+     Follow the rules of the social contracts you’re a part of  
+   
+                
+--- slide 36 ---
+ 
+                                                     3.2.3 – Contractarianism   
+                            Reasoning behind Contractarianism  
+     Consider a world where there’s no rules – is it really that free if you don’t have any security?  
+     No rules is like living in The Purge  
+     If you can’t at all trust that the people around you won’t murder you or steal from you at any moment then you need to put a lot of effort into defending yourself against this  
+     Rational people will figure out life is better they cooperate  
+     If you make mutually beneficial agreements to not kill or rob each other and can trust each other to keep these agreements then you can put all of that effort into better things (like making food &amp; shelter)  
+    Contracts  
+     In law, a “contract” is any legally-enforceable      agreement     .  
+     In contractarianism, legally-enforceable means morally-enforceable: people recognize that breaking the agreement would be morally wrong.  
+   
+                
+--- slide 37 ---
+ 
+                                                     3.2.3 – Contractarianism   
+                            Prisoner’s Dilemma  
+     In other words, the natural state without rules puts people in a      prisoner’s dilemma     : a state where individuals have incentives to be selfish and act in their own short-term best interests, but this gives worse outcomes overall than if they all cooperate.  
+     e.g., consider a state where you and a      neighbour      both grow grapes  
+     Your land grows 1 grapes right now.  You can spend your resources upgrading your farm to grow 3 more grapes, OR can spend them making weapons to attack your      neighbour      (or defend against them attacking)  
+     How many grapes you get depends on where you each focus:  
+   
+   
+   
+   
+   
+   
+     What would a self-interested rational person do in the short vs. long term?  
+   
+                               {F5AB1C69-6EDB-4FF4-983F-18BD219EF322}                                
+            You focus on weapons  
+            You focus on farming  
+                   They focus on weapons  
+            Chaos and fear;  
+     You both get 1 grapes  
+            They rob you;  
+     You get 0 and they get 5  
+                   They focus on farming  
+            You rob them;  
+     You get 5 and they get 0  
+            Cooperation:        You both get 4 grapes  
+                           
+--- slide 38 ---
+ 
+                                                     3.2.3 – Contractarianism   
+                            Prisoner’s Dilemma  
+     Contractarianism makes the case that humans aren’t just short-term but long-term rational, and have morality as an incentive to both make and keep agreements that further our long-term collective best interests  
+     In other words, we recognize that we’re all better off if we can focus on farming, so make agreements to not attack each other (“contracts”), and feel moral outrage for individuals that violate agreements they freely made  
+   
+   
+                         {F5AB1C69-6EDB-4FF4-983F-18BD219EF322}                                
+            You focus on weapons  
+            You focus on farming  
+                   They focus on weapons  
+            Chaos and fear;  
+     You both get 1 grapes  
+            They rob you;  
+     You get 0 and they get 5  
+                   They focus on farming  
+            You rob them;  
+     You get 5 and they get 0  
+            Cooperation:        You both get 4 grapes  
+                           
+--- slide 39 ---
+ 
+                                                     3.2.3 – Contractarianism   
+                            Explicit &amp; Implicit Contracts  
+     Explicit agreement: one you agreed to by saying so (verbally or in writing)  
+     Implicit agreement: one you didn’t explicitly agree to, but are still expected to follow by your circumstances &amp; behaviour.  
+     e.g., If you were born in Canada you never agreed to Canadian laws but are still implicitly expected to follow them (since you continue to live in Canada and benefit from the society)  
+     If you immigrated to Canada and became a citizen then the laws of Canada would be contracts you explicitly agreed to by taking the        Oath of Citizenship     :  
+     I swear (or affirm), that I will be faithful and bear true allegiance to His Majesty King Charles the Third, King of Canada, His Heirs and Successors,   
+     And that I will faithfully observe the laws of Canada including the Constitution, which recognizes and affirms the Aboriginal and treaty rights of First Nations, Inuit and Métis peoples,  
+     And fulfil my duties as a Canadian citizen.   
+   
+   
+                
+--- slide 40 ---
+ 
+                                                     3.2.3 – Contractarianism   
+                            Resolving Dilemmas with Contractarianism  
+     Keep the social contract - Violating agreements you’ve freely entered is morally wrong  
+     Slavery is never allowed because slaves didn’t [freely] agree to it  
+     We have incentives to move the social contract over time towards what will make us better off in the long run (but until we do change that contract, the moral rule is to follow the agreement we currently have, whatever that is)  
+    Challenges to Contractarianism as an Ethical Framework  
+     Besides keeping the agreement we have, contractarianism doesn’t say much about what’s right and wrong in places where we don’t have an agreement yet  
+     Contractarianism suggests that what’s morally right depends on the society at the time; sometimes this is troubling – e.g., societies have had unequal rights on the basis of race, capital punishment, war, and human sacrifice – were these really morally right under the circumstances?  
+     Because contractarianism isn’t great at resolving moral dilemmas      between      societies, some have looked for more universal rules  
+                
+--- slide 41 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                            Duty Ethics (Kant, 1785)  
+     Founding Assumption:   
+     An action is only moral if it’s      universalizable      – if it’s a      categorical imperative     : an action that’s always morally right in any context.  
+     Metaethics Category: Realist absolutist  
+     How to resolve ethical dilemmas:  
+     You have a moral duty to obey the categorical imperatives, in particular:  
+     1. Acting only in a way that you’d want anyone to always act in a similar situation, and  
+     2. Always treating people as an end, and never as a mere means.  
+   
+                
+--- slide 42 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                                 Immanuel Kant (1724-1804)  
+     Kant was a Prussian (i.e., German) who was born and spent his entire life in Königsberg (city in Prussia at the time that today is Kaliningrad in the Russian exclave of Kaliningrad Oblast).  
+     Kant’s ethical theory is formally called “deontology” (literally “study of duty”), and informally called “duty ethics”  
+     Kant, like Hobbes, believed rationality (and not religion) was the basis for morality, but they believed it in different senses:  
+     Hobbes – rational people in pursuit of their own self-interest will create and keep contracts  
+     Kant – you can rationally derive what is right and wrong in an absolute sense, in the same way as you can derive mathematical laws   
+                                                                                Portrait of Kant in 1768 retrieved from        https://en.wikipedia.org/wiki/Immanuel_Kant        
+                
+--- slide 43 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                                 Someone you could set your watch to  
+     The other moral frameworks we’re presenting are really the work of multiple people across centuries or millennia (the Virtue Ethics we presented wasn’t just Aristotle, but with modern additions; Contractarianism as-presented wasn’t just Hobbes, but with extra work from modern understandings of Contracts and the Prisoner’s Dilemma, Utilitarianism we’ll see next has modern work but strong roots in ancient Greece)  
+     Duty Ethics is really all Kant – guy was a legend.  
+   
+                                                                                Portrait of Kant in 1768 retrieved from        https://en.wikipedia.org/wiki/Immanuel_Kant        
+                                                                                                                                                                                                      Kant was the kind of guy who would wake up at 5 every morning, write for 3 hours, then lecture at the same university, have lunch at the same restaurant, go for a long walk in the same park, then have dinner with the same friend and go to bed by 10 every day for 40 years!  Kant lived an hour from the sea but never saw it – he was too busy being productive!  
+   
+                
+--- slide 44 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                                 Imperatives  
+     Imperative = duty to do some action;   
+     i.e., an imperative is a statement that an action is necessary  
+     Two kinds of imperatives (according to Kant)  
+     Hypothetical Imperative      – thing you should do      if      you want a certain outcome.  
+     Categorical Imperative      – thing you (and everyone else in a similar circumstance) has an      absolute moral obligation      to do (or refrain from)  
+                
+--- slide 45 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                                 Categorical Imperatives  
+     (things you (and everyone else in a similar circumstance) has an absolute moral obligation to do (or refrain from))  
+     Kant made multiple formulations of the categorical imperative, and we’ll focus on the first two because they’re arguably the most influential.  Here they are in a close translation to the original German from Immanuel Kant’s      Groundwork on the Metaphysics of Morals     :  
+       	     1.	Act only according to that maxim whereby you can at the same time will that it should become a universal law.  
+       	2.	Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end.  
+     
+       Note: the first vs. second (vs. third) formulations of the Categorical Imperative are all intended by Kant to be the same thing or at least follow from each other, but modern philosophers typically see them as actually saying different things, so it’ll be helpful for us to treat them that way too.  
+                
+--- slide 46 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                               Kant’s First Formulation of the Categorical Imperative:      Universalizability  
+       Act only according to that maxim whereby you can at the same time will that it should         become a universal law.  
+     
+    Understanding the first formulation of the categorical imperative  
+     For Kant, the word “maxim” means “intent”.  
+     Though Kant disagreed, the first formulation has been criticized(?) as being a rephrasing of the “golden rule” –      do unto others as you would have them do unto you     .    
+     This has a point, since the first rule asks you to consider whether you’d be OK with the action if someone did it to you.    
+     More broadly though, it asks you to consider what      society      would be like if everyone acted this way all the time in that circumstance.  
+     e.g., Can you steal food from the cafeteria if you’re hungry?  
+     Well, what if they’re hungry too and steal your food?  If everyone stole food from the cafeteria then it would go out of business and we wouldn’t be able to have a cafeteria.  Therefore, stealing isn’t “     universalizable     ” – you can’t extend it to be a universal rule without getting to a      contradiction     .   
+     
+                
+--- slide 47 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                               Kant’s First Formulation of the Categorical Imperative:      Universalizability  
+       Act only according to that maxim whereby you can at the same time will that it should         become a universal law.  
+     
+    Understanding the first formulation of the categorical imperative  
+     Paraphrase: 1.      Act only in a way that you’d want anyone to always act in a similar situation  
+     Sometimes it’s tough to understand how much we should keep the “situation” we’re in intact when universalizing.    
+     e.g., Kant argued that “imprisoning people who commit crimes” could be universalizable without having to extend it to “imprisoning people” being a universal law.  
+     To help with this, it’s useful to go to Kant’s second formulation of the categorical imperative.   
+     
+                
+--- slide 48 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                               Kant’s Second Formulation of the Categorical Imperative:      Never as a Mere Means  
+       Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end.  
+     
+    Understanding the second formulation of the categorical imperative  
+     End – what you want, your goal.  
+     Means – method by which you get the end; you don’t      want      the means, you just do it to get to the end.  
+     Using someone      as a means      = for some purpose, in pursuit of an end  
+     This can be OK by the second formulation  
+     e.g., you’re using me as a      means      to your ends of understanding Kant and getting a degree,   
+     and I’m using you as a      means      to help society and get paid.    
+     This is fine because we both agree to it (or at least both would or could agree to it).  
+     Using someone as a      mere means      = in a way they      couldn’t in principle consent to  
+     This is wrong by the second formulation  
+                
+--- slide 49 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                               Kant’s Second Formulation of the Categorical Imperative:      Never as a Mere Means  
+       Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end.  
+     
+    Understanding the second formulation of the categorical imperative  
+     Using someone as a      mere means      = in a way they      couldn’t in principle consent to  
+     This is wrong by the second formulation  
+     e.g.,      deception     :   
+     when you lie to someone, they act in a way that resulted from the deception, and couldn’t possibly have agreed to this since they wouldn’t have acted that way if they agreed.    
+     This is what Kant means by “couldn’t in principle consent to” – not that they      didn’t agree     , but more that they      couldn’t possibly agree      without creating a contradiction.  
+                
+--- slide 50 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                               Kant’s Second Formulation of the Categorical Imperative:      Never as a Mere Means  
+       Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end.  
+     
+    Understanding the second formulation of the categorical imperative  
+     Using someone as a      mere means      = in a way they      couldn’t in principle consent to  
+     This is wrong by the second formulation  
+     e.g.,      theft  
+     If you steal something from someone, then it’s impossible for them to consent to the theft –   
+     not just because you took their things without asking them, but   
+     because if you      did      ask them and they      did      consent it, it wouldn’t      be      theft;   
+     “theft” implies they don’t consent to you taking their things, so always creates this contradiction in consent that violates the second formulation of the categorical imperative by using them as a mere means – in a way they can’t possibly consent to.  
+                
+--- slide 51 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                               Kant’s Second Formulation of the Categorical Imperative:      Never as a Mere Means  
+       Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end.  
+     
+    Understanding the second formulation of the categorical imperative  
+     What do you think Kant means by “whether in your own person or in the person of any other”?  
+                
+--- slide 52 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                               Kant’s Second Formulation of the Categorical Imperative:      Never as a Mere Means  
+       Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end.  
+     
+    Understanding the second formulation of the categorical imperative  
+     What do you think Kant means by “whether in your own person or in the person of any other”?  
+     Kant is saying these rules don’t just apply to how you treat other people, but how you treat      yourself  
+     By duty ethics, it’s just as      immoral      to help someone else get blackout drunk and blow off a test as it is to do this to yourself.  
+     In other words, you have moral obligations to treat yourself well; in a way that doesn’t create contradictions or violate universality.  
+                
+--- slide 53 ---
+ 
+                                                     3.2.4 – Duty Ethics (Deontology)   
+                                 Problems with Duty Ethics  
+     Duty ethics is extremely rigid, and lists things as the right action based only on the action itself; i.e., the intent of the person doing the action, with no regard for the specific circumstances or the likely outcome.  
+     This rigidness and disregard for circumstances often gives results that people find morally wrong when it resolves moral dilemmas involving other people who are      not      acting ethically  
+     e.g., what should you say if a murderer asks where your friend is so they can murder them?  
+     This problem was posed to Kant while he was still alive to answer it, and Kant agreed that deontology argues that even in this situation you can’t deceive the murderer; you can’t lie to them.  
+     (It does say you’re allowed to refuse to answer, but even if the murderer forces you to answer, lying isn’t the morally right option)  
+     What if a terrorist is engaged in a mass shooting and a police officer shoots and kills them – did this police officer do the morally right thing or, like duty ethics, is it      never      OK to kill because it’s not universalizable?  
+     Perhaps the circumstances      can      influence what the right action is, which leads us to...  
+                
+--- slide 54 ---
+ 
+                                                     3.2.4 – Utilitarianism	   
+                            Utilitarianism (Mill, 1861)  
+     Founding Assumption:   
+     Only the outcomes matter, not the actual actions or intent.  
+     The most morally right actions are the ones that create the most utility (i.e., happiness)  
+     Metaethics Category: Realist relativistic (the morally right action depends on the outcome it will produce in the circumstance)  
+     How to resolve ethical dilemmas:  
+     Determine what will produce the best outcome, and do that  
+   
+                
+--- slide 55 ---
+ 
+                                                     3.2.4 – Utilitarianism	   
+                            Classical Utilitarianism  
+     Utilitarianism by Mill (and later contributors) builds on the work of many others, arguably ancient Greeks as well (e.g., Aristotle’s view that Eudaimonia was the highest human good)  
+     One particularly notable contributor prior to Mill was Jeremy Bentham, who in 1780 wrote      An Introduction to the Principles of Morals and Legislation,      in which he opens with a statement of the      principle of utility     , saying   
+     “By the principle of utility is meant that principle which approves or disapproves of every action whatsoever according to the tendency it appears to have to augment or diminish the happiness of the party whose interest is in question: or, what is the same thing in other words to promote or to oppose that happiness. I say of every action whatsoever, and therefore not only of every action of a private individual, but of every measure of government.”  
+     In other words, Bentham’s principle of utility states that:  
+     The moral goodness of an action equals the amount it increases utility (i.e., the      net      amount of happiness it creates for everyone.)  
+     (Mill clarified that it’s not just      whether      it creates happiness for someone, but      how much      happiness it creates for them; i.e., what’s the      quality      of that happiness?)   
+   
+                
+--- slide 56 ---
+ 
+                                                     3.2.4 – Utilitarianism	   
+                            Utilitarianism Interpretation  
+     Note that utilitarianism doesn’t treat you as special, so to help you get outside your personal bias for your own happiness above others’, proponents suggest you make your decision from the perspective of an uninterested spectator:  
+     If you were advising a stranger about what the morally right thing to do was on the principle of utility (and the outcome wouldn’t impact you either way), what would you tell them?  
+     Sometimes actions proposed by utilitarianism can seem risky and morally questionable; e.g., the sheriff example:  
+     Suppose the town is convinced that Steve is a dirty arsonist murderer and is about to riot if he’s not executed.  Steve has no family or job, and isn’t even a very nice person.  Should you, the Sheriff frame Steve and execute him even though you know for a fact that he’s innocent and it was an accident caused by the deceased victim himself?  
+   
+                
+--- slide 57 ---
+ 
+                                                     3.2.4 – Utilitarianism	   
+                            Act vs. Rule Utilitarianism  
+     What we’ve been talking about is      act utilitarianism:   
+     always take the      action      that maximizes utility  
+     If you’re uncomfortable with the suggested outcome from act utilitarianism, you might   
+     take a broader view (is it still the best outcome if we look at a longer timeframe?),   
+     take a more risk averse view (is it still the best action if we want to guarantee the least bad outcome we can?  i.e., if you judge every action by the worst outcome it could result in rather than by the sum of the product of its outcomes’ utility and their probabilities), or  
+     abandon act utilitarianism in      favour      of      rule utilitarianism  
+     Rule Utilitarianism:      the right action is the one that follows a set of rules for society which should generally lead to the best outcome.  
+     Rule utilitarianism is like contractarianism except that you have an ethical duty to re-discover and/or re-evaluate the set of rules for moral      behaviour      in advance of each action you take instead of go with what we’ve agreed on at the time.  
+   
+                
+--- slide 58 ---
+ 
+                                                     3.2.4 – Utilitarianism	   
+                            [Act] Utilitarianism vs. Duty Ethics  
+     In many ways, [act] utilitarianism and duty ethics are antitheses of each other  
+   
+                               {5C22544A-7EE6-4342-B048-85BDC9FD1C3A}                            Duty Ethics  
+            Act Utilitarianism  
+                   Only your intent matters, not your outcome  
+            Only your outcome matters, not your intent  
+                   You don’t always have an obligation to act  
+            You always have an obligation to act to produce the best outcome – even right now  
+                   The specifics of the situation you’re in is irrelevant – moral actions must be universalizable  
+            The situation matters – any action can be morally good or bad in the right circumstances  
+                           
+--- slide 59 ---
+ 
+                                                     3.2.4 – Utilitarianism	   
+                            [Act] Utilitarianism vs. Duty Ethics - Examples  
+     In many ways, [act] utilitarianism and duty ethics are antitheses of each other  
+   
+                               {5C22544A-7EE6-4342-B048-85BDC9FD1C3A}                                          Duty Ethics  
+          
+            Act Utilitarianism  
+          
+                   Only your intent matters, not your outcome  
+            Driving drunk is never OK  
+            Only your outcome matters, not your intent  
+            Driving drunk is only wrong if you’ll reduce utility  
+                   You don’t always have an obligation to act  
+            You can listen to this and improve yourself   
+            You always have an obligation to act to produce the best outcome – even right now  
+            If you can create more utility by going out and volunteering right now, then you must!  
+                   The specifics of the situation you’re in is irrelevant – moral actions must be universalizable  
+            It’s wrong to kill a murderer to save lives  
+            The situation matters – any action can be morally good or bad in the right circumstances  
+            It’s right to kill a         murderer to save lives  
+                           
+--- slide 60 ---
+ 
+                                                Example Quiz Question   
+                                            Which of the following is a problem for accepting contractarianism as an ethical framework?        
+                    a) Citizens don’t explicitly agree to the laws of the land                           
+                    b) Rational individuals acting in their short-term best-interests will often choose outcomes that lead to defection                
+                    c) There’s no basis for judging the laws that a society’s members have freely agreed to                
+          d) None of the above                
+                
+--- slide 61 ---
+ 
+                                                Example Quiz Question   
+                                            Which of the following is a problem for accepting contractarianism as an ethical framework?        
+                    a) Citizens don’t explicitly agree to the laws of the land                             Answer: False           – Though true, this isn’t a problem for the framework        
+                    b) Rational individuals acting in their short-term best-interests will often choose outcomes that lead to defection                  Answer: False           – Though true, this isn’t a problem for the framework         
+                    c) There’s no basis for judging the laws that a society’s members have freely agreed to                  Answer: True           – This means contractarianism is a highly subjective theory, very far into moral relativism        
+          d) None of the above                  Answer: False           – One of these is a problem for accepting contractarianism as an ethical framework.        
+                
+--- slide 62 ---
+ 
+                                                Example Quiz Question   
+                                            Which of the following is           not           a formulation of Kant’s categorical imperatives?        
+                    a) Act only in such a way that you would want it to become a universal law.                
+                    b) Treat humanity always as an end, and never as a mere means.                
+                    c) Act in such a way that your intentions will lead to an outcome of maximum good for the maximum number                
+          d) All of the above are formulations of Kant’s categorical imperatives                
+                
+--- slide 63 ---
+ 
+                                                Example Quiz Question   
+                                            Which of the following is           not           a formulation of Kant’s categorical imperatives?        
+                    a) Act only in such a way that you would want it to become a universal law.                  Answer: False –           This is a paraphrase of the first formulation        
+                    b) Treat humanity always as an end, and never as a mere means.                  Answer: False –           This is a paraphrase of the second formulation        
+                    c) Act in such a way that your intentions will lead to an outcome of maximum good for the maximum number                  Answer: True –           This is a formulation of utilitarianism, in many ways the antithesis of Kant’s categorical imperatives        
+          d) All of the above are formulations of Kant’s categorical imperatives                  Answer: False           – one of the above is not        
+                
+--- slide 64 ---
+ 
+                                                Example Quiz Question   
+                                            A police officer killing a criminal in order to save a good person’s life, in a way that violates the police code of conduct would be:        
+                    a) Consistent with Duty Ethics, but not Utilitarianism or Contractarianism                
+                    b) Consistent with Utilitarianism, but not Duty Ethics or Contractarianism                
+                    c) Consistent with Utilitarianism and Duty Ethics, but not Contractarianism                
+          d) None of the above                
+                
+--- slide 65 ---
+ 
+                                                Example Quiz Question   
+                                            A police officer killing a criminal in order to save a good person’s life, in a way that violates the police code of conduct would be:        
+                    a) Consistent with Duty Ethics, but not Utilitarianism or Contractarianism                  Answer: False –           False – Duty ethics can’t universalize killing so it is not a moral action, even where for a good outcome        
+                    b) Consistent with Utilitarianism, but not Duty Ethics or Contractarianism                  Answer: True –           This action trades a bad person’s life for a good person’s, but kills and breaks the police rules        
+                    c) Consistent with Utilitarianism and Duty Ethics, but not Contractarianism                  Answer: False –           False – Duty ethics can’t universalize killing so it is not a moral action, even where for a good outcome        
+          d) None of the above                  Answer: False           – one of the above is true        
+                
+--- slide 66 ---
+ 
+                                                Example Quiz Question   
+                                            In attempting to fulfill her duty to the public welfare, engineer Amy programs an autonomous car to sacrifice its passenger to save a group of pedestrians in an unavoidable accident situation.  Amy is personally morally conflicted about exercising her duty in this way, and isn’t sure it will make society better off in the long run, but in a recent referendum the public voted with a strong majority that they want this to be how a self-driving car behaves under the circumstances, and it was subsequently passed into law.  Amy is acting most in line with:        
+                    a) Virtue Ethics                
+                    b) Duty Ethics                
+                    c) Utilitarianism                
+                 d) Contractarianism                
+                
+--- slide 67 ---
+ 
+                                                Example Quiz Question   
+                                            In attempting to fulfill her duty to the public welfare, engineer Amy programs an autonomous car to sacrifice its passenger to save a group of pedestrians in an unavoidable accident situation.  Amy is personally morally conflicted about exercising her duty in this way, and isn’t sure it will make society better off in the long run, but in a recent referendum the public voted with a strong majority that they want this to be how a self-driving car behaves under the circumstances, and it was subsequently passed into law.  Amy is acting most in line with:        
+                    a) Virtue Ethics                  Answer: False           – Virtue ethics argues you should act morally by being virtuous and going with your gut (which it phrases as equivalent to pursuing Eudaimonia), or by following a moral exemplar.        
+                    b) Duty Ethics                  Answer: False           – Duty ethics (i.e., Kantianism, or deontology) considers killing as always immoral because it’s not universalizable and treats people as mere means.        
+                    c) Utilitarianism                  Answer: False           – Amy’s logic here is not outcome focused, but following the social contract        
+                 d) Contractarianism                  Answer: True           – Amy’s reasoning is in line with following the agreements society has made, i.e., in the referendum.        
+                
+--- slide 68 ---
+ 
+                                                     3.3 –      Reasoning Ethically in Professional Engineering Contexts     	   
+                            Recap:  
+     There are different ethical theories suggesting how we should behave  
+     Some of the greatest thinkers in history have devoted their career to this problem, but   
+     they disagree with each other on what’s morally right, and   
+     there      isn’t      an absolute consensus on morality           
+       Society        does        follow contractarianism, but that’s by definition so isn’t helpful at determining whether society is right to do this.  
+       Society’s laws don’t strictly follow duty ethics or utilitarianism – we care about the intent and the outcome, the consequences and the action, and do give weight to the situation   
+     So what should you do???  
+   
+                
+--- slide 69 ---
+ 
+                                                     3.3 –      Reasoning Ethically in Professional Engineering Contexts     	   
+                            Moral Development  
+     Kohlberg’s stages of moral development – how do children understand morality differently as they grow into adults?  
+     Stage 1: Something’s only right if it avoids punishment – if you won’t get caught, it’s OK!  
+     Stage 2: Something’s wrong if it breaks the law (even if you won’t get caught), so obey the law!  
+     Stage 3: Something’s wrong if it violates universal ethical principles (even if it obeys the law)  
+  
+    The Stage 2 vs. Stage 3:  
+     Stage 3 is what we’d like people to get to ideally, but it’s a lot of work; a key advantage of stage 2 thinking (e.g., working in a framework like divine command theory) is it’s pretty easy to know what to do – just follow these rules and you’re being good!  
+     Realizing this, societies create rules for      behaviour      by synthesizing right &amp; wrong from Stage 3 thinking  
+     This lets you do Stage 2      behaviour      (“follow the rules”) but achieve outcomes that are similar to Stage 3 (synthesis of universal ethical principles)  
+                
+--- slide 70 ---
+ 
+                                                     3.3 –      Reasoning Ethically in Professional Engineering Contexts     	   
+                            Kohlberg’s stages of moral development  
+     Stage 1: Something’s only right if it avoids punishment – if you won’t get caught, it’s OK!  
+     Stage 2: Something’s wrong if it breaks the law (even if you won’t get caught), so obey the law!  
+     Stage 3: Something’s wrong if it violates universal ethical principles (even if it obeys the law)  
+  
+    Resolving Ethical Dilemmas in Engineering  
+     Specifically, engineers in Ontario are bound to follow      two      ethical documents:  
+     Don’t commit “professional misconduct”, as defined in R72.2, AND  
+     Act in a way that’s consistent with the Code of Ethics, R77.  
+     These are formed on the basis of the universal ethical principles we’ve been discussing (Stage 3 thinking), but distill them into less ambiguous rules for ethical      behaviour      in typical engineering contexts, so that you can achieve ethical outcomes with Stage 2 “follow-the-rules” thinking  
+     We’ll begin our exploration explore these documents next week  
+                

@@ -1,0 +1,597 @@
+--- slide 1 ---
+ 
+                                             ENG 4A03 – Ethics, Equity, and Law in Engineering       
+  
+                                   L07 – Ethics, Equity, and Law in Engineering            7.1	The Canadian Legal System          7.2	Branches of Law and Types of Liability     
+      7.3	The Charter            7.4	Equality and Equity        
+                
+--- slide 2 ---
+ 
+                                                  7.1 The Structure of the Canadian Legal System   
+                              Common vs. Civil Law Jurisdictions  
+       Canada has a “Common Law Legal System”, meaning that it includes judge-made “common law” as part of its law (alongside government-made statute law).  
+     Common Law legal system:  
+     Legislation (written law)  
+     Statutes (written law passed by government directly; i.e., “Acts”)  
+     Regulations (written law not passed by government, but empowered by associated statute)  
+     Common Law (precedent; judge-made law)  
+     developed when     ever judges make decisions on cases  
+     is an example of the division of power between the legislative, executive, and judicial branches of government   
+                
+--- slide 3 ---
+ 
+                                                  7.1 The Structure of the Canadian Legal System   
+                              Common vs. Civil Law Jurisdictions  
+       Common Law legal systems exist in most places which were formerly part of the British Empire  
+       “Common Law” originally referred to a common collection of laws after a standardization of laws from local regions but today refers to        th       e precedent law feature of this legal system   
+                                                                                                                                                                                                                                                       In contrast “Civil Law legal systems” don’t empower judges to make decisions on any basis other than statute  
+       rather than interpreting and developing the law, magistrates in a civil law system serve the role of prosecutor, defense, and judge all in one.  
+       Quebec uses a mixed system, following a civil law system at the provincial level but a common law one for federal jurisdiction.   
+                                   https://en.wikipedia.org/wiki/Common_law#/media/File:Map_of_the_Legal_systems_of_the_world_(en).png        
+                
+--- slide 4 ---
+ 
+                                                  7.1 The Structure of the Canadian Legal System   
+                              The Constitution  
+       The British North America Act (1867), which was renamed as The Constitution Act (1867) by The Constitution Act (1982), which updated &amp; replaced it, establishes a         division of powers        between the federal and provincial governments  
+   
+                                                                                                                                                                                                          Federal Authority:  
+                                                                                                                                                                                                          Provincial Authority:  
+                                                                                                                                                                                                        Trade &amp; Commerce  
+       Taxation  
+       Postal Service  
+       Census &amp; Statistics  
+       Defence  
+       Navigation &amp; Shipping  
+       Currency &amp; Coinage  
+       Banking &amp; Money  
+     Quarantine  
+     Fisheries  
+     Weights&amp; Measures  
+     Patents &amp; Copyright  
+     Indians &amp; Reserves  
+     Citizenship  
+     Marriage &amp; Divorce  
+     Criminal Law  
+     Penitentiaries  
+                                                                                                                                                                                                        Direct Provincial Taxation  
+     Prisons  
+     Hospitals  
+     Municipalities  
+     Formalization of Marriage  
+     Property &amp; Civil Rights  
+     Education  
+     Incorporation of Companies  
+     Natural Resources  
+     “Matters of a merely local or private nature”  
+                
+--- slide 5 ---
+ 
+                                                  7.1 The Structure of the Canadian Legal System   
+                              Division of Powers – tricky points  
+       Some jurisdictional areas        can be tricky.  e.g., does the federal government have authority if the trade is purely located within one province or is this “of a merely local nature”?  
+       In a common law legal system, this question is answered by the courts:  
+       Int       erprovincial        or international transport is federal, but t     rade      within one province is provincial  
+     Example:  
+     Who’s responsible for environmental law?  
+     Usual     ly      it comes under local works &amp; undertakings (provincial), but some areas are federal jurisdiction (e.g., if environmental impact is on all of Canada, or falls under criminal law powers)  
+     What if there are federal and provincial laws that both have jurisdiction?  
+     If possible, follow both  
+     If not possible, the federal one takes precedence through the      principle of paramountcy      (i.e., the “rule of federal supremacy”)  
+                
+--- slide 6 ---
+ 
+                                                  7.1 The Structure of the Canadian Legal System   
+                              Levels of Courts (big picture view)  
+       Trial Courts   
+       Local jurisdiction  
+       Care about        facts        – “what happened?”  
+       Make decisions consistent with established laws  
+       Can        create precedent, but it’s not the focus – will attempt to do what’s        fair       , and sometimes this makes precedent.  
+       Appeals Courts  
+       Province-wide jurisdiction  
+       Care about        process        – “given the facts        established at trial, what should the decision have been?”  
+     Make more powerful precedent than trial courts  
+     The Supreme Court  
+     Final appeals court – makes most powerful precedent  
+                
+--- slide 7 ---
+ 
+                                                Example Quiz Question  
+                            A fibre-optic engineer designs and installs data cables that connect multiple provinces across Canada. Which level of government has primary jurisdiction over this type of work?  
+     a) Provincial, because the cables are located within individual provinces.      
+   
+     b) Federal, because interprovincial communication and transport fall under federal jurisdiction.      
+   
+     c) Municipal, because the installation requires local permits.      
+   
+     d) Shared equally between municipalities and engineering associations.           
+                
+--- slide 8 ---
+ 
+                                                Example Quiz Question  
+                            A fibre-optic engineer designs and installs data cables that connect multiple provinces across Canada. Which level of government has primary jurisdiction over this type of work?  
+     a) Provincial, because the cables are located within individual provinces.        Answer: False      – While the cables run through provinces, the activity is interprovincial in nature.  
+   
+     b) Federal, because interprovincial communication and transport fall under federal jurisdiction.        Answer: True      – Telecommunications and interprovincial infrastructure are matters of federal authority.  
+   
+     c) Municipal, because the installation requires local permits.        Answer: False      – Municipalities regulate local permits but not constitutional jurisdiction.  
+   
+     d) Shared equally between municipalities and engineering associations.        Answer: False      – Jurisdiction is constitutionally divided between federal and provincial governments, not municipalities or professional bodies.        
+                
+--- slide 9 ---
+ 
+                                                Example Quiz Question  
+                            Which statement best reflects the different focuses of trial courts, appeal courts, and the Supreme Court in Canada?  
+     a) Trial courts focus on process, appeal courts on facts, and the Supreme Court on new evidence.      
+   
+   
+     b) Trial courts decide what happened, appeal courts decide if the process was correct, and the Supreme Court creates binding national precedent.      
+   
+   
+     c) All levels of court perform the same role but with different judges.      
+   
+     d) Appeal courts and the Supreme Court both re-try cases to ensure fairness.      
+          
+                
+--- slide 10 ---
+ 
+                                                Example Quiz Question  
+                            Which statement best reflects the different focuses of trial courts, appeal courts, and the Supreme Court in Canada?  
+     a) Trial courts focus on process, appeal courts on facts, and the Supreme Court on new evidence.        Answer: False      – Trial courts determine facts, appeal courts review legal process, and the Supreme Court handles final appeals.  
+   
+     b) Trial courts decide what happened, appeal courts decide if the process was correct, and the Supreme Court creates binding national precedent.        Answer: True      – Trial courts assess facts, appeal courts review procedure and law, and the Supreme Court’s rulings create the most powerful precedent.  
+   
+     c) All levels of court perform the same role but with different judges.        Answer: False      – Each level has distinct responsibilities and authority.  
+   
+     d) Appeal courts and the Supreme Court both re-try cases to ensure fairness.        Answer: False      – Appeal courts review process and interpretation, not re-try cases.        
+                
+--- slide 11 ---
+ 
+                                                  7.2	Branches of Law   
+                              Branches of Law (within the Canadian System)  
+       Public Law  
+       Government Imposing Rules on individuals (crown vs. you)  
+       e.g.,   
+       criminal law,   
+       Rules in the professional engineer’s act for when you need        a licence     
+       Private Law  
+     Disputes between parties who aren’t government  
+     e.g.,   
+     Suing via breach of contract or tort  
+     Discipline process between PEO and you  
+       Note: Private law is also referred to as        “civil law”, but this is a different use of the term than with “Civil Law Legal Systems” – private law still makes use of significant precedent, as we’ll see in the following weeks.   
+                
+--- slide 12 ---
+ 
+                                                  7.2	Branches of Law   
+                              Burden of Proof (Normal Liability)  
+       Criminal Law  
+            Prosecutors in a criminal case must prove             beyond a reasonable doubt             that both:  
+            the defendant did the thing (the             actus reus             – guilty act            )                         and   
+            did it knowing they were committing a crime in the process (had             mens             rea             – guilty mind            ).  
+       Private Law  
+            Instead of “beyond a reasonable doubt” the burden of proof is only             on the balance of probabilities                         (i.e., more likely than not)  
+                
+--- slide 13 ---
+ 
+                                                  7.2	Branches of Law   
+                              Normal Liability  
+            Criminal Law: Prosecutor must prove [beyond a reasonable doubt] you did the thing and had guilty mind  
+            Private Law: Plaintiff must prove [on the balance of probabilities] you’re liable (i.e., if Tort Law, that you owed a duty of care, breached it, and this caused injury to the plaintiff)  
+           Strict Liability  
+            Prosecutor (or plaintiff) must only prove (to the degree needed) that you did the thing  
+            ...but you aren’t guilty (or liable) if you can show that you exercised due diligence  
+            Applies to most regulatory offenses (ignorance is no excuse!)  
+           Absolute Liability  
+            Just like strict liability except that there’s no defence from due diligence – even if you could show you exercised due diligence, you’d still be guilty.  
+            Can apply only to smaller offenses without jail time as a penalty (e.g., running a red light)  
+                
+--- slide 14 ---
+ 
+                                                Example Quiz Question  
+                                  How does common law primarily develop in Canada's legal system?       
+          a) Through parliamentary votes only.                
+          b) Through judicial decisions and precedents.                
+          c) Through municipal bylaws.               
+          d) Through professional association regulations.                
+                
+--- slide 15 ---
+ 
+                                                Example Quiz Question  
+                                  How does common law primarily develop in Canada's legal system?       
+          a) Through parliamentary votes only.                  Answer: False           – Parliamentary votes create statutes, not common law.       
+        
+          b) Through judicial decisions and precedents.                  Answer: True           – Common law evolves through court decisions that establish precedents, which future cases must follow. This is particularly relevant for engineering liability cases.       
+        
+          c) Through municipal bylaws.                 Answer:           False                     – Municipal bylaws are dependent on provincial and federal law.       
+        
+          d) Through professional association regulations.                  Answer: False           – Professional regulations must comply with common law principles, not create them.        
+                
+--- slide 16 ---
+ 
+                                                Example Quiz Question  
+                            Following the 2014 Mount Polley tailings dam failure in British Columbia, investigations noted that the mining company could face penalties even without intent, because environmental laws impose liability for spills or releases regardless of fault, unless due diligence can be proven. Which type of liability is this?  
+     a) Strict liability   
+     
+   
+     b) Absolute liability      
+   
+     c) Criminal liability      
+   
+     d) Civil liability      
+                
+--- slide 17 ---
+ 
+                                                Example Quiz Question  
+                            Following the 2014 Mount Polley tailings dam failure in British Columbia, investigations noted that the mining company could face penalties even without intent, because environmental laws impose liability for spills or releases regardless of fault, unless due diligence can be proven. Which type of liability is this?  
+     a) Strict liability           Answer: True           – Environmental laws like the Fisheries Act use strict liability, where due diligence is the main defense.  
+   
+     b) Absolute liability            Answer: False           – Absolute liability allows no defense.  
+   
+     c) Criminal liability            Answer: False           – These are regulatory, not criminal, offenses.  
+   
+     d) Civil liability            Answer: False           – Environmental enforcement is a public law matter.        
+                
+--- slide 18 ---
+ 
+                                                  7.3	The Charter   
+                                   The         Charter     
+            One of the updates to the constitution act with the 1982 version was the Canadian Charter of Rights &amp; Freedoms (“            the charter            ”)  
+            “1. The Canadian Charter of Rights and Freedoms guarantees the rights and freedoms set out in it subject only to such reasonable limits prescribed by law as can be demonstrably justified in a free and democratic society.”          
+            “2. Everyone has the following             Fundamental Freedoms  
+            (a) freedom of conscience and religion;  
+            (b) freedom of thought, belief, opinion and expression, including freedom of the press and other media of communication;  
+            (c) freedom of peaceful assembly; and  
+            (d) freedom of association.”          
+                
+--- slide 19 ---
+ 
+                                                  7.3	The Charter   
+                                   Additional Rights &amp; Freedoms from the Charter  
+       2-5: Democratic Rights (right for citizens to democracy &amp; voting)  
+       6: Mobility Rights (right for citizens to leave &amp; enter Canada, and move between and work in provinces)     
+            7-14: Legal Rights  
+            Right to life, liberty, and security of yourself  
+            Right to be secure against unreasonable search or seizure  
+            Right to not be arbitrarily detained or imprisoned  
+            Rights on arrest, on proceedings in criminal matters, etc.  
+            15: Equality Rights (will come back to this one)  
+            16-23: Language Rights (right to have laws &amp; proceedings available in both official languages, and provincial ones in the official language(s) of the province, etc.)  
+          
+          
+                
+--- slide 20 ---
+ 
+                                                  7.3	The Charter   
+                                   Power of the Charter (and constitution)  
+            Section 52(1) of the constitution states “            The Constitution of Canada is the supreme law of Canada, and any law that is inconsistent with the provisions of the Constitution is, to the extent of the inconsistency, of no force or effect.            ”  
+           Limits to power of the Charter  
+            Looking again at section 1 of the charter:             “1. The Canadian Charter of Rights and Freedoms guarantees the rights and freedoms set out in it             subject only to such reasonable limits prescribed by law as can be demonstrably justified in a free and democratic society            .”          
+            In other words, the government can enact laws that limit your rights under the charter as long as they can show they’re necessary.  (Example – use of the emergencies act)  
+            Exception with express declaration: section 33 of the charter reads:  “            Parliament or the legislature of a province             may expressly declare             in an Act of Parliament or of the legislature, as the case may be, that the Act or a provision thereof             shall operate notwithstanding a provision included in section 2 or sections 7 to 15 of this Charter            .            ”  
+            This is a big deal (in theory)  
+                
+--- slide 21 ---
+ 
+                                                Example Quiz Question  
+                            Section 33 of the Canadian Charter of Rights and Freedoms allows which of the following?  
+     a) The courts to declare laws inoperative when they conflict with the Charter.      
+   
+   
+     b) Parliament or a provincial legislature to enact a law that operates notwithstanding certain Charter rights (sections 2 and 7     –     15) for up to five years.      
+   
+   
+     c) The Governor General to suspend Charter rights during a national emergency.      
+   
+     d) The federal Cabinet to amend the Charter without provincial consent.      
+                
+--- slide 22 ---
+ 
+                                                Example Quiz Question  
+                            Section 33 of the Canadian Charter of Rights and Freedoms allows which of the following?  
+     a) The courts to declare laws inoperative when they conflict with the Charter.            Answer: False      – That power belongs to judicial review under Section 52 of the Constitution Act, 1982.  
+   
+     b) Parliament or a provincial legislature to enact a law that operates notwithstanding certain Charter rights (sections 2 and 7     –     15) for up to five years.            Answer: True           – Section 33 permits legislatures to override specific Charter rights through an express declaration for a limited period.  
+   
+     c) The Governor General to suspend Charter rights during a national emergency.            Answer: False      – Emergencies are governed by the Emergencies Act, not Section 33.  
+   
+     d) The federal Cabinet to amend the Charter without provincial consent.            Answer: False      – The Charter can only be amended through the constitutional amending formula.        
+                
+--- slide 23 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                   Equality Rights under the Charter  
+            Section 15 guarantees “            Equality             before and under law and equal protection and benefit of law”  
+            “15 (1) Every individual is equal before and under the law and has the right to the equal protection and equal benefit of the law without discrimination and, in particular, without discrimination based on race, national or ethnic origin,             colour            , religion, sex, age or mental or physical disability.”  
+            Section 15 also notes that this doesn’t apply to inequality for the purpose of “Affirmative action programs”  
+            (2) Subsection (1) does not preclude any law, program or activity that has as its object the amelioration of conditions of disadvantaged individuals or groups including those that are disadvantaged because of race, national or ethnic origin,             colour            , religion, sex, age or mental or physical disability.”  
+           Equality &amp; Equity  
+            While the charter guarantees             equality             (treating everyone the same without discrimination on the listed grounds), it allows exceptions in the pursuit of             equity             – equal             outcomes             from the treatment we provide with a given policy.          
+                
+--- slide 24 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        Equality &amp; Equity  
+            Equality:             Equal treatment with a given action vs.  
+            Equity:             Equal outcomes from treatment  
+            Premise is that there’s no inherent differences between people from different groups, so if we             really             treated people equally from all groups in every way, then you wouldn’t expect to see any differences in stats of groups (e.g., % of people from any given group that are fighter pilots vs. nurses).  
+            Some groups have been historically marginalized in shameful ways  
+            In efforts to correct for differences that resulted from this marginalization and work towards equity,             affirmative action policies             give unequal treatment to people based on their group membership (i.e., single action-inequality in the pursuit of total action-equality).  
+            This is allowed (but not required) by The Charter.  
+            This is explicitly required by other laws though, notably:  
+            the Canadian Human Rights Act (CHRA) and Ontario Human Rights Code (OHRC)  
+            the Employment Equity Act (EEA) (of Canada), and Ontario’s Pay Equity Act &amp; ESA  
+          
+                
+--- slide 25 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        The              Canadian Human Rights Act             (CHRA)  
+            “2 The purpose of this Act is to extend the laws in Canada to give effect, within the purview of matters coming within the legislative authority of Parliament, to the principle that all individuals should have an opportunity equal with other individuals to make for themselves the lives that they are able and wish to have and to have their needs accommodated, consistent with their duties and obligations as members of society, without being hindered in or prevented from doing so by discriminatory practices based on race, national or ethnic origin,             colour            , religion, age, sex, sexual orientation, gender identity or expression, marital status, family status, genetic characteristics, disability or conviction for an offence for which a pardon has been granted or in respect of which a record suspension has been ordered.”  
+            “3 (1) For all purposes of this Act, the prohibited grounds of discrimination are race, national or ethnic origin,             colour            , religion, age, sex, sexual orientation, gender identity or expression, marital status, family status, genetic characteristics, disability and conviction for an offence for which a pardon has been granted or in respect of which a record suspension has been ordered.”  
+          
+                
+--- slide 26 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        The              Canadian Human Rights Act             (CHRA)  
+              “15 (1) It is not a discriminatory practice if  
+            (a) any refusal, exclusion, expulsion, suspension, limitation, specification or preference in relation to any employment is established by an employer to be based on a bona fide occupational requirement;  
+            (b) employment of an individual is refused or terminated because that individual has not reached the minimum age, or has reached the maximum age, that applies to that employment by law or under regulations, which may be made by the Governor in Council for the purposes of this paragraph;  
+            (c) [Repealed, 2011, c. 24, s. 166] (previously said was OK to fire if someone reached normal retirement age)  
+            (d) the terms and conditions of any pension fund or plan established by an employer, employee organization or employer organization provide for the compulsory vesting or locking-in of pension contributions at a fixed or determinable age in accordance with sections 17 and 18 of the Pension Benefits Standards Act, 1985;  
+            (d.1) the terms of any pooled registered pension plan provide for variable payments or the transfer of funds only at a fixed age under sections 48 or 55, respectively, of the Pooled Registered Pension Plans Act;  
+            (e) an individual is discriminated against on a prohibited ground of discrimination in a manner that is prescribed by guidelines, issued by the Canadian Human Rights Commission pursuant to subsection 27(2), to be reasonable;  
+            (f) an employer, employee organization or employer organization grants a female employee special leave or benefits in connection with pregnancy or child-birth or grants employees special leave or benefits to assist them in the care of their children; or  
+            (g) in the circumstances described in section 5 or 6, an individual is denied any goods, services, facilities or accommodation or access thereto or occupancy of any commercial premises or residential accommodation or is a victim of any adverse differentiation and there is bona fide justification for that denial or differentiation.”  
+                
+--- slide 27 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        The              Employment Equity Act             (EEA) (federal one copied here)  
+            “2 The purpose of this Act is to achieve equality in the workplace so that no person shall be denied employment opportunities or benefits for reasons unrelated to ability and, in the fulfilment of that goal, to correct the conditions of disadvantage in employment experienced by women, Aboriginal peoples, persons with disabilities and members of visible minorities by giving effect to the principle that employment equity means more than treating persons in the same way but also requires special measures and the accommodation of differences.”  
+          
+                
+--- slide 28 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        The              Employment Equity Act             (EEA) (federal one copied here)  
+            Section 5 includes an impetus for affirmative action policies:  
+            5 Every employer shall implement employment equity by  
+            (a) identifying and eliminating employment barriers against persons in designated groups that result from the employer’s employment systems, policies and practices that are not authorized by law; and  
+            (b) instituting such positive policies and practices and making such reasonable accommodations as will ensure that persons in designated groups achieve a degree of representation in each occupational group in the employer’s workforce that reflects their representation in  
+            (            i            ) the Canadian workforce, or  
+            (ii) those segments of the Canadian workforce that are identifiable by qualification, eligibility or geography and from which the employer may reasonably be expected to draw employees.  
+                
+--- slide 29 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        The              Employment Equity Act             (EEA) (federal one copied here)  
+            ...but section 6 clarifies limits to those:  
+            6 The obligation to implement employment equity does not require an employer  
+            (a) to take a particular measure to implement employment equity where the taking of that measure would cause undue hardship to the employer;  
+            (b) to hire or promote persons who do not meet the essential qualifications for the work to be performed;  
+            (c) with respect to the public sector, to hire or promote persons without basing the hiring or promotion on merit in cases where the Public Service Employment Act requires that hiring or promotion be based on merit; or  
+            (d) to create new positions in its workforce.  
+          
+                
+--- slide 30 ---
+ 
+                                          Intermission - Luna  
+                               The EEA doesn’t guarantee...  
+     equal treat-     ment      for Luna  
+                                           
+--- slide 31 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        Understanding the pursuit of Equity (and some recent vilification of it)  
+            Proponents &amp; opponents both make arguments on equity policies based on opposing racism and pursuing meritocracy  
+            Equity Opponents:  
+            “Affirmative action means unequal treatment on the basis of race, and therefore is racist.”  
+            “Using anything other than merit as a criteria for selection means we won’t get the best people for the job.”  
+            Equity Proponents:  
+            “Rules that don’t explicitly discriminate on race are still racist rules if they result in different treatment for different groups (especially if the reason they result in different treatment is because of long term systematic racism; e.g., if black and white people have different levels of wealth in a community, then a policy that discriminates on the basis of wealth would be a racist policy, particularly if a source of this wealth difference is a prior housing policy that barred black people from preferential government home loans)”  
+            “Similarly, if people have discriminatory attitudes that stop them from equally considering applicants from different groups, then we’ll miss out on hiring the ones that are actually the best – in other words, because of systemic prejudice, we won’t actually have a meritocracy unless we implement affirmative action policies to correct for this prejudice.”  
+          
+                
+--- slide 32 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        Understanding the pursuit of Equity (and some recent vilification of it)  
+            P.S., evidence for prejudice that needs correcting in hiring (not the only evidence, just some examples):  
+            Orchestra Impartiality: using a blind audition process makes it more likely female musicians will be selected over male counterparts; in particular, this appears to have been responsible for 25% of the increase in female musicians in major symphony orchestras in the US between 1950 and 2000 -              https://pubs.aeaweb.org/doi/pdfplus/10.1257/aer.90.4.715               
+            Think you’re not prejudiced?  Try out the implicit bias test, if you dare!              https://implicit.harvard.edu/implicit/canada/takeatest.html               
+          
+                
+--- slide 33 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        Understanding the pursuit of Equity (and some recent vilification of it)  
+            There are prominent voices making counter-arguments against equity policies recently (e.g., right-wing vilification of DEI or “wokeness”, assuming diverse people in positions of power             must             be the diversity hire, rather than employed based on merit, etc.)  
+            Let’s explore some counterarguments (and counter-counter arguments) for equity policies to try to better understand these complicated and difficult issues (and maybe help you to talk to each other?)  
+          
+           “There’s much more difference within groups than between them, and instead we should do this on an individual level so we don’t exacerbate inequality with unequal treatment now.”  
+            We also do this on an individual level with a number of programs (but not as many as we could; e.g., there’s no wealth tax or estate tax in Canada)  
+            Doing things individually is often not possible – we don’t know how much privilege an individual has or hasn’t benefited from, and it’s often impossible to figure this out, so affirmative action policies while imprecise might be the best we can do at the moment.  
+            As long as it’s still true on-average for groups, then the policies should on-average make things more equal.  
+          
+                
+--- slide 34 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        “We can’t make up for past racist rules with more racist rules now”  
+            Applied generally, this is a logical fallacy – sometimes two wrongs do make a right; e.g., double negative means positive.    
+            Specific examples might still work, but it depends on what you mean by “racist”, as discussed above.  
+          
+           “There are real gender differences for preferences between jobs so you wouldn’t expect equal representation if we had true equal treatment”  
+            It’s hard to separate nature vs. nurture on this but there could be some truth to this.    
+            Admittedly, “unequal outcomes implies unequal treatment” affirms the consequent, so alternative explanations can be effective counterarguments.  
+            This means we shouldn’t             necessarily             conclude that there             must             be lingering systematic injustice based             only             on inequity.  
+         
+          
+                
+--- slide 35 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        “These policies cause more harm than good by taking resources away from better things and encouraging tribal thinking via group identity politics”  
+            Opportunity cost is a real thing, and tribal thinking is a real problem.  Indeed, if we get to a point where a politician can get             more             votes by crusading             against             DEI, or where people             assume             a diverse person in a position of power must be a diversity hire, then these policies might have backfired.  
+            That said, a number of attacks on equity policies are overblown – closer scrutiny reveals the policies we have aren’t as extreme as characterized.  e.g., Pierre Poilievre             facebook             post on the Royal Canadian Navy considering changing Heart of Oak to be more inclusive.  His criticism was that the navy is spending years on this and that’s a waste because they have more important things to focus on.  But the navy agrees this is a low priority, and that’s precisely why it’s been taking so long.  
+          
+           “We’re giving unfair advantage with these policies and lowering standards for important jobs”  
+            Notably, the important legislation with affirmative action is clear that it’s not about lowering standards.  Sometimes it lowers surface-level quality of accepted people where positions are extremely competitive, but never allows people in that don’t meet standards.  
+                
+--- slide 36 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        “Europeans dominated the globe because they have genetically superior intelligence, so you’d expect more Europeans in positions of power because they’re smarter.”  
+            That’s not why at all!  Big History up to Colonialism in a Nutshell –             Guns, Germs, and Steel  
+                
+--- slide 37 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        “Europeans dominated the globe because they have genetically superior intelligence, so you’d expect more Europeans in positions of power because they’re smarter.”  
+            That’s not why at all!  Big History up to Colonialism in a Nutshell –             Guns, Germs, and Steel  
+                                                                                       First of all, there’s been virtually no time for evolutionary pressure on humans since populations diverged ~50k years ago, and even less since the start of agriculture ~12k years ago.  
+           But to the extent that there has been any, where do             you             think the evolutionary pressure would             favour             intelligence?  
+              In agrarian societies where #1 killer is disease (which is caused by demons, as far as we know)  
+              In hunter-gatherer societies where #1 killer is murder (maybe)  
+                                        This map shows timing for Homo Sapiens migrations; earlier hominid migrations out of Africa took place as early as 2 M years ago.  Neanderthals existed from about 500k years ago until about 40k years ago.              Image from:              https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Spreading_homo_sapiens_la.svg/1920px-Spreading_homo_sapiens_la.svg.png                
+                
+--- slide 38 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        “Europeans dominated the globe because they have genetically superior intelligence, so you’d expect more Europeans in positions of power because they’re smarter.”  
+            That’s not why at all!  Big History up to Colonialism in a Nutshell –             Guns, Germs, and Steel  
+           But then… why             were             Europeans able to subjugate other societies so dramatically?  
+            Answer (From Guns, Germs, and Steel by Jared Diamond): Historically lucky conditions that             favoured             earlier and bigger development of agrarian societies  
+            Agriculture is much more efficient with large domesticated animals that can pull a plough like an ox or horse, enabling food surplus for big cities that let more people             not             be focused on food, to create more technology.  Also, living in in close proximity to animals gives rise to             much             deadlier germs historically (even today, 75% of new human pathogens are zoonotic).  
+            The lucky conditions that caused this come from mostly two things:  
+            We humans got to Eurasia late enough that we the caught animals there by surprise, but not so late that we accidentally hunted them to extinction.    
+            The East-West axis of Eurasia makes society &amp; technology spreading much more possible.  
+          
+                
+--- slide 39 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                         
+          
+                                                                      Hominids got to Eurasia late enough that we caught animals by surprise, but not so late that we accidentally hunted them to extinction.    
+               This led to most domesticated animals coming from Eurasia.    
+               There’s lots of big animals in Africa, but they’re all wise to our tricks and still not domesticated.    
+               Most big animals in Australia and the Americas went extinct around the same time humans first got there (what are the odds!)  
+           The East-West axis of Eurasia makes society &amp; technology spreading much more possible.  
+               If something works in Scottland, it works all along the way to eastern Siberia.    
+               But if something works in Peru and in Oregon, it perhaps doesn’t work anywhere between them due to the vastly different climates along the way.  
+                                 Image from:        https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2020.00103/full   
+                
+--- slide 40 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        Rules for Engineering  
+            Like with environmental costs, engineers need to include social costs in assessing economic viability of a project, and social costs can be another source of negative externalities to engineering decision making  
+            Harassment – understanding some of the nuance of this can be helpful for anticipating conduct that would be unwelcome (e.g., avoiding microaggressions)  
+            Requirements to follow the law include laws on equality &amp; equity  
+            Obligations to prioritize the welfare of the public include social impact as part of it.  
+         
+          
+         
+                
+--- slide 41 ---
+ 
+                                                Example Quiz Question  
+                                  Which of the following is required by the Employment Equity Act, other things equal?       
+        
+          a) Implementing a hiring practice that treats all applicants the same regardless of race (except possibly for affirmative action policies).                
+          b) An affirmative action policy that aims to hire more members of a historically disenfranchised and currently underrepresented group by allowing in those that don’t meet essential requirements of the position.                
+          c) Both of the above               
+          d) None of the above                
+                
+--- slide 42 ---
+ 
+                                                Example Quiz Question  
+                                  Which of the following is required by the Employment Equity Act, other things equal?       
+        
+          a) Implementing a hiring practice that treats all applicants the same regardless of race (except possibly for affirmative action policies).                  Answer: True           – The EEA requires equality except possibly for affirmative action policies.       
+        
+          b) An affirmative action policy that aims to hire more members of a historically disenfranchised and currently underrepresented group by allowing in those that don’t meet essential requirements of the position.                  Answer: False           – Compromising essential requirements is not required by the EEA – that’s one of the limits to its applicability.       
+        
+          c) Both of the above                 Answer:           False                     – at least one of the above is false       
+        
+          d) None of the above                  Answer: False           – at least one of the above is true        
+                
+--- slide 43 ---
+ 
+                                                Example Quiz Question  
+                                  Which of the following is a prohibited ground of discrimination under the Canadian Human Rights Act?       
+          a) Sex                
+          b) Gender Identity                
+          c) Both of the above               
+          d) None of the above                
+                
+--- slide 44 ---
+ 
+                                                Example Quiz Question  
+                                  Which of the following is a prohibited ground of discrimination under the Canadian Human Rights Act?       
+          a) Sex                  Answer: False           – This is a prohibited ground of discrimination, but so is the other item       
+        
+          b) Gender Identity                  Answer: False           – This is a prohibited ground of discrimination, but so is the other item       
+        
+          c) Both of the above                 Answer:           True           – Both of the above are prohibited grounds of discrimination       
+        
+          d) None of the above                  Answer: False           – at least one of the above is true        
+                
+--- slide 45 ---
+ 
+                                                Example Quiz Question  
+                                  Which of the following was a contributing factor responsible for European explorers colonizing the Americas rather than the other way around?       
+          a) Europeans were smarter               
+          b) The orientation of Eurasia being East-West rather than North-South               
+          c) Both of the above       
+        
+          d) None of the above                
+                
+--- slide 46 ---
+ 
+                                                Example Quiz Question  
+                                  Which of the following was a contributing factor responsible for European explorers colonizing the Americas rather than the other way around?       
+          a) Europeans were smarter                  Answer: False           – Evolutionary pressures favoured better immune systems over intelligence in Eurasia more so than in societies that had less large-scale animal-driven agriculture, so if anything the opposite is true (but the timescale wasn’t long enough for it to really make much difference).       
+        
+          b) The orientation of Eurasia being East-West rather than North-South                  Answer: True           – The east-west axis of Eurasia favours technology migration more so than the north-south axis of the           americas          .       
+        
+          c) Both of the above                 Answer:           False           – At least one of the above is false.       
+        
+          d) None of the above                  Answer: False           – at least one of the above is true        
+                
+--- slide 47 ---
+ 
+                                                Example Quiz Question  
+                                  Which of the following is true regarding affirmative action policies?       
+        
+          a) Proponents of these policies argue that not imposing them would be racist.                
+          b) Opponents of these policies argue that imposing them would be racist.                
+          c) Both of the above               
+          d) None of the above                
+                
+--- slide 48 ---
+ 
+                                                Example Quiz Question  
+                                  Which of the following is true regarding affirmative action policies?       
+        
+          a) Proponents of these policies argue that not imposing them would be racist.                  Answer: False           – Both proponents and opponents argue that these policies would be racist, but from different definitions of racism       
+        
+          b) Opponents of these policies argue that imposing them would be racist.                  Answer: False           – Both proponents and opponents argue that these policies would be racist, but from different definitions of racism       
+        
+          c) Both of the above                 Answer:           True           – Both proponents and opponents argue that these policies would be racist, but from different definitions of racism       
+        
+          d) None of the above                  Answer: False           – at least one of the above is true        
+                
+--- slide 49 ---
+ 
+                                                  7.4	Equality &amp; Equity   
+                                        Understanding the pursuit of Equity (and some recent vilification of it)  
+            P.S., evidence for prejudice that needs correcting in hiring (not the only evidence, just some examples):  
+            Orchestra Impartiality: using a blind audition process makes it more likely female musicians will be selected over male counterparts; in particular, this appears to have been responsible for 25% of the increase in female musicians in major symphony orchestras in the US between 1950 and 2000 -              https://pubs.aeaweb.org/doi/pdfplus/10.1257/aer.90.4.715               
+            Think you’re not prejudiced?  Try out the implicit bias test, if you dare!              https://implicit.harvard.edu/implicit/canada/takeatest.html               
+          
+                

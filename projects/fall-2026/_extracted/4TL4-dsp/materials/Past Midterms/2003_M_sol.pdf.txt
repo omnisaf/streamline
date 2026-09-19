@@ -1,0 +1,384 @@
+--- p1 ---
+Computer Engineering 4TL4: Digital Signal Processing (Fall 2003) 
+Solutions to Midterm Exam 
+1. Consider a  discr ete-time linear  time-invar iant system w ith impulse response [ ]hn .  Show  
+that if the input x n [ is a periodic seq uence with period N (i.e., if ]N+ ), then the 
+output  is also a periodic sequence with period N. (20 pts) 
+[ ] ] [x nx n=
+[ ]yn
+One approach to showing this property is  via discrete-tim e convolution.  The output [ ]yn  is the 
+linear convolution of hn  and : 
+]n
+[ ] [ ]x n
+[ ] [ ] [
+[] [ .
+k
+yn x n h
+x nk h k
+∞
+=−∞
+=∗
+=−∑
+ 
+]
+Let n = m + N: 
+[] () []
+() [] .
+k
+k
+ym N x m N k h k
+x mk N h k
+∞
+=−∞
+∞
+=−∞
++= + −
+=− +
+∑
+∑
+ 
+Since [ ]x n  is periodic, [ ] [ ]x nx n rN=+  for any integer r.  Hence: 
+[] [ ] [
+[] .
+k
+ym N x m k h k
+ym
+∞
+=−∞
++= −
+=
+∑ ] 
+A second time-domain approach is to break [ ]x n  into an infinite sum of the finite sequence [ ]x n  
+of length N shifted by integer multiples of N samples: 
+[] [ ],0 1,
+0, otherwise.
+xn n Nxn ≤≤ −=
+
+  
+[] [ ].
+k
+x nx n k
+∞
+=−∞
+⇒= +∑  N  
+The linearity of the system allows us to compute the output of this system as the sum of the outputs 
+to each of the finite inputs: 
+[] [ ]
+[]{} ,
+k
+k
+yn x n kN
+xn kN
+∞
+=−∞
+∞
+=−∞
+=+ 
+=+
+∑
+∑
+
+
+“
+“
+ 
+where T{⋅} indicates the linear transformation of the system. 
+ 
+--- p2 ---
+The time-invariance of the system  means that the output for the each of these tim e-shifted finite 
+sequences is just a time-shifted v ersion of the output for the finite sequence [ ]x n .  Letting 
+[ ] [ ]{ }yn x n= “ : 
+[] [ ],
+k
+yn yn kN
+∞
+=−∞
+=+∑   
+that is, a periodic sequence with period N. 
+A third approach is to use the Fourier-dom ain or z-domain transfer functions, He(
+j
+)
+ω  and ( )Hz  
+respectively.  The discrete-tim e convolution  in  the tim e dom ain beco mes m ultiplication in the  
+Fourier and z-domains: 
+() () (
+jjYe H e X e )
+jω ω= ω  and ( ) ( ) ( )H z X z=Yz . 
+Multiplying both side of each equation by j Ne ω  and , respectively, gives: Nz
+( ) ( ) ( )
+jN j j j N jeY e H e e X eω ωω ω= ω  and ( ) ( ) ( )
+NNzY z H z z X z= . 
+Using the tim e-shift prope rties of  the Fourier and z-transforms, the te rms ( )
+jN jeeXω ω  and 
+ are the Fourier and z-transforms, respectively, of ( )
+NzX z [ ]x n N+ .  Since [ ]x n  is periodic: 
+() () ()
+() ()
+() ,
+jN j j j N j
+j j
+j
+eY e H e e X e
+He X e
+Ye
+ω ωω ω
+ω ω
+ω
+=
+=
+=
+ω
+ and 
+( ) ( ) ( )
+() ()
+() .
+NNzY z H z z X z
+Hz X z
+Yz
+=
+=
+=
+ 
+Taking either of the inverse transforms gives [ ] [ ]yn N y n+ = , i.e., [ ]yn  is periodic with period N. 
+--- p3 ---
+2. Consider a system hav ing the imp ulse response hn  and the input sequence  shown in 
+the figure below. 
+[ ] [ ]x n
+0
+1
+–1
+2
+n
+x[n]
+0
+12
+–1
+1
+2
+n
+h[n]
+ 
+a. Use discrete-time linear convolution to find the system’s response to this input. 
+b. Find the 3-point circular convolution of [ ]x n  (for n = 0, 1, 2) with [ ]hn  (for n = 0, 1, 2). 
+c. To what length N do you need to zero-pad [ ]hn  and [ ]x n  so that time-aliasing is avoided, 
+i.e., the N-point circular convolution is identical to  the linear convolution from part a? 
+ (20 pts) 
+a. The system’s response to this input is shown in the figure below. 
+0
+12
+3
+–2
+–1
+5
+n
+y[n] = x[n]∗h[n]
+ 
+b. The 3-point circular convolution of [ ]x n  with [ ]hn  is shown in the figure below. 
+0
+1
+–3
+5
+n
+x[n]~h[n], N = 3
+ 
+c. The N-point circular convolution is  identical to the linear c onvolution from part a, for 
+, where L and P are the lengths of the two convol ved sequences.  In this case 
+where L = 2 and P =  3, to avoid tim e-aliasing we m ust take at least a 4-point circular 
+convolution. 
+1NL P≥+ −
+--- p4 ---
+3. In Lab #1 you wrote a M ATLAB function to implement a 3-bi t uniform rounding quantizer, 
+which did not produce a very high-fidelity out put signal.  Three options available to improve 
+the quantizer for the particular speech signal used in Lab #1 are: 
+i. Increase the number of quantization levels; 
+ii. Change to an optimal nonuniform quantizer; or 
+iii. Pass the signal through a µ-law compander before performing the uniform quantization. 
+Explain the advantages and disadvantages of each of these choices, and compare and contrast 
+them with each other (i.e., de scribe the advantages and disad vantages relative to the other 
+options). 
+ (20 pts) 
+Option i has the advantage over the other two options  in that we can still utilize our very simple 
+uniform quantizer.  The disadvantage is the increas ed number of bits require d to code the greater 
+number of quantization levels.  This will necessitate greater computational resources, and if the 
+quantizer is in an A/D converter, then the convers ion process will either require more comparators 
+(e.g., flash A/D) or more time (e.g., successive approximation A/D). 
+In option ii we can make use of the known amplitude distribution of the particular speech signal to 
+quantize infrequently-occurring amplitudes with lowe r precision (i.e., greater quantizer error) than 
+frequently-occurring amplitudes.  The frequen tly-occurring amplitudes contribute more to the 
+perception of the speech signal, so we are able to code the signal with fewer bits than is possible 
+with options i and iii (for a given signal fidelity).  The disadvantage is that we need to calculate the 
+amplitude distribution and then design and impl ement an optimal nonuniform quantizer for that 
+particular distribution. 
+For option iii we can utilize ou r knowledge that speech signals have very peaked amplitude 
+distributions (typically referred to as Laplacian), and consequently  a compressive function such as 
+the µ-law compander will produce a more uniform am plitude distribution going into the uniform 
+quantizer.  The quantization will st ill be suboptimal, i.e., a greater number of quantization levels 
+will be required to obtain the same fidelity as opti on ii, but it will be closer to optimal than the 
+original quantizer.  The µ-law compander adds only a little complexity to the design of the 
+quantizer—much less than the added complexity of  option iii, because we are not required to 
+calculate the amplitude distribution or to design and implement a nonuniform quantization scheme. 
+Note that in this question we have a known signal, so we can set the full-scale range for all of these 
+quantizers such that they avoid saturation.  That is, peak clipping is not an issue in comparing these 
+three options. 
+--- p5 ---
+4. A linear time-invariant system is described by the difference equation: 
+[ ] [ ] [ ] [ ]21y n xn xn xn=+ − + − 2 . 
+a. Determine [ ]hn , the impulse response of the system. 
+b. Is this a stable system?  Justify your answer. 
+c. Determine (
+jHe )
+ω , the frequency response of the system.  Use trigonometric identities to 
+obtain a simple expression for ( )
+jHe ω . 
+d. Sketch the magnitude and phase responses of this system. (20 pts) 
+a. The impulse response of this system is: 
+[ ] [ ] [ ] [ ]21hn n n n 2δ δ δ=+ − + − . 
+b. This system is stable because the impulse response is absolutely summable.  This is always the 
+case for an FIR system that has [ ] ,hn n<∞∀ . 
+c. Taking the Fourier transform of each of the terms in [ ]hn  gives: 
+()
+{}
+(){}
+(){}
+(){}
+212
+2
+2
+22 cos
+21 cos .
+jj j
+jj j
+jj
+j
+j
+He e e
+ee e
+ee e
+e
+e
+ωω ω
+ωω ω
+ωω
+ω
+ω
+ω
+ω
+−−
+−−
+−−
+−
+−
+=+ +
+=+ +
+=+ +
+=+
+=+
+jω  
+d. The magnitude response: 
+() (){ }
+(){}
+21 cos
+21 cos ,
+jjHe eωω ω
+ω
+−=+
+=+
+ 
+and phase response: 
+() (){ }21 cos
+,
+jjHe eωω ω
+ω
+−∠= ∠ +
+=−
+ 
+are shown in the figure to the right. 
+ –
+0
+1
+2
+3
+4
+5
+|H(ejω)|
+–3π –2π –π 0 π 2π 3π
+–3π
+–2π
+π
+0
+π
+2π
+3π
+ω  (radians)
+∠H(ejω)  (radians)
+--- p6 ---
+5. The continuous-time signal: 
+() ( )cos 4000cx tt π= , ,∞<<∞− t  
+is sampled with sampling period T to obtain the discrete-time signal: 
+[] cos 3x nn π= 
+, . n−∞< <∞
+a. Determine a choice for T that is consistent with this information. 
+b. Is your choice for T unique?  If so, explain w hy.  If not, specify another choice of T that is 
+consistent with the information given. (20 pts) 
+a. Since [ ] ()cx nx nT= : 
+40003
+3 4000
+1 seconds.12000
+nn T
+T
+π π
+π
+π
+=
+⇒= ⋅
+=
+ 
+b. This choice of T is not unique.  For example, since: 
+7cos cos 2 cos ,33 3nn nππ ππ    =+ =        
+n  
+another choice that satisfies the equality [ ] ( )cx nx nT=  is T = 7/12000 seconds. 
+6. The z-domain transfer function ( )Hz  of a system has the pole-zero plot shown below. 
+–1.5 –1 –0.5 0 0.5 1 1.5
+–1.5
+–1
+–0.5
+0
+0.5
+1
+1.5
+Real Part
+Imaginary Part
+2
+z-plane
+ 
+a. Sketch the transfer function’s region of convergence (ROC) if this system is know n to be 
+stable.  What can you say about the system’s impulse response [ ]hn  in this case? 
+b. Sketch the transfer  function’s ROC if this s ystem is kn own to be causal.  Wh at can you 
+say about the system’s impulse response [ ]hn  in this case? 
+c. Sketch the transfer  function’s ROC if this system is known to be both stable and causal .  
+What can you say about the system’s impulse response [ ]hn  in this case? (20 pts) 
+--- p7 ---
+a. For the sys tem to be stable, th e ROC must include the unit circle.  The only possible ROC,  
+shown in the figure below, is for a two-sided impulse response hn  in this case.  Consequently, 
+the system is noncausal. 
+[ ]
+ 
+b. For the sy stem to be causal, the R OC must include z = ∞.  The only possible ROC, shown in 
+the figure below, is for a right-sided impulse response [ ]hn  in this case.  In this cas e the ROC 
+does not include the unit circle, so the system is unstable. 
+–1.5 –1 –0.5 0 0.5 1 1.5
+–1.5
+–1
+–0.5
+0
+0.5
+1
+1.5
+Real Part
+Imaginary Part
+2
+z-planeROC
+ 
+c. No ROC exists that can satisfy the requirements of both stability and causality for this transfer 
+function−either the system is stable and noncausal or it is unstable and causal.  Therefore, no  
+impulse response exists for this transfer function that satisfies both of these requirements. 

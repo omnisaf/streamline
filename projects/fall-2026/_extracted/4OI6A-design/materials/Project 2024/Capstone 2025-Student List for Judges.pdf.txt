@@ -1,0 +1,199 @@
+--- p1 ---
+Group #
+C01 = S
+Project Name Project Description
+This project focuses on developing a efficient system to automatically sort resistors based off their resistance values. By integrating accessibility features and time saving 
+mechanisms, the system aims to simplify the process enabling users to focus on circuit design. The project is divided into 4 modules;
+1) Intake: A funnel and gear mechanism ensuring the resistors are received one at a time
+2) Transport: Conveyor belt and 3d printed catch trays to transport the individual resistors to the inspections stage
+3) Inspection: Utilizing voltage dividers and analog multiplexer to measure the resistance values
+4) Sort: Rotary container sorts the resistors being dynamically adjustable based on the identified values 
+A smart device that recognizes pets and automatically delivers the ideal portion of food based on their size. 
+A hydroponic system capable of providing one individual with continuous access to leafy green vegetables with minimal active maintenance and without access to the power 
+grid.  
+This project aims to build an integrated smart home system using a Raspberry Pi as the central controller. The system includes AI-powered facial recognition for secure access 
+control, real-time data collection from sensors (temperature, motion), device management (lights, fans), and remote control via a mobile app. 
+The Automated IoT Indoor Plant Cultivation System optimizes plant growth by monitoring and controlling key factors such as pH, water levels, and light intensity. Using sensors 
+and automated pumps, it dynamically adjusts conditions to maintain an ideal environment, while IoT integration enables real-time monitoring and remote control for 
+enhanced convenience. 
+Our capstone project focuses on developing an AI-powered basketball training assistant that combines machine learning and computer vision to provide players with real-time 
+feedback, performance tracking, and personalized training recommendations 
+The AlignPro posture detection device is designed to monitor and provide real-time feedback on the user’s posture through a wearable system integrated into a vest. 
+VoidLink is an affordable and compact wireless communication device. VoidLink forms a decentralized network to relay relative position and critical information over long 
+ranges with minimal power. 
+A precision 3-axis automated soldering system with AI-driven quality control to enhance efficiency and reliability in PCB assembly. 
+S06
+S01
+S02
+S03
+S04
+S05
+RF Doom (VoidLink )
+Automated PCB Soldering Robot 
+A flexible mental health app that uses retrieval-augmented generation to create personalized exercises for managing anxiety and depression, tailored based on users' previous 
+responses. It also offers a speech recognition feature, allowing users to complete exercises by speaking instead of typing. 
+S07
+S08
+S09
+S10
+S11
+S12
+S13
+S14
+Equanimiti 
+Precision Collective  (ResSort)
+Automated Pet Feeder 
+Off-Grid Autonomous 
+Hydroponic System (Green 
+Current)
+myHome (BitByBit)
+GreenGrow : Automated IoT 
+Indoor Plant Cultivation System 
+(Team Groot)
+Sports Analytics (CP Ball)
+AlignPro
+Sous-chef Wearable Assistant 
+Wire Harness & Connectivity 
+Management System
+NextMove: Chrome Extension  
+Automatically Sorting Unread 
+Emails
+Energy-efficient, Self-sufficient 
+Greenhouse
+--- p2 ---
+Fit-Plants aims to bring a modern, smart and cost-efficient plant monitoring system to homeowners! Probes would utilize several onboard sensors to capture and relay a 
+plethora of vitals about a user's plant(s) to their devices, to keep them informed and guide them on what it needs to thrive. 
+The safety of motorcyclists on the road is paramount especially when it comes to hazards like blind-spots. The need for real-time information without distractions is the aim of 
+our Capstone project, MotoVision HUD which aims to enhance rider safety and situational awareness. 
+Our project focusses on creating a smart in-car monitoring system that helps parents stay focused on driving while also keeping an eye on their baby’s well-being. We want to 
+give parents peace of mind by providing a reliable system that monitors the baby’s movements and sounds,  and offers helpful suggestions w hen needed.
+We’re developing an AI-powered DJ that uses advanced machine learning to analyze and mix music tracks in real-time, creating seamless, dynamic playlists tailored to any 
+mood or setting. Our goal is to blend technology and creativity to redefine how music is experienced. 
+Our project aims to develop an application that uses language learning models and generative AI to provide accurate and new information in a summarized and beginner 
+friendly manner for stocks. This score will assist users by summarizing relevant information from news articles, public opinions, and financial reports. 
+S17
+S27
+S28
+S19
+S20
+S21
+S22
+S23
+S24
+BabyFi (Baby Beacon)
+S14
+S15
+SignWave
+Fit-Plants 
+Motovision HUD (Ninja Turtles)
+Analog Neural Network
+AutoCart 
+Sous-chef Wearable Assistant 
+This project involves the use of EMG signals to control a robotic am that will be used in laboratories to help researchers and scientists handle hazardous materials 
+Security Drone System 
+EMG Controlled Robotic Arm
+Design, Validation and 
+Optimization of a Super Scalar 
+Out of Order RISC-V Core 
+Electromagnetic Accelerator
+Throughout this project, we experience the full set of challenges involved in the design and validation of a fully parametrizable super-scalar out-of-order RISC-V core. Central to 
+our project is the ability to identify the bottlenecks of a sophisticated processor architecture, address them, and validate their correctness while maintaining a design that is 
+intuitive and aggressively configurable. 
+An autonomous cart designed for transporting personal belongings. Equipped with computer vision and advanced sensors, it intelligently tracks and follows a designated user. 
+ARMADAS-BRICS Robotic 
+Integration
+G01 Garage Guard
+Groovy (Groovy.io)
+Stock Sense 
+P.H.A.S.E (Precision Haptic and 
+Sensory Experience)
+S25
+S26
+S18
+S16
+P.H.A.S.E is a wearable haptic glove that creates an immersive VR experience through tactile and force feedback. By providing the sensation of touch and resistance with the 
+virtual objects, it establishes a tangible connection between the user and the virtual world.
+SignWave is a wearable device used to translate American Sign Language (ASL) gestures into real-time speech. The glove tracks the movement and position of each finger on 
+the hand, and sends the data to a translation model which makes predictions of what word is being signed by the user based on the positional data of the fingers being fetched 
+from the on-board sensors.
+--- p3 ---
+G01 Garage Guard
+G02
+G03
+G04
+G05
+G06
+G07
+G08
+G09
+G10
+G11
+G12
+G13
+G14
+G15
+G16
+Super! Electric!
+Key Wave
+W.A.R.S.
+GloveX
+Sldr
+Shock-star Laser
+Stop and GO
+Enclosed Ecosystem
+Jom & Terry
+Harmonic Quarter
+The Capaciteers
+Medi-traX
+Fireball Fighters
+InkSync
+KrakenLink Communications
+Super Capacitor Management Module
+KeyWave-Beginner's Piano Learning Aid
+Weather Automated Response System
+Hand motion Capture Glove
+The Sixth Sense
+Shock-Star Lazer
+Reg enerative break ing
+Enclosed Ecosystem
+UFM (Unidentified Flying Mouse)
+Chord Finder
+Glow -E Mc Throw y: The Smart Dartboard
+Medical Monitoring System
+Smart Fire Dectection System
+InkSync
+Underwater Optical Communication System
+--- p4 ---
+G16
+G17
+G18
+G19
+G20
+G21
+G22
+G23
+G24
+G25
+G26
+KrakenLink Communications
+Autonomous Bicycle
+Ping-Pnog Master
+First Person View Gaming Motion Controller
+TagSense
+CardGPT-4
+SightSync
+Dirty Mike & the Boys
+Limiwatch
+JSRU
+Magic Mirror (MAMI)
+Underwater Optical Communication System
+Self-Driving Bicycle
+Electronic Refress System for PING-PONG
+Gaming First Person View  Controller
+Reusable Smart Clothing  Tag  & Automatic Check out System
+Bl ack Jack  ProBot
+SightSync: AI Captioning Glasses
+Ulcer Guard
+UV Shield
+Facelock - Our project allows for users to unlock their doors using facial recognition and notify them if there is an unknown face at their door through an application. Users should also be able to see a live video of what the raspberry pi is seeing on their phones.
+The Magic Mirror

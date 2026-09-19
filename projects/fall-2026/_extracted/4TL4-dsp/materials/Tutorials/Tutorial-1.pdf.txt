@@ -1,0 +1,78 @@
+--- p1 ---
+Quantization
+Tutorial 1
+Zhili Huang
+Department of Electrical and Computer Engineering
+McMaster University
+September 2026
+--- p2 ---
+Question 1: Scaling in Quantization (1)
+Consider the following quantization system.
+Signal𝑥[𝑛]is first multiplied by𝛼, and then it is passed through a quantizer,
+which is designed for the input range−𝑟to𝑟. The quantized signal ˆ𝑥[𝑛]is
+multiplied by 1/𝛼to obtain the quantized output𝑦[𝑛]. We need to quantize a
+signal𝑥[𝑛]with a maximum absolute value of 5.
+Student A wrote a code for 4-bits uniform quantizer for the range[−1,1], i.e.,
+𝑟=1 and scaled the signal by𝛼=1/5.
+Student B wrote a code for 4-bits uniform quantizer for the range[−10,10], i.e.,
+𝑟=10 and scaled the signal by𝛼=2.
+You can assume that bins are selected such that the maximum error is reduced,
+i.e., the value zero will not be reported as zero.
+What is the maximum error (i.e.,𝑦[𝑛]−𝑥[𝑛]) introduced by Student A’s
+quantizer?
+What is the maximum error (i.e.,𝑦[𝑛]−𝑥[𝑛]) introduced by Student B’s
+quantizer?
+Topic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2024 2 / 8
+--- p3 ---
+Topic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2024 3 / 8
+--- p4 ---
+Question 2: Scaling in Quantization (2)
+Consider a similar system as the previous system. A code is written for
+uniform quantization for the range[−1,1], i.e.,𝑟=1. We need to quantize a
+signal𝑥[𝑛]with a maximum absolute value of 3.8.
+Student A scaled the signal by𝛼=1/5.0.
+Student B scaled the signal by𝛼=1/3.8.
+Student C scaled the signal by𝛼=1/3.0.
+Compare the average and maximum errors introduced by students A and B.
+You do not need to calculate the exact average or maximum error values.
+Consider all possible cases.
+Topic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2024 4 / 8
+--- p5 ---
+Topic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2024 5 / 8
+--- p6 ---
+Topic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2024 6 / 8
+--- p7 ---
+Question 3: Types of Uniform Quantization
+Two signals A and B are quantized using a 2-bit quantizer. The table below
+shows two possible methods of selecting the quantizer levels. From the given
+table, select the most suitable quantization option for the given signals and
+comment on your selections
+-1 -0.8 -0.6 -0.4 -0.2 0 0.2 0.4 0.6 0.8 1
+Signal A
+0
+10
+20
+30
+40
+50
+60
+70Count
+(a) Signal A
+-1 -0.8 -0.6 -0.4 -0.2 0 0.2 0.4 0.6 0.8 1
+Signal B
+0
+5
+10
+15
+20
+25
+30Count
+ (b) Signal B
+Level0 Level1 Level2 Level3
+Option1 Input values (−∞−0.75] (−0.75−0.25] (−0.25 0.25] (0.25∞]
+Option1 Quantizer output -1 -0.5 0 0.5
+Option2 Input values (−∞−0.5] (−0.5 0] (0 0.5] (0.5∞]
+Option2 Quantizer output -0.75 -0.25 0.25 0.75
+Topic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2024 7 / 8
+--- p8 ---
+Topic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2024 8 / 8

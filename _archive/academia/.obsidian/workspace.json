@@ -1,0 +1,259 @@
+{
+  "main": {
+    "id": "664b47dd8d5961c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "a96a9ee7dbf3640f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4bc6781b1054829d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "EE Fundentals - Systems and Signals + for IRL/best e^jw = cos(wt) + jsin(wt) explaination.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "best e^jw = cos(wt) + jsin(wt) explaination"
+            }
+          },
+          {
+            "id": "021b8dadc0ed3ac3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "david talk.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "david talk"
+            }
+          },
+          {
+            "id": "e788d0001c184d15",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "to life.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "to life"
+            }
+          },
+          {
+            "id": "4ff0b532354f9779",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "writing/tt9s3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "tt9s3"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "644bbbb10eacfc4c",
+    "type": "split",
+    "children": [
+      {
+        "id": "3cedcc92318cfefa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f884733797ddd766",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a312a33a8c03aaa5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "fde342a2af83a660",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 345.5
+  },
+  "right": {
+    "id": "df30c991de35be1e",
+    "type": "split",
+    "children": [
+      {
+        "id": "66dac07f08519041",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "81646353d2faf166",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "TinyML Ideas.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for TinyML Ideas"
+            }
+          },
+          {
+            "id": "988c4b0658aaeac2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "TinyML Ideas.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from TinyML Ideas"
+            }
+          },
+          {
+            "id": "2726db636f979c61",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7deb890b1986b87d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "TinyML Ideas.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of TinyML Ideas"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "4ff0b532354f9779",
+  "lastOpenFiles": [
+    "writing/TT9s 2.md",
+    "writing/tt9s.md",
+    "mactechnhouse/content/interviews.md",
+    "writing/tt9s3.md",
+    "grand content plan.md",
+    "to life.md",
+    "IG content ideas.md",
+    "elamien research/Bioimpedence.md",
+    "The giant claude life streamlife system.md",
+    "david talk.md",
+    "Music Ideas.md",
+    "EE Fundentals - Systems and Signals + for IRL/best e^jw = cos(wt) + jsin(wt) explaination.md",
+    "Technology Systems For Me + Career/the only issue with this obsidian vault capturing ideas.md",
+    "Technology Systems For Me + Career/lighting SLSH AV.md",
+    "DJ content/DJing ideas.md",
+    "DJ content/CRAZY IDEA.md",
+    "FEELINGS YOU CAN INSTANTLY DISSOLVE THROUGH SHIVA.md",
+    "mactechnhouse/content",
+    "mactechnhouse",
+    "elamien research/Bruxism Idea + Similar Papers.md",
+    "Untitled.canvas",
+    "Technology Systems For Me + Career/Personal Cloud Storage + Rekordbox personal cloud (simi idea) and phone crating is totally possible.md",
+    "Technology Systems For Me + Career/diald SLASH dropspot warehouse technology systems;.md",
+    "Technology Systems For Me + Career/career ideas slash business ideas.md",
+    "jersey party content.md",
+    "elamien research/Bioimpedence New Ideas 2.md",
+    "elamien research/TinyML Ideas.md",
+    "elamien research/TinyML Research Intro.md",
+    "Technology Systems For Me + Career",
+    "EE Fundentals - Systems and Signals + for IRL",
+    "writing",
+    "Screenshot 2026-01-29 at 1.50.17 PM.png",
+    "DJ content",
+    "elamien research/pictures_screenshots/Screenshot 2025-12-16 at 10.45.34 AM.png",
+    "elamien research/pictures_screenshots",
+    "elamien research/pictures_screenshots/Screenshot 2025-12-16 at 11.54.54 AM.png",
+    "elamien research",
+    "elamien research/pictures_screenshots/Screenshot 2026-01-26 at 1.28.57 AM.png",
+    "elamien research/pictures_screenshots/Screenshot 2025-12-16 at 11.48.59 AM.png",
+    "elamien research/pictures_screenshots/Screenshot 2025-12-16 at 10.57.45 AM.png",
+    "Welcome.md"
+  ]
+}

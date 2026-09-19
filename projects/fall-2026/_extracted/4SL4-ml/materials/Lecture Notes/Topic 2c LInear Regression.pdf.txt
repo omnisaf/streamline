@@ -1,0 +1,249 @@
+--- p1 ---
+Topic 2. Linear Regression. Part 3: Training with
+Gradient Descent
+Jun Chen
+Electrical and Computer Engineering
+McMaster University
+©Jun Chen
+September 11, 2026
+Jun Chen (McMaster University) Machine Learning September 11, 2026 1 / 11
+--- p2 ---
+Example
+Task: Predict the selling price of a used car based on its mileage
+We havedata— examples of used cars for which the mileage and the
+selling price are known:
+Car 1: 100 000 km, 9 000$
+Car 2: 50 000 km, 14 000$
+Car 3: 80 000 km, 8 000$
+Car 4: 200 000 km, 3 000$
+Car 5: 160 000 km, 6 000$
+Car 6: 120 000 km, 5 000$
+Jun Chen (McMaster University) Machine Learning September 11, 2026 2 / 11
+--- p3 ---
+Training
+Predictor:f(x) =w 0 +w 1x1 +w 2x2 +···+w DxD.
+Training error:
+C(w) = 1
+N
+N∑︂
+i=1
+(︂
+w0 +w 1x (i)
+1 +w 2x (i)
+2 +···+w Dx (i)
+D −t (i)
+)︂2
+(1)
+Training the modelmeans finding the parameter vectorwfor which
+the training error is the smallest, i.e, solving the optimization problem:
+minimizewC(w) (2)
+C(w) is calledthe objective functionorthe cost function.
+Linear regression with the cost given in (1) is referred to asthe least
+squares linear regression.
+Jun Chen (McMaster University) Machine Learning September 11, 2026 3 / 11
+--- p4 ---
+Gradient of Cost Function
+The cost functionC(w) is quadratic and convex.
+The solution to the minimization problem can be found by solving
+∇C(w) =0.
+The gradient of the cost function is
+∇C(w) =
+(︃ ∂C
+∂w0
+, ∂C
+∂w1
+,···, ∂C
+∂wD
+)︃T
+.
+Denotex (i)
+0 = 1 for convenience.
+For 0≤j≤D:
+∂C
+∂wj
+= 2
+N
+N∑︂
+i=1
+(︂
+w0x (i)
+0 +w 1x (i)
+1 +···+w Dx (i)
+D −t (i)
+)︂
+x (i)
+j .
+Jun Chen (McMaster University) Machine Learning September 11, 2026 4 / 11
+--- p5 ---
+Analytical Solution to Least Squares Linear Regression
+∇C(w) = 2
+N
+(︂
+XT Xw−X T t
+)︂
+(3)
+where
+X=
+⎛
+⎜⎝
+1x (1)
+1 ···x (1)
+D
+... ... ...
+1x (N)
+1 ···x (N)
+D
+⎞
+⎟⎠,t=
+⎛
+⎜⎝
+t(1)
+...
+t(N)
+⎞
+⎟⎠.
+Equation∇C(w) =0can be written in matrix form as:
+(XT X)w=X T t.(4)
+Jun Chen (McMaster University) Machine Learning September 11, 2026 5 / 11
+--- p6 ---
+Analytical Solution to Least Squares Linear Regression
+WhenX T Xis nonsingular, thesolution to the problem (2)is
+w= (X T X)−1XT t.(5)
+The matrixX T Xis nonsingular iff the rank ofXisD+ 1
+(rank(X) =D+ 1).
+The rank of a matrix is the maximum number of linearly independent
+rows (which is equal to the maximum number of linearly independent
+columns).
+Jun Chen (McMaster University) Machine Learning September 11, 2026 6 / 11
+--- p7 ---
+Computing the Training Error with Vectorization
+Vectorizationmeans using matrix and vector operations instead of
+loops when writing code.
+Lety (i) denote the prediction for examplei, fori= 1,···,N. Then
+y=
+⎛
+⎜⎝
+y (1)
+...
+y (N)
+⎞
+⎟⎠ =
+⎛
+⎜⎝
+1x (1)
+1 ···x (1)
+D
+... ... ...
+1x (N)
+1 ···x (N)
+D
+⎞
+⎟⎠
+⎛
+⎜⎜⎜⎝
+w0
+w1
+...
+wD
+⎞
+⎟⎟⎟⎠ =Xw.(6)
+Thetraining erroris
+C(w) = 1
+N
+{︂
+(y (1)−t (1))2 + (y (2)−t (2))2 +···+ (y (N)−t (N))2
+}︂
+= 1
+N (y−t) T (y−t) = 1
+N (Xw−t) T (Xw−t).(7)
+Jun Chen (McMaster University) Machine Learning September 11, 2026 7 / 11
+--- p8 ---
+Time Complexity of Analytical Solution
+Recall that whenX T Xis nonsingular, the solution to the least
+squares linear regression problem is
+w= (X T X)−1XT t.(8)
+What is the time complexity for computing the solution with (8)?
+ComputingX T Xwith the straightforward algorithm takesO(ND 2).
+The matrix inversion takesO(D 3) time.
+This approach is slow ifDis very large.
+Matrix inversion could lead to numerical issues if the determinant is
+very close to 0.
+Another option is to use aniterative approach.
+Jun Chen (McMaster University) Machine Learning September 11, 2026 8 / 11
+--- p9 ---
+Training with Gradient Descent
+Recall the problem to solve:minimize wC(w).
+Gradient Descent Method:
+Start with initial vector of parametersw (0), then repeatedly update
+them.
+Fort= 1,2,···until stopping criterion is met, perform the update
+w(t) =w (t−1)−α∇C
+(︂
+w(t−1)
+)︂
+,
+whereα>0 is thelearning rate.
+Ifαis small enough, the update leads to a cost decrease.
+The method converges to the global optimum when the cost isstrongly
+convex.
+In practice,αcan be gradually reduced.
+Iterate until a stopping criterion is met; usually∥∇C∥<η, whereηis
+some predefined threshold or when the decrease in cost becomes
+negligible.
+Jun Chen (McMaster University) Machine Learning September 11, 2026 9 / 11
+--- p10 ---
+Variants of Gradient Descent
+Recall that
+∇C(w) = 2
+N
+(︂
+XT Xw−X T t
+)︂
+= 2
+N XT (Xw−t).(9)
+The time complexity to evaluate the gradient isO(ND).
+Batch Gradient Descent (BGD):when the gradient is computed
+based on the whole training set (i.e., using (9)).
+To avoid the high cost of BGD:
+Stochastic Gradient Descent (SGD):
+At each iteration, the gradient is computed over a different example in
+the training set.
+Mini-batch Gradient Descent:
+The training set is divided into mini-batches.
+At each iteration, the gradient is computed over a different mini-batch.
+Jun Chen (McMaster University) Machine Learning September 11, 2026 10 / 11
+--- p11 ---
+Stochastic Gradient Descent
+Recall that
+∂C
+∂wj
+= 2
+N
+N∑︂
+i=1
+(︂
+w0x (i)
+0 +w 1x (i)
+1 +···+w Dx (i)
+D −t (i)
+)︂
+x (i)
+j .
+∇C(w) = 2
+N
+N∑︂
+i=1
+(︂
+wT ¯x(i)−t (i)
+)︂
+¯x(i),
+where ¯x(i) = (1,x (i)
+1 ,···,x (i)
+D )T (an augmented feature vector
+containing a dummy feature at the beginning).
+SGD consists of a series of epochs.
+One epoch in SGD:
+Randomly shuffle examples in the training set.
+Forifrom 1 toN, updatewas follows
+w(t) =w (t−1)−2α((w (t−1))T ¯x(i)−t (i) )¯x(i).
+Jun Chen (McMaster University) Machine Learning September 11, 2026 11 / 11

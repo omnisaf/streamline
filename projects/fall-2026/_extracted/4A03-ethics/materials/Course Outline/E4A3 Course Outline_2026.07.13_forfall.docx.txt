@@ -1,0 +1,354 @@
+
+ENGINEER 4A03
+Ethics, Equity and Law in Engineering
+Undergraduate Studies
+Fall 2026
+Course Outline
+Current as of Mon 2026-07-13 09:14:27; see the A2L for the most up-to-date version of this document
+Calendar/Course Description
+General introduction to the ethical, equitable and legal aspects of engineering practice. Topics include the engineering act and code of ethics, employment equity, legal duties and liabilities of the professional engineer, contracts, and the tort of negligence.
+Three lectures; both terms
+Pre-Requisites and Anti-Requisites
+Prerequisite(s): Registration in Level IV or above of any Engineering program or permission of the instructor. Not open to Engineering &amp; Society program.
+Antirequisite(s): ENGPHYS 2S03, 4C03
+Instructor Office Hours and Contact Information
+Dr. Matt Minnick
+Office Hours:
+BSB/B106
+TBA
+minnick@mcmaster.ca
+Or by appointment
+
+Teaching Assistant Office Hours and Contact Information
+See A2L for TA info
+Course Website/Alternate Methods of Communication
+The primary method of communication will be 
+Avenue To Learn (A2L, http://avenue.mcmaster.ca/ ) news postings for announcements - make sure to set your A2L email settings so it emails these to you.
+MS Teams ("Course Forum") for announcements, questions, etc.
+Email for individual messages (Try to use the Teams Forum to ask questions that others might want the answer to as well!)
+
+
+Class Format
+Course Dates: 2 September 2026 - 4 December 2026
+Units: 3
+Course Delivery Mode: All classes are run virtually via MS Teams (except for the final exam which is a regular in-person final exam scheduled during the regular final exam period by the office of the registrar)
+Course Description: General introduction to the ethical, equitable and legal aspects of engineering practice. Topics include the engineering act and code of ethics, employment equity, legal duties and liabilities of the professional engineer, contracts, and the tort of negligence.
+Three lectures; one term, offered both fall and winter
+Prerequisite(s): Registration in Level IV or above of any Engineering program or credit or registration in a six-unit Engineering capstone course. Not open to students in the Engineering &amp; Society program
+Antirequisite(s): ENGPHYS 2S03, 4C03
+
+The course is scheduled as follows:
+C01: lectureMondays7:00 – 10:00 PMMS Teams
+
+This course has lectures via Teams (which will be recorded and available within Teams afterwards), quizzes for each week via A2L, and an in-person final exam (derived from the same content as the quizzes).
+Attend the classes (and/or review the recordings), study the content, and complete the quizzes to increase your chances of success!
+
+Course Intended Learning Outcomes
+Upon successful completion of the course, you will be able to:
+Explain professional engineering licensing and how it protects the public
+Analyze and make ethical, equitable, and legal arguments in a professional engineering context
+Self-direct learning in an environment with flexible schedules
+
+Accreditation Learning Outcomes
+In pursuit of the course’s ILOs, this course will further impart the following CEAB graduate attributes, and specifically measure your success at these via the following associated indicators:
+08 – PROFESSIONALISM  
+An understanding of the roles and responsibilities of the professional engineer in society, especially the primary role of protection of the public and the public interest.
+8.1 Describes the duty of a Professional Engineer to the public, client, employer, and the profession.
+8.2 Integrates appropriate standards, codes, legal and regulatory factors into decision making.
+
+09 - IMPACT OF ENGINEERING ON SOCIETY AND THE ENVIRONMENT
+An ability to analyze societal and environmental aspects of engineering activities. Such ability includes an understanding of the interactions that engineering has with the economic, health, safety, legal, and cultural aspects of society, the uncertainties in the prediction of such interactions; and the concepts of sustainable design and development and environmental stewardship.
+9.1 Evaluates the environmental impact of engineering activities, identifies uncertainties in decisions, and promotes sustainable design.  
+9.2 Evaluates the social impact of engineering activities, including health, safety, legal, cultural, and other relevant factors, and identifies uncertainties in decisions.
+
+10 - ETHICS AND EQUITY
+An ability to apply professional ethics, accountability, and equity.
+10.1 Applies ethical frameworks and reasoning, including in situations where there are possible conflicting interests among the stakeholders.
+10.2 Applies the principles of equity and universal design to ensure equitable treatment of all stakeholders. 
+
+11 - ECONOMICS AND PROJECT MANAGEMENT
+An ability to appropriately incorporate economics and business practices including project, risk, and change management into the practice of engineering and to understand their limitations.
+11.3 Identifies, characterizes, assesses, and manages risks to project success. 
+12 - LIFE-LONG LEARNING
+An ability to identify and to address their own educational needs in a changing world in ways sufficient to maintain their competence and to allow them to contribute to the advancement of knowledge
+12.1 Reflects on one's own educational needs and opportunities for growth. 
+12.2 Seeks and acquires appropriate external information as required, including showing awareness of sources of information and ability to critically evaluate them. 
+For more information on Accreditation, please visit: https://www.engineerscanada.ca
+Course Schedule 
+Week-by-Week 4A03 Topics, Sub-ILOs, and Associated CEAB Indicators
+Course intro, and intro to Engineering as a Self-Regulated Profession:
+Scope of Engineering
+Engineering as a self-regulating profession 
+What is a profession?
+What is a self-regulating profession?
+What is PEO and what does it do?
+Enforcement: (8.2)
+Title &amp; practice offenses.  
+When do you need a license?  
+What’s a CofA and when do you need it?
+Ethics 1: Critical Thinking – Evaluating Arguments (12.2)
+Argument Structure &amp; Validity
+Logical Fallacies
+Classifying Arguments: Deductive, Inductive, and Abductive Arguments
+Ethics 2: Classical Ethical Frameworks
+Survey of Classical Ethical Frameworks - What do these each say about how to determine what is morally right, and what are some challenges to them?
+Divine Command Theory
+Virtue Ethics
+Utilitarianism
+Duty Ethics
+Contractarianism
+Ethics 3: Professional Misconduct and the Complaints &amp; Discipline Process
+Intro: Reasoning Ethically in Professional Engineering Contexts
+Stages of Moral Development
+That the professional code of ethics &amp; definition of professional misconduct determine right and wrong in engineering contexts.
+Overview of The Code of Ethics and Definition of Professional Misconduct
+Why are there two documents?  What does each mean?
+What are the consequences of committing PM or breaking the CoE?
+The Definition of Professional Misconduct
+Overview of key items in R72 for the complaints &amp; discipline process and what they mean:
+72.2.a, b, d, h, and j.
+The Complaints and Discipline Process
+Stages of the Complaint &amp; Discipline Process and the committees involved
+What are the duties &amp; powers of the Discipline Committee?
+Who forms the Complaints &amp; Discipline committees?
+Case Studies – Assessing Professional Misconduct
+examples from engineering dimensions
+Professional responsibility and need to seek external information (12.2) 
+Would you need to be aware of codes and standards not set by the government (like a technical society)?  
+“The expert assesses that the engineer didn’t use the code they obviously ought to have used knowing it was for manufacturing &amp; warehousing.” – if no one ever told the engineer there were different codes for different types of buildings could this still be negligence?
+Ethics 4: Ethical Rules for Engineering – Understanding R72 &amp; 77
+Deep dive into sections of PM and CoE, including:
+What does each section mean?
+Who are the parties involved?
+The Public
+Employers
+Clients
+Practitioners
+Who could this section be an obligation to? (8.1).  Questions like “do you have obligations to your employer here?”
+The Engineer’s Seal
+What it’s for and when to use it
+How to use it – other information to provide
+Other information that impacts PM via item g: Advertising standards
+Preview – Resolving engineering ethical dilemmas
+Ethics 5: Resolving Ethical Dilemmas
+Recap: Engineering Ethical Dilemma Strategy
+Applying CoE and PM in resolving ethical dilemmas (8.2 use of codes).  (10.1 applies ethical frameworks and reasoning) Questions like “what should you do to resolve this dilemma?”
+Environmental Obligations
+Resolving environmental ethical dilemmas including employer breaking environmental law (9.1)
+Recognizing need for engineers to include environmental costs in assessing economic viability of a project (9.1)
+Whistleblowing Dilemmas
+Conflict of Interest Dilemmas
+Other Dilemmas
+Equity and intro to Law
+The Canadian Legal System
+Common vs. Civil law systems
+Legislation, Statutes, Regulations, and Precedent
+The Constitution
+Division of powers
+Constitutional Supremacy (and grounds for judicial powers in division of powers)
+Levels of Courts
+Branches of law and types of liability
+Public and Private Law
+Normal, Strict, and Absolute Liability
+The Charter
+Guaranteed freedoms
+Power &amp; limits
+Equality and Equity
+Equality &amp; Equity definition and motivation
+Requirements and limits under relevant legislation: (10.2)
+The Charter
+The CHRA &amp; OHRC 
+The EEAs
+Understanding contemporary struggles for equity
+Engineering Rules for equity:
+Recognizing need for engineers to include social costs in assessing economic viability of a project (9.2)
+Equity requirements via PM items d &amp; item n: 
+Ontario human rights code (also 10.2 – resolving dilemmas recognizing Ontario HRC violations)
+resolving dilemmas expecting equity
+Employment standards act
+Harassment from an equity lens (10.2)  What could interfere with an engineering relationship?  What does vexation mean? 
+Contract Law (Integrating Legal &amp; Regulatory factors into decision making (8.2))
+What is a Contract?  
+The essential elements of a contract
+Verbal contracts possible?  Burden of proof and the statute of frauds.
+Discharge &amp; Breach of Contracts
+Damages in Contract
+Direct vs. Indirect vs. Liquidated Damages
+The Hadley vs. Baxendale Principle
+Importance of consideration: Gratuitous Promise and Equitable Estoppel
+Tendering Contracts and Disclaimers (8.2)
+Offer &amp; acceptance; consideration, and right to revoke: how tendering works
+Unilateral mistake in bid submission 
+Contract A and Ron Engineering
+Disclaimers 
+Rule of contra preferentem
+Hunter engineering and rules for enforceability of disclaimers in event of fundamental breach
+Tort Law (Integrating Legal &amp; Regulatory factors into decision making (8.2))
+Intro to tort liability - Unit Farm
+Appreciating social impact of engineering through appreciating implications of giving engineering advice – how informal engineering advice (engineering activity) can be taken seriously and raise liability. (9.2)
+Principals &amp; purpose of tort law
+proximate cause
+intentional vs. unintentional torts
+Development of tort law: Donahue v. Stevens, Hedley Byrne, (Edgeworth Construction) Wolverine Tube
+Damages in Tort
+Direct vs. Indirect damages
+Duty to mitigate
+Pure economic loss 
+Disclaimers in Tort
+When are they effective and not effective?  
+Can you use a disclaimer to get rid of your engineering responsibilities?  (8.1)
+Other torts besides negligence and negligent misrepresentation:
+Fraud, Trespass, duty to warn, products liability
+Special Topics in Law
+Risk Management (11.3)
+Steps in risk management
+Hazard analysis
+Risk management in contract via liquidated damages provisions, force majure provisions, ADR, and disclaimers
+Misrepresentation and the Duty of honesty
+Ontario limitations act – How long can you take to sue someone?
+Alternative dispute resolution and advantages for international disagreements
+Privacy law
+Products liability; difference in Canada &amp; US, strict vs. absolute vs. normal liability.
+Review &amp; Final Exam advice
+
+
+
+Materials and Fees
+Reference Texts:
+-Required: Ontario Professional Engineers Act &amp; Regulation 941 (available for free online)
+-[Optional] Practical Law of Architecture, Engineering, and Geoscience, by Brian Samuels and Doug Sanders
+-[Optional] Law for Professional Engineers by Don Marston
+-[Optional] Canadian Professional Engineering and Geoscience: Practice and Ethics, by Gordon Andrews, Patricia Shaw, and John McPhee
+Course Assessment Details
+Assessment Item
+Each
+Number
+Total
+Quizzes
+4%
+11
+44%
+Final Exam
+56%
+1
+56%
+Grand Total
+ 
+
+100%
+Note that the MSAF policy is as follows: MSAF'd quizzes will be given an extension (but you don't actually need to submit an MSAF, and you can also have this extension any time and as many times as you need without even asking for it - it's automatic).  Quizzes are normally "due" 1 week after the lecture they cover, but if for whatever reason you need an extension you can have as long as I can give you: there is no late penalty on any quiz until I pull the final quiz marks from A2L one day after the final exam - any quizzes still not done by then will not be able to receive marks.
+Final Exam
+The final exam is a closed book written exam answered on paper, but does allow you to bring a double-sided crib sheet (bring a pencil appropriate for scantron, and your student card.  No digital aids like smart glasses allowed)
+Since the exam will have questions that are the same or very similar to the quizzes, be sure to put anything that you needed to answer the quizzes onto your crib sheet.  The only thing which is not allowed is a direct answer key to the quizzes (something that only helps you with the exact quiz questions but wouldn't help with similar questions on the same topic).
+The key thing to ask to determine whether a crib sheet is OK is as follows: "Is this purely a memory aid or does it circumvent understanding?"  In other words, "could someone follow the instructions on this to get the questions correct without understanding the underlying information &amp; concepts the questions are trying to assess?"
+ 
+Grading Scale
+The McMaster 12 Point Grading Scale
+Grade
+Equivalent Grade Point
+Equivalent Percentages
+A+
+12
+90-100
+A
+11
+85-89
+A-
+10
+80-84
+B+
+9
+77-79
+B
+8
+73-76
+B-
+7
+70-72
+C+
+6
+67-69
+C
+5
+63-66
+C-
+4
+60-62
+D+
+3
+57-59
+D
+2
+53-56
+D-
+1
+50-52
+F
+0
+0-49
+
+Course Policy on Missed Work, Extensions, and Late Penalties
+It is your responsibility to regularly check both the course Teams page and A2L for updates and announcements.  Policies for missed and late work are explained in the Assessment section:
+Quizzes are normally "due" 1 week after the lecture they cover, but if for whatever reason you need an extension you can have as long as I can give you: there is no late penalty on any quiz until I pull the final quiz marks from A2L one day after the final exam - any quizzes still not done by then will not be able to receive marks.
+APPROVED ADVISORY STATEMENTS
+
+Equity, Diversity, and Inclusion
+Every registered student belongs in this course. Diversity of backgrounds and experiences is expected and welcome. You can expect your Instructor to be respectful of this diversity in all aspects of the course, and the same is expected of you.
+
+The Department of Engineering Physics and the Faculty of Engineering are committed to creating an environment in which students of all genders, cultures, ethnicities, races, sexual orientations, abilities, and socioeconomic backgrounds have equal access to education and are welcomed and treated fairly. If you have any concerns regarding inclusion in our Department, in particular if you or one of your peers is experiencing harassment or discrimination, you are encouraged to contact the Chair, Associate Undergraduate Chair, Academic Advisor or to contact the Equity and Inclusion Office.
+Academic Integrity
+You are expected to exhibit honesty and use ethical behaviour in all aspects of the learning process. Academic credentials you earn are rooted in principles of honesty and academic integrity.  It is your responsibility to understand what constitutes academic dishonesty.
+Academic dishonesty is to knowingly act or fail to act in a way that results or could result in unearned academic credit or advantage.  This behaviour can result in serious consequences, e.g. the grade of zero on an assignment, loss of credit with a notation on the transcript (notation reads: “Grade of F assigned for academic dishonesty”), and/or suspension or expulsion from the university.  For information on the various types of academic dishonesty please refer to the Academic Integrity Policy, located at https://secretariat.mcmaster.ca/university-policies-procedures- guidelines/
+The following illustrates only three forms of academic dishonesty:
+plagiarism, e.g. the submission of work that is not one’s own or for which other credit has been obtained.
+improper collaboration in group work.
+copying or using unauthorized aids in tests and examinations.
+Authenticity / Plagiarism Detection
+Some courses may use a web-based service (Turnitin.com) to reveal authenticity and ownership of student submitted work.  For courses using such software, students will be expected to submit their work electronically either directly to Turnitin.com or via an online learning platform (e.g. A2L, etc.) using plagiarism detection (a service supported by Turnitin.com) so it can be checked for academic dishonesty.
+Students who do not wish their work to be submitted through the plagiarism detection software must inform the Instructor before the assignment is due. No penalty will be assigned to a student who does not submit work to the plagiarism detection software.  All submitted work is subject to normal verification that standards of academic integrity have been upheld (e.g., on-line search, other software, etc.).  For more details about McMaster’s use of Turnitin.com please go to www.mcmaster.ca/academicintegrity.
+Courses with an On-Line Element
+McMaster is committed to an inclusive and respectful community. These principles and expectations extend to online activities including electronic chat groups, video calls and other learning platforms.
+
+Some courses may use on-line elements (e.g. e-mail, Avenue to Learn (A2L), LearnLink, web pages, capa, Moodle, ThinkingCap, etc.). Students should be aware that, when they access the electronic components of a course using these elements, private information such as first and last names, user names for the McMaster e-mail accounts, and program affiliation may become apparent to all other students in the same course. The available information is dependent on the technology used.  Continuation in a course that uses on-line elements will be deemed consent to this disclosure. If you have any questions or concerns about such disclosure, please discuss this with the course instructor.
+
+Online Proctoring
+Some courses may use online proctoring software for tests and exams.  This software may require students to turn on their video camera, present identification, monitor and record their computer activities, and/or lock/restrict their browser or other applications/software during tests or exams.  This software may be required to be installed before the test/exam begins.
+
+Conduct Expectations
+As a McMaster student, you have the right to experience, and the responsibility to demonstrate, respectful and dignified interactions within all of our living, learning and working communities. These expectations are described in the  Code of Student Rights &amp; Responsibilities (the “Code”).  All students share the responsibility of maintaining a positive environment for the academic and personal growth of all McMaster community members, whether in person or online.
+It is essential that students be mindful of their interactions online, as the Code remains in effect in virtual learning environments.  The Code applies to any interactions that adversely affect, disrupt, or interfere with reasonable participation in University activities. Student disruptions or behaviours that interfere with university functions on online platforms (e.g. use of Avenue 2 Learn, WebEx or Zoom for delivery), will be taken very seriously and will be investigated. Outcomes may include restriction or removal of the involved students’ access to these platforms.
+
+Academic Accommodation of Students with Disabilities
+Students with disabilities who require academic accommodation must contact  Student Accessibility Services (SAS) at 905-525-9140 ext. 28652 or sas@mcmaster.ca to make arrangements with a Program Coordinator.  For further information, consult McMaster University’s Academic Accommodation of Students with Disabilities policy.
+
+Academic Advising
+Academic Advisors are available to assist you with any problems or questions you may have. This includes course selections, changes to your enrolment, McMaster Student Absence Form (MSAF), Religious, Indigenous, or Spiritual Observances (RISO) forms, exams, taking courses at another university (for credit at McMaster), Petitions for Special Consideration, and much more. Below is the contact information for the Office of the Associate Dean (Academic) in the Faculty of Engineering:
+JHE-Hatch 301https://www.eng.mcmaster.ca/programs/academic-advising(905) 525-9140 ext. 24646
+
+Physical and Mental Health
+For a list of McMaster University’s resources, please refer to the Student Wellness Centre.
+
+
+Requests for Relief for Missed Academic Work
+In the event of an absence for medical or other reasons, students should review and follow the Academic Regulation in the Undergraduate Calendar “Requests for Relief for Missed Academic Term Work”.  An abbreviated version is provided below.
+The University recognizes that students periodically require relief from academic work due to extenuating circumstances. Students seeking relief for missed academic term work are expected to read the McMaster Student Absence Form Policy. The Policy aims to manage these requests by taking into account the needs and obligations of students, instructors and administrators. It is the prerogative of the instructor of the course to determine the appropriate relief for missed term work in their course. Any concerns regarding the granting of relief should be directed to the Faculty Office.
+Relief for missed academic work worth less than 25% of the final grade resulting from medical or personal situations lasting up to three (3) calendar days:
+Use the McMaster Student Absence Form (MSAF) on-line self-reporting tool. No further documentation is required.
+Students may submit requests for relief using the MSAF once per term.
+An automated email will be sent to the course instructor, who will determine the appropriate relief. Students must immediately follow up with their instructors. Failure to do so may negate the opportunity for relief.
+The MSAF cannot be used to meet a religious obligation or to celebrate an important religious holiday.
+The MSAF cannot be used for academic work that has already been completed or attempted.
+An MSAF applies only to work that is due within the period for which the MSAF applies, i.e. the 3-day period that is specified in the MSAF; however, all work due in that period can be covered by one MSAF.
+The MSAF cannot be used to apply for relief for any final examination or its equivalent. See Petitions for Special Consideration above.
+
+For medical or personal situations lasting more than three (3) calendar days, and/or for missed academic work worth 25% or more of the final grade, and/or for any request for relief in a term where the MSAF has been used previously in that term:
+Students must report to their Faculty Office to discuss their situation and will be required to provide appropriate supporting documentation.
+If warranted, the Faculty Office will approve the absence, and the instructor will determine appropriate relief.
+Academic Accommodation for Religious, Indigenous or Spiritual Observances (RISO)
+Students requiring academic accommodation based on religious, indigenous or spiritual observances should follow the procedures set out in the  RISO policy.  Students should submit their request to their Faculty Office normally within 10 working days of the beginning of term in which they anticipate a need for accommodation or to the Registrar's Office prior to their examinations. Students should also contact their instructors as soon as possible to make alternative arrangements for classes, assignments, and tests.
+
+Copyright and Recording
+Students are advised that lectures, demonstrations, performances, and any other course material provided by an instructor include copyright protected works. The Copyright Act and copyright law protect every original literary, dramatic, musical and artistic work, including lectures by University instructors
+The recording of lectures, tutorials, or other methods of instruction may occur during a course.  Recording may be done by either the instructor for the purpose of authorized distribution, or by a student for the purpose of personal study. Students should be aware that their voice and/or image may be recorded by others during the class. Please speak with the instructor if this is a concern for you.
+Extreme Circumstances
+The University reserves the right to change the dates and deadlines for any or all courses in extreme circumstances (e.g., severe weather, labour disruptions, etc.). Changes will be communicated through regular McMaster communication channels, such as McMaster Daily News, A2L and/or McMaster email.  

@@ -1,0 +1,192 @@
+--- p1 ---
+Name  of Project Brief Description of Project
+Catch a Plate (C.A.P.) An FPGA Based Parking Management System
+Chess-Mate For our capstone project, the team aims to build an educational chess bot, nicknamed 
+“Chess-mate”, which will help chess players improve their game and strategy.
+MAYA - Autonous 
+Chessboard
+Bring the magic of the wizarding world to real life and take a step away from the digital 
+world with Maya. An autonomous chess board with multiple modes, including PvP, PvAi 
+and AivAi
+On-Cue A machine learning powered, augmented reality pool training system to help guide and 
+train players to perfect their shot.
+finderFly
+finderFly is a portable device that uses K-band radar to expedite search and rescue missions 
+by detecting hidden heartbeats, respiratory signs or other movements from survivors 
+trapped under rubble or snow.
+Hooli - Ride Safe
+Enabling, and encouraging safe bicycling by tracking incoming traffic as well as how close 
+cars pass cyclists. Our machine learning models identify offending vehicles, track vehicle 
+trajectory (predict a crash before it happens), and suggest route options to avoid problem 
+areas. These insights are all delivered through a web application.
+Magnetic Propulsion Develop an alternate e-bike conversion system which is easier to install and utilizes the 
+existing brake mounting systems
+Laddify Using Python as our base, our goal is to create a code coverage analyzer which has the 
+ability to natively work with Ladder Logic/PLC programming languages.
+--- p2 ---
+IoT fish care system A smart fish tank system that allows you to monitor the environmental condition of it, 
+and take care of your pet fish using a mobile app with IoT. 
+P.O.S.E (Pointing Oriented 
+Smart Home Environment) 
+A system that detects and recognizes user’s body gestures and spatial relationship with their 
+living spaces to control smart home devices(hand pointing & gestures)
+Smart Greenhouse
+The project is an automated greenhouse that can self-regulate and control the ecosystem in 
+question. The project acquires data on temperature, moisture, c02 levels, via sensors. The 
+sensors feed data to the man control unit which can moderate the greenhouse.
+Catch a Plate (C.A.P.) An FPGA Based Parking Management System
+MAC TAP
+Mac Tap is an innovative mobile application that streamlines the process of using multiple 
+physical key cards to access university facilities into a one-step, digital system using IoT, data 
+analytics and blockchain. It also helps to divert traffic (and thus the spread of COVID-19) 
+from high traffic areas on campus through encrypted user data.
+Electrical Architectre of a 
+Fully-Electric Formula SAE 
+Vehicle
+This interdisciplinary project aims to deliver on the design, manufacturing, testing, and 
+integration of the electrical architecture that will power a fully-electric Formula SAE vehicle. 
+DealTrack
+This product was developed to help investors get the latest news and information on pre-
+IPO companies that are also in the form of SPACs (Special Purpose Acquisition Company), 
+such as ChargePoint and Lucid Motors. We were presented with a challenge to further 
+enhance this product by compiling data from various sources and create different 
+visualizations on webpages such as widgets, tables etc, as well as an external API delivering 
+this data in a standardized format.
+Maze Runner
+Software system for real-time navigation in disaster relief scenarios, and/or efficient 
+navigation within factory facilities. This system uses computer vision to digitize an area and 
+solve a navigation problem, while avoiding hazardous obstacles. 
+HeadsUp
+HeadsUp is a smart helmet for cyclists. Using embedded systems we are creating a Heads Up 
+Display (HUD) that provides standard automotive safety features such as blind spot and 
+collision detection to cyclists. This product was designed with a set of goals in mind including 
+affordability on the consumer market, features to keep individuals and communities safer, 
+and an increase of bicycle users in general to create a greener future.
+Acno
+With the help of machine learning, Acno recommends specific skincare ingredients to your 
+acne type. Acno also keeps track of your skin ssessment results so you can refer back to 
+them at any time, and see how much your skin condition has improved!
+--- p3 ---
+IoT fish care system A smart fish tank system that allows you to monitor the environmental condition of it, 
+and take care of your pet fish using a mobile app with IoT. 
+SimuCash
+The project addresses the transistion to digital fiat currency by designing a cash like 
+substitute built off of stored value card systems, modified to facilitate offline 
+transaction via NFC protocols as a proof-of-concept. A mobile app will also be available 
+for users to participate in the system without needing a physical card.
+Beta Buddy
+Mobile application that provides rock climbing beta for bouldering 
+problems
+Beta: advice, tips, step-by-step description of a climb or a sequence, or 
+general information on how to success-fully complete a particular 
+climbing route/boulder problem.
+snowbot
+Snowbot is an electric, four-wheel drive snow-clearing robot. It can be controlled from 
+a phone, or operated in autonomous mode. Weighing in at over 160lbs and delivering 
+up to 1.3kW of power to its dual-motor drivetrain, nothing stands in the way of 
+snowbot.
+Multilevel Multilevel is an actuated display that emulates data as tangible 3D surfaces.
+RAD (Roadless Autonomous 
+Driving)
+Combining depth sensing hardware with Robotic Operating System to 
+develop semi-autonomous off-road vehicle system. Our RAD system will 
+be developing a map of it's immediate surroundings to navigate through 
+obstacles in order to reach its goal. This technology can be implemented 
+on un-manned vehicles traversing harsh conditions such as space rovers, 
+Third Eye
+Third Eye is an application used to improve the group photo taking 
+process. This is done by allowing a user to view and control the camera on 
+another device. This improves the proces of capturing landscape photos.
+N/A N/A
+The Sentry
+A smart home allows homeowners to control appliances, thermostats, 
+lights, and other devices remotely using a smartphone or tablet through 
+an internet connection. Smart homes can be set up through wireless or 
+hardwired systems. Smart home technology provides homeowners with 
+convenience and cost savings.
+BOOST
+Small scale replication of Dynamic Wireless Electric Vehicle Charging, focus is on Highway 
+roads. Canada is planning to only sell Electric Vehicles by 2035, so this method of charging 
+must be implemented by then!
+--- p4 ---
+iPiano A projector piano that people could play it without the physical keyboard, 
+we could pair it with our app and play  on it.
+GRASP Bionic
+Prosthetic arm made for transradial amputees, designed to provide 
+vibrational feedback to the user
+when surfaces are touched.
+RSERT
+MyVaccineTag
+MyVaccineTag is a device that would be placed on to the top or side of a 
+doorway, replacing the human interaction component of COVID 
+vaccination confirmations, as well as facilitating the automatic collection 
+of contact tracing information
+RSERT is a real time speech to emotion recognition tool that adds a new 
+layer of communication, eabling call centers, doctors, therpists and many 
+more users to better connect with people!
+Maze-solving Robot
+This project attempts to contribute to some rescue tasks. For example, in mine or at a 
+fireplace, this car can explore the path to escape instead of people doing it. The robot 
+will scan the maze, calculate the optimal path and then lead people to escape quickly.
+RAD (Roadless Autonomous 
+Driving)
+Combining depth sensing hardware with Robotic Operating System to 
+develop semi-autonomous off-road vehicle system. Our RAD system will 
+be developing a map of it's immediate surroundings to navigate through 
+obstacles in order to reach its goal. This technology can be implemented 
+on un-manned vehicles traversing harsh conditions such as space rovers, 
+MusicMeister MusicMeister is an application that allows anyone to create music based 
+off a sample provided
+Poppy Puppy To automatically follow a dog with bluetooth tracking system and locate 
+dog excrement with image processing technology
+Rapid Pass
+Rapid Pass aims to streamline fare payments for passengers on public transit systems. 
+Our mission is to create a payment device that provides a seamless experience for 
+passengers and allows transit authorities to gather key information on passenger 
+riding habits. We utilize the latest in wireless technology in order to achieve out goals.
+iFriend
+After two years of the COVID-19 situation, it has been difficult for universtiy students 
+to make friendships. Thus, we have created a device integrated with an app that 
+allows students on campus to find friends . 
+--- p5 ---
+iPiano A projector piano that people could play it without the physical keyboard, 
+we could pair it with our app and play  on it.
+Biomonitoring Buoy
+Our project is an affordable, easy-to-use, portable biomonitoring device. Using a sonar sensor it monitors 
+the activity of marine life and transmits that data remotely to users. This data can be used for population 
+tracking and aquatic conservation efforts.
+Automatic Guitar Tuner
+An automated system that's able to correctly tune any stringed acoustic instrument. 
+The tuning is achieved with a feedback loop coming from a microphone and ending up 
+at a servo motor.
+RIAS - Reinforce invigilation 
+assistance system
+This capstone project is aiming to achieve autonomous surveillance and
+supporting functions to assist  invigilators’ work and to avoid unnecessary
+contact during exam with the purpose of enhancing efficiency and 
+reducing
+human labor & contact based on the inspiration of the pandanmic 
+Masksure
+The objective of our device is that when a person is standing in front of it and facing it, 
+our device can locate and recognize that person’s face. Moreover, determine whether 
+the person is wearing a mask and whether the person is wearing it properly
+FRIJAM Wearable sleeve that monitors joint movement to ensure safety during 
+exercise and athletics, as well as monitor posture.
+Air Mouse 
+This glove not only serves as a motion controlled mouse for your 
+computer. It has gesture recognition that allows you to control the 
+volume, switch tabs, and scroll with just a few hand movements.
+Formula EMG
+The main objective for this project is to provide individuals, particularly handicapped 
+children, with a user-friendly radio controlled (RC) toy car. This RC car is controlled by 
+the bioelectric signals of the user’s muscles which help serve as a control system 
+(remote control) through electromyography (EMG).
+Meter Reader
+Our device is a digital meter reader that is able to:
+- Read images and process the numbers
+- Send the digital data to a secured, private server
+- Organize and visualize numerical meter data in a user friendly interface
+Smart Suitcase Carrier
+A smart suitcase carrier capable of following travellers through airports 
+completely handsfree. Users place their suitcase in the carrier, which will 
+then automatically start following them.

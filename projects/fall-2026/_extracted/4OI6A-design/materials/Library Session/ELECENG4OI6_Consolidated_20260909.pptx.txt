@@ -1,0 +1,196 @@
+--- slide 1 ---
+ 
+                                            Information Resources for your capstone project  
+                            Sam Hansen (They/Them)  
+    Teaching &amp; Learning Librarian, STEM  
+    2026-09-09  
+    Slide Link:          https://tinyurl.com/ee20260909      
+                                             
+                                            
+                                    Information Resources for             your capstone project by         Sam Hansen             is licensed under                CC BY 4.0        . It is based on a presentation on Katie Harding's 2025         Literature searching for your capstone project          
+                                                                                                
+--- slide 2 ---
+ 
+                                                                                                                                                                                                                      McMaster STEM Librarians  
+                           
+       Katie Harding                                             Katie Merriman                                             Sam Hansen  
+     
+        	  
+     
+                                                                    Book a Consultation              
+                                                                                                                                         
+--- slide 3 ---
+ 
+                                        Session overview  
+                                 Identifying Information Resources   
+         Your new best friend: The McMaster Libraries  
+         Databases  
+           Searching Academic Databases  
+         Research Guides  
+         AI research tools  
+    Managing information with a group  
+             
+--- slide 4 ---
+ 
+                                        Questions for you  
+                               When it comes to working with the scientific literature (finding it, reading it, organizing it, using it, writing about it),   
+         What do you do that works well?   
+    What do you do that isn’t working very well?   
+    What would you like to learn more about?   
+             
+--- slide 5 ---
+ 
+                                                Your New Best Friend          The McMaster Libraries  
+                        
+             
+--- slide 6 ---
+ 
+                                                   McMaster Libraries (Beyond the Stacks)  
+                                 Data Support  
+                Data/Statistics Collections  
+                Data Analysis Support Hub  
+                Data Visualization Services  
+           Thode Makerspace  
+              3D printers  
+              Hand tools and power tools  
+              Arduino/Raspberry Pi Kits  
+           And Much More...  
+           Lyons New Media Centre  
+              Audio and Video Media Production  
+            
+            
+             
+--- slide 7 ---
+ 
+                                              Databases  
+                                 Academic Databases  
+              General   
+              Curated  
+                Web of Science  
+                Scopus  
+              Broad  
+                Google Scholar  
+              Specialized Engineering Databases  
+                Engineering Village      (     Compendex     /     Inspec     )  
+                IEEE Xplore  
+                Many More   
+             
+--- slide 8 ---
+ 
+                                              Searching Academic Databases  
+                                    Academic Databases and Web Search Engines use different search methods  
+           Semantic (Contextual) Search vs. Lexical (Keyword) Search  
+        
+       Academic Database Search Process  
+          Identify main concepts  
+       For each concept, identify potential search terms.  
+       Combine search terms with Boolean operators AND/OR  
+       Test in a database  
+             
+--- slide 9 ---
+ 
+                                        Identify main concepts   
+                            Example: Smart home monitoring for the elderly  
+    Main concepts  
+     Smart home   
+     Elderly   
+     Internet of things?  
+             
+--- slide 10 ---
+ 
+                                        Smart Home Monitoring for the Elderly  
+                                                                                                                                                        
+--- slide 11 ---
+ 
+                                        Brainstorm search terms  
+                                {5C22544A-7EE6-4342-B048-85BDC9FD1C3A}                                  Smart home   
+           Elderly  
+           Internet of things  
+                  Smart home  
+           Elderly  
+           Internet of things  
+                  Smart homes  
+           Older adult  
+           IoT  
+                                   Smart device  
+           Older adults  
+         
+                                   Smart devices  
+           Senior  
+         
+                
+           Seniors  
+         
+                
+           Older people  
+         
+                
+           Aged  
+         
+                        
+--- slide 12 ---
+ 
+                                        Combine search terms with Boolean operators AND/OR   
+                               “Smart home*”  
+       AND  
+       (Elderly OR “older adult*” OR senior* OR “older people” OR aged)   
+       AND  
+       (“Internet of things” or IoT)  
+     
+                                         “Internet of things” - find this exact phrase  
+       Home* - find      home     ,      homes     ,      homed  
+             
+--- slide 13 ---
+ 
+                                        AI Research Tools  
+                            Have you tried for AI tools in research?   
+    What questions do you ask of the information it provides?  
+         Do you acknowledge your AI use?  
+        
+             
+--- slide 14 ---
+ 
+                                             AI research tools licensed by McMaster Libraries  
+                                 scite   
+     scite.ai uses machine learning to attempt to categorize      how      articles are cited in the literature (supporting, mentioning, contrasting)  
+     scite Assistant attempts to answer questions using research augmented generation from data in the scite.ai index  
+         Web of Science Research Assistant   
+     Add-on for Web of Science, click “Research Assistant” from top menu  
+     Attempts to answer questions using research augmented generation using data from within the Web of Science collection  
+     Provides the search strategy used to find the articles considered  
+             
+--- slide 15 ---
+ 
+                                              Research Guides  
+                                     A Guide to Omni      
+             Engineering Guide to Research   
+             Generative AI Tools  
+             Disclosing Generative AI Use      
+             Citing Generative AI      
+             
+--- slide 16 ---
+ 
+                                        Managing information as a group  
+                        
+             
+--- slide 17 ---
+ 
+                                        Why use a citation manager?  
+                            Store and organize citation information and PDFs for your sources  
+         Add resources to your article library directly from your browser  
+    Collaborate using Groups  
+    Create and share annotations and notes   
+    Automatically generate bibliographies  
+           Citation Managers Research Guide   
+  
+             
+--- slide 18 ---
+ 
+                                        Thank you!  
+                                 Questions?  
+                                 Email:        hanses5@mcmaster.ca        
+    Book a research consultation:             libcal.mcmaster.ca/appointments         
+     Use the      Ask a Librarian      chat on the library website  
+                                 Feedback  
+                                    http://bit.ly/englibfeedback   
+                                                 

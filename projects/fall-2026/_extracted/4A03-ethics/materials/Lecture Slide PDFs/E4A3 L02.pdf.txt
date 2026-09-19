@@ -1,0 +1,901 @@
+--- p1 ---
+ENG 4A03 – Ethics, Equity, and Law in Engineering
+L02 – Critical Thinking – Evaluating Arguments
+2.1 Argument Structure & Validity
+2.2 Logical Fallacies
+2.3 Classifying Arguments: Deductive, Inductive, and 
+Abductive Arguments
+--- p2 ---
+2
+2.1 Argument Structure & Validity
+→Argument Definition:
+• An argument uses one or more statements (premises) to establish another statement (the 
+conclusion) as true.  e.g.,
+Steve brought all the food to this party, and chips are food, therefore Steve brought the chips.
+• First Premise (P1) "Steve brought all the food to this party"
+• Second Premise (P2) "Chips are food"
+• Conclusion (C) "Steve brought the chips [to this party]"
+--- p3 ---
+3
+2.1 Argument Structure & Validity
+→Is this an argument?  If so, what are the premises and what is the conclusion?
+Shelly is being really ridiculous.  She’s mean and she’s being ridiculous.
+--- p4 ---
+4
+2.1 Argument Structure & Validity
+→Is this an argument?  If so, what are the premises and what is the conclusion?
+Shelly is being really ridiculous.  She’s mean and she’s being ridiculous.
+Answer: no – not all collections of statements are arguments.  This doesn’t use any statements 
+(premises) to establish another statement (a conclusion) as true, so isn’t an argument - just two 
+statements.
+--- p5 ---
+5
+2.1 Argument Structure & Validity
+→Is this an argument?  If so, what are the premises and what is the conclusion?
+Shelly is being ridiculous, because mean people are being ridiculous and Shelly is mean.
+--- p6 ---
+6
+2.1 Argument Structure & Validity
+→Is this an argument?  If so, what are the premises and what is the conclusion?
+Shelly is being ridiculous, because mean people are being ridiculous and Shelly is mean.
+Yes:
+Premise: Mean people are being ridiculous
+Premise: Shelly is mean
+[Implied]: Shelly is a person
+Conclusion: Shelly is being ridiculous 
+--- p7 ---
+7
+2.1 Argument Structure & Validity
+→Statements can be true or false
+→Arguments aren’t themselves true or false; they’re good or bad
+• Good arguments: give us good reasons to believe their conclusion
+• Bad arguments: don’t give us good reasons to believe their conclusion
+→An argument is sound (and therefore is a good argument) if both:
+• It is valid – its conclusion follows logically from its premises, and
+• Its premises are all true.
+→If either of those is not true, then the argument is an unsound
+argument (and likely a bad argument)
+→A sound argument necessarily means its conclusion is correct.
+→To evaluate an argument, you need to:
+• Identify the premises and conclusion,
+• Determine whether it is logically consistent (i.e., valid), and
+• Determine whether the premises are true.
+All 
+Premises 
+True
+Not all 
+Premises 
+True
+Valid Sound Unsound
+Invalid Unsound Unsound
+--- p8 ---
+8
+2.1 Argument Structure & Validity
+→An argument is sound (and therefore is a good argument) if both:
+• It is valid – its conclusion follows logically from its premises, and
+• Its premises are all true.
+→Testing for Validity
+• One way to see whether an argument is valid is to see if you can 
+think of a hypothetical counterexample – if there’s any way for its 
+conclusion to be false even though its premises are true, then it’s 
+invalid.
+All 
+Premises 
+True
+Not all 
+Premises 
+True
+Valid Sound Unsound
+Invalid Unsound Unsound
+e.g., “All engineers like Star Trek, and all nerds like Star Trek, therefore all nerds are engineers.”
+P1: “All engineers like Star Trek”
+P2: “all nerds like Star Trek”
+C: “all nerds are engineers.”
+Could there be a counterexample?
+--- p9 ---
+9
+2.1  Argument Structure & Validity
+→Explore the argument with set theory visuals:
+• P1: “All engineers like Star Trek”
+• “engineers” is a subset of “liking Star Trek”
+• P2: “all nerds like Star Trek”
+• “nerds” is a subset of “liking Star Trek”
+• C: “all nerds are engineers.”
+• “Nerds” is a subset of “engineers”
+A counterexample would be a hypothetical nerd who isn’t also an
+engineer
+Likes Star Trek engineers
+Likes Star Trek
+nerds
+engineers
+nerds
+--- p10 ---
+10
+2.1  Argument Structure & Validity
+→Explore the argument with set theory visuals:
+• P1: “All engineers like Star Trek”
+• “engineers” is a subset of “liking Star Trek”
+• P2: “all nerds like Star Trek”
+• “nerds” is a subset of “liking Star Trek”
+• C: “all nerds are engineers.”
+• “Nerds” is a subset of “engineers”
+• Perhaps nerds and engineers aren’t overlapping subsets
+(there are no nerd engineers)
+Likes Star Trek engineers
+Likes Star Trek
+nerds
+engineers
+nerds
+--- p11 ---
+11
+2.1  Argument Structure & Validity
+→Explore the argument with set theory visuals:
+• P1: “All engineers like Star Trek”
+• “engineers” is a subset of “liking Star Trek”
+• P2: “all nerds like Star Trek”
+• “nerds” is a subset of “liking Star Trek”
+• C: “all nerds are engineers.”
+• “Nerds” is a subset of “engineers”
+• Perhaps engineers is a subset of nerds!
+(all engineers are nerds, but not all nerds are engineers)
+Likes Star Trek
+engineers
+Likes Star Trek nerds
+nerds
+engineers
+--- p12 ---
+12
+2.1  Argument Structure & Validity
+→Explore the argument with set theory visuals:
+• P1: “All engineers like Star Trek”
+• “engineers” is a subset of “liking Star Trek”
+• P2: “all nerds like Star Trek”
+• “nerds” is a subset of “liking Star Trek”
+• C: “all nerds are engineers.”
+• “Nerds” is a subset of “engineers”
+• Perhaps nerds and engineers are partially-overlapping subsets
+of “likes star trek”
+Likes Star Trek engineers
+Likes Star Trek nerds
+nerds engineers
+--- p13 ---
+13
+2.1  Argument Structure & Validity
+→An argument is sound (and therefore is a good argument) if both:
+• It is valid – its conclusion follows logically from its premises, and
+• Its premises are all true.
+→Valid arguments whose premises we don’t know are true can still 
+be useful, e.g., by using proof by contradiction to reject one of the 
+premises
+All 
+Premises 
+True
+Not all 
+Premises 
+True
+Valid Sound Unsound
+Invalid Unsound Unsound
+e.g., “All Italians smoke cigarettes, and Laura doesn’t, therefore Laura isn’t Italian.”
+P1: “All Italians smoke cigarettes”
+P2: “Laura doesn’t [smoke cigarettes]”
+C: “Laura isn’t Italian”
+But Laura is Italian, therefore not all Italians smoke cigarettes! (P1 was wrong) 
+...or perhaps Laura secretly does smoke (P2 was wrong)
+--- p14 ---
+14
+Example Quiz Question
+→Consider the following :
+The best-paid medical doctor makes less money than the worst-paid engineer, 
+therefore medical doctor Steve makes less money than engineer Andrea.
+a) This argument is valid
+b) This argument is invalid because it is based on false pretenses
+c) This is not an argument
+d) None of the above
+--- p15 ---
+15
+Example Quiz Question
+→ Consider the following :
+The best-paid medical doctor makes less money than the worst-paid engineer, 
+therefore medical doctor Steve makes less money than engineer Andrea.
+a) This argument is valid 
+Answer: True – “validity” describes whether an argument’s conclusions follow logically from its premises, which is the case 
+here.  Note that this is still a bad argument because it’s relying on premises that aren’t true, but that doesn’t impact its 
+validity.
+b) This argument is invalid because it is based on false pretenses
+Answer: False – Though it is based on false information (false premises), that doesn’t affect its validity (whether it’s logically 
+consistent)
+c) This is not an argument
+Answer: False – this is an argument with the following structure:
+Premise: “best-paid medical doctor makes less money than the worst-paid engineer” , 
+Implied premise: medical doctor Steve is a medical doctor, 
+Implied premise: engineer Andrea is an engineer
+Conclusion: “medical doctor Steve makes less money than engineer Andrea. ”
+d) None of the above
+Answer: False – one of the above is true
+--- p16 ---
+16
+2.2 – Bad Arguments – Fallacies
+→Arguments are often bad because they commit fallacies: mistakes in reasoning that lead to bad arguments
+→Formal Fallacy: 
+• A problem with the form of the argument
+• Any argument with this form would be fallacious, regardless of its content
+• e.g., Affirming the consequent - if A is true then B is true, and B is true, therefore A must be true
+• “Everyone here is using the internet, and Jerry Seinfeld is using the internet, therefore Jerry Seinfeld is here.”
+• This will be faulty reasoning no matter what the content (A & B) is
+→Informal Fallacy:
+• Form may appear OK, but the content of the argument makes it bad
+• e.g., equivocation – falsely equating different meanings of the same word as part of an argument
+• “A dollar is better than nothing, and nothing is better than hot pizza, therefore a dollar is better than hot pizza.”
+• Here the argument might appear to have a valid form: “A > B, and B > C, therefore A > C”
+• However, the argument is actually “A is better than 0, and C is better than anything else, therefore A > C” because the word 
+“nothing” has a different meaning in each part of the argument.
+--- p17 ---
+17
+2.2.1: Formal Fallacies
+→Fallacies which have to do with the form of an argument (and create faulty arguments regardless of the content):
+1. Affirming the consequent - if A is true then B is true, and B is true, therefore A must be true
+P2: 𝐴 ⊆ 𝐵, (i.e., any time A is true, so is B; A is a subset of B)
+P2: 𝐶 ∈ 𝐵, (i.e., B is true; what’s happening is in B))
+C: ∴ 𝐶 ∈ 𝐴 (i.e., A must also be true; what’s happening is in A)
+2. Denying the antecedent - if A is true B is true, and A is not true, therefore B is not true 
+P2: 𝐴 ⊆ 𝐵, 
+P2: 𝐶 ∉ 𝐴, (i.e., A is false; what’s happening is not in A)) 
+C: ∴ 𝐶 ∉ 𝐵 (i.e., B must be false; what’s happening is not in B))
+B A C
+B A
+C
+--- p18 ---
+18
+2.2.1: Formal Fallacies
+→Fallacies which have to do with the form of an argument (and create faulty arguments regardless of the content):
+1. Affirming the consequent - if A is true then B is true, and B is true, therefore A must be true
+P2: 𝐴 ⊆ 𝐵, 
+P2: 𝐶 ∈ 𝐵, 
+C: ∴ 𝐶 ∈ 𝐴
+2. Denying the antecedent - if A is true B is true, and A is not true, therefore B is not true 
+P2: 𝐴 ⊆ 𝐵, 
+P2: 𝐶 ∉ 𝐴, 
+C: ∴ 𝐶 ∉ 𝐵
+B A C B AC
+B A
+C
+B AC
+--- p19 ---
+19
+2.2.1: Formal Fallacies
+→Fallacies which have to do with the form of an argument (and create faulty arguments regardless of the content):
+1. Affirming the consequent - if A is true then B is true, and B is true, therefore A must be true
+P2: 𝐴 ⊆ 𝐵, 
+P2: 𝐶 ∈ 𝐵, 
+C: ∴ 𝐶 ∈ 𝐴
+If it rains, the ground will be wet.  The ground is wet, therefore it must have rained.
+2. Denying the antecedent - if A is true B is true, and A is not true, therefore B is not true 
+P2: 𝐴 ⊆ 𝐵, 
+P2: 𝐶 ∉ 𝐴, 
+C: ∴ 𝐶 ∉ 𝐵
+If it rains, the ground will be wet.  It didn’t rain, therefore the ground must not be wet.
+These assume A & B are the same set just because A is a subset of B, but they don’t work if there’s any other way B could be true besides 
+A being true.
+B
+(wet)
+A
+(rain) C B
+(wet)
+A
+(rain)C
+B
+(wet)
+A
+(rain)
+C B
+(wet)
+A
+(rain)C
+--- p20 ---
+20
+2.2.1: Formal Fallacies
+→Fallacies which have to do with the form of an argument (and create faulty arguments regardless of the content):
+1. Affirming the consequent - if A is true then B is true, and B is true, therefore A must be true
+2. Denying the antecedent - if A is true B is true, and A is not true, therefore B is not true 
+3. Base rate fallacy – forgetting to include the prior (or base rate) probabilities in conditional probability statements via Bayes’ theorem
+• Prior probability: probability prior to knowing anything else.  e.g., 𝑃 it is Sunday =
+1
+7
+• Conditional probability: probability given that we know other info true.  e.g., 𝑃 it is Sunday we have 4A03 class) = 0
+• Bayes’ Theorem: “Probability of A being true given that B is true equals the probability of B being true given that A is true times the prior 
+probability of A being true over the prior probability of B being true.” 
+𝑃 𝐴|𝐵 = 𝑃 𝐵|𝐴 𝑃 𝐴
+𝑃 𝐵
+• e.g., Suppose Laura is one of 10 people here, and is also one of 4 Italians here.
+• If you know someone here was smoking, then 𝑃 𝐿𝑎𝑢𝑟𝑎 𝑤𝑎𝑠 𝑠𝑚𝑜𝑘𝑖𝑛𝑔 = 10%
+• ...But if you also know an Italian here was smoking, then 
+𝑃 𝐿𝑆|𝐼𝑆 = 𝑃 𝐼𝑆|𝐿𝑆 𝑃 𝐿𝑆
+𝑃 𝐼𝑆
+= 100% 10%
+40% = 25%
+• The base rate fallacy is ignoring this and asserting 𝑃 𝐿𝑆 𝐼𝑆) = 𝑃 𝐼𝑆 𝐿𝑆) = 100%
+--- p21 ---
+21
+2.2.1: Formal Fallacies – Base Rate e.g. 2
+→A common place people commit the base rate fallacy is in medical self-diagnoses
+→Do you have sweaty palm pox?
+• e.g., suppose a deadly disease, sweaty palm pox, occurs in 1 in 10,000 people, and that one of the most common symptoms is having 
+sweaty palms – 90% of people with the pox have this symptom.  Suppose additionally that 2% of people have sweaty palms regardless 
+of having the disease.  Suddenly your palms are sweaty!  What is the chance you have the disease?
+• Base rate fallacy: 𝑃 𝐷|𝑆 = 𝑃 𝑆 𝐷 = 90%
+• Bayes’ Theorem: 𝑃 𝐷|𝑆 =
+𝑃 𝑆|𝐷 𝑃 𝐷
+𝑃 𝑆 = 0.9 ⋅
+0.0001
+0.02 = 0.45%
+--- p22 ---
+22
+2.2 – Recap: Formal vs. Informal Fallacies
+→Recap: Formal vs. Informal Fallacies
+→Formal Fallacy: 
+• A problem with the form of the argument
+• Any argument with this form would be false, regardless of its content
+• e.g., Affirming the consequent - if A is true then B is true, and B is true, therefore A must be true
+• “Everyone here is using the internet, and Jerry Seinfeld is using the internet, therefore Jerry Seinfeld is here.”
+• This will be faulty reasoning no matter what the content (A & B) is
+→Informal Fallacy:
+• Form may appear OK, but the content of the argument makes it bad
+• e.g., equivocation – falsely equating different meanings of the same word as part of an argument
+• “A dollar is better than nothing, and nothing is better than hot pizza, therefore a dollar is better than hot pizza.”
+• Here the argument might appear to have a valid form: “A > B, and B > C, therefore A > C”
+• However, the argument is actually “A is better than 0, and C is better than anything else, therefore A > C” because the word 
+“nothing” has a different meaning in each part of the argument.
+--- p23 ---
+23
+2.2.2 – Informal Fallacies – Summary Slide
+→ Recall: Informal Fallacy:
+• Form may appear OK, but the content of the argument makes it bad
+• e.g., equivocation – falsely equating different meanings of the same word as part of an argument
+• “A dollar is better than nothing, and nothing is better than hot pizza, therefore a dollar is better than hot pizza.”
+• Here the argument might appear to have a valid form: “A > B, and B > C, therefore A > C”
+• However, the argument is actually “A is better than 0, and C is better than anything else, therefore A > C” because the word “nothing” has a different 
+meaning in each part of the argument.
+→ There are many types of informal fallacy (see, for example, https://en.wikipedia.org/wiki/List_of_fallacies)– we’ll take the next group of slides to explore 
+the following ones (you’re not responsible for any others in the course, just in life)
+1. Equivocation - using the same word with multiple senses in the same argument
+2. Begging the question - argument's proof relies on already accepting its conclusion as true (e.g., we must do this project because we must do this project)
+3. Gambler's fallacy - assuming outcomes of independent random events change likelihood of each other (e.g., we've already lost 10 games so we're guaranteed 
+to win the next one because losing 11 in a row is very unlikely)
+4. Appeal to authority - stating that an authority figure says it's true so it must be
+5. Appeal to consequences - distracting with positive or negative consequences (e.g., think of how good it'll feel to win; therefore you're definitely going to win!)
+6. Appeal to emotion - distracting with fear, flattery, pity, ridicule, etc.; manipulating emotions instead of using valid reasoning
+7. False dilemma (false dichotomy) - relying on there being only two alternatives when there are more than these two (e.g., either we take this deal or we go out of 
+business.)
+8. Hasty generalization - too quickly assuming a specific example applies generally; (e.g., this mine has mud, so all mines must have mud, so mud must be a very 
+widely available material near mines)
+9. Post hoc ergo propter hoc (After this therefore because of this) – Stating that because B occurred after A, A must have caused B.
+10. Fallacy of Composition – What’s true of the parts must be true of the whole
+11. Fallacy of Division – What’s true of the whole must be true of the parts
+12. Straw man fallacy - counter-arguing against a different argument than the one being put forward (i.e., summarizing the original argument incorrectly and 
+attacking that "straw man" instead)
+13. Ad hominem - attacking the arguer rather than the argument
+--- p24 ---
+24
+2.2.2: Informal Fallacies – Begging the Question 
+→2. Begging the question - argument's proof relies on already accepting its conclusion as true (e.g., we must do this project 
+because we must do this project)
+→e.g., 
+• “We know Steve’s honest because Steve said so, and Steve’s honest.”
+• “Brawndo is what plants crave because plants crave Brawndo, and that’s because it’s got electrolytes, the stuff that plants crave, 
+because it’s in Brawndo.”
+• “This medical school has a good reputation because its graduands all get residencies, and they all get residencies because th ey went to 
+a medical school with a good reputation.”
+--- p25 ---
+25
+2.2.2: Informal Fallacies – Gambler’s Fallacy
+→3. Gambler's fallacy - assuming outcomes of independent random events change likelihood of each other
+• e.g., 
+• “We've already lost 10 games, so we're guaranteed to win the next one because losing 11 in a row is very unlikely”
+• “I’ve lost 5 games in a row so I’m definitely due for a win now!”
+• Like the base-rate fallacy, Gambler’s fallacy also misunderstands conditional probability, but instead of saying 𝑃 𝐴|𝐵 = 𝑃 𝐵|𝐴  it 
+asserts that 𝑃 𝐴|𝐵 = 𝑃(𝐴) and ignores the situation we’re in at the moment.
+• e.g., 
+• “The last 4 coin flips were tails so the next one must be heads since the chance of 5 tails in a row is 1/32!”
+• Gambler’s fallacy logic: P 5 heads|4 heads so far = 𝑃 5 heads =
+1
+32
+• Actually : P 5 heads|4 heads so far = 𝑃 1 heads = 1
+2
+• A related fallacy is the hot hand fallacy – mistaken belief that past successes will continue, even if they were random: “I won the last 4, 
+so I’m on a hot streak and guaranteed to win the next one too!”
+• However, while the hot hand fallacy involves a hasty generalization, Gambler’s fallacy does the opposite and assumes we’re more 
+likely to win after successive losses, as if we’re “using up” bad outcomes as they happen.
+• Another related fallacy is the sunk cost fallacy – mistakenly believing that current actions can undo money we’ve already spent, i.e., 
+confusing marginal and total cost: “We’ve already spent $100 at this card table and haven’t won, so if we quit now we’re losing $100.” – 
+the $100 here is a sunk cost; it’s gone regardless of what we do now.
+--- p26 ---
+26
+2.2.2: Informal Fallacies – False Dichotomy
+→4. False dilemma (false dichotomy) - relying on there being only two alternatives when there are more than these two 
+• e.g., “either we take this deal or we go out of business.”
+• False dichotomies have a structure like this:
+• P1: Exactly one of A or B must be true
+• P2: A is false
+• C: Therefore, B must be true
+• They are fallacious (i.e., false dichotomies) if the dichotomy presented in P1 is not true
+• e.g., 
+• “Who ate the pizza George?  It was either you or me, and I know I didn’t do it!”
+• “Either you’re not really engaged with the class, or your camera is on.”
+--- p27 ---
+27
+2.2.2: Informal Fallacies – Hasty Generalization
+→5. Hasty generalization - too quickly assuming a specific example applies generally; 
+• e.g., “This mine has mud, so all mines must have mud, so mud must be a very widely available material near mines.”
+• e.g., “This sheep is white, and so is this second one, and so is this third one, therefore all sheep are white.”
+--- p28 ---
+28
+2.2.2: Informal Fallacies – Post Hoc Ergo Propter Hoc
+→6. Post hoc ergo propter hoc (After this therefore because of this) 
+ – Stating that because B occurred after A, A must have caused B.
+• Two events are positively correlated if they tend to occur together more often than not – 
+if one happens the other is more likely to be happening as well
+• e.g., it’s snowing and it’s January
+• Similarly, they’re negatively correlated if one happening makes it less likely the other is 
+happening
+• e.g., it’s snowing and it’s July
+• Correlation doesn’t imply causation – just because two events do happen together, it 
+doesn’t mean one caused the other
+• it could be a coincidence (i.e., it could be a “spurious correlation”), or both could 
+have been caused by some third thing
+--- p29 ---
+29
+2.2.2: Informal Fallacies – Post Hoc Ergo Propter Hoc
+→6. Post hoc ergo propter hoc (After this therefore because of this) 
+ – Stating that because B occurred after A, A must have caused B.
+• Two events are positively correlated if they tend to occur together more often than not – 
+if one happens the other is more likely to be happening as well
+• e.g., it’s snowing and it’s January
+• Similarly, they’re negatively correlated if one happening makes it less likely the other is 
+happening
+• e.g., it’s snowing and it’s July
+• Correlation doesn’t imply causation – just because two events do happen together, it 
+doesn’t mean one caused the other
+• it could be a coincidence (i.e., it could be a “spurious correlation”), or both could 
+have been caused by some third thing
+https://tylervigen.com/spurious-correlations
+--- p30 ---
+30
+2.2.2: Informal Fallacies – Post Hoc Ergo Propter Hoc
+→6. Post hoc ergo propter hoc (After this therefore because of this) 
+ – Stating that because B occurred after A, A must have caused B.
+• Two events are positively correlated if they tend to occur together more often than not – 
+if one happens the other is more likely to be happening as well
+• e.g., it’s snowing and it’s January
+• Similarly, they’re negatively correlated if one happening makes it less likely the other is 
+happening
+• e.g., it’s snowing and it’s July
+• Correlation doesn’t imply causation – just because two events do happen together, it 
+doesn’t mean one caused the other
+• it could be a coincidence (i.e., it could be a “spurious correlation”), or both could 
+have been caused by some third thing
+• Post Hoc Ergo Propter Hoc is the fallacy of assuming that A caused B simply because 
+B happened after A – as with correlations, it could be a coincidence, or could be that 
+both were caused some unnamed third thing.
+• e.g., does eating protein powder cause you to lift weights or does lifting weights 
+cause you to eat protein powder?  
+• Perhaps both are caused by a third thing, e.g., body building.
+ https://tylervigen.com/spurious-correlations
+--- p31 ---
+31
+2.2.2: Informal Fallacies – Post Hoc Ergo Propter Hoc
+→6. Post hoc ergo propter hoc (After this therefore because of this) 
+ – Stating that because B occurred after A, A must have caused B.
+• Two events are positively correlated if they tend to occur together more often than not – 
+if one happens the other is more likely to be happening as well
+• e.g., it’s snowing and it’s January
+• Similarly, they’re negatively correlated if one happening makes it less likely the other is 
+happening
+• e.g., it’s snowing and it’s July
+• Correlation doesn’t imply causation – just because two events do happen together, it 
+doesn’t mean one caused the other
+• it could be a coincidence (i.e., it could be a “spurious correlation”), or both could 
+have been caused by some third thing
+• Post Hoc Ergo Propter Hoc is the fallacy of assuming that A caused B simply because 
+B happened after A – as with correlations, it could be a coincidence, or could be that 
+both were caused some unnamed third thing.
+https://xkcd.com/552/ 
+https://tylervigen.com/spurious-correlations
+--- p32 ---
+32
+2.2.2: Informal Fallacies – Composition & Division
+→7. Fallacy of Composition – What’s true of the parts must be true of the whole
+• e.g., “I can lift up every piece of this loaded barbell, therefore I can lift up this loaded barbell”
+• e.g., “Everyone on the Leafs is good at hockey, therefore the Leafs is a team that’s good at hockey.”
+→8. Fallacy of Division – What’s true of the whole must be true of the parts
+• e.g., “You’re smart so your foot is smart too.”
+• e.g., “This car can drive fast therefore this car’s muffler can drive fast.”
+• e.g., “Canadians are bilingual, and Steve is Canadian, therefore Steve is bilingual.”
+--- p33 ---
+33
+2.2.2: Informal Fallacies – The Straw Man Fallacy
+→9. Straw man fallacy - counter-arguing against a different argument than the one being put forward (i.e., summarizing the 
+original argument incorrectly and attacking that "straw man" instead)
+• e.g., “We should have a carbon tax because it helps correct for negative externalities”
+• countered with: “We can’t ban fossil fuel use, because we don’t have the grid capacity!”
+--- p34 ---
+34
+2.2.2: Informal Fallacies – Ad Hominem
+→10. Ad hominem - attacking the arguer rather than the argument
+• e.g., “Of course you’d think that, you’re a communist!”
+→Types of ad hominem:
+• Abusive ad hominem: discount arguments because of the arguer’s personal 
+characteristics
+• “You’re a jerk!”
+• Circumstantial ad hominem: discount argument because of arguer’s possible 
+reasons for advancing it (e.g., they benefit if we adopt the suggestion)
+• “But you work for the coal company!”
+• Tu quoque (too kwo-kay; “you also”): discount argument because arguer 
+doesn’t follow that advice.
+• “You smoke even more than I do!”
+• Guilt by association: discount argument by saying some evil person would 
+agree with it too (like the opposite of appeal to authority)
+• “That’s exactly what Hitler would say!”
+• Genetic fallacy: discount argument because it comes from an evil source or 
+had a bad history (genetic fallacy is also committed in reverse: “this came 
+from a good source so must be true”)
+• “That’s the same argument the Nazis used!”
+--- p35 ---
+35
+2.2.2: Informal Fallacies – Ad Hominem
+→10. Ad hominem - attacking the arguer rather than the argument
+• e.g., “Of course you’d think that, you’re a communist!”
+→Types of ad hominem:
+• Abusive ad hominem: discount arguments because of the arguer’s personal 
+characteristics
+• “You’re a jerk!”
+• Circumstantial ad hominem: discount argument because of arguer’s possible 
+reasons for advancing it (e.g., they benefit if we adopt the suggestion)
+• “But you work for the coal company!”
+• Tu quoque (too kwo-kay; “you also”): discount argument because arguer 
+doesn’t follow that advice.
+• “You smoke even more than I do!”
+• Guilt by association: discount argument by saying some evil person would 
+agree with it too (like the opposite of appeal to authority)
+• “That’s exactly what Hitler would say!”
+• Genetic fallacy: discount argument because it comes from an evil source or 
+had a bad history (genetic fallacy is also committed in reverse: “this came 
+from a good source so must be true”)
+• “That’s the same argument the Nazis used!”
+→When & Why are Ad Hominem Attacks Fallacious?
+• Ad Hominem attacks are fallacious counterarguments 
+in that they fail to address the logic or premises of the 
+argument
+• In a sense, they commit a straw man fallacy by 
+countering a point the arguer wasn’t making 
+about themselves or their argument’s source or 
+history, and themselves are open to countering 
+like countering a straw man:
+• “I didn’t say I wasn’t a jerk.”
+• “I didn’t say I didn’t work for the coal 
+company.”
+• “I didn’t say I don’t smoke more than you.”
+• etc. 
+--- p36 ---
+36
+2.2.2: Informal Fallacies – Ad Hominem
+→10. Ad hominem - attacking the arguer rather than the argument
+• e.g., “Of course you’d think that, you’re a communist!”
+→Types of ad hominem:
+• Abusive ad hominem: discount arguments because of the arguer’s personal 
+characteristics
+• “You’re a jerk!”
+• Circumstantial ad hominem: discount argument because of arguer’s possible 
+reasons for advancing it (e.g., they benefit if we adopt the suggestion)
+• “But you work for the coal company!”
+• Tu quoque (too kwo-kay; “you also”): discount argument because arguer 
+doesn’t follow that advice.
+• “You smoke even more than I do!”
+• Guilt by association: discount argument by saying some evil person would 
+agree with it too (like the opposite of appeal to authority)
+• “That’s exactly what Hitler would say!”
+• Genetic fallacy: discount argument because it comes from an evil source or 
+had a bad history (genetic fallacy is also committed in reverse: “this came 
+from a good source so must be true”)
+• “That’s the same argument the Nazis used!”
+→When & Why are Ad Hominem Attacks Fallacious?
+• Ad Hominem attacks are fallacious counterarguments 
+in that they fail to address the logic or premises of the 
+argument
+• In a sense, they commit a straw man fallacy by 
+countering a point the arguer wasn’t making 
+about themselves or their argument’s source or 
+history, and themselves are open to countering 
+like countering a straw man
+• However, in some circumstances they can be good 
+arguments anyway, because 
+• they might convince us to doubt the truth of the 
+original argument’s premises, or
+• if they’re intended to address an argument the 
+original argument was implying, e.g., in a political 
+campaign, perhaps the point of the first 
+argument was actually to say the arguer was a 
+good person
+--- p37 ---
+37
+2.2.2: Informal Fallacies – Appeals
+→11. Appeal to authority - stating that an authority figure says it's true so it must be
+• e.g., “Steve is a good person and he believes this, so you must as well!”
+• Appeal to authority is a fallacy in the same way as an ad hominem – properties of the arguer don’t impact the structure or content of the 
+argument so don’t affect its truth.
+• However, if the authority is a good authority on the subject, appeal to authority can help make it more likely that we should accept 
+conclusion is true if we have incomplete information (e.g., a professional opinion), just like a successful ad-hominem might make us 
+more skeptical when evaluating the information presented by the arguer.
+→12. Appeal to consequences - distracting with positive or negative consequences
+• e.g., “Think of how good it'll feel to win; therefore you're definitely going to win!”
+• e.g., “You should believe in God because if you don’t and you’re wrong you’ll go to Hell.”
+→13. Appeal to emotion - distracting with fear, flattery, pity, ridicule, etc.; manipulating emotions instead of using valid reasoning
+• e.g., “Won’t anyone think of the children?”
+• e.g., “In Springfield they’re eating the dogs, they’re eating the cats, they’re eating the pets of the people who live there. ”
+--- p38 ---
+38
+Example Quiz Question
+→Steve’s doctor tells him “You should eat better because if you do you’ll live longer” , and Steve counters with “you 
+eat worse than me!”
+→Which of the following is not a good criticism of Steve’s argument:
+a) It commits the straw man fallacy
+b) It commits an ad hominem
+c) It begs the question
+d) All of the above are good criticisms of Steve’s argument
+--- p39 ---
+39
+Example Quiz Question
+→Steve’s doctor tells him “You should eat better because if you do you’ll live longer” , and Steve counters with “you 
+eat worse than me!”
+→Which of the following is not a good criticism of Steve’s argument:
+• a) It commits the straw man fallacy
+Answer: False (it does commit this) – straw man fallacy involves falsely stating the arguer’s position and counter-
+arguing against that.  Here, Steve ignores the doctor’s point that eating better will make him live longer and argues 
+that he already eats better than the doctor.
+• b) It commits an ad hominem
+Answer: False (it does commit this) – instead of attacking the Doctor’s argument, Steve criticizes the doctor, 
+effectively saying “Who are you to tell me what to eat if you eat so badly yourself?”
+• c) It begs the question
+Answer: True (it doesn’t commit this, so this isn’t a good criticism) – Steve’s argument doesn’t rely on its 
+conclusion for its premises to be true
+• d) All of the above are good criticisms of Steve’s argument
+Answer: False (one isn’t) 
+--- p40 ---
+40
+Example Quiz Question
+→Which of the following arguments is the best illustration of a gambler’s fallacy?
+a) The volcano has never erupted before so the chances it will erupt tomorrow are low
+b) How can you keep betting on e-sports?   It is destroying your family, your relationships, and your life!
+c) I rolled a 1 on the last saving throw so there’s no way I’ll roll a 1 on this one because the chances of rolling a 1 on a 
+20-sided die two rolls in a row is 1 in 400.
+d) The bus was late every day this week and it’s never late 5 days in a row so it’ll be on time tomorrow for sure.
+--- p41 ---
+41
+Example Quiz Question
+→Which of the following arguments is the best illustration of a gambler’s fallacy?
+a) The volcano has never erupted before so the chances it will erupt tomorrow are low
+Answer: False – this is not a Gambler’s fallacy; it could be a hasty generalization though
+b) How can you keep betting on e-sports?   It is destroying your family, your relationships, and your life!
+Answer: False – this is a problem for gamblers (and arguably an appeal to emotion) but not what gambler’s fallacy 
+means
+c) I rolled a 1 on the last saving throw so there’s no way I’ll roll a 1 on this one because the chances of rolling a 1 on a 
+20 sided die two rolls in a row is 1 in 400.
+Answer: True – this is Gambler’s fallacy; assuming past events influence future probabilities in unrelated random 
+trials
+d) The bus was late every day this week and it’s never late 5 days in a row so it’ll be on time tomorrow for sure.
+Answer: False – Gambler’s fallacy only applies to independent random events, but bus arrival times aren’t as clearly 
+members of this category as die rolls; it could be that the bus company has a policy of “5 strikes and you’re out” that 
+would make the driver work harder to be on time after being late on the 4 previous ones (meaning past trials really do 
+influence future ones), or that something is consistently delaying the bus (meaning the bus lateness isn’t random).  
+This could be considered a hasty generalization though (it’s never been late 5 days in a row, so it won’t ever be).
+--- p42 ---
+42
+Example Quiz Question
+→Consider the following argument: 
+"We have to keep funding our own R&D wing because if we don’t adopt new technology, we will eventually fall 
+behind our competitors and go out of business. " 
+This argument: 
+• a) Commits a false dilemma 
+• b) Is valid
+• c) Is an example of a hasty generalization
+• d) Commits an ad hominem 
+--- p43 ---
+43
+Example Quiz Question
+→Consider the following argument: 
+"We have to keep funding our own R&D wing because if we don’t adopt new technology, we will eventually fall 
+behind our competitors and go out of business. " 
+This argument: 
+• a) Commits a false dilemma 
+Answer: True – The argument assumes there are only two options: fund our own R&D wing or don’t adopt new 
+technology, ignoring other possibilities. 
+• b) Is valid 
+Answer: False – The argument commits a logical fallacy. 
+• c) Is an example of a hasty generalization 
+Answer: False – Though the argument could perhaps be seen to be implicitly generalizing based on insufficient 
+evidence, it doesn’t state this evidence and it more clearly meets one of the other options given
+• d) Commits an ad hominem 
+Answer: False – The argument does not attack the opponent personally. 
+--- p44 ---
+44
+2.3 – Classifying Arguments: Deductive vs. Ampliative
+→Deductive Arguments
+• The arguments we’ve been discussing so far are deductive arguments: ones where if the argument is valid, the premises 
+being true necessarily means the conclusion is true.
+• Valid Deductive Argument with True Premises → True Conclusion
+• e.g., Steve is a redsuit, and all redsuits are in McMaster engineering, therefore Steve is in McMaster engineering.
+• These go from general information (all redsuits are in Mac Eng) to draw specific conclusions (this particular redsuit is too)
+• Sound deductive arguments are very good arguments indeed, because they make the case that their conclusion absolutely 
+must be true.
+→Ampliative Argument
+• Not all arguments are deductive; often we don’t have ALL of the facts we’d need to make a sound deductive argument, but 
+still want to argue that something is more likely true, given the facts we do have.  This kind of argument is called an 
+ampliative argument.
+• Ampliative arguments come in two forms:
+• Inductive Arguments: Predicting what will happen in the future from what’s happened so far
+• Abductive Arguments: Stating which explanation we should believe about how or why things happened
+--- p45 ---
+45
+2.3 – Classifying Arguments - Subtypes
+→Deductive Arguments
+• The arguments we’ve been discussing so far are deductive arguments: ones where if the argument is valid, the premises 
+being true necessarily means the conclusion is true.
+• Valid Deductive Argument with True Premises → True Conclusion
+• e.g., Steve is a redsuit, and all redsuits are in McMaster engineering, therefore Steve is in McMaster engineering.
+• These go from general information (all redsuits are in Mac Eng) to draw specific conclusions (this particular redsuit is too)
+→Inductive Arguments (Subtype of Ampliative)
+• Inductive arguments assume the future will resemble the past to claim that a conclusion is probable based on known past 
+information.
+• True Premises → Probable Conclusion
+• e.g., Steve is a redsuit, and Steve is in McMaster engineering, therefore all redsuits are in McMaster engineering.
+• Go from specific info (Steve is a redsuit and is in Mac Eng) to draw general conclusions (every redsuit is in Mac Eng)
+→Abductive Arguments (Subtype of Ampliative)
+• Abductive arguments assume the best explanation we have for the existing evidence must be true.  
+• This is what Sherlock Holmes does: “When you have eliminated the impossible, whatever remains, however improbable, 
+must be the truth”
+• e.g., all redsuits are in Mac Eng, and Steve is in Mac Eng, therefore Steve is a redsuit
+• (If all redsuits are in Mac Eng, why would Steve be unless he is also a redsuit!  Aha!)
+--- p46 ---
+46
+Bad Inductive and Abductive Arguments (as deductive)
+→The inductive argument here commits a hasty generalization – since we found one redsuit in Mac Eng, this must be true of all 
+redsuits.
+→The abductive argument relies on an [unstated] false dichotomy: Since all redsuits are in Mac Eng, either Steve isn’t in Mac Eng 
+or is a redsuit.
+• More directly, the abductive argument here affirms the consequent: if Steve is a redsuit then he must be in Mac Eng.  And 
+Steve is in Mac Eng, therefore he must be a redsuit.
+→The inductive and abductive arguments here are bad arguments if they’re understood to be deductive ones, but are better if 
+they’re understood to be ampliative instead, either from the context or from better phrasing...
+Deductive Inductive Abductive
+P1 All redsuits are in Mac Eng Steve is in Mac Eng All redsuits are in Mac Eng
+P2 Steve is a redsuit Steve is a redsuit Steve is in Mac Eng
+C Steve is in Mac Eng All redsuits are in Mac Eng Steve is a redsuit
+--- p47 ---
+47
+Better Inductive and Abductive Arguments (as ampliative)
+→These inductive and abductive arguments are better, because the phrasing makes it more clear they’re only understood to be 
+ampliative.  
+→Ampliative arguments can’t easily establish absolute truth of their conclusions like deductive arguments can, but they can still be 
+good arguments if they do make the case that their conclusion is more likely.
+• Recall: arguments are good if they give you good reasons to believe their conclusion
+→It’s better to use deductive arguments whenever possible, but sometimes we’re forced to rely on inductive and abductive ones 
+because we don’t know absolutely true general principles to draw specific conclusions from (i.e., we are trying to determine new 
+information that wasn’t already contained in the premises)
+Deductive Inductive Abductive
+P1 All redsuits are in Mac Eng Steve is in Mac Eng All redsuits are in Mac Eng
+P2 Steve is a redsuit Steve is a redsuit Steve is in Mac Eng
+C Steve is in Mac Eng Perhaps all redsuits are in Mac Eng Steve being a redsuit could 
+explain this
+--- p48 ---
+48
+Inductive Argument Details
+→Induction:
+• Starting with known facts to extrapolate to unknown ones by assuming patterns continue.
+• Recall how proof by induction works in math, e.g., to prove n+1 > n:
+• P1: It’s true for 𝑛 = 0, since 0 + 1 = 1 > 0
+• P2: If it’s true for 𝑛 = 𝑚, then it’s also true for 𝑛 = 𝑚 + 1, since:
+ If 𝑚 + 1 > 𝑚, then 
+• 𝑚 + 1 + 1 > 𝑚 + 1; 
+• (𝑚 + 1) + 1 > (𝑚 + 1) so the statement is true for 𝑛 = 𝑚 + 1
+• C: Therefore, by induction, it’s also true for all whole numbers.
+• Because we’re not relying on generalizing properties of numbers here (we can always add 1 to each side of an 
+inequality without corrupting it), in math proof by induction can establish absolute truth
+• The equivalent for a more real world argument typically goes more like this::
+• P1: It’s raining today
+• P2: Every time it’s rained in the past it’s also rained the next day
+• C: Therefore it’ll also rain tomorrow
+• This example is on shakier footing, since it can only assume the pattern will continue and can’t prove it absolutely like 
+we can with algebra.
+--- p49 ---
+49
+Abductive Argument Details
+→Abduction:
+• Take the best explanation we have for a situation as likely true (common in science)
+• e.g., 
+• P1: The murder weapon was found in Steve’s garden
+• P2: Steve can’t provide any witnesses for his alibi
+• P3: Steve stood to gain financially if the murder victim was murdered
+• C: Steve murdered the victim
+• This might be pretty convincing under the right circumstances, but abductive arguments affirm the consequent so can only 
+ever establish that their conclusion is consistent with the premises, not that it necessarily follows from them.
+• It might be that additional pieces of evidence would instead make us accept a different conclusion, for example:
+• P4: Steve has a handicap that makes it nearly impossible for him to use that murder weapon
+• P5: We found notes at Sharon’s house outlining her plan to murder the victim and frame Steve for it
+• There are exceptions, but in general abductive arguments are better when they point to conclusions that:
+• Have the best fit to all of the already-established information (e.g., the scientific consensus), and
+• Are as simple as possible (shave away unnecessary assumptions with Occam’s razor!)
+• e.g., Michelson-Morley experiment
+--- p50 ---
+50
+Context Matters
+→Should these arguments be understood as deductive or ampliative, and are they good arguments?
+• The Leafs won’t win the Stanley Cup – whenever they make it to the playoffs they completely fall apart under the pressure 
+and underperform how they did in the season, and they don’t even have a good season record this year.
+• Dad isn’t going to be on time for dinner – he’s late whenever we get together on a Sunday because he always loses track 
+of time golfing.
+• OJ was definitely the murderer – the DNA evidence supports it, he had motive and means, said he went into a blind rage 
+and doesn’t remember what happened, and even wrote a book afterwards detailing exactly how he murdered them.
+• The engineer’s design was negligent and responsible for the structural failure of the second floor, because he failed to use 
+the design tables he obviously ought to have used knowing the floor was intended for manufacturing and warehousing 
+purposes.  The floor as-designed by the engineer might have been appropriate for an office or apartment building, but not 
+for manufacturing or warehousing purposes, and after only two months of operation this floor had cracked and broken up 
+so badly from this use that the operations had to be shut down to undergo a complete floor redesign & replacement.
+--- p51 ---
+51
+Summary of Argument Types
+Deductive Ampliative:
+Inductive
+Ampliative:
+Abductive
+P1 All redsuits are in Mac Eng Steve is in Mac Eng All redsuits are in Mac Eng
+P2 Steve is a redsuit Steve is a redsuit Steve is in Mac Eng
+C Steve is in Mac Eng Redsuits are in Mac Eng Steve is a redsuit
+Draw specific conclusions 
+from general information
+Use specific examples to propose 
+general principles
+Conclude best specific 
+explanation is true
+Premises are meant to 
+guarantee the conclusion
+Premises are meant to 
+support the conclusion
+Premises are meant to 
+support the conclusion
+If true 
+premises,
+guaranteed true conclusion 
+if argument is valid
+(i.e., deductive arg is sound)
+more likely conclusion
+(but could still be false)
+more likely conclusion
+(but could still be false)
+Problem Not always possible Hasty Generalization Affirms the Consequent
+--- p52 ---
+52
+Example Quiz Question
+→Consider the following argument:
+→Everyone here likes pizza, Steve likes pizza, therefore Steve is here.
+→Assuming its premises are true, this argument is best described as 
+a) A good deductive argument
+b) An argument that is invalid because it denies the antecedent
+c) A bad inductive argument
+d) A bad abductive argument
+--- p53 ---
+53
+Example Quiz Question
+→Consider the following argument:
+→Everyone here likes pizza, Steve likes pizza, therefore Steve is here.
+→Assuming its premises are true, this argument is best described as 
+a) A good deductive argument
+Answer: False – This affirms the consequent (it’s abductive)
+b) An argument that is invalid because it denies the antecedent
+Answer: False – This affirms the consequent, it doesn’t deny the antecedent
+c) A bad inductive argument
+Answer: False – This isn’t inductive; inductive would go from specific to draw general conclusions (e.g., with a hasty 
+generalization)
+d) A bad abductive argument
+Answer: True – This argument is abductive: it presents its conclusion as true after only showing that it’s not 
+inconsistent with the evidence.  Specifically, it affirms the consequent of “everyone here likes pizza” for Steve (that 
+Steve likes pizza too) and jumps to the conclusion that Steve must be in the “everyone here” group as well, when in 
+reality this is merely consistent with the evidence we have (but not the only possible explanation).

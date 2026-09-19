@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How STREAMLINE Works — and the day it broke silently</title>
+<style>
+  :root{
+    --bg:#fbfaf8; --panel:#fff; --panel-2:#f4f2ee; --ink:#1a1a1a; --ink-2:#55524d;
+    --ink-3:#8a857e; --line:#e3dfd8; --accent:#b3541e; --accent-soft:#fdf1e8;
+    --ok:#2f6f4e; --ok-soft:#e8f3ec; --bad:#a32020; --bad-soft:#fbeaea;
+    --warn:#8a6d1f; --warn-soft:#fdf6e3;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --radius:10px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#14151a; --panel:#1b1d23; --panel-2:#22252d; --ink:#eceaf0; --ink-2:#b3b0ba;
+      --ink-3:#7e7b86; --line:#2e313a; --accent:#f0955a; --accent-soft:#2a1f18;
+      --ok:#7fce9f; --ok-soft:#16251c; --bad:#f08b8b; --bad-soft:#2a1618;
+      --warn:#e0c169; --warn-soft:#262015;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14151a; --panel:#1b1d23; --panel-2:#22252d; --ink:#eceaf0; --ink-2:#b3b0ba;
+    --ink-3:#7e7b86; --line:#2e313a; --accent:#f0955a; --accent-soft:#2a1f18;
+    --ok:#7fce9f; --ok-soft:#16251c; --bad:#f08b8b; --bad-soft:#2a1618;
+    --warn:#e0c169; --warn-soft:#262015;
+  }
+  :root[data-theme="light"]{
+    --bg:#fbfaf8; --panel:#fff; --panel-2:#f4f2ee; --ink:#1a1a1a; --ink-2:#55524d;
+    --ink-3:#8a857e; --line:#e3dfd8; --accent:#b3541e; --accent-soft:#fdf1e8;
+    --ok:#2f6f4e; --ok-soft:#e8f3ec; --bad:#a32020; --bad-soft:#fbeaea;
+    --warn:#8a6d1f; --warn-soft:#fdf6e3;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+       line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px 100px}
+  header.hero{padding:64px 0 34px;border-bottom:1px solid var(--line);margin-bottom:38px}
+  .kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+          color:var(--accent);margin-bottom:14px}
+  h1{font-family:var(--serif);font-size:clamp(2rem,5.2vw,3rem);line-height:1.12;margin:0 0 16px;
+     font-weight:600;letter-spacing:-.02em}
+  .sub{font-size:1.1rem;color:var(--ink-2);max-width:62ch;margin:0}
+  h2{font-family:var(--serif);font-size:1.65rem;margin:56px 0 6px;letter-spacing:-.01em;font-weight:600}
+  h3{font-size:1.05rem;margin:30px 0 8px;font-weight:650}
+  .sec-num{font-family:var(--mono);font-size:.72rem;color:var(--accent);letter-spacing:.12em;
+           text-transform:uppercase;display:block;margin-bottom:20px}
+  p{margin:14px 0;max-width:68ch}
+  a{color:var(--accent)}
+  code{font-family:var(--mono);font-size:.87em;background:var(--panel-2);padding:.13em .38em;
+       border-radius:4px;border:1px solid var(--line)}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+         padding:20px 22px;margin:22px 0}
+  .callout{border-left:3px solid var(--accent);background:var(--accent-soft);padding:16px 20px;
+           border-radius:0 var(--radius) var(--radius) 0;margin:24px 0}
+  .callout.bad{border-left-color:var(--bad);background:var(--bad-soft)}
+  .callout.ok{border-left-color:var(--ok);background:var(--ok-soft)}
+  .callout.warn{border-left-color:var(--warn);background:var(--warn-soft)}
+  .callout p{margin:6px 0}
+  .lbl{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+       color:var(--ink-3);display:block;margin-bottom:8px}
+  button{font-family:inherit;font-size:.86rem;cursor:pointer;border-radius:7px;
+         border:1px solid var(--line);background:var(--panel-2);color:var(--ink);
+         padding:8px 14px;transition:.15s}
+  button:hover{border-color:var(--accent);color:var(--accent)}
+  button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btnrow{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+  .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:520px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+  /* ---------- file tree ---------- */
+  .tree{font-family:var(--mono);font-size:.84rem;line-height:2}
+  .tnode{cursor:pointer;padding:2px 8px;border-radius:5px;display:inline-block;
+         border:1px solid transparent;transition:.12s}
+  .tnode:hover{background:var(--panel-2);border-color:var(--line)}
+  .tnode.sel{background:var(--accent);color:#fff}
+  .tnode.spine{color:var(--accent);font-weight:600}
+  .tnode.sel.spine{color:#fff}
+  .tdesc{min-height:104px;background:var(--panel-2);border-radius:8px;padding:16px 18px;
+         border:1px solid var(--line);font-size:.93rem}
+  .tdesc h4{margin:0 0 6px;font-size:.95rem;font-family:var(--mono);color:var(--accent)}
+  .tdesc p{margin:0;color:var(--ink-2);max-width:none}
+  /* ---------- dependency graph ---------- */
+  .graph{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:start;margin:18px 0}
+  @media(max-width:640px){.graph{grid-template-columns:1fr;gap:10px}.gmid{display:none}}
+  .col{display:flex;flex-direction:column;gap:6px}
+  .chip{font-family:var(--mono);font-size:.76rem;padding:7px 10px;border-radius:6px;
+        border:1px solid var(--line);background:var(--panel);cursor:pointer;transition:.15s;
+        text-align:left;color:var(--ink)}
+  .chip:hover{border-color:var(--accent)}
+  .chip.lit{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:600}
+  .chip.dim{opacity:.28}
+  .chip.broken{border-color:var(--bad);background:var(--bad-soft);color:var(--bad);
+               text-decoration:line-through}
+  .chip.sel{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .gmid{align-self:center;text-align:center;color:var(--ink-3);font-family:var(--mono);font-size:.7rem}
+  .gstat{font-family:var(--mono);font-size:.8rem;padding:10px 12px;border-radius:7px;
+         background:var(--panel-2);border:1px solid var(--line);margin-top:12px;min-height:42px}
+  /* ---------- terminal ---------- */
+  .term{background:#0e0f13;color:#d6d3cd;font-family:var(--mono);font-size:.8rem;line-height:1.75;
+        border-radius:9px;padding:16px 18px;overflow-x:auto;min-height:210px;border:1px solid #2a2c33}
+  .term .g{color:#7fce9f}.term .r{color:#f08b8b}.term .y{color:#e0c169}
+  .term .d{color:#7e7b86}.term .b{color:#8fb8e8}
+  .cursor{display:inline-block;width:7px;height:1em;background:#d6d3cd;vertical-align:-2px;
+          animation:bl 1.1s step-end infinite}
+  @keyframes bl{50%{opacity:0}}
+  /* ---------- tabs ---------- */
+  .tabbar{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);
+          padding-bottom:10px;margin-bottom:6px}
+  .tabbody{background:var(--panel-2);border:1px solid var(--line);border-radius:8px;
+           padding:16px 18px;font-size:.93rem}
+  .tabbody p{margin:8px 0;max-width:none}
+  /* ---------- quiz ---------- */
+  .q{border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:14px 0;background:var(--panel)}
+  .q .qq{font-weight:600;margin-bottom:10px}
+  .opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--panel-2)}
+  .opt.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+  .opt.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+  .qa{display:none;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);
+      font-size:.9rem;color:var(--ink-2)}
+  .qa.show{display:block}
+  /* ---------- misc ---------- */
+  details{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:8px 0;background:var(--panel)}
+  summary{cursor:pointer;font-weight:600;font-size:.93rem}
+  details p{margin:8px 0 0;font-size:.9rem;color:var(--ink-2)}
+  .toggle{position:fixed;top:14px;right:14px;z-index:99;font-size:.75rem;padding:6px 11px}
+  .loop{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0;text-align:center;
+        font-family:var(--mono);font-size:.72rem}
+  @media(max-width:560px){.loop{grid-template-columns:1fr 1fr}}
+  .loop div{background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:12px 8px}
+  .loop div b{display:block;color:var(--accent);font-size:.78rem;margin-bottom:3px}
+  .foot{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);
+        font-size:.85rem;color:var(--ink-3)}
+  .tag{display:inline-block;font-family:var(--mono);font-size:.68rem;padding:2px 7px;
+       border-radius:4px;background:var(--panel-2);border:1px solid var(--line);color:var(--ink-3)}
+</style>
+</head>
+<body>
+<button class="toggle" id="themeBtn">◐ theme</button>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">STREAMLINE · systems teardown · 2 Aug 2026</div>
+  <h1>The day the vault broke, and nothing said a word</h1>
+  <p class="sub">Four files were moved into an archive folder. Twelve of thirteen skills
+  stopped working. No error appeared. Nothing crashed. Everything looked fine for weeks.
+  This page explains how the system is built, why that failure was invisible, and how you
+  build a machine that notices.</p>
+</header>
+
+<p><strong>Who this is for.</strong> Someone who has never seen this vault before, and someone
+who owns it. It assumes you can read a file path and nothing more. Every technical term is
+defined the first time it appears, and there is a glossary at the bottom. Interactive bits are
+labelled — click them, they are the point.</p>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 1</span>What STREAMLINE actually is</h2>
+
+<p>STREAMLINE is a folder of plain text files — an <strong>Obsidian vault</strong>. Obsidian is
+a notes app that reads a folder of Markdown (<code>.md</code>) files off your disk. There is no
+database and no server. If every app vanished tomorrow, the files would still open in TextEdit.</p>
+
+<p>What makes it more than a notes folder is that an AI agent reads and writes it under rules
+the folder itself defines. The vault is both <em>the data</em> and <em>the program that
+operates on the data</em>. That is an unusual design, and it is the source of both its power
+and the failure documented here.</p>
+
+<div class="callout">
+  <p><strong>The core idea in one sentence:</strong> the system is designed so that a fresh AI
+  session, knowing nothing, can read a handful of files in a fixed order and be fully oriented —
+  without loading the entire vault.</p>
+</div>
+
+<h3>The boot sequence</h3>
+<p>Every session starts the same way, defined in <code>CLAUDE.md</code> at the vault root:</p>
+<ol>
+  <li>Load <code>_system/Me.md</code> — a small identity snapshot: who the owner is, how he
+  thinks, how he wants to be spoken to.</li>
+  <li>Load <code>_system/Now.md</code> — the current time period. Vacation? Exam season? This
+  changes what every other routine should do.</li>
+  <li>Consult <code>_system/Vault-Map.md</code> (what lives where) and
+  <code>_system/Skills-Map.md</code> (what the system can do).</li>
+  <li>Pull anything else <strong>only on demand.</strong></li>
+</ol>
+
+<p>Point 4 is a deliberate engineering constraint called <strong>layered context</strong>.
+An AI has a limited working memory (its "context window"), and every file you load costs
+money and attention. So the vault is arranged as a tree of routers: a tiny index points to a
+domain index, which points to one leaf note. You read three small files instead of two hundred.
+It is the same instinct as an index at the back of a textbook.</p>
+
+<h3 id="tree">Explore the structure <span class="tag">interactive</span></h3>
+<p>Click any item to see what it does and why it exists.</p>
+<div class="panel">
+  <div class="tree" id="tree"></div>
+  <div class="tdesc" id="tdesc" style="margin-top:14px">
+    <h4>← pick a file or folder</h4>
+    <p>The four orange <code>§</code> files are "the spine" — they matter most, and they are
+    the ones this whole story is about.</p>
+  </div>
+</div>
+
+<h3>Skills: the verbs of the system</h3>
+<p>A <strong>skill</strong> is a folder containing one file, <code>SKILL.md</code>. It is not
+code. It is a structured instruction sheet an AI reads and follows — a recipe. At the top of
+each sits a block called <strong>frontmatter</strong>: machine-readable metadata between two
+<code>---</code> lines.</p>
+
+<div class="panel">
+<pre style="font-family:var(--mono);font-size:.8rem;margin:0;overflow-x:auto">---
+name: prepare-day
+description: Morning brief. Picks 1–3 needle-movers for today...
+<span style="color:var(--accent);font-weight:700">reads:</span>
+  - _system/Me.md
+  - _system/Now.md
+  - <span style="color:var(--accent);font-weight:700">§ Goals &amp; Active Set.md</span>
+  - <span style="color:var(--accent);font-weight:700">§ Open Loops.md</span>
+writes:
+  - daily/&lt;today&gt;.md (## Brief section only)
+---</pre>
+</div>
+
+<p>Those <code>reads:</code> and <code>writes:</code> lists are a <strong>declared
+dependency</strong> — the skill announcing "I need these files to function." Remember this.
+It is the hinge the entire story turns on.</p>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 2</span>The hidden dependency graph</h2>
+
+<p>Thirteen skills. Four spine files. Between them, an invisible web: which skill needs which
+file. Nobody had ever drawn this graph. That is precisely why the failure was possible.</p>
+
+<h3>The graph <span class="tag">interactive</span></h3>
+<p>Click a skill to see what it needs. Click a spine file to see who depends on it. Then press
+the red button and watch what happened.</p>
+
+<div class="panel">
+  <div class="btnrow">
+    <button id="gReset" class="active">healthy vault</button>
+    <button id="gBreak" style="border-color:var(--bad);color:var(--bad)">▶ archive the spine (the accident)</button>
+  </div>
+  <div class="graph">
+    <div class="col" id="colSkills"></div>
+    <div class="gmid">needs →</div>
+    <div class="col" id="colSpine"></div>
+  </div>
+  <div class="gstat" id="gstat">Nothing selected. 12 of 13 skills depend on at least one spine file.</div>
+</div>
+
+<p>Notice the shape: the spine files are <strong>high fan-in</strong> — many things point at
+few things. In any system, high-fan-in nodes are where damage multiplies. One broken file
+takes down five skills. This is worth internalising as a general rule: <em>find the nodes
+everything depends on, and treat them differently from everything else.</em></p>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 3</span>What went wrong</h2>
+
+<p>The spine files were originally numbered: <code>00 — Blueprint.md</code> through
+<code>06 — Open Loops.md</code>. Some genuinely were leftovers from an earlier design. So they
+were all moved into <code>_archive/</code> — a reasonable, tidy-minded decision.</p>
+
+<p>Three of them really were dead. Four were not:</p>
+
+<div class="scroll">
+<table>
+  <tr><th>File</th><th>Skills that read it</th><th>Verdict</th></tr>
+  <tr><td><code>00 — Blueprint</code></td><td>0</td><td style="color:var(--ok)">correctly archived</td></tr>
+  <tr><td><code>01 — Today</code></td><td>0</td><td style="color:var(--ok)">correctly archived</td></tr>
+  <tr><td><code>05 — Context</code></td><td>0</td><td style="color:var(--ok)">correctly archived</td></tr>
+  <tr><td><code>02 — Goals &amp; Active Set</code></td><td><strong>5</strong></td><td style="color:var(--bad)">load-bearing</td></tr>
+  <tr><td><code>03 — Two Streams</code></td><td><strong>5</strong></td><td style="color:var(--bad)">load-bearing</td></tr>
+  <tr><td><code>04 — Principles</code></td><td><strong>5</strong></td><td style="color:var(--bad)">load-bearing</td></tr>
+  <tr><td><code>06 — Open Loops</code></td><td><strong>4 + written by review-day</strong></td><td style="color:var(--bad)">load-bearing</td></tr>
+</table>
+</div>
+
+<p>There was no way to tell these apart by looking. They sat in the same folder, shared a
+naming scheme, and looked equally historical. The information that would have distinguished
+them — <em>who depends on this?</em> — existed only scattered across thirteen other files.</p>
+
+<div class="callout bad">
+  <p><strong>The compounding factor.</strong> Skills are explicitly instructed to ignore
+  <code>_archive/</code>, because it holds superseded material. So the files were not merely
+  moved — they were moved into the one folder guaranteed to be invisible.</p>
+</div>
+
+<h3>Why nothing complained</h3>
+<p>Here is the crux, and it is the most transferable lesson on this page.</p>
+
+<p>In a normal program, a reference to something that does not exist is caught. A compiler
+refuses to build. An import throws <code>ModuleNotFoundError</code>. A database rejects a
+foreign key pointing at a missing row. These are all <strong>integrity checks</strong>: the
+system verifying its own internal consistency, automatically, before damage spreads.</p>
+
+<p>Markdown has none of that. A skill saying <code>reads: § Open Loops.md</code> is just
+<em>text</em>. Nothing resolves it, nothing validates it. The reference is only interpreted at
+the moment an AI reads the file and goes looking. And when it finds nothing, it does what a
+helpful assistant does: it carries on with what it has.</p>
+
+<div class="callout warn">
+  <p><strong>Failure mode: silent degradation.</strong> The system didn't stop. It kept
+  producing plausible morning briefings — just ones missing your goals and your backlog. A
+  loud crash is a gift. A quiet wrong answer is expensive, because you keep trusting it.</p>
+</div>
+
+<p>An electrical framing, since this vault's owner thinks in control systems: the vault was
+running <strong>open-loop</strong>. It had an actuator (skills doing things) but no sensor
+(anything measuring whether they worked). You cannot correct an error you cannot observe. The
+fix is not "be more careful" — carefulness is not a sensor. The fix is to <em>add the
+sensor</em>.</p>
+
+<div class="loop">
+  <div><b>setpoint</b>every dependency resolves</div>
+  <div><b>plant</b>the vault's files</div>
+  <div><b>sensor</b>check_links.py<br><span style="color:var(--bad)">← was missing</span></div>
+  <div><b>correct</b>fix, or restore</div>
+</div>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 4</span>The repair, in order</h2>
+
+<p>Diagnosis came before treatment. Rather than trusting anyone's memory of what was legacy,
+the actual question was asked mechanically: <em>which files do the skills name?</em></p>
+
+<div class="panel">
+<pre style="font-family:var(--mono);font-size:.78rem;margin:0;overflow-x:auto">grep -rl "02 — Goals" _system/skills   →  5 skills
+grep -rl "00 — Blueprint" _system/skills  →  0 skills</pre>
+</div>
+
+<p><code>grep</code> searches text across many files at once. Two commands settled an argument
+that intuition had gotten half wrong. <strong>Measure before you act</strong> — the same
+instinct as metering a circuit instead of guessing which trace is live.</p>
+
+<p>Then: restore the four load-bearing files to the root, leave the three genuinely dead ones
+archived, and fix a stale reference in the <code>onboard</code> skill.</p>
+
+<h3>Renaming without breaking it again</h3>
+<p>The numbers were arbitrary, so they became <code>§</code> — the section sign, used for
+clauses of a constitution, which is what these files are to the system. It also sorts to the
+top of the folder.</p>
+
+<p>But a rename is exactly the operation that caused the original damage. The blast radius was
+<strong>68 references across 27 files</strong>. Doing that by hand guarantees a miss, so it was
+done as one scripted pass: update every reference <em>first</em>, then rename the files.</p>
+
+<div class="callout">
+  <p><strong>The one that would have been missed.</strong> Line 419 of
+  <code>_system/dashboard/generate.py</code> — real Python code with the filename typed inside
+  it. Searching only <code>.md</code> files would have left the dashboard silently broken.
+  Dependencies do not respect your mental categories of "notes" versus "code".</p>
+</div>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 5</span>Building the sensor</h2>
+
+<p>The real deliverable is <code>_system/check_links.py</code> — about 250 lines of Python
+using only the standard library, so it needs nothing installed and will still run in ten years.
+It answers one question: <strong>does every reference in this vault point at something real?</strong></p>
+
+<h3>The five checks <span class="tag">interactive</span></h3>
+<div class="tabbar" id="tabbar"></div>
+<div class="tabbody" id="tabbody"></div>
+
+<h3>Run it <span class="tag">interactive</span></h3>
+<p>A faithful reproduction of the real terminal output.</p>
+<div class="panel">
+  <div class="btnrow">
+    <button data-run="ok">$ check_links.py</button>
+    <button data-run="v1">$ v1 — simulate the accident</button>
+    <button data-run="v2">$ v2 — same test, with lockfile</button>
+    <button data-run="mine">$ the mistake it caught</button>
+  </div>
+  <div class="term" id="term"><span class="d">click a command above…</span></div>
+</div>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 6</span>The bug in the checker — the best lesson here</h2>
+
+<p>Version one implemented four checks. Then came the honest test: recreate the accident, move
+<code>§ Open Loops.md</code> into <code>_archive/</code>, and see whether the alarm sounds.</p>
+
+<div class="callout bad">
+  <p><strong>It reported: ✅ All references resolve. Vault integrity OK.</strong></p>
+  <p>A checker built specifically to catch this failure did not catch this failure.</p>
+</div>
+
+<p>The cause was a well-meaning rule. Some files legitimately do not exist yet — a skill
+creates them on first run. To avoid crying wolf, the checker excused any missing file that
+some skill declared it would write. But <code>review-day</code> <em>writes</em> to
+<code>§ Open Loops.md</code>. So the leniency rule swallowed the exact case it needed to catch.</p>
+
+<p>Underneath the bug sits something deeper and genuinely hard:</p>
+
+<div class="callout">
+  <p><strong>From absence alone, you cannot tell "not created yet" from "just deleted".</strong>
+  Both are a file that isn't there. No amount of cleverness reading the current state
+  distinguishes them, because the difference is <em>history</em>, and history is not in the
+  present state.</p>
+</div>
+
+<p>This is an epistemics problem, not a coding problem. The only fix is to <strong>record the
+past</strong>. So the vault gained <code>_system/vault-lock.json</code>: a list of every
+dependency verified present at a known-good moment. Now the logic is unambiguous — if it was in
+the lockfile and it is gone now, something removed it.</p>
+
+<p>This pattern is everywhere once you see it. <code>package-lock.json</code> in JavaScript and
+<code>Pipfile.lock</code> in Python do the same job: freeze a known-good state so drift becomes
+detectable. Git does it for source code. A lab notebook does it for experiments. <em>The
+general move is: if you need to detect change, you must first record a baseline.</em></p>
+
+<p>Re-running the test against version two:</p>
+<div class="panel">
+<pre style="font-family:var(--mono);font-size:.78rem;margin:0;overflow-x:auto"><span style="color:var(--bad)">── LOCK DRIFT (1)</span>
+   § Open Loops.md
+      was a verified dependency, now MISSING — <strong>now at: _archive/§ Open Loops.md</strong>
+EXIT: 1</pre>
+</div>
+
+<p>It names the file, states that it was previously verified, and <strong>searches the vault to
+report where it went</strong>. A good error message does not just say no; it hands you the next
+step. The <code>EXIT: 1</code> matters too — a non-zero exit code is how one program tells
+another "this failed", so automation can refuse to continue.</p>
+
+<div class="callout ok">
+  <p><strong>Then it immediately caught a fresh mistake.</strong> Three files had been written
+  containing <code>[[healthcheck]]</code>, a link that does not resolve — skill files are named
+  <code>SKILL.md</code>, so the link target is wrong. Three broken links, created within
+  minutes of building the tool, caught by the tool. That is what a working sensor feels like.</p>
+</div>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 7</span>Making sure it actually gets used</h2>
+
+<p>A checker nobody runs is decoration. So it was wired in at three levels, on the assumption
+that any single one will eventually be forgotten.</p>
+
+<div class="scroll">
+<table>
+  <tr><th>Layer</th><th>What it is</th><th>Protects against</th></tr>
+  <tr><td><strong>Tool</strong></td><td><code>check_links.py</code> — one command, under a second</td><td>the failure itself being undetectable</td></tr>
+  <tr><td><strong>Ritual</strong></td><td>step 12 of the nightly <code>review-day</code>, silent when clean</td><td>drift going unnoticed for weeks</td></tr>
+  <tr><td><strong>Doctrine</strong></td><td>a rule in <code>CLAUDE.md</code>, which every session reads at boot</td><td>a future agent repeating the mistake</td></tr>
+</table>
+</div>
+
+<p>This is <strong>defence in depth</strong>: overlapping safeguards, each catching what the
+others miss. Note the third layer especially. Because the boot file is read by every future AI
+session, the lesson is now part of the system's own instructions. The vault teaches its
+successors what broke it. That is a genuinely unusual property of a system that stores its own
+operating rules as data.</p>
+
+<h3>Self-documenting dependencies</h3>
+<p>Each spine file now carries its dependents in its own frontmatter:</p>
+<div class="panel">
+<pre style="font-family:var(--mono);font-size:.78rem;margin:0;overflow-x:auto">load-bearing: true
+required-by: [catchup, money-opportunity-search, onboard, plan-period, prepare-day]</pre>
+</div>
+<p>Open the file, see what breaks if you move it. But documentation rots, so the checker
+verifies this list <strong>in both directions</strong>: a skill that reads the file but isn't
+listed is flagged, and a listed skill that no longer reads it is flagged too. Documentation
+that is machine-verified stops being documentation and becomes a test.</p>
+
+<div class="callout warn">
+  <p><strong>The one genuinely dangerous command.</strong> <code>--update-lock</code> re-blesses
+  the current state as the new baseline. Run on a red report, it makes the alarm stop without
+  fixing anything. This is why it is called out as forbidden in three separate places. Any
+  alarm you can silence, you eventually will — so the silencing switch needs a guard on it.</p>
+</div>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 8</span>Check your understanding <span class="tag">interactive</span></h2>
+<div id="quiz"></div>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Part 9</span>The transferable principles</h2>
+
+<ol>
+  <li><strong>Silent failure is worse than loud failure.</strong> A crash tells you where to
+  look. A quiet wrong answer spends your trust.</li>
+  <li><strong>You cannot correct what you cannot measure.</strong> Open-loop systems drift by
+  definition. Add a sensor before adding discipline.</li>
+  <li><strong>Detecting change requires a recorded baseline.</strong> The present state alone
+  cannot tell you what was lost. Lockfiles, git, lab notebooks — same idea.</li>
+  <li><strong>Measure the blast radius before you move anything.</strong> Two <code>grep</code>
+  commands beat an hour of confident memory.</li>
+  <li><strong>Dependencies ignore your categories.</strong> The filename was in a Python file,
+  not just the notes.</li>
+  <li><strong>High fan-in nodes deserve special treatment.</strong> Find what everything depends
+  on, and label it.</li>
+  <li><strong>Test the fix against the original failure.</strong> The first checker looked
+  finished and was useless. Only reproducing the accident exposed it.</li>
+  <li><strong>Never silence an alarm to make it green.</strong></li>
+  <li><strong>Documentation that isn't verified is decoration.</strong> Machine-check it and it
+  becomes a test.</li>
+</ol>
+
+<div class="callout">
+  <p><strong>The meta-lesson.</strong> The failure was not carelessness. It was a structural
+  gap: the system had no way to express "this file is load-bearing", so a reasonable person
+  made a reasonable decision with incomplete information. Blaming the human would have fixed
+  nothing. Changing the system so the information is visible — and verified — fixes it
+  permanently. When something goes wrong, ask what made the mistake <em>possible</em>, not who
+  made it.</p>
+</div>
+
+<!-- ================================================================= -->
+<h2><span class="sec-num">Appendix</span>Glossary</h2>
+<div id="gloss"></div>
+
+<div class="foot">
+  <p><strong>Files referenced.</strong> <code>_system/check_links.py</code> (the checker) ·
+  <code>_system/vault-lock.json</code> (the baseline) ·
+  <code>_system/skills/healthcheck/SKILL.md</code> (the procedure) ·
+  <code>CLAUDE.md</code> (the boot rule) · <code>_system/Vault-Map.md</code> (the map).</p>
+  <p>Run it yourself: <code>python3 _system/check_links.py</code> from the vault root.
+  Current state: 89 skill dependencies, 541 wikilinks, 9 code paths, 4 load-bearing files,
+  28 locked dependencies — all resolving.</p>
+</div>
+
+</div>
+<script>
+(function(){
+"use strict";
+
+/* ---------------- theme ---------------- */
+var tb=document.getElementById('themeBtn');
+tb.onclick=function(){
+  var r=document.documentElement;
+  var cur=r.getAttribute('data-theme');
+  if(!cur){cur=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+  r.setAttribute('data-theme',cur==='dark'?'light':'dark');
+};
+
+/* ---------------- file tree ---------------- */
+var TREE=[
+ {i:0,n:'streamline/',k:'the vault root — a plain folder on disk',d:'Everything is Markdown text files. No database, no server. Obsidian just renders the folder. This portability is the point: the system outlives any app.'},
+ {i:1,n:'CLAUDE.md',k:'boot instructions — read first, every session',d:'Tells a fresh AI what to load and in what order, plus the write conventions it must obey. It now also carries the mandatory pre-flight rule for moving or renaming files.'},
+ {i:1,n:'§ Goals & Active Set.md',s:1,k:'SPINE · read by 5 skills',d:'Current goals and the active set (max 3 at a time). The "setpoint" the whole system regulates toward. Constraining the active set to three is a deliberate ADHD countermeasure.'},
+ {i:1,n:'§ Two Streams.md',s:1,k:'SPINE · read by 5 skills',d:'The two passion streams that filter all attention. Anything outside both waits 24 hours before it can enter the active set — a structural defence against shiny-object overwhelm.'},
+ {i:1,n:'§ Principles.md',s:1,k:'SPINE · read by 5 skills',d:"The owner's own writing — mantras, operating rules, control-theory-applied-to-life. Skills quote it back at him when he is stuck. The system reflects his philosophy to him at the right moment."},
+ {i:1,n:'§ Open Loops.md',s:1,k:'SPINE · read by 4, WRITTEN by review-day',d:'The parking lot. Everything wanted-but-not-now, each with a trigger condition for when it earns attention. The only spine file the system writes to, which is exactly what made the checker bug possible.'},
+ {i:1,n:'_system/',k:'the operating layer — the machinery',d:'Identity, maps, skills, the dashboard generator, and now the integrity checker. Users rarely open this; agents live here.'},
+ {i:2,n:'Me.md',k:'always-loaded identity snapshot',d:'Who the owner is, how he thinks, how he wants to be spoken to. Deliberately tiny — it loads every single session, so every extra line costs on every request. Changes only via human-approved deltas; nothing self-modifies.'},
+ {i:2,n:'Now.md',k:'current time period',d:'Vacation, exam season, build sprint. Rituals condition their behaviour on this, so the same skill behaves differently in different seasons.'},
+ {i:2,n:'Vault-Map.md',k:'what lives where',d:'Orientation for a model landing cold. It had drifted out of date — it still described the spine files at the root after they were archived, which is how the breakage was eventually spotted.'},
+ {i:2,n:'skills/',k:'14 skill folders',d:'Each contains one SKILL.md: a structured instruction sheet with declared reads/writes. These are recipes, not code — an AI follows them.'},
+ {i:2,n:'check_links.py',k:'★ the integrity checker',d:'The vault’s compiler. Verifies every declared dependency, wikilink, code path and back-reference actually resolves. Stdlib-only Python, runs in under a second, exits 1 on failure.'},
+ {i:2,n:'vault-lock.json',k:'★ the known-good baseline',d:'The recorded list of dependencies that were verified present. Drift from this list is how a moved or deleted file gets caught — the one check that works, because it remembers the past.'},
+ {i:1,n:'memory/',k:'the personal knowledge base',d:'Four domains behind a router: you read INDEX.md first, then one domain index, then one leaf note. Layered retrieval keeps token cost low. Never load the whole tree.'},
+ {i:1,n:'daily/',k:'one note per day, append-only',d:'Morning brief written by prepare-day, a free-form dump written by the human, a log and changelog written by review-day. Append-only means history is never rewritten.'},
+ {i:1,n:'projects/',k:'one folder per live project',d:'Each with a README (what it is + next action) and a log. Information lands in the project folder, not a generic inbox — so context sits where the work happens.'},
+ {i:1,n:'_archive/',k:'⚠ frozen — skills deliberately ignore this',d:'Superseded material, kept for history. Being invisible to skills is a feature — and it is exactly why moving live files here was catastrophic and undetectable. The trap was structural, not careless.'}
+];
+var tEl=document.getElementById('tree'),tD=document.getElementById('tdesc');
+TREE.forEach(function(o,ix){
+  var pad=o.i*20;
+  var b=document.createElement('div');
+  b.style.paddingLeft=pad+'px';
+  var s=document.createElement('span');
+  s.className='tnode'+(o.s?' spine':'');
+  s.textContent=o.n; s.tabIndex=0;
+  s.onclick=function(){
+    Array.prototype.forEach.call(tEl.querySelectorAll('.tnode'),function(x){x.classList.remove('sel');});
+    s.classList.add('sel');
+    tD.innerHTML='<h4>'+o.n+' — '+o.k+'</h4><p>'+o.d+'</p>';
+  };
+  s.onkeypress=function(e){if(e.key==='Enter')s.onclick();};
+  b.appendChild(s); tEl.appendChild(b);
+});
+
+/* ---------------- dependency graph ---------------- */
+var SPINE=[{id:'goals',n:'§ Goals & Active Set'},{id:'streams',n:'§ Two Streams'},
+           {id:'principles',n:'§ Principles'},{id:'loops',n:'§ Open Loops'}];
+var SKILLS=[
+ {n:'prepare-day',r:['goals','loops']},{n:'review-day',r:['loops']},
+ {n:'catchup',r:['goals','loops']},{n:'plan-period',r:['goals','loops']},
+ {n:'dashboard',r:['loops']},{n:'money-opportunity-search',r:['goals','streams']},
+ {n:'onboard',r:['goals','streams','principles']},{n:'content-hook',r:['streams','principles']},
+ {n:'content-plan',r:['streams','principles']},{n:'content-research',r:['streams']},
+ {n:'remind',r:['principles']},{n:'unblock',r:['principles']},
+ {n:'content-autodraft',r:[]}
+];
+var cS=document.getElementById('colSkills'),cP=document.getElementById('colSpine'),
+    gst=document.getElementById('gstat'),broken=false;
+
+SKILLS.forEach(function(s){
+  var b=document.createElement('button');
+  b.className='chip'; b.textContent=s.n; b.dataset.skill=s.n;
+  b.onclick=function(){pick('skill',s.n);};
+  cS.appendChild(b);
+});
+SPINE.forEach(function(p){
+  var b=document.createElement('button');
+  b.className='chip'; b.textContent=p.n; b.dataset.spine=p.id;
+  b.onclick=function(){pick('spine',p.id);};
+  cP.appendChild(b);
+});
+function all(){return Array.prototype.slice.call(document.querySelectorAll('.graph .chip'));}
+function clear(){all().forEach(function(c){c.classList.remove('lit','dim','sel');});}
+function pick(kind,id){
+  clear();
+  if(kind==='skill'){
+    var sk=SKILLS.filter(function(x){return x.n===id;})[0];
+    document.querySelector('[data-skill="'+id+'"]').classList.add('sel');
+    all().forEach(function(c){ if(c.dataset.spine && sk.r.indexOf(c.dataset.spine)<0) c.classList.add('dim'); });
+    sk.r.forEach(function(r){document.querySelector('[data-spine="'+r+'"]').classList.add('lit');});
+    gst.innerHTML = sk.r.length
+      ? '<strong>'+id+'</strong> needs '+sk.r.length+' spine file'+(sk.r.length>1?'s':'')+'.'+
+        (broken?' <span style="color:var(--bad)">All missing → this skill is running blind.</span>':'')
+      : '<strong>'+id+'</strong> needs no spine file — the only one of 13 that survived untouched.';
+  } else {
+    var users=SKILLS.filter(function(x){return x.r.indexOf(id)>=0;});
+    document.querySelector('[data-spine="'+id+'"]').classList.add('sel');
+    all().forEach(function(c){
+      if(c.dataset.skill && users.filter(function(u){return u.n===c.dataset.skill;}).length===0)
+        c.classList.add('dim');
+    });
+    users.forEach(function(u){document.querySelector('[data-skill="'+u.n+'"]').classList.add('lit');});
+    var nm=SPINE.filter(function(x){return x.id===id;})[0].n;
+    gst.innerHTML='<strong>'+nm+'</strong> is required by <strong>'+users.length+'</strong> skills.'+
+      (broken?' <span style="color:var(--bad)">Moved to _archive → all '+users.length+' silently degraded.</span>':'');
+  }
+}
+document.getElementById('gBreak').onclick=function(){
+  broken=true; clear();
+  this.classList.add('active'); document.getElementById('gReset').classList.remove('active');
+  all().forEach(function(c){ if(c.dataset.spine) c.classList.add('broken'); });
+  gst.innerHTML='<span style="color:var(--bad)"><strong>All four spine files moved to _archive/.</strong> '+
+    '12 of 13 skills just lost their inputs. Zero errors were raised. The system kept running and kept sounding confident.</span>';
+};
+document.getElementById('gReset').onclick=function(){
+  broken=false; clear();
+  this.classList.add('active'); document.getElementById('gBreak').classList.remove('active');
+  all().forEach(function(c){c.classList.remove('broken');});
+  gst.textContent='Nothing selected. 12 of 13 skills depend on at least one spine file.';
+};
+
+/* ---------------- tabs ---------------- */
+var TABS=[
+ {t:'1 · Skill deps',b:'<p>Reads the <code>reads:</code> and <code>writes:</code> list in every SKILL.md and checks each path exists.</p><p><strong>Catches:</strong> a skill pointing at a file that is not there.</p><p><strong>Subtlety:</strong> a <code>writes:</code> target may legitimately not exist yet — the skill creates it on first run. So for writes we only require the parent folder to exist. Getting this nuance right is the difference between a checker people trust and one they learn to ignore.</p>'},
+ {t:'2 · Wikilinks',b:'<p>Finds every <code>[[link]]</code> in every note and confirms it resolves.</p><p><strong>Catches:</strong> broken links after a rename.</p><p><strong>Subtlety:</strong> it must mimic how Obsidian resolves links — by filename, by full path, by folder-relative path, and by the last segment of a partial path. It also has to ignore <code>[[wikilink]]</code> written inside backticks, which is documentation <em>about</em> the syntax, not a real link. Several early false alarms came from exactly this.</p>'},
+ {t:'3 · Code paths',b:'<p>Scans <code>_system/**/*.py</code> for string literals ending in <code>.md</code> and checks those files exist.</p><p><strong>Catches:</strong> the one that would have been missed — <code>generate.py</code> line 419 had a spine filename hardcoded in Python. Notes and code are the same dependency graph.</p>'},
+ {t:'4 · Back-refs',b:'<p>Load-bearing files declare <code>required-by: [...]</code>. This verifies that list against reality <strong>in both directions</strong>.</p><p><strong>Catches:</strong> documentation drift. If a new skill starts reading the file, or a listed one stops, the mismatch is reported. Docs that are machine-verified become tests.</p>'},
+ {t:'5 · Lock drift ★',b:'<p>Compares the vault against <code>vault-lock.json</code>, the recorded known-good dependency set.</p><p><strong>Catches:</strong> the actual accident — a file that used to be there and now is not. Reports where it went.</p><p><strong>Why it is the only one that works:</strong> checks 1–4 read the present state, and the present state cannot distinguish "never created" from "just deleted". Only a recorded baseline can. This check exists because the first four failed the test.</p>'}
+];
+var tbar=document.getElementById('tabbar'),tbody=document.getElementById('tabbody');
+TABS.forEach(function(o,i){
+  var b=document.createElement('button');
+  b.textContent=o.t; if(i===0)b.classList.add('active');
+  b.onclick=function(){
+    Array.prototype.forEach.call(tbar.children,function(c){c.classList.remove('active');});
+    b.classList.add('active'); tbody.innerHTML=o.b;
+  };
+  tbar.appendChild(b);
+});
+tbody.innerHTML=TABS[0].b;
+
+/* ---------------- terminal ---------------- */
+var RUNS={
+ ok:['$ python3 _system/check_links.py','',
+     '<span class="d">vault: ~/Documents/obsidian/streamline</span>',
+     '<span class="d">checked: 89 skill deps · 541 wikilinks · 9 code paths · 4 load-bearing files · 28 locked deps</span>','',
+     '<span class="y">ℹ️  7 pending (declared but not yet created — normal):</span>',
+     '<span class="d">   [[CONTROL MISSION]] — not created yet (a skill writes it)</span>','',
+     '<span class="g">✅ All references resolve. Vault integrity OK.</span>',
+     '<span class="d">EXIT: 0</span>'],
+ v1:['$ mv "§ Open Loops.md" "_archive/"   <span class="d"># recreate the accident</span>',
+     '$ python3 _system/check_links.py --quiet','',
+     '<span class="g">✅ All references resolve. Vault integrity OK.</span>',
+     '<span class="d">EXIT: 0</span>','',
+     '<span class="r">^^ WRONG. The file is gone and the checker says fine.</span>',
+     '<span class="d">   review-day *writes* to that file, so the "a skill will</span>',
+     '<span class="d">   create it" rule excused it. The leniency swallowed</span>',
+     '<span class="d">   the exact failure it was built to catch.</span>'],
+ v2:['$ mv "§ Open Loops.md" "_archive/"   <span class="d"># same test, v2</span>',
+     '$ python3 _system/check_links.py --quiet','',
+     '<span class="r">❌ 1 problem(s) found:</span>','',
+     '<span class="r">── LOCK DRIFT (1)</span>',
+     '   § Open Loops.md',
+     '      <span class="y">was a verified dependency, now MISSING</span>',
+     '      <span class="b">— now at: _archive/§ Open Loops.md</span>','',
+     '<span class="d">EXIT: 1</span>',
+     '<span class="g">^^ Caught. Named. Located. Non-zero exit.</span>'],
+ mine:['$ python3 _system/check_links.py','',
+     '<span class="r">❌ 3 problem(s) found:</span>','',
+     '<span class="r">── WIKILINK (3)</span>',
+     '   CLAUDE.md:28            <span class="y">[[healthcheck]] unresolved</span>',
+     '   _system/Vault-Map.md:50 <span class="y">[[healthcheck]] unresolved</span>',
+     '   review-day/SKILL.md:69  <span class="y">[[healthcheck]] unresolved</span>','',
+     '<span class="d">Three links written minutes earlier — while building the</span>',
+     '<span class="d">checker itself. Skill files are named SKILL.md, so</span>',
+     '<span class="d">[[healthcheck]] resolves to nothing. Caught immediately.</span>']
+};
+var term=document.getElementById('term'),timer=null;
+document.querySelectorAll('[data-run]').forEach(function(btn){
+  btn.onclick=function(){
+    document.querySelectorAll('[data-run]').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    if(timer)clearTimeout(timer);
+    var lines=RUNS[btn.dataset.run],i=0; term.innerHTML='';
+    (function step(){
+      if(i>=lines.length){term.innerHTML+='<span class="cursor"></span>';return;}
+      term.innerHTML+=(lines[i]||'&nbsp;')+'<br>'; i++;
+      timer=setTimeout(step,150);
+    })();
+  };
+});
+
+/* ---------------- quiz ---------------- */
+var QUIZ=[
+ {q:'Why did moving the spine files produce no error message?',
+  o:['The files were corrupted','Markdown has no compiler or linker — a filename in a skill is just text nobody validates','Obsidian was closed','The AI ignored them on purpose'],a:1,
+  e:'Code has compilers and imports that fail loudly on a missing reference. Prose dependencies are resolved only when something reads them, and a helpful assistant carries on with what it can find. No mechanism existed to object.'},
+ {q:'Why can’t checks 1–4 tell a deleted file from one never created?',
+  o:['They run too fast','Both look identical in the present state — the difference is history, which is not visible now','Python cannot read timestamps','They only scan Markdown'],a:1,
+  e:'This is the key insight. Absence is absence. Distinguishing the two requires a recorded baseline — which is exactly what vault-lock.json provides, and why package-lock.json and git exist.'},
+ {q:'Why is running --update-lock on a red report dangerous?',
+  o:['It deletes files','It is slow','It re-blesses the broken state as the new normal — silencing the alarm instead of fixing the fault','It needs the internet'],a:2,
+  e:'It makes the report green while the breakage remains. Any alarm that can be silenced eventually will be, so the silencing switch is called out as forbidden in three separate places.'},
+ {q:'What made this a structural problem rather than a careless mistake?',
+  o:['Nothing — it was carelessness','The system had no way to express "this file is load-bearing", so a reasonable decision was made on incomplete information',"The files were named badly",'Too many skills existed'],a:1,
+  e:'The dead files and the load-bearing ones looked identical. Blaming the person fixes nothing; making the dependency visible and machine-verified fixes it permanently. Ask what made the mistake possible, not who made it.'}
+];
+var qz=document.getElementById('quiz');
+QUIZ.forEach(function(o,qi){
+  var d=document.createElement('div'); d.className='q';
+  var h='<div class="qq">'+(qi+1)+'. '+o.q+'</div>';
+  o.o.forEach(function(t,i){h+='<button class="opt" data-i="'+i+'">'+t+'</button>';});
+  h+='<div class="qa"><strong>Why:</strong> '+o.e+'</div>';
+  d.innerHTML=h;
+  d.querySelectorAll('.opt').forEach(function(b){
+    b.onclick=function(){
+      if(d.dataset.done)return; d.dataset.done='1';
+      d.querySelectorAll('.opt').forEach(function(x){
+        if(+x.dataset.i===o.a)x.classList.add('right');
+        else if(x===b)x.classList.add('wrong');
+      });
+      d.querySelector('.qa').classList.add('show');
+    };
+  });
+  qz.appendChild(d);
+});
+
+/* ---------------- glossary ---------------- */
+var GLOSS=[
+ ['Vault','A folder of Markdown files that Obsidian reads. Plain text on disk — no database, no lock-in.'],
+ ['Markdown (.md)','Plain text with light formatting marks (# for headings, ** for bold). Readable with or without an app.'],
+ ['Frontmatter','A metadata block at the very top of a file between two --- lines. Machine-readable. This is where skills declare what they read and write.'],
+ ['Skill','A folder holding one SKILL.md — a structured instruction sheet an AI follows. A recipe, not code.'],
+ ['Wikilink','A link written [[like this]]. Obsidian resolves it to a note by name rather than by full path — convenient, and fragile under renames.'],
+ ['Dependency','When A needs B to work. Here: a skill needing a spine file.'],
+ ['Fan-in','How many things depend on one node. High fan-in means high blast radius when it breaks.'],
+ ['Silent failure','Something stops working correctly without raising an error. Worse than a crash, because trust is unaffected.'],
+ ['Open-loop / closed-loop','Open-loop acts without measuring the result. Closed-loop measures and corrects. The vault was open-loop; the checker closes it.'],
+ ['Integrity check','Automatic verification that a system’s internal references are consistent — like a database rejecting a foreign key pointing at a missing row.'],
+ ['Lockfile','A recorded snapshot of a known-good state, so later drift becomes detectable. Compare package-lock.json, Pipfile.lock.'],
+ ['Exit code','A number a program returns when it ends. 0 = success, non-zero = failure. Lets other programs react automatically.'],
+ ['grep','A command that searches text across many files at once. Used here to measure the blast radius before renaming.'],
+ ['Standard library','The set of tools shipped with a language. Using only stdlib means nothing to install and nothing to rot.'],
+ ['Defence in depth','Overlapping safeguards, so no single forgotten step causes failure. Here: tool, ritual, doctrine.'],
+ ['Blast radius','Everything affected by a change. Measure it before acting, not after.']
+];
+var gEl=document.getElementById('gloss');
+GLOSS.forEach(function(p){
+  var d=document.createElement('details');
+  d.innerHTML='<summary>'+p[0]+'</summary><p>'+p[1]+'</p>';
+  gEl.appendChild(d);
+});
+})();
+</script>
+</body>
+</html>

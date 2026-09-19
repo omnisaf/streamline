@@ -1,0 +1,895 @@
+--- p1 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+Practice Questions for Linear Regression. Partial
+Solutions
+Questions
+Q1) Consider a regression problem (without regularization) withD = 1 (i.e., just one feature)
+and squared error as loss function. The training examples are (1 , 1), (2, 3), and (4, 3),
+where the ﬁrst component is the feature and the second component is the target. The
+validation set contains the examples (−2, 0) and (3, 2). We choose the following model
+for the prediction function
+f(x) =w0 +w1x.
+a) Write the formula of the training error in terms of w. Then compute the training
+error for w = (−1, 2)T . Show your work.
+b) Can you determine without training the model if it is possible to achieve a training
+error of 0? Justify your answer.
+c) Compute the parameter vector obtained after training, using the analytical formula
+for the solution. Show your work. Use the following formula for the inverse of a
+2-by-2 matrix:
+if A =
+(a b
+c d
+)
+, and det(A)⁄= 0 then A−1 =
+( d
+det(A)
+−b
+det(A)
+−c
+det(A)
+a
+det(A)
+)
+,
+where det(A) denotes the determinant of the matrix. Thus, det(A) =ad−bc.
+d) Compute the training error and validation error for the prediction function obtained
+at c).
+e) Consider training your model using batch gradient descent with w(0) = (0, 0)T and
+α = 0.2. Compute w(1) and w(2). Compute the value of the cost for w(0), w(1)
+and w(2). Is the cost decreasing? Show your work.
+f) If batch gradient descent is used and w(0) = (0, 0)T , ﬁnd for which values of the
+learning rate α the cost decreases after the ﬁrst iteration, i.e., C(w(1))<C(w(0)).
+g) Consider solving the least squares problem using stochastic gradient descent with
+w(0) = (0, 0)T and α = 0.02. Compute w(1) and w(2). Assume that after shuﬄing
+the examples at the beginning of the ﬁrst epoch, their order is not changed. Com-
+pute the value of the cost for w(0), w(1) and w(2). Is the cost decreasing? Show
+your work.
+h) Now train the model with regularization with λ = 0.2. Find the parameter vector
+(using the formula) then compute the training and validation errors. Show your
+work. Since there is only one feature, you do not need to use standardization.
+Solution:
+a)
+C(w) = 1
+N (Xw− t)T (Xw− t)
+1 of 7
+--- p2 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+t =
+
+
+1
+3
+3
+
+, X =
+
+
+1 1
+1 2
+1 4
+
+
+Xw =
+
+
+1 1
+1 2
+1 4
+
+
+(w0
+w1
+)
+=
+
+
+w0 +w1
+w0 + 2w1
+w0 + 4w1
+
+
+Xw− t =
+
+
+w0 +w1
+w0 + 2w1
+w0 + 4w1
+
+−
+
+
+1
+3
+3
+
+ =
+
+
+w0 +w1− 1
+w0 + 2w1− 3
+w0 + 4w1− 3
+
+
+C(w) = 1
+3(w0 +w1− 1,w 0 + 2w1− 3,w 0 + 4w1− 3)
+
+
+w0 +w1− 1
+w0 + 2w1− 3
+w0 + 4w1− 3
+
+
+= 1
+3
+(
+(w0 +w1− 1)2 + (w0 + 2w1− 3)2 + (w0 + 4w1− 3)2)
+(1)
+Forw0 =−1 and w1 = 2:
+C(−1, 2) = 1
+3
+(
+(−1 + 2− 1)2 + (−1 + 4− 3)2 + (−1 + 8− 3)2)
+= 1
+3
+(
+0 + 0 + 16
+)
+= 16
+3
+b) It is possible to obtain a training error or 0 if and only if there is a line that passes
+through all training samples (x,t ). By drawing them, we see that such a line does not
+exist. Thus, the answer is “NO”. c)
+XT X =
+(1 1 1
+1 2 4
+)
+
+1 1
+1 2
+1 4
+
+ =
+(1 + 1 + 1 1 + 2 + 4
+1 + 2 + 4 1 + 2 2 + 42
+)
+=
+(3 7
+7 21
+)
+(2)
+If A =
+(a b
+c d
+)
+, then det(A) =ad−bc. Then det(XT X) = 3× 21− 72 = 49 and
+(XT X)−1 = 1
+49
+( 21 −7
+−7 3
+)
+XT t =
+(1 1 1
+1 2 4
+)
+
+1
+3
+3
+
+ =
+( 1 + 3 + 3
+1 + 2× 3 + 4× 3
+)
+=
+( 7
+19
+)
+(3)
+(w0
+w1
+)
+= (XT X)−1XT t = 1
+49
+( 21 −7
+−7 3
+)( 7
+19
+)
+= 1
+49
+( 21× 7− 7× 19
+−7× 7 + 3× 19
+)
+=
+( 2
+78
+49
+)
+2 of 7
+--- p3 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+The predictor obtained after training is: f(x) = 2
+7 + 8
+49x.
+d) To compute the training error, we can simply replace in (1) w0 by 2
+7 and w1 by 8
+49
+and obtain the value ...
+For the validation error, we compute ﬁrst the predictions for the validation examples:
+f(−2) = 2
+7 + 8
+49× (−2) = 2×7−16
+49 = −2
+49 , f(3) = 2
+7 + 8
+49× 3 = 2×7+24
+49 = 38
+49.
+Then the validation error is 1
+2(( −2
+49− 0)2 + (38
+49− 2)2) = 1
+2(...)
+e) Recall the update formula for Batch Gradient Descent:
+w(t) = w(t−1)−α∇C
+(
+w(t−1)
+)
+,
+for t≥ 0, where
+∇C(w(t−1)) = 2
+N
+(
+XT Xw(t−1)− XT t
+)
+and XT X and XT t have been computed in (2) and (3). Then
+∇C(w(0)) = 2
+3
+((3 7
+7 21
+)( 0
+0
+)
+−
+( 7
+19
+))
+=
+( −14
+3−38
+3
+)
+w(1) =
+(0
+0
+)
+− 0.2
+( −14
+3−38
+3
+)
+=
+( 14
+1538
+15
+)
+=
+(0.93
+2.53
+)
+∇C(w(1)) = 2
+3
+((3 7
+7 21
+)( 14
+1538
+15
+)
+−
+( 7
+19
+))
+=
+( 406
+451222
+45
+)
+w(2) =
+( 14
+1538
+15
+)
+− 0.2
+( 406
+451222
+45
+)
+=
+( −196
+225−652
+225
+)
+=
+(−0.87
+−2.89
+)
+According to (1):
+C(w) = 1
+3
+(
+(w0 +w1− 1)2 + (w0 + 2w1− 3)2 + (w0 + 4w1− 3)2)
+Then
+C(w(0) = 1
+3
+(
+(−1)2 + (−3)2 + (−3)2)
+= 19
+3 = 6.33
+C(w(1) = 1
+3
+(
+(14
+15 + 38
+15− 1)2 + (14
+15 + 2× 38
+15− 3)2 + (14
+15 + 4× 38
+15− 3)2
+)
+= 1
+3
+(
+(37
+15)2 + (3)2 + (121
+15 )2
+)
+= 18035
+675 = 26.71
+3 of 7
+--- p4 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+C(w(2) = 1
+3
+(
+(−0.87 + (−2.89)− 1)2 + (−0.87 + 2(−2.89)− 3)2 + (−0.87 + 4(−2.89)− 3)2)
+= 1
+3
+(
+(−4.76)2 + (−9.65)2 + (−15.43)2)
+= 353.865
+3 = 117.955
+We see that the cost increases. This is because α is too large.
+f)
+w(1) =
+(0
+0
+)
+−α
+( −14
+3−38
+3
+)
+=
+( 14α
+338α
+3
+)
+C(w(1)) = 1
+3
+(
+(14α
+3 + 38α
+3 − 1)2 + (14α
+3 + 2× 38α
+3 − 3)2 + (14α
+3 + 4× 38α
+3 − 3)2
+)
+= 1
+3
+(
+(52α
+3 − 1)2 + (30α− 3)2 + (166α
+3 − 3)2
+)
+= 1
+3
+(
+(52
+3 )2 + 302 + (166
+3 )2
+)
+α2− (2× 52
+3 + 2× 3× 30 + 2× 3× 166
+3 )α + (12 + 32 + 32)
+)
+= 38360
+27 α2− 1640
+9 α + 19
+3
+Recall that C(w(0)) = 19
+3 . Then the relation C(w(1))<C (w(0)) can be rewritten as
+38360
+27 α2− 1640
+9 α + 19
+3 < 19
+3 ,
+which is equivalent to
+38360
+27 α2− 1640
+9 α< 0. (4)
+Since α> 0, relation (4) becomes 38360
+27 α− 1640
+9 < 0, which holds iﬀ α<
+1640
+9
+38360
+27
+= 123
+959≈
+0.128.
+g) Recall the update formula for Stochastic Gradient Descent:
+w(t) = w(t−1)− 2α((w(t−1))T ¯x(i)−t(i))¯x(i).
+Then
+w(1) = w(0)− 2α((w(0))T ¯x(1)−t(1))¯x(1)
+=
+(0
+0
+)
+− 2× 0.02×
+((
+0 0
+)(1
+1
+)
+− 1
+)( 1
+1
+)
+=
+(0.04
+0.04
+)
+w(2) = w(1)− 2α((w(1))T ¯x(2)−t(2))¯x(2)
+=
+(0.04
+0.04
+)
+− 2× 0.02×
+((
+0.04 0 .04
+)(1
+2
+)
+− 3
+)( 1
+2
+)
+=
+(0.04
+0.04
+)
+− 0.04× (0.12− 3)
+(1
+2
+)
+=
+(0.0472
+0.0544
+)
+4 of 7
+--- p5 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+Recall that C(w(0) = 6.33.
+C(w(1) = 1
+3
+(
+(0.04 + 0.04− 1)2 + (0.04 + 2× 0.04− 3)2 + (0.04 + 4× 0.04− 3)2)
+= 1
+3
+(
+(−0.92)2 + (−2.88)2 + (−2.8)2)
+= 16.9808
+3 = 5.66
+C(w(2) = 1
+3
+(
+(0.0472 + 0.0544− 1)2 + (0.0472 + 2× 0.0544− 3)2 + (0.0472 + 4× 0.0544− 3)2)
+= 1
+3
+(
+(−0.8984)2 + (−2.844)2 + (−2.7352)2)
+= 5.45
+We see that the cost is decreasing.
+Q2) Consider a regression problem with the same training and validation sets as in Question
+Q1. This time, you want to train the following model
+f(x) =b +ax +ax2,
+wherea andb are parameters. Train the model by minimizing the training error. Then
+compute the training, the validation errors, and the predicted label for x = 2.
+Q3) Consider a regression problem, where the number of features is D = 2 and squared
+error is the loss function. The training set consists of three examples with feature
+vectors (2, 4)T , (0, 3)T and (−1, 2)T with targets 3, 1 and 2, respectively. For each of
+the following models, show the parameter vector obtained after training (use the formula
+and replace all the known values). Consider training by minimizing the training error.
+a) f(x) =w0 +w1x1 +w2x2.
+b) f(x) =w0 +w1x1 +w2x2 +w3x1x2.
+c) f(x) =b +ax2
+1 +cx1x2.
+d) f(x) =a +cx2
+1 +bx1x2 +cx2.
+e) f(x) =w2 +w0x1 +w1x2 +w0x2.
+Q4) Consider a regression problem, where the number of features is D = 2 and squared
+error is the loss function. The training set consists of three examples with feature
+vectors (−2, 4)T , (0, 3)T and (−1, 2)T with targets 3, 1 and 2, respectively. Consider the
+following model for the prediction function
+f(x) =w0 +w1x +w2x2
+Train the model with regularization with λ = 0.5. First you need to standardize the
+features.
+a) Show the feature vectors in the training set obtained after standardization.
+b) Show the parameter vector obtained after training (write the formula, replace all
+known values and perform as many computations as you can).
+5 of 7
+--- p6 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+c) Show how you will compute the prediction for the new example x = (3, 1)T .
+Solution:
+a) Mean of feature 1: µ1 = [−2 + 0 + (−1)]/3 =−1
+Standard deviation of feature 1:
+σ1 =
+√
+{[−2− (−1)]2 + [0− (−1)]2 + [−1− (−1)]2}/3
+=
+√
+{1 + 1 + 0}/3 =
+√
+2/3
+Mean of feature 2: µ2 = [4 + 3 + 2]/3 = 3
+Standard deviation of feature 2:
+σ2 =
+√
+{[4− 3]2 + [3− 3]2 + [2− 3]2}/3
+=
+√
+{1 + 0 + 1}/3 =
+√
+2/3
+Standardized feature vectors:
+x(1)(st) =
+
+
+−2−(−1)√
+2
+3
+4−3√
+2
+3
+
+ =
+
+
+−
+√
+3
+2
+√
+3
+2
+
+, x(2)(st) =
+
+
+0−(−1)√
+2
+3
+3−3√
+2
+3
+
+ =
+
+
+√
+3
+2
+0
+
+, x(3)(st) =
+
+
+−1−(−1)√
+2
+3
+2−3√
+2
+3
+
+ =
+
+
+0
+−
+√
+3
+2
+
+
+b) Matrix X(st) for standardized feature vectors:
+X(st) =
+
+
+1 −
+√
+3
+2
+√
+3
+2
+1
+√
+3
+2 0
+1 0 −
+√
+3
+2
+
+
+(X(st))T X(st) =
+
+
+1 1 1
+−
+√
+3
+2
+√
+3
+2 0√
+3
+2 0 −
+√
+3
+2
+
+
+
+
+1 −
+√
+3
+2
+√
+3
+2
+1
+√
+3
+2 0
+1 0 −
+√
+3
+2
+
+ =
+
+
+3 0 0
+0 3 − 3
+2
+0 − 3
+2 3
+
+
+Matrix B:
+B =
+
+
+0 0 0
+0 2 λ 0
+0 0 2 λ
+
+ =
+
+
+0 0 0
+0 1 0
+0 0 1
+
+
+(X(st))T t =
+
+
+1 1 1
+−
+√
+3
+2
+√
+3
+2 0√
+3
+2 0 −
+√
+3
+2
+
+
+
+
+3
+1
+2
+
+ =
+
+
+6
+−2
+√
+3
+2
+−
+√
+3
+2
+
+
+6 of 7
+--- p7 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+Parameter vector obtained after training:
+w =
+(
+(X(st))T X(st) + N
+2 B
+)−1
+(X(st))T t
+=
+
+
+
+
+3 0 0
+0 3 − 3
+2
+0 − 3
+2 3
+
+ + 3
+2
+
+
+0 0 0
+0 1 0
+0 0 1
+
+
+
+
+−1
+
+
+6
+−2
+√
+3
+2
+−
+√
+3
+2
+
+
+= 1
+54
+
+
+18 0 0
+0 27
+2
+9
+2
+0 9
+2
+27
+2
+
+
+
+
+6
+−2
+√
+3
+2
+−
+√
+3
+2
+
+
+=
+
+
+2
+− 7
+24
+√
+3
+2
+− 5
+24
+√
+3
+2
+
+
+c)
+f(x) =w0 +w1
+x1−µ1
+σ1
++w2
+x2−µ2
+σ2
+= 2− 7
+24
+√
+3
+2× 3− (−1)√
+2
+3
+− 5
+24
+√
+3
+2× 1− 3√
+2
+3
+= 2− 7
+24
+√
+3
+2× 4
+1×
+√
+3
+2− 5
+24
+√
+3
+2× (−2)
+1 ×
+√
+3
+2
+= 2− 7× 4
+24 × 3
+2 + 5× 2
+24 × 3
+2
+= 2− 7
+4 + 5
+8 = 16 + 14 + 5
+8 = 35
+8 = 4.375
+Q5) You want to predict the price of a house based on the number of rooms (feature x1) and
+its area (feature x2). You decide to use the following model
+f(x1,x 2) =w0 +w1x1 +w2x2 +w3x1x2 +w4x2
+1
+and train the model by minimizing the training error (with squared error as the error
+function). Your training set consists of six houses with the following information: house
+1 has 3 rooms and 300 m 2 area; house 2 has 3 rooms and 200 m 2 area; house 3 has 2
+rooms and 150 m 2 area; house 4 has 4 rooms and 320 m 2 area; house 5 has 2 rooms
+and 180 m 2 area; house 6 has 3 rooms and 250 m 2 area. Their prices are 800, 700, 550,
+900, 650, and 780 thousands of dollars, respectively. Write the formula for the optimal
+parameter vector and compute the matrix X and the vector t involved in the formula.
+Use numpy to perform the computations. Then calculate the predicted price for a house
+with 2 rooms and 170 m 2 area.
+7 of 7

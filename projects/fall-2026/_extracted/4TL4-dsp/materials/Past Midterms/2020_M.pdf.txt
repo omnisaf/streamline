@@ -1,0 +1,146 @@
+--- p1 ---
+MCMASTER UNIVERSITY
+Department of Electrical and Computer Engineering
+October 29, 2020
+COMP ENG 4TL4 and ECE 6TL4 (Digital Signal Processing)
+Instructor: Dr. Ratnasingham Tharmarasa
+MIDTERM TEST
+Duration: 2 hours
+This is an opened book exam.
+This examination paper consists of 8 pages and 5 questions. The number in brackets at the
+start of each question is the number of points the question is worth .
+Answer all questions.
+• Answer each question on a separate letter-size paper.
+• All answers must be hand-written.
+• Use the following naming convention for your ﬁles: StudentNumber QuestionNumber
+(e.g., 400654321 Q2).
+– If you have answered on more than one page for a question, then t he name of
+the second page should be StudentNumber QuestionNumber PageNumber (e.g.,
+400654321 Q2 p2).
+• Write your name and student number on each page.
+• Upload a scanned copy or clear photos of answer sheets to aven ue by 8:30
+pm on Oct 29, 2020.
+Academic integrity statement:
+By submitting this work, I certify that the work represents solely m y own independent eﬀorts.
+I conﬁrm that I am expected to exhibit honesty and use ethical beh aviour in all aspects of
+the learning process. I conﬁrm that it is my responsibility to underst and what constitutes
+academic dishonesty under the Academic Integrity Policy.
+Page 1 of 8
+--- p2 ---
+page 2
+Numbers from Student Number
+Fill in the following table to use the values from this table whenever you see a number start
+with “#” in any of the questions.
+Example: If the student number is 400123456, D1 = 6, D2 = 5, D3 = 4, D4 = 3, D5 = 2,
+D6 = 1.
+Digits D9 D8 D7 D6 D5 D4 D3 D2 D1
+Your student number
+--- p3 ---
+page 3
+1. (a) [5] The sequence x[n] = cos(( π/ 8)n) was obtained by sampling the continuous-
+time signal xc(t) = cos(2 πf 0t) at a sampling rate of 2000 samples/s. What are
+the possible values of f0 that should have resulted in the sequence x[n] if we know
+that 2000≤ f0≤ 4000? Show your work .
+(b) [15] In Lab #1 you wrote a MATLAB function to implement a 3-bit un iform
+rounding quantizer. Figure 1 shows the histogram of the signal tha t was quan-
+tized. The quantization levels used by three students are given in Ta ble 1. Stu-
+dents 2 and 3 used the same quantization levels. For example, the va lue 0.1 will
+be quantized as 0 by students 2 and 3 and as 0.125 by student 1. Err or histograms
+reported by student 1, 2 and 3 are reported in Figures 2, 3 and 4, r espectively.
+i. Is it possible to have the error histogram reported in Figure 2 for t he quan-
+tization levels used by student 1? Give your justiﬁcation.
+ii. Students 2 and 3 used the same quantization levels, hence only one of the
+histograms reported by students 2 and 3 is correct. Which one of t he error
+histograms is correct, and why?
+Figure 1 . Signal histogram
+Student Levels
+Student 1 -0.875 -0.625 -0.375 -0.125 0.125 0.375 0.625 0.875
+Student 2 -1.000 -0.750 -0.500 -0.250 0 0.250 0.500 0.750
+Student 3 -1.000 -0.750 -0.500 -0.250 0 0.250 0.500 0.750
+T able 1. Quantized levels
+--- p4 ---
+page 4
+Figure 2 . Error histogram of student 1
+Figure 3 . Error histogram of student 2
+Figure 4 . Error histogram of student 3
+--- p5 ---
+page 5
+2. (a) [6] Find the output at n = 10 + #D2 + #D3 for input x1[n] = anu[n] to a Linear
+Time-Invariant (LTI) system with impulse response h1[n] = 10 δ[n] + 5δ[n− 2] +
+2δ[n− #D1]. Show your work .
+h1[n]
+x1[n] y1[n = 10 + # D2 + #D3]=?
+(b) [4] Find an input x2[n] that produces the same output as the one you obtained in
+part (a) for a diﬀerent LTI system with impulse response h2[n] = 2 anu[n]. Show
+your work .
+h2[n]
+x2[n] =? y2[n = 10 + # D2 + #D3] = y1[n]
+(c) [10] Consider the following diﬀerence equation:
+y[n]− y[n− 1] = x[n] + x[n + 1] (1)
+i. Find y[− 2] for input x[n] = 2 u[n] with y[0] = 1. Show your work .
+ii. Is this system causal and stable? Show your work .
+--- p6 ---
+page 6
+3. (a) [10] Given signal x[n] = ej π
+8 n + 2e− j π
+8 n + 2ej π
+4 n + e− j π
+4 n and the system transfer
+function (DTFT of the impulse response)
+H(ω ) =
+{ (2 + #D4)ej2ω , |ω|≤ π/ 6
+0, π/ 6 <|ω|< π , (2)
+ﬁnd the response y[n]. Show your work .
+(b) [5] Find the DTFT at ω = 0 (i.e., X(0)) of the signal
+x[n] =
+( sin(ω 1n)
+πn
+)( sin(ω 2n)
+πn
+)
+(3)
+with ω 1 < ω 2. Show your work .
+Note that
+sin(ω cn)
+πn
+DT F T
+←−−→
+{ 1, |ω|< ω c
+0, ω c <|ω|< π (4)
+(c) [5] DTFT of a continuous time signal sampled at the sampling rate fs, which is
+higher than the Nyquist rate, is
+X(ω ) =
+{ 1 + #D1, |ω|< 3π/ 4
+0, 3π/ 4 <|ω|< π (5)
+Sketch the DTFT obtained when the signal is sampled at half of the or iginal rate
+(i.e., fs/ 2). Show your work .
+--- p7 ---
+page 7
+4. (a) [10] Find the z-transform X(z) of x[n] = 2 δ[n]+4δ[n+1+#D3]+2 nu[n− 2− #D4].
+Show your work .
+(b) [5] Write a signal y[n] that can have z-transform ROC r > 0. 5 excluding inﬁnity,
+and y[8 + #D2] = 0. Show your work .
+(c) [5] Find the impulse response h[n] of a system that produces y[n] = 2 δ[n− 1] +
+3δ[n + 5 + #D1] for x[n] = δ[n] + δ[n− 1] using z-transform. Show your work .
+(d) [5] Find the output at n = 1 (i.e., y[1]) of a system with transfer function
+H(z) = 1 + 2 z− 2 (6)
+for input x[n] = (− 1)n. Show your work .
+Hint: you may need to ﬁnd the diﬀerence equation ﬁrst.
+--- p8 ---
+page 8
+5. (a) [10] Consider the ﬁnite length sequence
+x[n] = (2 + # D4) cos
+( π
+4 n
+)
+0≤ n≤ 7 (7)
+i. Find the 8-point Discrete Fourier Transform (DFT) of x[n]. Show your
+work.
+ii. Find the value at k = 2 (i.e., X[2]) of 16-point DFT with zero-padding. Show
+your work .
+(b) [5] Find the DTFT value at ω = π/ 4 of a ﬁnite length sequence that produces
+4-point DFT X[k] = 2 δ[k] + 2δ[k− 3]. You do not need to simplify the answer.
+Show your work .
+End of examination
+Total pages: 8
+Total marks: 100

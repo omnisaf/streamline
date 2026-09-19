@@ -1,0 +1,2659 @@
+{
+ "toc": {
+  "Modules": [
+   {
+    "IsHidden": false,
+    "SortOrder": -51,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+    "ModuleId": 5705044,
+    "Title": "Instructor and TA's Contact Info",
+    "Modules": [],
+    "Topics": [],
+    "LastModifiedDate": "2026-09-02T14:09:06.443Z",
+    "Description": {
+     "Text": "Instructor: \r\nDr. R. Tharmarasa\r\nDept. of Electrical and Computer Engineering Email: thamas@mcmaster.caOffice: ITB-A211Webpage: https://www.ece.mcmaster.ca/~thamas/\r\nTeaching Assistants:\r\nAleksandar Velinovic, velina1@mcmaster.caPing Li, li3270@mcmaster.caShanggeeth Kanagalingam, kanagals@mcmaster.caZhili Huang, huanz77@mcmaster.caKevin Le, let36@mcmaster.ca",
+     "Html": "<p><strong>Instructor:&#160;</strong></p>\r\n<p>Dr. R. Tharmarasa</p>\r\n<p>Dept. of Electrical and Computer Engineering <br/>Email: thamas@mcmaster.ca<br/>Office: ITB-A211<br/>Webpage: <a rel=\"noopener\" href=\"https://www.ece.mcmaster.ca/~thamas/\">https://www.ece.mcmaster.ca/~thamas/</a></p>\r\n<p><strong>Teaching Assistants:</strong><a rel=\"noopener\" href=\"mailto:vasantc@mcmaster.ca\"></a><strong></strong></p>\r\n<p>Aleksandar Velinovic, velina1@mcmaster.ca<br/>Ping Li, li3270@mcmaster.ca<br/>Shanggeeth Kanagalingam, <a rel=\"noopener\" href=\"mailto:kanagals@mcmaster.ca\">kanagals@mcmaster.ca</a><br/>Zhili Huang, <a rel=\"noopener\" href=\"mailto:huanz77@mcmaster.ca\">huanz77@mcmaster.ca</a><strong><br/></strong>Kevin Le, let36@mcmaster.ca</p>"
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 3,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+    "ModuleId": 5705045,
+    "Title": "Office Hours",
+    "Modules": [],
+    "Topics": [],
+    "LastModifiedDate": "2026-09-09T13:36:19.073Z",
+    "Description": {
+     "Text": "Instructor Office Hours:\r\nWednesdays 11:00 am - 12:15 pm; and by appointment\r\nTA Office Hours:\r\nTA office hours will take place each week in ITB 157 and on Microsoft Teams at the following times, starting from September 14th:\r\n\r\n\r\n\r\nDay\r\nTime\r\nTA\r\n\r\n\r\nMonday\r\n1:30-2:30 pm\r\nSee below\r\n\r\n\r\nMonday\r\n5:30-6:30 pm\r\nSee below\r\n\r\n\r\nTuesday\r\n1:30-2:30 pm\r\nSee below\r\n\r\n\r\nTuesday\r\n5:30-6:30 pm\r\nSee below\r\n\r\n\r\nWednesday\r\n5-30-6:30 pm\r\nSee below\r\n\r\n\r\nThursday\r\n1:30-2:30 pm\r\nSee below\r\n\r\n\r\nThursday\r\n5:30-6:30 pm\r\nSee below\r\n\r\n\r\nFriday\r\n1:30-2:30 pm\r\nSee below\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nWeek\r\nTA\r\nEmail\r\n\r\n\r\nSep 14 - 18: 1:30 - 2:30 pm\r\nZhili \r\nhuanz77@mcmaster.ca\r\n\r\n\r\nSep 14 - 18: 5:30 - 6:30 pm\r\nZhili \r\nhuanz77@mcmaster.ca\r\n\r\n\r\nSep 21 - 25: 1:30 - 2:30 pm\r\nPing\r\nli3270@mcmaster.ca\r\n\r\n\r\nSep 21 - 25: 5:30 - 6:30 pm\r\nAleksandar \r\nvelina1@mcmaster.ca\r\n\r\n\r\nSep 28 - Oct 2: 1:30 - 2:30 pm\r\nPing\r\nli3270@mcmaster.ca\r\n\r\n\r\nSep 28 -Oct 2: 5:30 - 6:30 pm\r\nAleksandar \r\nvelina1@mcmaster.ca\r\n\r\n\r\nOct 05 - 09: 1:30 - 2:30 pm\r\nShanggeeth \r\nkanagals@mcmaster.ca\r\n\r\n\r\nOct 05 - 09: 5:30 - 6:30 pm\r\nAleksandar \r\nvelina1@mcmaster.ca\r\n\r\n\r\nOct 19 - 23: 1:30 - 2:30 pm\r\nShanggeeth \r\nkanagals@mcmaster.ca\r\n\r\n\r\nOct 19 - 23: 5:30 - 6:30 pm\r\nAleksandar \r\nvelina1@mcmaster.ca\r\n\r\n\r\nOct 26 - 30: 1:30 - 2:30 pm\r\nPing\r\nli3270@mcmaster.ca\r\n\r\n\r\nOct 26 - 30: 5:30 - 6:30 pm\r\nAleksandar \r\nvelina1@mcmaster.ca\r\n\r\n\r\nNov 02 - 06: 1:30 - 2:30 pm\r\nPing\r\nli3270@mcmaster.ca\r\n\r\n\r\nNov 02 - 06: 5:30 - 6:30 pm\r\nKevin\r\nlet36@mcmaster.ca\r\n\r\n\r\nNov 09 - 13: 1:30 - 2:30 pm\r\nPing\r\nli3270@mcmaster.ca\r\n\r\n\r\nNov 09 - 13: 5:30 - 6:30 pm\r\nKevin\r\nlet36@mcmaster.ca\r\n\r\n\r\nNov 16 - 20: 1:30 - 2:30 pm\r\nPing\r\nli3270@mcmaster.ca\r\n\r\n\r\nNov 16 - 20: 5:30 - 6:30 pm\r\nKevin\r\nlet36@mcmaster.ca\r\n\r\n\r\nNov 23 - 27: 1:30 - 2:30 pm\r\nShanggeeth \r\nkanagals@mcmaster.ca\r\n\r\n\r\nNov 23 - 27: 5:30 - 6:30 pm\r\nKevin\r\nlet36@mcmaster.ca\r\n\r\n\r\nNov 30 - Dec 04: 1:30 - 2:30 pm\r\nShanggeeth \r\nkanagals@mcmaster.ca\r\n\r\n\r\nNov 30 - Dec 04: 5:30 - 6:30 pm\r\nKevin\r\nlet36@mcmaster.ca\r\n\r\n\r\nDec 07 - Dec 10: 1:30 - 2:30 pm\r\nShanggeeth \r\nkanagals@mcmaster.ca\r\n\r\n\r\nDec 07 - Dec 10: 5:30 - 6:30 pm\r\nShanggeeth \r\nkanagals@mcmaster.ca\r\n\r\n\r\n\r\n",
+     "Html": "<p><strong>Instructor Office Hours</strong>:</p>\r\n<p>Wednesdays 11:00 am - 12:15 pm; and by appointment</p>\r\n<p><strong>TA Office Hours</strong>:</p>\r\n<p>TA office hours will take place each week in ITB 157 and on Microsoft Teams at the following times, starting from September 14th:</p>\r\n<table style=\"width: 311pt;height: 285.675px;\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><colgroup><col style=\"width: 115px;\"/><col style=\"width: 140px;\"/><col style=\"width: 158px;\"/></colgroup>\r\n<tbody>\r\n<tr style=\"height: 31.7375px;\">\r\n<td style=\"width: 86pt;\"><strong>Day</strong></td>\r\n<td style=\"width: 95pt;\"><strong>Time</strong></td>\r\n<td style=\"width: 130pt;\"><strong>TA</strong></td>\r\n</tr>\r\n<tr style=\"height: 31.7375px;\">\r\n<td>Monday</td>\r\n<td>1:30-2:30 pm</td>\r\n<td>See below</td>\r\n</tr>\r\n<tr style=\"height: 31.7375px;\">\r\n<td>Monday</td>\r\n<td>5:30-6:30 pm</td>\r\n<td>See below</td>\r\n</tr>\r\n<tr style=\"height: 31.7375px;\">\r\n<td>Tuesday</td>\r\n<td>1:30-2:30 pm</td>\r\n<td>See below</td>\r\n</tr>\r\n<tr style=\"height: 31.7375px;\">\r\n<td>Tuesday</td>\r\n<td>5:30-6:30 pm</td>\r\n<td>See below</td>\r\n</tr>\r\n<tr style=\"height: 31.7375px;\">\r\n<td>Wednesday</td>\r\n<td>5-30-6:30 pm</td>\r\n<td>See below</td>\r\n</tr>\r\n<tr style=\"height: 31.7375px;\">\r\n<td>Thursday</td>\r\n<td>1:30-2:30 pm</td>\r\n<td>See below</td>\r\n</tr>\r\n<tr style=\"height: 31.7375px;\">\r\n<td>Thursday</td>\r\n<td>5:30-6:30 pm</td>\r\n<td>See below</td>\r\n</tr>\r\n<tr style=\"height: 31.775px;\">\r\n<td>Friday</td>\r\n<td>1:30-2:30 pm</td>\r\n<td>See below</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n<p></p>\r\n<table style=\"border-collapse: collapse;width: 650.725px;border-spacing: 0px;border-color: #000000;height: 723.925px;border-style: dotted;\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><colgroup><col style=\"width: 307px;\"/><col style=\"width: 127px;\"/><col style=\"width: 216px;\"/></colgroup>\r\n<tbody>\r\n<tr style=\"height: 29.325px;\">\r\n<td style=\"width: 86pt;padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-family: Lato, sans-serif;\"><strong><span style=\"font-size: 19px;\">Week</span></strong></span></td>\r\n<td style=\"width: 47.5pt;padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-family: Lato, sans-serif;\"><strong><span style=\"font-size: 19px;\">TA</span></strong></span></td>\r\n<td style=\"width: 47.5pt;padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-family: Lato, sans-serif;\"><strong><span style=\"font-size: 19px;\">Email</span></strong></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"width: 86pt;padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Sep 14 - 18: 1:30 - 2:30 pm</span></td>\r\n<td style=\"width: 47.5pt;padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Zhili&#160;</span></td>\r\n<td style=\"width: 47.5pt;padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">huanz77@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Sep 14 - 18: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Zhili&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">huanz77@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Sep 21 - 25: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Ping</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">li3270@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Sep 21 - 25: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Aleksandar&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">velina1@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Sep 28 - Oct 2: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Ping</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">li3270@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Sep 28 -Oct 2: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Aleksandar&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">velina1@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Oct 05 - 09: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Shanggeeth&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">kanagals@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Oct 05 - 09: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Aleksandar&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">velina1@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Oct 19 - 23: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Shanggeeth&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">kanagals@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Oct 19 - 23: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Aleksandar&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">velina1@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Oct 26 - 30: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Ping</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">li3270@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Oct 26 - 30: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Aleksandar&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">velina1@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 02 - 06: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Ping</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">li3270@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 02 - 06: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Kevin</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">let36@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 09 - 13: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Ping</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">li3270@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 09 - 13: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Kevin</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">let36@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 16 - 20: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Ping</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">li3270@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 16 - 20: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Kevin</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">let36@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 23 - 27: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Shanggeeth&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">kanagals@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 23 - 27: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Kevin</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">let36@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 30 - Dec 04: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Shanggeeth&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">kanagals@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Nov 30 - Dec 04: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Kevin</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">let36@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 28.925px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Dec 07 - Dec 10: 1:30 - 2:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Shanggeeth&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">kanagals@mcmaster.ca<br/></span></td>\r\n</tr>\r\n<tr style=\"height: 29.325px;\">\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Dec 07 - Dec 10: 5:30 - 6:30 pm</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">Shanggeeth&#160;</span></td>\r\n<td style=\"padding-top: 1px;padding-right: 1px;padding-left: 1px;color: black;font-size: 11pt;font-weight: 400;font-style: normal;font-family: Calibri, sans-serif;vertical-align: bottom;white-space: nowrap;border-style: none;border-color: #000000;\"><span style=\"font-size: 19px;font-family: Lato, sans-serif;\">kanagals@mcmaster.ca<br/></span></td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n<p></p>"
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 57,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+    "ModuleId": 5705046,
+    "Title": "Outline",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 62,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4520923",
+      "CompletionType": 2,
+      "TopicId": 5705116,
+      "Identifier": "5705116",
+      "TypeIdentifier": "File",
+      "Title": "Fall-2026-COMPENG-4TL4-L04-THARMR-Digital-Signal-Processing",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Fall-2026-COMPENG-4TL4-L04-THARMR-Digital-Signal-Processing.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-08-17T19:10:22.953Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2021-09-04T19:06:17.137Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 111,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+    "ModuleId": 5748288,
+    "Title": "Lecture Notes",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 112,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4580862",
+      "CompletionType": 2,
+      "TopicId": 5778815,
+      "Identifier": "5778815",
+      "TypeIdentifier": "File",
+      "Title": "Topic0-Introduction",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Topic0-Introduction.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-09T13:37:05.577Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 114,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4580863",
+      "CompletionType": 2,
+      "TopicId": 5778816,
+      "Identifier": "5778816",
+      "TypeIdentifier": "File",
+      "Title": "Topic1-Discrete-timeSystems",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Topic1-Discrete-timeSystems.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-09T13:37:03.790Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 116,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4600983",
+      "CompletionType": 2,
+      "TopicId": 5792661,
+      "Identifier": "5792661",
+      "TypeIdentifier": "File",
+      "Title": "Topic1-Questions-NoAnswer",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Topic1-Questions-NoAnswer.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-16T13:36:08.383Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-02T14:11:25.000Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 217,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+    "ModuleId": 5748292,
+    "Title": "Tutorials",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 266,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4588061",
+      "CompletionType": 2,
+      "TopicId": 5783892,
+      "Identifier": "5783892",
+      "TypeIdentifier": "File",
+      "Title": "Tutorial-0",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Tutorial-0.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-11T13:07:57.787Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 276,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4588058",
+      "CompletionType": 2,
+      "TopicId": 5783889,
+      "Identifier": "5783889",
+      "TypeIdentifier": "File",
+      "Title": "Tutorial-1",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Tutorial-1.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-11T13:08:08.007Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 278,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4588059",
+      "CompletionType": 2,
+      "TopicId": 5783890,
+      "Identifier": "5783890",
+      "TypeIdentifier": "File",
+      "Title": "Tutorial-1 Answer",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Tutorial-1 Answer.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-11T15:40:42.643Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-02T14:11:50.570Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 1371,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+    "ModuleId": 5705048,
+    "Title": "Labs",
+    "Modules": [
+     {
+      "IsHidden": false,
+      "SortOrder": 1474,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "PacingStartDate": null,
+      "PacingEndDate": null,
+      "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+      "ModuleId": 5705067,
+      "Title": "Lab1",
+      "Modules": [],
+      "Topics": [
+       {
+        "IsExempt": false,
+        "IsHidden": false,
+        "SortOrder": 1523,
+        "StartDateTime": null,
+        "EndDateTime": null,
+        "IsLocked": false,
+        "IsBroken": false,
+        "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4557316",
+        "CompletionType": 2,
+        "TopicId": 5750527,
+        "Identifier": "5750527",
+        "TypeIdentifier": "File",
+        "Title": "Lab1",
+        "Bookmarked": false,
+        "Unread": true,
+        "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Lab1 - Copy.pdf",
+        "ToolId": null,
+        "ToolItemId": null,
+        "ActivityType": 1,
+        "GradeItemId": null,
+        "LastModifiedDate": "2026-09-02T18:07:07.770Z",
+        "Description": {
+         "Text": "",
+         "Html": ""
+        }
+       },
+       {
+        "IsExempt": false,
+        "IsHidden": false,
+        "SortOrder": 1533,
+        "StartDateTime": null,
+        "EndDateTime": null,
+        "IsLocked": false,
+        "IsBroken": false,
+        "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4049359",
+        "CompletionType": 2,
+        "TopicId": 5705084,
+        "Identifier": "5705084",
+        "TypeIdentifier": "File",
+        "Title": "Lab1-Marking-Scheme_for_students",
+        "Bookmarked": false,
+        "Unread": true,
+        "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/Lab1-Marking-Scheme_for_students - Copy.pdf",
+        "ToolId": null,
+        "ToolItemId": null,
+        "ActivityType": 1,
+        "GradeItemId": null,
+        "LastModifiedDate": "2026-09-02T18:07:09.507Z",
+        "Description": {
+         "Text": "",
+         "Html": ""
+        }
+       },
+       {
+        "IsExempt": false,
+        "IsHidden": false,
+        "SortOrder": 1535,
+        "StartDateTime": null,
+        "EndDateTime": null,
+        "IsLocked": false,
+        "IsBroken": false,
+        "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4068493",
+        "CompletionType": 2,
+        "TopicId": 5705085,
+        "Identifier": "5705085",
+        "TypeIdentifier": "File",
+        "Title": "defineit",
+        "Bookmarked": false,
+        "Unread": true,
+        "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/defineit.zip",
+        "ToolId": null,
+        "ToolItemId": null,
+        "ActivityType": 1,
+        "GradeItemId": null,
+        "LastModifiedDate": "2026-09-02T18:07:12.780Z",
+        "Description": {
+         "Text": "",
+         "Html": ""
+        }
+       }
+      ],
+      "LastModifiedDate": "2026-09-02T18:07:06.693Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 1420,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4078669",
+      "CompletionType": 2,
+      "TopicId": 5705068,
+      "Identifier": "5705068",
+      "TypeIdentifier": "File",
+      "Title": "MatlabHelp",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/MatlabHelp.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-09-09T23:40:57.320Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2025-08-27T15:09:31.870Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 1997,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+    "ModuleId": 5750505,
+    "Title": "Suggested Homework Exercises",
+    "Modules": [],
+    "Topics": [],
+    "LastModifiedDate": "2026-09-02T17:56:41.140Z",
+    "Description": {
+     "Text": "Sampling\r\nFrom textbook:\r\n3rd ed.: pp. 237: 4.1-5, 4.10-11, 4.19-20;\r\n2nd ed: pp.214: 4.1-5, 4.10-11, 4.19-20;\r\nTime-Domain Analysis\r\nFrom textbook:\r\n3rd ed.: pp. 70: 2.1-5, 2.7, 2.10, 2.12, 2.18-19, 2.21-22, 2.28-29\r\n2nd ed: pp. 70: 2.1-5, 2.7, 2.10, 2.12, 2.18-19, 2.21-22, 2.24, 2.28-30\r\nFrequency Domain Analysis and Discrete-Time Fourier Transform:\r\nFrom textbook:\r\n3rd ed.: pp. 71: 2.6, 2.8, 2.11, 2.17, 2.32, 2.37, 2.41\r\n2nd ed: pp. 71: 2.6, 2.8, 2.11, 2.17, 2.32, 2.33\r\nz-Transform\r\nFrom textbook:\r\n3rd ed.: 3.1-5. 3.10-12, 3.14, 3.17, 3.23-25\r\n2nd ed.: 3.1-5. 3.10-12, 3.14, 3.17, 3.21-25\r\nDFT\r\nFrom textbook:\r\n3rd ed.: 8.5-13, 8.17-19, 8.22-25, 8.27-28 \r\n2nd ed.: 8.5-13, 8.17-19, 8.25-26\r\nFilter Theory\r\nFrom textbook:\r\n3rd ed.: 5.1,5.11,5.14-19,5.21,5.23 \r\n2nd ed.: 5.1,5.11,5.14-19,5.21,5.25  \r\nFilter Design:\r\n3rd ed.: 7.2-3, 7.7, 7.9-14, 7.18-20, 6.5, 6.6.a,b, 6.7, 6.10-11, 6.13-17, 6.19\r\n2nd ed.: 7.2-3, 7.7, 7.9-14, 7.18-20, 6.5, 6.6.a,b, 6.7, 6.10-11, 6.13-17, 6.19",
+     "Html": "<p>Sampling</p>\r\n<p>From textbook:</p>\r\n<p>3rd ed.: pp. 237: 4.1-5, 4.10-11, 4.19-20;</p>\r\n<p>2nd ed: pp.214: 4.1-5, 4.10-11, 4.19-20;</p>\r\n<p>Time-Domain Analysis</p>\r\n<p>From textbook:</p>\r\n<p>3rd ed.: pp. 70: 2.1-5, 2.7, 2.10, 2.12, 2.18-19, 2.21-22, 2.28-29</p>\r\n<p>2nd ed: pp. 70: 2.1-5, 2.7, 2.10, 2.12, 2.18-19, 2.21-22, 2.24, 2.28-30</p>\r\n<p>Frequency Domain Analysis&#160;and Discrete-Time Fourier Transform:</p>\r\n<p>From textbook:</p>\r\n<p>3rd ed.: pp. 71: 2.6, 2.8, 2.11, 2.17, 2.32, 2.37, 2.41</p>\r\n<p>2nd ed: pp. 71: 2.6, 2.8, 2.11, 2.17, 2.32, 2.33</p>\r\n<p>z-Transform</p>\r\n<p>From textbook:</p>\r\n<p>3rd ed.: 3.1-5. 3.10-12, 3.14, 3.17, 3.23-25</p>\r\n<p>2nd ed.: 3.1-5. 3.10-12, 3.14, 3.17, 3.21-25</p>\r\n<p>DFT</p>\r\n<p>From textbook:</p>\r\n<p>3rd ed.: 8.5-13, 8.17-19, 8.22-25, 8.27-28&#160;</p>\r\n<p>2nd ed.: 8.5-13, 8.17-19, 8.25-26</p>\r\n<p>Filter Theory</p>\r\n<p>From textbook:</p>\r\n<p>3rd ed.: 5.1,5.11,5.14-19,5.21,5.23&#160;</p>\r\n<p>2nd ed.: 5.1,5.11,5.14-19,5.21,5.25&#160;&#160;</p>\r\n<p>Filter Design:</p>\r\n<p>3rd ed.: 7.2-3, 7.7, 7.9-14, 7.18-20, 6.5, 6.6.a,b, 6.7, 6.10-11, 6.13-17, 6.19</p>\r\n<p>2nd ed.: 7.2-3, 7.7, 7.9-14, 7.18-20, 6.5, 6.6.a,b, 6.7, 6.10-11, 6.13-17, 6.19</p>"
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 2153,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/",
+    "ModuleId": 5705049,
+    "Title": "Past Midterms",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2154,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044680",
+      "CompletionType": 2,
+      "TopicId": 5705053,
+      "Identifier": "5705053",
+      "TypeIdentifier": "File",
+      "Title": "2024_M",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2024_M.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:37.340Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2156,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044681",
+      "CompletionType": 2,
+      "TopicId": 5705054,
+      "Identifier": "5705054",
+      "TypeIdentifier": "File",
+      "Title": "2024_M_sol",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2024_M_sol.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:39.037Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2158,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044682",
+      "CompletionType": 2,
+      "TopicId": 5705055,
+      "Identifier": "5705055",
+      "TypeIdentifier": "File",
+      "Title": "2022_M",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2022_M.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:40.800Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2160,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044683",
+      "CompletionType": 2,
+      "TopicId": 5705056,
+      "Identifier": "5705056",
+      "TypeIdentifier": "File",
+      "Title": "2022_M_sol",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2022_M_sol.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:42.443Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2162,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044684",
+      "CompletionType": 2,
+      "TopicId": 5705057,
+      "Identifier": "5705057",
+      "TypeIdentifier": "File",
+      "Title": "2021_M",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2021_M.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:44.267Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2164,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044685",
+      "CompletionType": 2,
+      "TopicId": 5705058,
+      "Identifier": "5705058",
+      "TypeIdentifier": "File",
+      "Title": "2021_M_sol",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2021_M_sol.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:46.220Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2166,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044686",
+      "CompletionType": 2,
+      "TopicId": 5705059,
+      "Identifier": "5705059",
+      "TypeIdentifier": "File",
+      "Title": "2020_M",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2020_M.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:49.690Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2168,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044687",
+      "CompletionType": 2,
+      "TopicId": 5705060,
+      "Identifier": "5705060",
+      "TypeIdentifier": "File",
+      "Title": "2020_M_sol",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2020_M_sol.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:51.797Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2170,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044688",
+      "CompletionType": 2,
+      "TopicId": 5705061,
+      "Identifier": "5705061",
+      "TypeIdentifier": "File",
+      "Title": "2019_M",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2019_M.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:53.940Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2172,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044689",
+      "CompletionType": 2,
+      "TopicId": 5705062,
+      "Identifier": "5705062",
+      "TypeIdentifier": "File",
+      "Title": "2019_M_sol",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2019_M_sol.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:56.057Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2174,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044690",
+      "CompletionType": 2,
+      "TopicId": 5705063,
+      "Identifier": "5705063",
+      "TypeIdentifier": "File",
+      "Title": "2017_M",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2017_M.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:12:59.003Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2176,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044691",
+      "CompletionType": 2,
+      "TopicId": 5705064,
+      "Identifier": "5705064",
+      "TypeIdentifier": "File",
+      "Title": "2017_M_sol",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2017_M_sol.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:13:00.343Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2178,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044692",
+      "CompletionType": 2,
+      "TopicId": 5705065,
+      "Identifier": "5705065",
+      "TypeIdentifier": "File",
+      "Title": "2003_M",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2003_M.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:13:02.347Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 2180,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4044693",
+      "CompletionType": 2,
+      "TopicId": 5705066,
+      "Identifier": "5705066",
+      "TypeIdentifier": "File",
+      "Title": "2003_M_sol",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783056-COMPENG_4TL4_tharmr_2269/2003_M_sol.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-08-28T16:13:04.060Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2025-08-28T16:12:34.063Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   }
+  ]
+ },
+ "news": [
+  {
+   "PinnedDate": null,
+   "Id": 1085262,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 49806,
+   "CreatedDate": "2026-09-16T13:06:07.710Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-16T13:06:07.710Z",
+   "Title": "EcoCAR and MathWorks Present: MATLAB Onramp Party – Free Pizza, Swag, & Official Certificates! ",
+   "Body": {
+    "Text": "Hi everyone,\r\nWant to learn MATLAB, earn an official certificate, or knock out the official MATLAB Onramp course with peer support? Join us for a hands-on session to complete the course together!\r\n\r\nWhen: Thursday, September 24, 2026, from 5:30 p.m. – 7:30 p.m.\r\nWhere: ITB A113\r\nWhat to bring: A charged laptop and charger (Zero experience needed!)\r\n\r\nEnjoy free pizza and exclusive MathWorks swag (T-shirts, stylus pens, caps, water bottles, stickers, and more), and reference cheatsheets to help you through. Plus, win extra prizes if you finish 60%+ of the course during the event!\r\n👉 Register here: https://forms.cloud.microsoft/r/TB7pPvxFu9\r\nQuestions? Reach out to banikt@mcmaster.ca.\r\nKind Regards,\r\nTridib Banik\r\nMATLAB Student Ambassador for McMaster University",
+    "Html": "<p style=\"margin: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><span style=\"color: black;\">Hi everyone,</span></p>\r\n<p style=\"margin: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><span style=\"color: black;\">Want to learn MATLAB, earn an official certificate, or knock out the official <b>MATLAB Onramp</b> course with peer support? Join us for a hands-on session to complete the course together!</span></p>\r\n<ul type=\"disc\" style=\"margin-bottom: 0cm;margin-top: 0px;\">\r\n<li style=\"color: black;margin-top: 0cm;margin-right: 0cm;margin-bottom: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><b>When:</b> Thursday, September 24, 2026, from 5:30 p.m. – 7:30 p.m.</li>\r\n<li style=\"color: black;margin-top: 0cm;margin-right: 0cm;margin-bottom: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><b>Where:</b> ITB A113</li>\r\n<li style=\"color: black;margin-top: 0cm;margin-right: 0cm;margin-bottom: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><b>What to bring:</b> A charged laptop and charger (Zero experience needed!)</li>\r\n</ul>\r\n<p style=\"margin: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><span style=\"color: black;\">Enjoy <b>free pizza</b> and exclusive MathWorks swag (T-shirts, stylus pens, caps, water bottles, stickers, and more), and<b> reference cheatsheets</b> to help you through. Plus, win extra prizes if you finish 60%+ of the course during the event!</span></p>\r\n<p style=\"margin: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><span style=\"font-family: &#39;Segoe UI Emoji&#39;, sans-serif;color: black;\">&#128073;</span><span style=\"color: black;\"> <b>Register here: </b></span><span style=\"color: blue;\"><a rel=\"noopener\" href=\"https://forms.cloud.microsoft/r/TB7pPvxFu9\"><b>https://forms.cloud.microsoft/r/TB7pPvxFu9</b></a></span></p>\r\n<p style=\"margin: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><span style=\"color: black;\">Questions? Reach out to <a rel=\"noopener\" href=\"mailto:banikt@mcmaster.ca\">banikt@mcmaster.ca</a>.</span></p>\r\n<p style=\"margin: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><span style=\"color: black;\">Kind Regards,</span></p>\r\n<p style=\"margin: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><b><span style=\"color: black;\">Tridib Banik</span></b></p>\r\n<p style=\"margin: 0cm;font-size: 12pt;font-family: Aptos, sans-serif;\"><span style=\"color: black;\">MATLAB Student Ambassador for McMaster University</span></p>"
+   },
+   "StartDate": "2026-09-16T13:04:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1079743,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 49806,
+   "CreatedDate": "2026-09-02T14:05:15.037Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-02T14:05:15.037Z",
+   "Title": "Lab safety quiz",
+   "Body": {
+    "Text": "The lab safety quiz is under \"Assessments->quizzes\":\r\nECE Lab Safety Quiz\r\nPlease complete the safety quiz by Sep. 20. TAs will not allow you to demo if you do not complete it. The pass mark is 80%. ",
+    "Html": "<p>The lab safety quiz is under &quot;Assessments-&gt;quizzes&quot;:</p>\r\n<p><a rel=\"noopener\" href=\"/d2l/common/dialogs/quickLink/quickLink.d2l?ou=783056&amp;type=quiz&amp;rcode=Mac-4044641\" target=\"_blank\">ECE Lab Safety Quiz</a></p>\r\n<p>Please complete the safety quiz by Sep. 20. TAs will not allow you to demo if you do not complete it. The pass mark is 80%.&#160;</p>"
+   },
+   "StartDate": "2026-09-02T14:03:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1075711,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 49806,
+   "CreatedDate": "2025-09-03T20:10:55.270Z",
+   "LastModifiedBy": 49806,
+   "LastModifiedDate": "2026-08-17T19:05:24.867Z",
+   "Title": "Lab safety quiz",
+   "Body": {
+    "Text": "The lab safety quiz is under \"Assessments->quizzes\":\r\nECE Lab Safety Quiz\r\nPlease complete the safety quiz by Sep. 21. TAs will not allow you to demo if you do not complete the safety quiz. The pass mark is 80%. ",
+    "Html": "<p>The lab safety quiz is under &quot;Assessments-&gt;quizzes&quot;:</p>\r\n<p><a rel=\"noopener\" href=\"/d2l/common/dialogs/quickLink/quickLink.d2l?ou=783056&amp;type=quiz&amp;rcode=Mac-4044641\" target=\"_blank\">ECE Lab Safety Quiz</a></p>\r\n<p>Please complete the safety quiz by Sep. 21. TAs will not allow you to demo if you do not complete the safety quiz. The pass mark is 80%.&#160;</p>"
+   },
+   "StartDate": "2026-09-01T20:09:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1075710,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 49806,
+   "CreatedDate": "2025-08-29T14:50:31.303Z",
+   "LastModifiedBy": 49806,
+   "LastModifiedDate": "2026-08-17T19:04:19.077Z",
+   "Title": "TOP HAT Account",
+   "Body": {
+    "Text": "We will use TOP HAT for class discussion. Please create an account and join this class using the following link:\r\nhttps://app-ca.tophat.com/e/310958\r\nTOP HAT is free for McMaster students. So, you do not need to pay to use TOP HAT for this course.\r\nNote that you have to use McMaster email while creating the account.",
+    "Html": "<p>We will use TOP HAT for class discussion. Please create an account and join this class using the following link:</p>\r\n<p><a rel=\"noopener\" href=\"https://app-ca.tophat.com/e/310958\" target=\"_blank\">https://app-ca.tophat.com/e/310958</a></p>\r\n<p>TOP HAT is free for McMaster students. So, you&#160;<strong>do not need to pay</strong>&#160;to use TOP HAT for this course.</p>\r\n<p>Note that&#160;<strong>you have to use McMaster email</strong>&#160;while creating the account.</p>"
+   },
+   "StartDate": "2025-08-29T14:49:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1075709,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 49806,
+   "CreatedDate": "2025-08-28T19:31:30.510Z",
+   "LastModifiedBy": 49806,
+   "LastModifiedDate": "2026-08-17T18:53:31.727Z",
+   "Title": "Welcome to COMP ENG 4TL4: Digital Signal Processing",
+   "Body": {
+    "Text": "Welcome to the class.\r\nWe will have our first lecture on September 9th. Everything will be in person. Office hours can be held in person or on MS Teams.",
+    "Html": "<p>Welcome to the class.</p>\r\n<p>We will have our first lecture on September 9th. Everything will be in person. Office hours can be held in person or on MS Teams.</p>"
+   },
+   "StartDate": "2025-08-28T19:30:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  }
+ ],
+ "dropbox": [
+  {
+   "Id": 362494,
+   "CategoryId": null,
+   "Name": "Lab 1",
+   "CustomInstructions": {
+    "Text": "",
+    "Html": ""
+   },
+   "Attachments": [],
+   "TotalFiles": -1,
+   "UnreadFiles": -1,
+   "FlaggedFiles": -1,
+   "TotalUsers": -1,
+   "TotalUsersWithSubmissions": -1,
+   "TotalUsersWithFeedback": -1,
+   "Availability": {
+    "StartDate": "2026-09-21T04:01:00.000Z",
+    "EndDate": null,
+    "StartDateAvailabilityType": 0,
+    "EndDateAvailabilityType": null
+   },
+   "IsHidden": false,
+   "Assessment": {
+    "ScoreDenominator": 40,
+    "Rubrics": []
+   },
+   "DropboxType": 2,
+   "GroupTypeId": null,
+   "DueDate": null,
+   "DisplayInCalendar": false,
+   "NotificationEmail": null,
+   "LinkAttachments": [],
+   "ActivityId": "https://ids.brightspace.com/activities/dropbox/Mac-2908700",
+   "IsAnonymous": false,
+   "SubmissionType": 0,
+   "CompletionType": 0,
+   "AllowableFileType": 0,
+   "CustomAllowableFileTypes": null,
+   "GradeItemId": 909867,
+   "AllowOnlyUsersWithSpecialAccess": null
+  }
+ ],
+ "quizzes": {
+  "Objects": [
+   {
+    "QuizId": 281224,
+    "Name": "ECE Lab Safety Quiz",
+    "AutoExportToGrades": true,
+    "IsActive": true,
+    "GradeItemId": 909902,
+    "IsAutoSetGraded": true,
+    "Instructions": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": false
+    },
+    "Description": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "Header": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "Footer": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "StartDate": "2026-09-01T20:38:00.000Z",
+    "EndDate": null,
+    "DueDate": null,
+    "DisplayInCalendar": false,
+    "SortOrder": 2,
+    "SubmissionTimeLimit": {
+     "IsEnforced": false,
+     "ShowClock": false,
+     "TimeLimitValue": 15
+    },
+    "SubmissionGracePeriod": 5,
+    "LateSubmissionInfo": {
+     "LateSubmissionOption": 0,
+     "LateLimitMinutes": null
+    },
+    "AttemptsAllowed": {
+     "IsUnlimited": true,
+     "NumberOfAttemptsAllowed": null
+    },
+    "Password": null,
+    "AllowHints": false,
+    "DisableRightClick": false,
+    "DisablePagerAndAlerts": false,
+    "RestrictIPAddressRange": [],
+    "NotificationEmail": null,
+    "CalcTypeId": 1,
+    "CategoryId": null,
+    "PreventMovingBackwards": false,
+    "Shuffle": false,
+    "ActivityId": "https://ids.brightspace.com/activities/quiz/Mac-4044641",
+    "AllowOnlyUsersWithSpecialAccess": false,
+    "IsRetakeIncorrectOnly": false,
+    "PagingTypeId": null,
+    "IsSynchronous": false,
+    "DeductionPercentage": null,
+    "HideQuestionPoints": false,
+    "AnnotationToolsEnabled": true,
+    "IsSingleSession": false
+   },
+   {
+    "QuizId": 281227,
+    "Name": "Practice quiz",
+    "AutoExportToGrades": false,
+    "IsActive": true,
+    "GradeItemId": null,
+    "IsAutoSetGraded": true,
+    "Instructions": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": false
+    },
+    "Description": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "Header": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "Footer": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "StartDate": null,
+    "EndDate": null,
+    "DueDate": null,
+    "DisplayInCalendar": false,
+    "SortOrder": 5,
+    "SubmissionTimeLimit": {
+     "IsEnforced": false,
+     "ShowClock": false,
+     "TimeLimitValue": 0
+    },
+    "SubmissionGracePeriod": 0,
+    "LateSubmissionInfo": {
+     "LateSubmissionOption": 2,
+     "LateLimitMinutes": null
+    },
+    "AttemptsAllowed": {
+     "IsUnlimited": true,
+     "NumberOfAttemptsAllowed": null
+    },
+    "Password": null,
+    "AllowHints": false,
+    "DisableRightClick": false,
+    "DisablePagerAndAlerts": false,
+    "RestrictIPAddressRange": [],
+    "NotificationEmail": null,
+    "CalcTypeId": 1,
+    "CategoryId": null,
+    "PreventMovingBackwards": false,
+    "Shuffle": false,
+    "ActivityId": "https://ids.brightspace.com/activities/quiz/Mac-4100715",
+    "AllowOnlyUsersWithSpecialAccess": false,
+    "IsRetakeIncorrectOnly": false,
+    "PagingTypeId": 0,
+    "IsSynchronous": false,
+    "DeductionPercentage": null,
+    "HideQuestionPoints": false,
+    "AnnotationToolsEnabled": true,
+    "IsSingleSession": false
+   }
+  ],
+  "Next": null
+ },
+ "grades": [
+  {
+   "MaxPoints": 40,
+   "CanExceedMaxPoints": true,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909867,
+   "Name": "Lab 1",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909866,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 20,
+   "AssociatedTool": {
+    "ToolId": 2000,
+    "ToolItemId": 362494
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 40,
+   "CanExceedMaxPoints": true,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909868,
+   "Name": "Lab 2",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909866,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 20,
+   "AssociatedTool": {
+    "ToolId": 2000,
+    "ToolItemId": 362495
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 40,
+   "CanExceedMaxPoints": true,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909869,
+   "Name": "Lab 3",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909866,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 20,
+   "AssociatedTool": {
+    "ToolId": 2000,
+    "ToolItemId": 362496
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 40,
+   "CanExceedMaxPoints": true,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909870,
+   "Name": "Lab 4",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909866,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 20,
+   "AssociatedTool": {
+    "ToolId": 2000,
+    "ToolItemId": 362497
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 40,
+   "CanExceedMaxPoints": true,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909871,
+   "Name": "Lab 5",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909866,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 20,
+   "AssociatedTool": {
+    "ToolId": 2000,
+    "ToolItemId": 362498
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909873,
+   "Name": "Quiz 1",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 285709
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909874,
+   "Name": "Quiz 2",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909875,
+   "Name": "Quiz 3",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909876,
+   "Name": "Quiz 4",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909877,
+   "Name": "Quiz 5",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909878,
+   "Name": "Quiz 6",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909879,
+   "Name": "Quiz 7",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909880,
+   "Name": "Quiz 8",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909881,
+   "Name": "Quiz 9",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909882,
+   "Name": "Quiz 10",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909883,
+   "Name": "Quiz 11",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 10,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909884,
+   "Name": "Best7Avg",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909872,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 100,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909886,
+   "Name": "Bonus Quiz1",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909887,
+   "Name": "Bonus Quiz2",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909888,
+   "Name": "Bonus Quiz3",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909889,
+   "Name": "Bonus Quiz4",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909890,
+   "Name": "Bonus Quiz5",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909891,
+   "Name": "Bonus Quiz6",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909892,
+   "Name": "Bonus Quiz7",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909893,
+   "Name": "Bonus Quiz8",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909894,
+   "Name": "Bonus Quiz9",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909895,
+   "Name": "Bonus Quiz10",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909896,
+   "Name": "Bonus Quiz11",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909897,
+   "Name": "Bonus Quiz12",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909898,
+   "Name": "Bonus Quiz13",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909899,
+   "Name": "Bonus Quiz14",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 4,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909900,
+   "Name": "Bonus Quiz15",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 2,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909901,
+   "Name": "BonusTotal",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 909885,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 2,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 100,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909902,
+   "Name": "Lab safety",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 0,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 0,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 281224
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 100,
+   "CanExceedMaxPoints": true,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909903,
+   "Name": "Midterm",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 0,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 30,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 100,
+   "CanExceedMaxPoints": true,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+   "Id": 909904,
+   "Name": "Final Exam",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 0,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 35,
+   "AssociatedTool": null,
+   "IsHidden": false
+  }
+ ],
+ "gradeSchemes": [
+  {
+   "Id": 909866,
+   "Grades": [
+    {
+     "MaxPoints": 40,
+     "CanExceedMaxPoints": true,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909867,
+     "Name": "Lab 1",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909866,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 20,
+     "AssociatedTool": {
+      "ToolId": 2000,
+      "ToolItemId": 362494
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 40,
+     "CanExceedMaxPoints": true,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909868,
+     "Name": "Lab 2",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909866,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 20,
+     "AssociatedTool": {
+      "ToolId": 2000,
+      "ToolItemId": 362495
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 40,
+     "CanExceedMaxPoints": true,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909869,
+     "Name": "Lab 3",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909866,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 20,
+     "AssociatedTool": {
+      "ToolId": 2000,
+      "ToolItemId": 362496
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 40,
+     "CanExceedMaxPoints": true,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909870,
+     "Name": "Lab 4",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909866,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 20,
+     "AssociatedTool": {
+      "ToolId": 2000,
+      "ToolItemId": 362497
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 40,
+     "CanExceedMaxPoints": true,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909871,
+     "Name": "Lab 5",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909866,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 20,
+     "AssociatedTool": {
+      "ToolId": 2000,
+      "ToolItemId": 362498
+     },
+     "IsHidden": false
+    }
+   ],
+   "Name": "Lab",
+   "ShortName": "",
+   "CanExceedMax": true,
+   "ExcludeFromFinalGrade": false,
+   "StartDate": null,
+   "EndDate": null,
+   "Weight": 25,
+   "MaxPoints": 10,
+   "AutoPoints": null,
+   "WeightDistributionType": 0,
+   "NumberOfHighestToDrop": 0,
+   "NumberOfLowestToDrop": 0
+  },
+  {
+   "Id": 909872,
+   "Grades": [
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909873,
+     "Name": "Quiz 1",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 285709
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909874,
+     "Name": "Quiz 2",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909875,
+     "Name": "Quiz 3",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909876,
+     "Name": "Quiz 4",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909877,
+     "Name": "Quiz 5",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909878,
+     "Name": "Quiz 6",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909879,
+     "Name": "Quiz 7",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909880,
+     "Name": "Quiz 8",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909881,
+     "Name": "Quiz 9",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909882,
+     "Name": "Quiz 10",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909883,
+     "Name": "Quiz 11",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 10,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909884,
+     "Name": "Best7Avg",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909872,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 100,
+     "AssociatedTool": null,
+     "IsHidden": false
+    }
+   ],
+   "Name": "Quiz",
+   "ShortName": "",
+   "CanExceedMax": false,
+   "ExcludeFromFinalGrade": false,
+   "StartDate": null,
+   "EndDate": null,
+   "Weight": 10,
+   "MaxPoints": 10,
+   "AutoPoints": null,
+   "WeightDistributionType": 0,
+   "NumberOfHighestToDrop": 0,
+   "NumberOfLowestToDrop": 0
+  },
+  {
+   "Id": 909885,
+   "Grades": [
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909886,
+     "Name": "Bonus Quiz1",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909887,
+     "Name": "Bonus Quiz2",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909888,
+     "Name": "Bonus Quiz3",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909889,
+     "Name": "Bonus Quiz4",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909890,
+     "Name": "Bonus Quiz5",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909891,
+     "Name": "Bonus Quiz6",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909892,
+     "Name": "Bonus Quiz7",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909893,
+     "Name": "Bonus Quiz8",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909894,
+     "Name": "Bonus Quiz9",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909895,
+     "Name": "Bonus Quiz10",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909896,
+     "Name": "Bonus Quiz11",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909897,
+     "Name": "Bonus Quiz12",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909898,
+     "Name": "Bonus Quiz13",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909899,
+     "Name": "Bonus Quiz14",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 4,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909900,
+     "Name": "Bonus Quiz15",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 0,
+     "AssociatedTool": null,
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 2,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/783056/grades/schemes/0",
+     "Id": 909901,
+     "Name": "BonusTotal",
+     "ShortName": "",
+     "GradeType": "Numeric",
+     "CategoryId": 909885,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 2,
+     "AssociatedTool": null,
+     "IsHidden": false
+    }
+   ],
+   "Name": "Bonus Quiz",
+   "ShortName": "",
+   "CanExceedMax": false,
+   "ExcludeFromFinalGrade": false,
+   "StartDate": null,
+   "EndDate": null,
+   "Weight": 2,
+   "MaxPoints": 10,
+   "AutoPoints": null,
+   "WeightDistributionType": 0,
+   "NumberOfHighestToDrop": 0,
+   "NumberOfLowestToDrop": 0
+  }
+ ],
+ "calendar": {
+  "Objects": [],
+  "Next": null
+ },
+ "overview": {
+  "__err": 404
+ },
+ "forums": []
+}

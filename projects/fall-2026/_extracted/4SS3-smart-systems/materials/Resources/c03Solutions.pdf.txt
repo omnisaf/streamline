@@ -1,0 +1,3722 @@
+--- p1 ---
+ 
+ 
+ 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+T  H  R  E  E 
+ 
+  Modeling  
+      in the Time Domain 
+ 
+SOLUTIONS TO CASE STUDIES CHALLENGES  
+Antenna Control: State-Space Representation 
+For the power amplifier, 
+Ea(s)
+Vp(s)  = 150
+s+150  . Taking the inverse Laplace transform, ea
+.
+ +150ea =  
+150vp.     Thus, the state equation is  
+ea
+•
+=− 150ea +150vp  
+For the motor and load, define the state variables as x1 = θm and x2 = θ
+.
+ m. Therefore,  
+x
+.
+ 1 = x2                                                                                                      (1) 
+Using the transfer function of the motor, cross multiplying, taking the inverse Laplace transform,  
+and using the definitions for the state variables,  
+ 
+x
+.
+ 2 = - 1
+Jm (Dm+
+KtKa
+Ra  ) x2 + 
+Kt
+RaJm  ea                                                                     (2) 
+Using the gear ratio, the output equation is 
+ 
+y = 0.2x1                                                                                               (3) 
+Also, Jm = Ja+5(1
+5 )2 = 0.05+0.2 = 0.25, Dm = Da+3(1
+5 )2 = 0.01+0.12 = 0.13,  
+Kt
+RaJm   = 1
+(5)(0.25)    
+= 0.8, and  1
+Jm (Dm+
+KtKa
+Ra  )  = 1.32. Using Eqs. (1), (2), and (3) along with the previous values, the  
+state and output equations are,  
+x.  = 01
+0 -1.32  x + 0
+0.8  ea ; y = 0.2 0  x
+ 
+--- p2 ---
+3-2   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+Aquifer: State-Space Representation 
+C1
+dh1
+dt   = qi1-qo1+q2-q1+q21 = qi1-0+G2(h2-h1)-G1h1+G21(H1-h1) =  
+                                                                                 -(G 2+G1+G21)h1+G2h2+qi1+G21H1 
+C2
+dh2
+dt   = qi2-q02+q3-q2+q32 = qi2-qo2+G3(h3-h2)-G2(h2-h1)+0 = G2h1-[G2+G3]h2+G3h3+qi2-qo2 
+C3
+dh3
+dt   = qi3-qo3+q4-q3+q43 = qi3-qo3+0-G3(h3-h2)+0 = G3h2-G3h3+qi3-qo3 
+Dividing each equation by Ci and defining the state vector as x = [h1  h2  h3]T 
+ 
+x
+.
+=
+−(G1 + G2 + G3 )
+C1
+G2
+C1
+0
+G2
+C2
+−(G2 + G3)
+C2
+G3
+C2
+0 G3
+C3
+−G3
+C3
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+x +
+qi1 + G21 H1
+C1
+qi 2 − qo2
+C2
+qi3 − qo3
+C3
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+u(t)
+y =
+100
+010
+001
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+x
+ 
+where u(t) = unit step function. 
+ 
+ANSWERS TO REVIEW QUESTIONS 
+1. (1) Can model systems other than linear, constant coefficients; (2) Used for digital simulation  
+2. Yields qualitative insight  
+3. That smallest set of variables that completely describe the system 
+4. The value of the state variables 
+5. The vector whose components are the state variables 
+6. The n-dimensional space whose bases are the state variables 
+7. State equations, an output equation, and an initial state vector (initial conditions) 
+8. Eight 
+9. Forms linear combinations of the state variables and the input to form the desired output 
+10. No variable in the set can be written as a linear sum of the other variables in the set. 
+11. (1) They must be linearly independent; (2) The number of state variables must agree with the order of 
+the differential equation describing the system; (3) The degree of difficulty in obtaining the state equations 
+for a given set of state variables. 
+12. The variables that are being differentiated in each of the linearly independent energy storage elements  
+--- p3 ---
+3-3   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+13. Yes, depending upon the choice of circuit variables and technique used to write the system equations. 
+For example, a three -loop problem with three energy storage elements could yield three simultaneous 
+second-order differential equations which would then be described by six, first-order differential equations. 
+This exact situation arose when we wrote the differential equations for mechanical systems and then 
+proceeded to find the state equations. 
+14. The state variables are successive derivatives. 
+ 
+SOLUTIONS TO PROBLEMS  
+1.   
+Add the branch currents and node voltages to the network. 
+ 
+ 
+Write the differential equation for each energy storage element. 
+ 
+ 
+di2
+dt = v1  
+ 
+di4
+dt = v2    
+ 
+dvo
+dt = i5   
+ 
+Therefore, the state vector is x =
+i2
+i4
+vo
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+ 
+Now obtain v1, v2, and i5 in terms of the state variables. First find i1 in terms of the state variables. 
+ 
+−vi + i1 + i3 + i5 + vo = 0
+But i3 = i1 − i2 and i5 = i3 − i4. Thus,
+−vi + i1 + (i1 − i2 ) + (i3 − i4 ) + vo = 0
+Making the substitution for i3 yields
+−vi + i1 + (i1 − i2 ) + ((i1 − i2 ) − i4 ) + vo = 0
+                          
+--- p4 ---
+3-4   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ Solving for i1  
+i1 = 2
+3 i2 + 1
+3 i4 − 1
+3 vo + 1
+3 vi  
+Thus,  
+v1 = vi − i1 =− 2
+3 i2 − 1
+3 i4 + 1
+3 vo + 2
+3 vi  
+Also,  
+i3 = i1 − i2 =− 1
+3i2 + 1
+3i4 − 1
+3 vo + 1
+3 vi
+and
+i5 = i3 − i4 =− 1
+3 i2 − 2
+3 i4 − 1
+3 vo + 1
+3 vi
+Finally,  
+v2 = i5 + vo =− 1
+3 i2 − 2
+3 i4 + 2
+3 vo + 1
+3 vi
+ 
+Using v1, v2, and i5, the state equation is 
+ 
+x
+•
+=
+− 2
+3
+− 1
+3
+1
+3
+−1
+3 − 2
+3
+2
+3
+−1
+3 − 2
+3 −1
+3
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+x +
+2
+3
+1
+3
+1
+3
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+vi
+y = 00 1[] x
+ 
+2.  
+Add branch currents and node voltages to the schematic and obtain,  
+ 
+ 
+ 
+Write the differential equation for each energy storage element. 
+ 
+3 2
+33 
+--- p5 ---
+3-5   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+1
+2
+3
+1
+3
+1
+2
+L
+dv idt
+di vdt
+=
+=  
+Therefore the state vector is x =
+v1
+i3
+⎡ 
+⎣ 
+⎢ ⎢ 
+⎤ 
+⎦ 
+⎥ ⎥  
+Now obtain vL  and i2 , in terms of the state variables,  
+12 1 1 3 1 1 3 33 ( 4 ) 1 1 3LRvv vv iv i v v i=−=− =− + = − −  
+ 
+21 3 1 3 1 3
+11 1()33 3
+iiii i v v i v i v=−= − −= − −+  
+ 
+Also, the output is  
+y = iR = 4v1 + i3  
+  
+Hence, 
+[]
+11 1
+93 911 3
+22
+41
+iv
+y
+•
+⎡⎤−− ⎡ ⎤⎢⎥ ⎢ ⎥=+⎢⎥ ⎢ ⎥⎢⎥−− ⎢ ⎥⎣ ⎦⎢⎥⎣⎦
+=
+xx
+0
+x
+ 
+3.  
+Let C1 be the grounded capacitor and C 2 be the other. Now, writing the equations for the energy 
+storage components yields,  
+ 
+diL
+dt = vi − vC1
+dvC1
+dt = i1 − i2
+dvC2
+dt = i2 − i3
+                                           (1) 
+Thus the state vector is x =
+iL
+vC1
+vC2
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+. Now, find the three loop currents in terms of the state variables 
+and the input. 
+Writing KVL around Loop 2 yields vC1
+= vC2
++ i2  .Or,  
+i2 = vC1
+− vC2
+ 
+--- p6 ---
+3-6   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Writing KVL around the outer loop yields i3 + i2 = vi  Or,  
+i3 = vi − i2 = vi − vC1
++ vC2
+ 
+Also, i1 − i3 = iL . Hence,  
+i1 = iL + i3 = iL + vi − vC1
++ vC2
+ 
+Substituting the loop currents in equations (1) yields the results in vector-matrix form,  
+ 
+diL
+dt
+dvC1
+dt
+dvC2
+dt
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+=
+0 −10
+1 −22
+02 −2
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+iL
+vC1
+vC2
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
++
+1
+1
+−1
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+vi  
+Since vo = i2 = vC1
+− vC2
+, the output equation is 
+y = 01 1[]
+iL
+vC1
+vC2
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+ 
+4.  
+Equations of motion in Laplace: 
+ 
+ 
+2
+12 3
+2
+12 3
+2
+12 3
+(2 3 2) ( ) ( 2) ( ) ( ) 0
+(2 ) ( ) ( 22 ) ( ) ( ) ( )
+() () ( 3) () 0
+ssX s sX s s X s
+sX s ssX s s X s F s
+sX s sX s s s X s
+++ − + − =
+−+ + + + − =
+−− + + =
+ 
+Equations of motion in the time domain: 
+2
+311 2
+122
+2
+312 2
+12 2
+2
+3312
+2
+23 2 2 0
+22 2 ( )
+30
+dxd x dx dx xxdt dt dt dt
+dxdx d x dxx xf tdt dt dt dt
+dx d xdx dx
+dt dt dt dt
+++ − − − =
+−−+ + +− =
+−− + + =
+ 
+Define state variables: 
+ 
+--- p7 ---
+3-7   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+11 11
+11
+22
+32 23
+      or                                                       (1)
+   or                                                   (2)
+      or                               
+zx xz
+dx dxzz dt dt
+zx xz
+= =
+==
+==
+22
+44
+53 35
+33
+66
+                       (3)
+   or                                                  (4)
+      or                                                      (5)
+   or    
+dx dxzz dt dt
+zx xz
+dx dxzz dt dt
+==
+==
+==                                               (6)
+ 
+ 
+Substituting Eq. (1) in (2), (3) in (4), and (5) in (6), we obtain, respectively:  
+ 
+dz1
+dt = z2                                                              (7)
+dz3
+dt = z4                                                             (8)
+dz5
+dt = z6                                                              (9)
+ 
+ 
+Substituting Eqs. (1) through (6) into the equations of motion in the time domain and solving for the 
+derivatives of the state variables and using Eqs. (7) through (9) yields the state equations: 
+ 
+ 
+1
+2
+2
+12 346
+3
+4
+4
+12 3 46
+5
+6
+6
+24 6
+31 1
+22 2
+22 2 ( )
+3
+dz zdt
+dz zz zz zdt
+dz zdt
+dz zz z zz f tdt
+dz zdt
+dz zz zdt
+=
+=− − + + +
+=
+=+ −−+ +
+=
+=+−
+ 
+The output is x3 = z5. 
+ 
+In vector-matrix form: 
+ 
+--- p8 ---
+3-8   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+[]
+0 1 0 000 0
+1 1.5 1 0.5 0 0.5 0
+000 1 0 0 0 ()21 2 2 0 1 1
+000 0 0 1 0
+010 1 0 3 0
+000010
+f t
+•
+⎡⎤ ⎡ ⎤
+⎢⎥ ⎢ ⎥−−⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥=+⎢⎥ ⎢ ⎥ −−⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥ −⎢⎥ ⎢ ⎥⎣⎦ ⎣ ⎦
+=
+ZZ
+yZ
+ 
+5. 
+Writing the equations of motion, 
+ 
+2
+12 3
+2
+12 3
+2
+12 3
+(2 2 1) ( ) ( ) ( 1) ( ) 0
+() ( 2 1 ) () ( 1 ) () 0
+( 1 ) () ( 1 ) () ( 2 2 ) () ()
+ss X s s X s s X s
+sX s s s X s s X s
+sX ssX ss s X s F s
+++ − − + =
+−+ + + − + =
+−+ − + + + + =
+ 
+Taking the inverse Laplace transform, 
+ 
+•• • • •
+11 1 2 3 3
+•• • • •
+12 22 33
+••• • •
+11 2 2 3 3 3
+22 0
+20
+22 ( )
+xx x x x x
+xx xx xx
+x xxx x x x f t
+++ − − − =
+−+ + + −− =
+−− − − ++ + =
+ 
+Simplifying, 
+ 
+•• • • •
+11 12 3 3
+•• • • •
+21 2 23 3
+•• • • •
+31 1 2 2 3 3
+1111
+2222
+2
+22 ( )
+xx xxxx
+xx x xx x
+x xx xx x x f t
+=− − + + +
+=− − ++
+=+++ − − +
+ 
+ 
+Defining the state variables, 
+ 
+z1 = x1; z2 = x1
+•
+; z3 = x2 ; z4 = x2
+•
+; z5 = x3; z6 = x3
+•
+ 
+ 
+Writing the state equations using the simplified equations above yields, 
+ 
+--- p9 ---
+3-9   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+••
+112
+•• •
+21 2 1 4 6 5
+••
+324
+•• •
+422 4 3 6 5
+••
+536
+•• •
+63 2 1 43 6 5
+1111
+2222
+2
+22 ( )
+zxz
+zx z z z z z
+zxz
+zxz z z zz
+zxz
+zxzzzz z zf t
+==
+== − − + + +
+==
+==− − + +
+==
+==+++− − +
+ 
+ 
+Converting to vector-matrix form, 
+ 
+[]
+•
+01 0 000 0
+1 111 0102 222 000 0 100 ()001 1 2 11
+0000001
+111 1 1 22
+100000
+f t
+y
+⎡⎤ ⎡⎤⎢⎥ ⎢⎥⎢⎥−− ⎢⎥⎢⎥ ⎢⎥⎢⎥=+ ⎢⎥⎢⎥ ⎢⎥−−⎢⎥ ⎢⎥⎢⎥ ⎢⎥⎢⎥ ⎢⎥⎣⎦−−⎢⎥⎣⎦
+=
+zz
+z
+ 
+ 
+6.  
+Drawing the equivalent network,  
+ 
+ 
+ 
+Writing the equations of motion,  
+ 
+2
+23
+2
+23
+(555.56 100) 100 3.33
+100 (100 100 100) 0
+sT
+ss
+θθ
+θθ
++− =
+−+ + + =
+ 
+Taking the inverse Laplace transform and simplifying,  
+ 
+555.56 
+3.33 T 
+--- p10 ---
+3-10   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+22 3
+23 3 3
+0.18 0.18 0.006
+0
+Tθθ θ
+θ θθθ
+••
+•• •
++−=
+−+++ =
+ 
+Defining the state variables as 
+ 
+x1 = θ2 , x2 =θ2
+•
+, x3 = θ3, x4 = θ3
+•
+ 
+Writing the state equations using the equations of motion and the definitions of the state variables 
+ 
+ 
+12
+22 2 3 1 3
+34
+432 3 31 3 4
+21
+0.18 0.18 0.006 0.18 0.18 0.006
+3.33 3.33
+xx
+x Tx xT
+xx
+xx x x
+yx
+θθ θ
+θθθ θ
+θ
+•
+•• •
+•
+•• • •
+=
+== − + + = − + +
+=
+= =−−=−−
+==
+,  
+In vector-matrix form,  
+ 
+[]
+01 00 0
+0.18 0 0.18 0 0.006
+00 01 0
+1011 0
+3.33 0 0 0
+T
+y
+•
+⎡ ⎤⎡ ⎤
+⎢ ⎥⎢ ⎥−⎢ ⎥⎢ ⎥=+⎢ ⎥⎢ ⎥
+⎢ ⎥⎢ ⎥−−⎣ ⎦⎣ ⎦
+=
+xx
+x
+ 
+7.  
+Drawing the equivalent circuit, 
+ 
+ 
+Writing the equations of motion, 
+ 
+10T 
+(1/10)(102 ) = 10 N-m/rad 200(1/10)2 =2 N-m/rad 
+--- p11 ---
+3-11   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+23
+23 4
+34
+12 ( ) 2 ( ) 10 ( )
+2( )( 3 2 )( )3 ( )0
+3( ) 5( ) 0
+ss T s
+ss s s s
+ss ss
+θ θ
+θθ θ
+θθ
+− =
+− ++ − =
+−+ =
+ 
+ 
+Taking the inverse Laplace transform, 
+ 
+2312 ( ) 2 ( ) 10 ( )tt T tθ θ− =                                               (1) 
+−2θ2 (t) + 3θ3
+•
+(t) + 2θ3 −3θ4
+•
+(t) = 0                                                       (2) 
+−3θ3
+•
+(t) + 5θ4
+•
+(t) = 0                                                      (3) 
+From (3),  
+θ3
+•
+(t) = 5
+3 θ4
+•
+(t)  and θ3(t) = 5
+3 θ4 (t)                                            (4)  
+assuming zero initial conditions.          
+From (1)  
+23 4
+155 5() () () () ()66 1 86tt T t t T tθθ θ=+ = +                                 (5) 
+ 
+Substituting (4) and (5) into (2) yields the state equation (notice there is only one equation), 
+ 
+•
+44
+25 5() () () 18 6tt T tθθ =− +  
+The output equation is given by, 
+ 
+θL (t) = 1
+10 θ4 (t)  
+8. 
+Solving Eqs. (3.44) and (3.45) in the text for the transfer functions X1(s)
+F(s)
+ and X2 (s)
+F(s)
+: 
+X 1 s
+0 K−
+FM 2 s2 K+
+M 1 s2 Ds K++ K−
+K− M 2 s2 K+
+=   and   X 2 s
+M 1 s2 Ds K++ 0
+K− F
+M 1 s2 Ds K++ K−
+K− M 2 s2 K+
+=  
+Thus,  
+  X 1 s
+Fs
+K
+M 2 M 1 s
+4
+D M 2 s
+3
+K M 2 s
+2
+K M 1 s
+2
+D K s++++
+=  
+and 
+  X 2 s
+Fs
+M 1 s
+2
+Ds K++
+M 2 M 1 s
+4
+D M 2 s
+3
+K M 2 s
+2
+K M 1 s
+2
+D K s++++
+=  
+ 
+Multiplying each of the above transfer functions by s to find velocity yields pole/zero cancellation at 
+the origin and a resulting transfer function that is third order. 
+--- p12 ---
+3-12   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+9. 
+a. . Using the standard form derived in the textbook, 
+ 
+x
+•
+=
+01 00
+00 10
+00 01
+−100 −7 −10 −20
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+x +
+0
+0
+0
+1
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+r(t)
+c = 100 0 0 0[] x
+ 
+ 
+b. Using the standard form derived in the textbook, 
+ 
+x
+•
+=
+0 1000
+0 0100
+0 0010
+0 0001
+−30 −1 −6 −9 −8
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+x +
+0
+0
+0
+0
+1
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+r(t)
+c = 3 00000[] x
+ 
+10.  
+Program: 
+'a' 
+num=100; 
+den=[1 20 10 7 100]; 
+G=tf(num,den) 
+[Acc,Bcc,Ccc,Dcc]=tf2ss(num,den); 
+Af=flipud(Acc); 
+A=fliplr(Af) 
+B=flipud(Bcc) 
+C=fliplr(Ccc) 
+'b' 
+num=30; 
+den=[1 8 9 6 1 30]; 
+G=tf(num,den) 
+[Acc,Bcc,Ccc,Dcc]=tf2ss(num,den); 
+Af=flipud(Acc); 
+A=fliplr(Af) 
+B=flipud(Bcc) 
+C=fliplr(Ccc) 
+ 
+Computer response: 
+ans = 
+ 
+a 
+ 
+Transfer function: 
+               100 
+--------------------------------- 
+s^4 + 20 s^3 + 10 s^2 + 7 s + 100 
+  
+ 
+ 
+A = 
+ 
+     0     1     0     0 
+     0     0     1     0 
+     0     0     0     1 
+  -100    -7   -10   -20 
+--- p13 ---
+3-13   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+B = 
+ 
+     0 
+     0 
+     0 
+     1 
+ 
+C = 
+ 
+   100     0     0     0 
+ 
+ans = 
+ 
+b 
+ 
+Transfer function: 
+                 30 
+------------------------------------ 
+s^5 + 8 s^4 + 9 s^3 + 6 s^2 + s + 30 
+  
+A = 
+ 
+     0     1     0     0     0 
+     0     0     1     0     0 
+     0     0     0     1     0 
+     0     0     0     0     1 
+   -30    -1    -6    -9    -8 
+ 
+B = 
+ 
+     0 
+     0 
+     0 
+     0 
+     1 
+ 
+C = 
+ 
+    30     0     0     0     0 
+ 
+11.  
+a. Using the standard form derived in the textbook,  
+ 
+[]
+•
+01 0 0 0
+00 1 0 0 ()00 0 1 0
+13 5 1 5 1
+1 08000
+rt
+c
+⎡⎤ ⎡ ⎤
+⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥=+⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥−− − −⎣⎦ ⎣ ⎦
+=
+xx
+x
+ 
+ 
+ 
+ 
+ 
+--- p14 ---
+3-14   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+b. Using the standard form derived in the textbook,  
+ 
+[]
+•
+01 0 0 0 0
+0 0 100 0
+()00 0 1 0 0
+0 0 001 0
+00 8 1 3 9 1
+671 221
+rt
+c
+⎡⎤ ⎡ ⎤
+⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥=+
+⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥ −− −⎣⎦ ⎣ ⎦
+=
+xx
+x
+ 
+ 
+12.  
+Program: 
+'a' 
+num=[8 10]; 
+den=[1 5 1 5 13] 
+G=tf(num,den) 
+[Acc,Bcc,Ccc,Dcc]=tf2ss(num,den); 
+Af=flipud(Acc); 
+A=fliplr(Af) 
+B=flipud(Bcc) 
+C=fliplr(Ccc) 
+'b' 
+num=[1 2 12 7 6]; 
+den=[1 9 13 8 0 0] 
+G=tf(num,den) 
+[Acc,Bcc,Ccc,Dcc]=tf2ss(num,den); 
+Af=flipud(Acc); 
+A=fliplr(Af) 
+B=flipud(Bcc) 
+C=fliplr(Ccc) 
+ 
+ 
+Computer response: 
+ans = 
+ 
+ans = 
+ 
+a 
+ 
+ 
+den = 
+ 
+     1     5     1     5    13 
+ 
+  
+Transfer function: 
+          8 s + 10 
+---------------------------- 
+s^4 + 5 s^3 + s^2 + 5 s + 13 
+  
+ 
+A = 
+ 
+     0     1     0     0 
+     0     0     1     0 
+     0     0     0     1 
+   -13    -5    -1    -5 
+--- p15 ---
+3-15   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+           B = 
+ 
+     0 
+     0 
+     0 
+     1 
+ 
+           C = 
+ 
+    10     8     0     0 
+ 
+ 
+ans = 
+ 
+b 
+ 
+den = 
+ 
+     1     9    13     8     0     0 
+ 
+  
+Transfer function: 
+s^4 + 2 s^3 + 12 s^2 + 7 s + 6 
+------------------------------ 
+ s^5 + 9 s^4 + 13 s^3 + 8 s^2 
+  
+ 
+A = 
+ 
+     0     1     0     0     0 
+     0     0     1     0     0 
+     0     0     0     1     0 
+     0     0     0     0     1 
+32
+1
+61 0 5s ss+++
+     0     0    -8   -13    -9 
+ 
+ 
+B = 
+ 
+     0 
+     0 
+     0 
+     0 
+     1 
+ 
+ 
+C = 
+ 
+     6     7    12     2     1 
+ 
+13. 
+The transfer function can be represented as a block diagram as follows: 
+ 
+ 
+ 
+ 
+ 
+1
+s
+3
++6s
+2
++9s +4
+R(s)         X(s) Y(s)
+s
+2
++3s+7
+32
+1
+61 0 5ss s+++
+ 
+--- p16 ---
+3-16   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+Writing the differential equation for the first box: 
+61 05 ( )x xx x r t
+••• •• •
+++ +=  
+Defining the state variables: 
+1
+2
+3
+x x
+x x
+x x
+•
+••
+=
+=
+=
+ 
+Thus,  
+12
+23
+31 2 3 51 06 ( ) 5 1 0 6 ( )
+xx
+xx
+x xx x r t x x x r t
+•
+•
+•• • •
+=
+=
+=− − − + =− − − +
+ 
+ 
+From the second box,  
+12 338 8 3yx x x x x x
+•• •
+= ++= + +  
+In vector-matrix form: 
+[]
+010 0
+001 0 ( )
+51 06 1
+831
+rt
+y
+•
+⎡⎤ ⎡ ⎤
+⎢⎥ ⎢ ⎥=+⎢⎥ ⎢ ⎥
+⎢⎥ ⎢ ⎥−− −⎣⎦ ⎣ ⎦
+=
+xx
+x
+ 
+ 
+14.  
+a. G(s)= C(sI-A)-1B 
+ 
+A = 
+010
+001
+-3 -2 -5
+ ; B = 
+0
+0
+10
+ ; C = 100  
+ 
+ 
+(sI - A)-1 = 1
+s3 + 5s2 + 2s +3
+ 
+s2+5s+2 s+5 1
+-3 s(s+5) s
+-3s -2s-3 s 2
+ 
+ 
+Therefore, G(s) = 10
+s3+5s2+2s+3  . 
+b. G(s)=C(sI-A)-1B 
+A
+23 8 −
+053
+3− 5− 4−
+=  ; B
+1
+4
+6
+=  ; C 136,,
+=  
+ 
+--- p17 ---
+3-17   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+s IA−
+ 1− 1
+s3 3s 2− 27 s− 157+
+s2 s− 5− 3s 5 2+8 s − 49+
+9− s2 2s 3 2−+3 s 6 −
+3s− 15+5 s − 1+s 2 7s− 10+
+=
+ 
+ 
+Therefore, Gs
+ 49 s
+2
+349 s− 452+
+s
+3
+3s
+2
+− 27 s− 157+
+=  . 
+c. G(s)= C(sI-A)-1B 
+ 
+A =
+3 −52
+1 −87
+−3 −62
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+; B =
+5
+−3
+2
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+; C = 1 −43[]  
+ 
+(sI − A)
+−1
+= 1
+s
+3
++ 3s
+2
++19s −133
+(s
+2
++ 6s + 26) −(5s + 2) (2s −19)
+(s − 23) (s
+2
+− 5s +12) (7s −19)
+−(3s + 30) −(6s − 33) (s
+2
++ 5s −19)
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+ 
+ 
+Therefore, G(s) = 
+23s2 − 48s − 7
+s
+3
++ 3s
+2
++19s −133
+. 
+ 
+15. 
+Program: 
+ 
+'a' 
+A=[0 1 5 0;0 0 1 0;0 0 0 1;-7 -9 -2 -3]; 
+B=[0;5;8;2]; 
+C=[1 3 6 6]; 
+D=0; 
+statespace=ss(A,B,C,D) 
+[num,den]=ss2tf(A,B,C,D); 
+G=tf(num,den) 
+'b' 
+A=[3 1 0 4 -2;-3 5 -5 2 -1;0 1 -1 2 8;-7 6 -3 -4 0;-6 0 4 -3 1]; 
+B=[2;7;8;5;4]; 
+C=[1 -2 -9 7 6]; 
+D=0; 
+statespace=ss(A,B,C,D) 
+[num,den]=ss2tf(A,B,C,D); 
+G=tf(num,den) 
+ 
+ 
+Computer response: 
+ 
+ans = 
+ 
+a 
+ 
+a =  
+       x1  x2  x3  x4 
+   x1   0   1   5   0 
+   x2   0   0   1   0 
+   x3   0   0   0   1 
+   x4  -7  -9  -2  -3 
+--- p18 ---
+3-18   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+  
+b =  
+       u1 
+   x1   0 
+   x2   5 
+   x3   8 
+   x4   2 
+  
+c =  
+       x1  x2  x3  x4 
+   y1   1   3   6   6 
+  
+d =  
+       u1 
+   y1   0 
+  
+Continuous-time model. 
+  
+Transfer function: 
+75 s^3 - 96 s^2 - 2331 s - 210 
+------------------------------ 
+s^4 + 3 s^3 + 2 s^2 + 44 s + 7 
+  
+ 
+ans = 
+ 
+b 
+ 
+  
+a =  
+       x1  x2  x3  x4  x5 
+   x1   3   1   0   4  -2 
+   x2  -3   5  -5   2  -1 
+   x3   0   1  -1   2   8 
+   x4  -7   6  -3  -4   0 
+   x5  -6   0   4  -3   1 
+  
+b =  
+       u1 
+   x1   2 
+   x2   7 
+   x3   8 
+   x4   5 
+   x5   4 
+  
+c =  
+       x1  x2  x3  x4  x5 
+   y1   1  -2  -9   7   6 
+  
+d =  
+       u1 
+   y1   0 
+  
+Continuous-time model. 
+  
+Transfer function: 
+-25 s^4 - 292 s^3 + 1680 s^2 + 1.628e004 s + 3.188e004 
+------------------------------------------------------ 
+    s^5 - 4 s^4 - 32 s^3 + 148 s^2 - 1153 s - 4480 
+ 
+ 
+16. 
+Program: 
+syms s                         
+'a' 
+A=[0 1 3 0 
+0 0 1 0 
+--- p19 ---
+3-19   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+0 0 0 1 
+-7 -9 -2 -3];               
+B=[0;5;8;2];                  
+C=[1 3 4 6];                   
+D=0;                           
+I=[1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1];                      
+'T(s)'                         
+T=C*((s*I-A)^-1)*B+D;          
+T=simple(T); 
+pretty(T)                      
+'b' 
+A=[3 1 0 4 -2 
+-3 5 -5 2 -1 
+0 1 -1 2 8 
+-7 6 -3 -4 0 
+-6 0 4 -3 1];                  
+B=[2;7;6;5;4];                 
+C=[1 -2 -9 7 6];               
+D=0;                           
+I=[1 0 0 0 0 
+0 1 0 0 0 
+0 0 1 0 0 
+0 0 0 1 0 
+0 0 0 0 1];                    
+'T(s)'                       
+T=C*((s*I-A)^-1)*B+D;         
+T=simple(T); 
+pretty(T)                    
+ 
+Computer response: 
+ans = 
+ 
+a 
+ 
+ans = 
+ 
+T(s) 
+  
+                              2                      3 
+                        -164 s  - 1621 s - 260 + 59 s 
+                        ------------------------------ 
+                          4      3      2 
+                         s  + 3 s  + 2 s  + 30 s + 7 
+ 
+ans = 
+ 
+b 
+ 
+ans = 
+T(s) 
+  
+                                  2        3      4 
+                  14582 s + 1708 s  - 408 s  - 7 s  + 27665 
+                  ------------------------------------------ 
+                   5      4       3        2 
+                  s  - 4 s  - 32 s  + 148 s  - 1153 s - 4480 
+17.  
+Let the input be 
+dθz
+dt   =ωz,  x1=θx , x2=θ
+.
+ x . Therefore,  
+x
+.
+ 1 = x2 
+--- p20 ---
+3-20   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+x
+.
+ 2 = - 
+Kx
+Jx   x1 - 
+Dx
+Jx   x2 + Jωωz 
+ The output is θx. 
+ In vector-matrix form, θx = x1 . Therefore, y = x1. 
+ 
+x.  = 
+01
+- 
+K x
+Jx
+- 
+D x
+Jx
+ x + 0
+Jω
+ ω z
+y = 10  x   
+18.  
+The equivalent cascade transfer function is as shown below.  
+ 
+Ka
+K3
+s3+ 
+K2
+K3
+ s2+ 
+K1
+K3
+ s+ 
+K0
+K3
+s+ 
+Kb
+Ka
+d (s) X(s) F (s)
+ 
+ 
+For the first box, x... +
+K2
+K3
+ x.. + 
+K1
+K3
+ x. + 
+K0
+K3
+ x = 
+Ka
+K3
+δ(t). 
+ 
+Selecting the phase variables as the state variables: x1=x,  x2=x. , x3=x...  
+Writing the state  and output equations: 
+x
+.
+ 1 = x2 
+x
+.
+ 2 = x3 
+x
+.
+ 3 = - 
+K0
+K3  x1- 
+K1
+K3  x2- 
+K2
+K3  x3+ 
+Ka
+K3  δ(t) 
+y = φ(t) = x
+.
+ + 
+Kb
+Ka  x = 
+Kb
+Ka  x1+x2 
+In vector-matrix form,  
+x.  = 
+010
+001
+- 
+K0
+K3
+- 
+K1
+K3
+- 
+K2
+K3
+x+
+0
+0
+Ka
+K3
+δ(t) ; y = 
+Kb
+Ka
+10 x
+ 
+ 
+--- p21 ---
+3-21   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+19.  
+Since Tm = Jeq 
+dωm
+dt   + Deqωm, and Tm = Kt ia,  
+Jeq 
+dωm
+dt   + Deqωm = Kt ia                                                                            (1) 
+Or, 
+dωm
+dt    = - 
+Deq
+Jeq   ωm +  Kt
+Jeq  ia 
+But, ωm  = 
+N2
+N1   ωL. 
+Substituting in (1) and simplifying yields the first state equation,  
+ 
+dωL
+dt    =  - 
+Deq
+Jeq   ωL +  Kt
+Jeq  
+N1
+N2  ia 
+The second state equation is:  
+dθL
+dt    = ωL 
+Since  
+ea = Raia+La 
+dia
+dt   +Kbωm  = Raia+La 
+dia
+dt   +Kb
+N2
+N1   ωL,  
+the third state equation is found by solving for   
+dia
+dt   .  Hence,  
+ 
+ 
+dia
+dt    = - 
+Kb
+La 
+N2
+N1  ωL - 
+Ra
+La  ia+ 1
+La  ea 
+Thus the state variables are:   x1 = ωL, x2 = θL , and x3 = ia.  
+ 
+Finally, the output is y = θm = 
+N2
+N1  θL .  
+In vector-matrix form,  
+ 
+x.  = 
+- 
+Deq
+Jeq
+0 
+Kt
+Jeq
+ 
+N1
+N2
+10 0
+- 
+Kb
+La
+ 
+N2
+N1
+0-  
+Ra
+La
+x +
+0
+0
+1
+La
+ea ; y = 0
+N2
+N1
+0 x
+ 
+where,  
+x  = 
+ω L
+θL
+ia  
+ 
+--- p22 ---
+3-22   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+20.  
+Writing the differential equations,  
+d2x1
+dt2   + 
+dx1
+dt   + 2x12 - 
+dx2
+dt   = 0 
+d2x2
+dt2   + 
+dx2
+dt    - 
+dx1
+dt   = f(t) 
+Defining the state variables to be x1, v1, x2, v2, where v's are velocity,  
+x
+.
+ 1 = v1 
+x
+.
+ 2 = v2 
+v
+.
+ 1 = -v1-2x12+v2 
+v
+.
+ 2 = v1-v2+f(t) 
+Around x1 = 1, x1 = 1+δx1, and  x
+.
+ 1 = δ x
+.
+ 1 . Also,  
+ 
+x1
+2  = x 1
+2
+⎮
+x=1
++
+dx1
+dt ⎮
+x=1
+δx1  = 1+2x 1 ⎮
+x=1
+δx1  = 1+2 δx1
+ 
+ 
+Therefore, the state and output equations are,  
+δx
+.
+ 1  = v1 
+x
+.
+ 2 = v2 
+v
+.
+ 1 = -v1-2(1+2δx1)+v2 
+v
+.
+ 2 = v1-v2+f(t) 
+y = x2 
+In vector-matrix form, 
+  
+δx1
+.
+x.
+2
+v.
+1
+v.
+2
+ = 
+0010
+0001
+- 40- 11
+001- 1
+δx1
+x2
+v1
+v2
+ + 
+00
+00
+-2 0
+01
+1
+f(t)  ; y = 0100
+δx1
+x2
+v1
+v2
+ 
+ 
+where f(t) = 2 + δf(t), since force in nonlinear spring is 2 N and must be balanced by 2 N force on 
+damper. 
+21. 
+Controller: 
+The transfer function can be represented as a block diagram as follows: 
+--- p23 ---
+3-23   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+Rc(s)         Xc(s) Yc(s)
+K1
+s + b
+s+ a
+ 
+ 
+Writing the differential equation for the first box,  
+ 
+K1
+s + b
+ 
+and solving for cx
+•
+,  
+1 ()cc cx bx K r t
+•
+=− +  
+From the second box,  
+1
+1
+()
+() ( )
+cc c c c c
+cc
+y xa x b x K r t a x
+ab x K r t
+•
+=+ = − + +
+=− +
+ 
+Wheels: 
+The transfer function can be represented as a block diagram as follows: 
+ 
+Rw(s)         Xw(s)c
+s + c
+ 
+Writing the differential equation for the block of the form,  
+c
+s + c
+ 
+and solving for wx
+•
+ ,  
+()ww wx cx cr t
+•
+=− +  
+The output equation is,  
+yw = xw 
+Vehicle: 
+The transfer function can be represented as a block diagram as follows: 
+ 
+Rv(s)         Xv(s)1
+s
+ 
+ 
+Writing the differential equation for the block,  
+--- p24 ---
+3-24   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+1
+s
+ 
+and solving for vx
+•
+, 
+()vvx rt
+•
+=  
+The output equation is  
+     yv = xv 
+22. 
+A
+1.702− 50.72 263.38
+0.22 1.418− 31.99−
+001 4 −
+=  ; B
+272.06−
+0
+14
+=  
+For G1(s), C 1 100, ,
+= , and  
+G1(s) =  C1(sI-A)-1B 
+Thus,  
+ 
+G 1 C 1 1
+s 3 17.12 s 2 34.935 s 122.43−++
+s 2 15.418 s 19.852+ + 50.72 s 710.08+ 263.38 s 1249.1−
+0.22 s 3.08+ s 2 15.702 s 23.828+ + 31.99 s− 3.4966+
+00 s 2 3.12 s 8.745−+
+B=s
+ 
+Or 
+G 1 s
+ 272.06 s 2− 507.3 s− 22888−
+s 3 17.12 s 2 34.935 s 122.43−++
+=  = 272.06 s 2 1.8647 s 84.128++
+−
+s 14+
+ s 1.7834−
+ s 4.9034+
+  
+ 
+For G2(s), C2 = (0,1,0), and  
+G2(s) =  C2(sI-A)-1B 
+Thus,  
+G 2 s
+ C 2 1
+s 3 17.12 s 2 34.935 s 122.43−++
+s 2 15.418 s 19.852+ + 50.72 s 710.08+ 263.38 s 1249.1−
+0.22 s 3.08+ s 2 15.702 s 23.828+ + 31.99 s− 3.4966+
+00 s 2 3.12 s 8.745−+
+B=
+ 
+ Or 
+G 2 s
+ 507.71 s− 788.99−
+s 3 17.12 s 2 34.935 s 122.43−++
+=  = 507.71 s 1.554+
+−
+s 14+
+ s 1.7834−
+ s 4.9034+
+ 
+ 
+ 
+ 
+ 
+ 
+--- p25 ---
+3-25   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+23. 
+Adding displacements to the figure, 
+ 
+xe
+z
+xsxr
+ 
+Writing the differential equations for noncontact, 
+ 
+d2 xr
+dt
+2 + 2 dxr
+dt + 2xr − xs − dxs
+dt = u(t)
+− dxr
+dt − xr + d2 xs
+dt
+2 + dxs
+dt + xs = 0
+ 
+Define the state variables as, 
+x1 = xr ; x2 = xr
+•
+; x3 = xs ; x4 = xs
+•
+ 
+Writing the state equations, using the differential equations and the definition of the state variables, 
+we get, 
+ 
+x1
+•
+= xr
+•
+= x2
+x2
+•
+= xr
+••
+=− 2x1 − 2x2 + x3 + x4 + u(t)
+x3
+•
+= xs
+•
+= x4
+x4
+•
+= xs
+••
+= x1 + x2 − x3 − x4
+ 
+Assuming the output to be xs, the output equation is, 
+y = x3  
+In vector-matrix form, 
+ 
+--- p26 ---
+3-26   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+x
+•
+=
+0100
+−2 −21 1
+0001
+11 −1 −1
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+x +
+0
+1
+0
+0
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+u(t)
+y = 00 10[] x
+ 
+Writing the differential equations for contact, 
+ 
+d
+2
+xr
+dt2 + 2 dxr
+dt + 2xr − xs − dxs
+dt = u(t)
+− dxr
+dt
+− xr + d2 xs
+dt
+2 + dxs
+dt
++ xs − z − xe = 0
+−xs + dz
+dt + z − dxe
+dt = 0
+−xs − dz
+dt + d2 xe
+dt 2 + 2 dxe
+dt + 2xe = 0
+ 
+Defining the state variables, 
+x1 = xr ; x2 = xr
+•
+; x3 = xs ; x4 = xs
+•
+; x5 = z; x6 = z
+•
+; x7 = xe ; x8 = xe
+•
+ 
+Using the differential equations and the definitions of the state variables, we write the state equations. 
+x1
+•
+= x2
+x2
+•
+=− x1 − 2x2 + x3 + x4 +u(t)
+x3
+•
+= x4
+x4
+•
+= x1 + x2 − x3 − x4 + x5 + x7
+x5
+•
+= x6
+ 
+Differentiating the third differential equation and solving for d2z/dt2 we obtain, 
+ 
+x6
+•
+= d2z
+dt
+2 = dxs
+dt − dz
+dt + d2 xe
+dt
+2  
+But, from the fourth differential equation, 
+ 
+d2 xe
+dt
+2 = xs + dz
+dt − 2 dxe
+dt − 2xe = x3 + x6 − 2x8 − 2x7  
+Substituting this expression back into x6
+•
+along with the other definitions and then simplifying yields, 
+x6
+•
+= x4 + x3 − 2x8 − 2x7  
+Continuing, 
+--- p27 ---
+3-27   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+x7
+•
+= x8
+x8
+•
+= x3 + x6 − 2x7 − 2x8
+ 
+Assuming the output is xs,  
+y = xs  
+Hence, the solution in vector-matrix form is 
+ 
+x
+•
+=
+0100 0 0 00
+−1 −21 10 00 0
+0001 0 0 00
+11 −1 −110 1 0
+0000 0 1 00
+0011 0 0 −2 −2
+0000 0 0 01
+0010 0 1 −2 −2
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+x +
+0
+1
+0
+0
+0
+0
+0
+0
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+u(t)
+y = 00100000[] x
+ 
+ 
+24.  
+ 
+ a.  We begin by calculating 
+⎟
+⎟
+⎟
+⎠
+⎞
+⎜
+⎜
+⎜
+⎝
+⎛
++−
++−
+−−+
+=−
+02.00227.0
+0394.0268.0
+02.0209.0435.0
+s
+s
+s
+AsI  
+and 
+ 
+ 
+0227.0
+394.0268.002.002.0227.0
+0268.0209.002.00
+0394.0)435.0()det( −
++−−+−
+−++
+++=− s
+ss
+ssAsI
+ 
+)394.0)(227.0(02.0)02.0)(268.0(209.0)02.0)(394.0)(435.0( +−+−++++= sssss
+ 
+00179.000454.000112.0056.00034.0188.0849.0 23 −−−−+++= sssss  
+)004.0)(19.0)(66.0(00049.01278.0849.0 23 +++=+++= ssssss  
+ 
+--- p28 ---
+3-28   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+⎟
+⎟
+⎟
+⎠
+⎞
+⎜
+⎜
+⎜
+⎝
+⎛
+=−
+332313
+322212
+312111
+)(
+ccc
+ccc
+ccc
+Adj AsI  
+where 
+ 
+)02.0)(394.0(02.00
+0394.0
+11 ++=+
++= sss
+sc  
+)02.0(268.002.0227.0
+0268.0
+12 +−=+−
+−= ssc  
+)394.0(227.00227.0
+394.0268.0
+13 +−=−
++−= ssc  
+)02.0(209.002.00
+02.0209.0
+21 +−=+
+−−= ssc  
+00416.0455.000454.0)02.0)(435.0(02.0227.0
+02.0435.0 2
+22 ++=−++=+−
+−+= sssss
+sc  
+047443.00227.0
+209.0435.0
+23 −=−
+−+= sc  
+)394.0(02.00394.0
+02.0209.0
+31 +=+
+−−= ssc  
+00536.00268.0
+02.0435.0
+32 −=−
+−+= sc  
+1154.0829.0)209.0(268.0)394.0)(435.0(394.0268.0
+209.0435.0 2
+33 ++=−++=+−
+−+= sssss
+sc
+ 
+ 
+)66.0)(19.0)(004.0(
+1154.0829.00474.0)394.0(227.0
+0054.00042.0455.0)02.0(268.0
+)394.0(02.0)02.0(209.0)02.0)(394.0(
+)det(
+)()(
+2
+2
++++
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+++−+−
+−+++−
+++−++
+=−
+−=− −
+sss
+sss
+sss
+ssss
+Adj
+AsI
+AsIAsI 1  
+ 
+[]
+)66.0)(19.0)(004.0(33.3333
+)394.0(02.0)02.0(209.0)02.0)(394.0()( +++
+++−++=− −
+sss
+ssss1AsIC  
+)66.0)(19.0)(004.0(33.3333
+)394.0)(02.0()()(
+)(
++++
+++=−= −
+sss
+ss
+sU
+sY BAsIC 1  
+--- p29 ---
+3-29   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+b.  
+>> A=[-0.435 0.209 0.02; 0.268 -0.394 0; 0.227 0 -0.02] 
+ 
+A = 
+ 
+   -0.4350    0.2090    0.0200 
+    0.2680   -0.3940         0 
+    0.2270         0   -0.0200 
+ 
+>> B = [1;0;0] 
+ 
+B = 
+ 
+     1 
+     0 
+     0 
+ 
+>> C = [0.0003 0 0] 
+ 
+C = 
+ 
+  1.0e-003 * 
+ 
+    0.3000         0         0 
+ 
+>> [n,d]=ss2tf(A,B,C,0) 
+--- p30 ---
+3-30   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+n = 
+ 
+  1.0e-003 * 
+ 
+         0    0.3000    0.1242    0.0024 
+ 
+ 
+d = 
+ 
+    1.0000    0.8490    0.1274    0.0005 
+ 
+>> roots(n) 
+ 
+ans = 
+ 
+   -0.3940 
+   -0.0200 
+ 
+>> roots(d) 
+ 
+ans = 
+ 
+   -0.6560 
+   -0.1889 
+   -0.0042 
+ 
+--- p31 ---
+3-31   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+25. By direct observation 
+ 
+0
+4
+3
+2
+1
+0
+4442
+3332
+2423222120
+121110
+0200
+4
+3
+2
+1
+0
+0
+0
+0
+0
+1
+000
+000
+00
+000
+d
+x
+x
+x
+x
+x
+aa
+aa
+aaaaa
+aaa
+aa
+x
+x
+x
+x
+x
+⎥
+⎥
+⎥
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎢
+⎢
+⎢
+⎣
+⎡
++
+⎥
+⎥
+⎥
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎢
+⎢
+⎢
+⎣
+⎡
+⎥
+⎥
+⎥
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎢
+⎢
+⎢
+⎣
+⎡
+=
+⎥
+⎥
+⎥
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎢
+⎢
+⎢
+⎣
+⎡
+&
+&
+&
+&
+&
+ 
+ 
+26.  
+a.  
+>> A=[-0.038 0.896 0 0.0015; 0.0017 -0.092 0 -0.0056; 1 0 0 -3.086; 0 1 0 0] 
+A = 
+ 
+   -0.0380    0.8960         0    0.0015 
+    0.0017   -0.0920         0   -0.0056 
+    1.0000         0         0   -3.0860 
+         0    1.0000         0         0 
+ 
+>> B = [-0.0075 -0.023; 0.0017 -0.0022; 0 0; 0 0] 
+B = 
+ 
+   -0.0075   -0.0230 
+    0.0017   -0.0022 
+         0         0 
+         0         0 
+ 
+>> C = [0 0 1 0; 0 0 0 1] 
+ 
+--- p32 ---
+3-32   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+C = 
+ 
+     0     0     1     0 
+     0     0     0     1 
+ 
+>> [num,den] = ss2tf(A,B,C,zeros(2),1) 
+ 
+num = 
+ 
+         0    0.0000   -0.0075   -0.0044   -0.0002 
+         0         0    0.0017    0.0001         0 
+ 
+ 
+den = 
+ 
+    1.0000    0.1300    0.0076    0.0002         0 
+ 
+>> [num,den] = ss2tf(A,B,C,zeros(2),2) 
+ 
+num = 
+ 
+         0   -0.0000   -0.0230    0.0027    0.0002 
+         0   -0.0000   -0.0022   -0.0001         0 
+ 
+den = 
+ 
+    1.0000    0.1300    0.0076    0.0002         0 
+--- p33 ---
+3-33   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+ 
+b. 
+ From the MATLAB results 
+)0002.00076.013.0(
+)0002.00044.00075.0()( 23
+2
++++
+++−= ssss
+sssz
+Bδ
+ 
+0002.00076.013.0
+0001.00017.0)( 23 +++
++= sss
+ss
+Bδ
+θ  
+)0002.00076.013.0(
+0002.00027.0023.0)( 23
+2
++++
+++−= ssss
+sssz
+Sδ
+ 
+0002.00076.013.0
+)0001.00022.0()( 23 +++
++−= sss
+ss
+Sδ
+θ  
+ 
+27. 
+The transfer function is divided into two parts: 
+ 
+bdsadbsdas +++++ )()(
+1
+23 cs +
+ 
+So we have 
+bdsadbsdassR
+sW
++++++
+=
+)()(
+1
+)(
+)(
+23  and cssW
+sY +=)(
+)(  
+ 
+In time domain 
+ 
+rbdwwadbwdaw =+++++ &&&&&& )()(  and ycww =+&  
+ 
+ 
+ 
+ 
+--- p34 ---
+3-34   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+Define the state variables as 
+ 
+23
+12
+1
+xwx
+xwx
+wx
+&&&
+&&
+==
+==
+=
+ 
+ 
+So we can write 
+ 
+3213 )()( xdaxadbbdxrxw +−+−−== &&&&  and 21 xcxy +=  
+ 
+In matrix form these equations are: 
+ 
+r
+x
+x
+x
+daadbbdx
+x
+x
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
++
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
++−+−−
+=
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+1
+0
+0
+)()(
+100
+010
+3
+2
+1
+3
+2
+1
+&
+&
+&
+ 
+ 
+[]
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+=
+3
+2
+1
+01
+x
+x
+x
+cy  
+28.  
+a.  
+)5(
+213)5(7)( 1
++=+=−= −−
+sssG BA)C(sI 1  
+b. 
+[] [] ⎥⎦
+⎤
+⎢⎣
+⎡
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
++
++=⎥⎦
+⎤
+⎢⎣
+⎡
+⎥⎦
+⎤
+⎢⎣
+⎡
++
++=−=
+−
+−
+1
+3
+1
+10
+05
+1
+071
+3
+10
+0507)(
+1
+s
+s
+s
+ssG BA)C(sI 1  
+5
+21
+1
+305
+7
++=⎥⎦
+⎤
+⎢⎣
+⎡
+⎥⎦
+⎤
+⎢⎣
+⎡
++= ss
+ 
+ 
+--- p35 ---
+3-35   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+c) [] [] ⎥⎦
+⎤
+⎢⎣
+⎡
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
++
++=⎥⎦
+⎤
+⎢⎣
+⎡
+⎥⎦
+⎤
+⎢⎣
+⎡
++
++=−=
+−
+−
+0
+3
+1
+10
+05
+1
+370
+3
+10
+0537)(
+1
+s
+s
+s
+ssG BA)C(sI 1  
+[] 5
+21
+0
+5
+3
+07 +=
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎣
+⎡
++= ss  
+29.   
+a. 
+ 
+12 3 4() ( ) () ()SO
+OA O O S O O I D O
+dm kmt k k m t km tdt =− + +  
+34 () ()IDO
+OS O OI D O
+dm km t km tdt =−  
+12 3 () ( ) ()V
+LA L L V
+dm km t k k m tdt =− +  
+34 () ()S
+LV L S
+dm kmt kmtdt =−  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+b. 
+ 
+01 1 02 2 4
+02 02 03 04
+02 04
+12 3
+24
+() 0 1
+() 0 0 0
+()00 0 0
+00 ( ) 0 0
+00 0 0
+A
+ALL L
+SO SO
+EIDOIDO
+VLL L
+V
+SLL
+S
+m
+mkk k k k
+m mkk k k
+utmkkm
+mkk k
+m mkk
+m
+•
+•
+•
+•
+•
+⎡⎤
+⎢⎥ −+ ⎡⎤⎡⎤ ⎡⎤⎢⎥ ⎢⎥⎢⎥ ⎢⎥⎢⎥ −+ ⎢⎥⎢⎥ ⎢⎥⎢⎥ ⎢⎥⎢⎥ ⎢⎥=+ −⎢⎥ ⎢⎥⎢⎥ ⎢⎥⎢⎥ −+ ⎢⎥⎢⎥ ⎢⎥⎢⎥ ⎢⎥⎢⎥ ⎢⎥− ⎣⎦⎣⎦ ⎣⎦⎢⎥
+⎢⎥⎣⎦
+ 
+--- p36 ---
+3-36   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+[]10000
+A
+SO
+IDO
+V
+S
+m
+m
+m
+m
+m
+⎡⎤
+⎢⎥
+⎢⎥
+⎢⎥=
+⎢⎥
+⎢⎥
+⎢⎥⎣⎦
+y  
+ 
+30. 
+Writing the equations of motion, 
+ 
+Mf
+d
+2
+y f
+dt 2 +( fvf + fvh ) dyf
+dt + Kh yf − fvh
+dyh
+dt − Kh yh = fup (t)
+− fvh
+dyf
+dt − Khy f + Mh
+d 2yh
+dt
+2 + fvh
+dyh
+dt +(Kh + Ks )yh − Ks ycat = 0
+−Ks yh + (Ks + Kave )ycat = 0
+ 
+The last equation says that 
+ycat = Ks
+(Ks + Kave ) yh  
+ 
+Defining state variables for the first two equations of motion, 
+x1 = yh ; x2 = yh
+•
+; x3 = yf ; x4 = y f
+•
+  
+Solving for the highest derivative terms in the first two equations of motion yields, 
+ 
+d
+2
+yf
+dt
+2 =− ( fvf + fvh )
+M f
+dyf
+dt − Kh
+M f
+yf + f vh
+Mf
+dyh
+dt + Kh
+Mf
+yh + 1
+Mf
+f up (t)
+d
+2
+yh
+dt2 = f vh
+Mh
+dy f
+dt + Kh
+Mh
+yf − f vh
+Mh
+dyh
+dt − (Kh + Ks )
+Mh
+yh + Ks
+Mh
+ycat
+ 
+Writing the state equations, 
+ 
+x1
+•
+= x2
+x2
+•
+= f vh
+Mh
+x4 + Kh
+Mh
+x3 − f vh
+Mh
+x2 − (Kh + Ks )
+Mh
+x1 + Ks
+Mh
+Ks
+(Ks + Kave ) x1
+x3
+•
+= x4
+x4
+•
+=− ( f vf + f vh )
+Mf
+x4 − Kh
+Mf
+x3 + fvh
+M f
+x2 + Kh
+Mf
+x1 + 1
+Mf
+fup (t)
+ 
+The output is yh - ycat. Therefore, 
+--- p37 ---
+3-37   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+ 
+ 
+y = yh − ycat = yh − Ks
+(Ks + Kave ) yh = Kave
+(Ks + Kave ) x1 
+Simplifying, rearranging, and putting the state equations in vector-matrix form yields, 
+ 
+x
+•
+=
+01 0 0
+1
+Mh
+Ks
+2
+(Ks + Kave ) − (Kh + Ks )⎛ 
+⎝ 
+⎜ ⎞ 
+⎠ 
+⎟ − fvh
+Mh
+Kh
+Mh
+fvh
+Mh
+00 0 1
+Kh
+M f
+f vh
+Mf
+− Kh
+Mf
+−( f vf + fvh )
+Mf
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+x+
+0
+0
+0
+1
+Mf
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+⎥ 
+fup (t) 
+ 
+y = Kave
+(Ks + Kave ) 000⎡ 
+⎣ ⎢ 
+⎤ 
+⎦ ⎥ x  
+Substituting numerical values, 
+ 
+x
+•
+=
+01 0 0
+−9353 −14.29 769.2 14.29
+00 0 1
+406 7.558 −406 −9.302
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+x +
+0
+0
+0
+0.0581
+⎡ 
+⎣ 
+⎢ 
+⎢ 
+⎢ 
+⎤ 
+⎦ 
+⎥ 
+⎥ 
+⎥ 
+fup (t)
+y = 0.9491 0 0 0[] x
+ 
+ 
+ 
+ 
+31. 
+a. 
+TvudTsf β)1( 11 −−−=  
+*
+12 )1( TTvuf μβ −−=  
+cvkTuf −−= *
+23 )1(  
+ 
+01001
+0
+1 )1(|)1( vudvudT
+f ββ −−−=−−−=∂
+∂  
+--- p38 ---
+3-38   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+0
+0
+*
+1 =∂
+∂
+T
+f  
+01001
+0
+1 )1(|)1( vuvuv
+f ββ −=−=∂
+∂  
+01001
+0
+2 )1(|)1( vuvuT
+f ββ −=−=∂
+∂  
+μ−=∂
+∂
+0
+*
+2
+T
+f  
+01001
+0
+2 )1(|)1( TuTuv
+f ββ −=−=∂
+∂  
+0
+0
+3 =∂
+∂
+T
+f  
+kuT
+f )1( 20
+0
+*
+3 −=∂
+∂  
+cv
+f −=∂
+∂
+0
+3  
+00
+01
+1 vTu
+f β=∂
+∂  
+0
+02
+1 =∂
+∂
+u
+f  
+00
+01
+2 vTu
+f β−=∂
+∂  
+0
+02
+2 =∂
+∂
+u
+f  
+0
+01
+3 =∂
+∂
+u
+f  
+*
+0
+02
+3 kTu
+f −=∂
+∂  
+ 
+Then just by direct substitution. 
+ 
+--- p39 ---
+3-39   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+b.  
+Substituting values one gets: 
+ 
+⎥⎦
+⎤
+⎢⎣
+⎡
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+−
+−+
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+−
+−
+−+−
+=
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+2
+1
+*
+0
+00
+00
+*
+00
+00
+*
+0
+0
+0
+0
+0)(
+u
+u
+kT
+vT
+vT
+v
+T
+T
+ck
+Tv
+Tvd
+v
+T
+T
+β
+β
+βμβ
+ββ
+&
+&
+&
+ 
+ 
+[]
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎣
+⎡
+=
+v
+T
+T
+y *100   
+32.     
+a. The following basic equations characterize the relationships between the state, input, and output 
+variables for the HEV common forward path of the figure: 
+)()( tuKtu cAa ⋅=  
+)()()()()( tktuKtetutIRIL bcAbaaaaA ω⋅−=−=⋅+⋅ &  (1) 
+)()()( tTtTtTJ cftot −−=⋅ω& , where tot m veh wJJ JJ= ++ , 
+)()( tIktT at ⋅= , )()( tktT ff ω⋅=  
+b. Given that the state variables are the motor armature current, Ia(t), and angular speed, ω (t), we re-
+write the above equations as: 
+ 
+)()()( tuL
+KtL
+ktIL
+RI c
+a
+A
+a
+b
+a
+a
+a
+a +⋅−⋅−= ω&  (2)  
+                   
+)(1)()( tTJtJ
+ktIJ
+k
+c
+tottot
+f
+a
+tot
+t −−= ωω&   (3)  
+In matrix form, the resulting state-space equations are:  
+--- p40 ---
+3-40   Chapter 3:   Modeling in the Time Domain  
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+⎥⎦
+⎤
+⎢⎣
+⎡
+⎥
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎢
+⎣
+⎡
+−
++⎥⎦
+⎤
+⎢⎣
+⎡
+⎥
+⎥
+⎥
+⎥
+⎦
+⎤
+⎢
+⎢
+⎢
+⎢
+⎣
+⎡
+−
+−−
+=⎥
+⎦
+⎤
+⎢
+⎣
+⎡
+c
+c
+tot
+a
+A
+a
+tot
+f
+tot
+t
+a
+b
+a
+a
+a
+T
+u
+J
+L
+K
+I
+J
+k
+J
+k
+L
+k
+L
+R
+I
+10
+0
+ωω&
+&  (4) 
+ ⎥⎦
+⎤
+⎢⎣
+⎡
+⎥⎦
+⎤
+⎢⎣
+⎡=⎥⎦
+⎤
+⎢⎣
+⎡
+ωω
+aa II
+10
+01
+ (5) 
+ 
+--- p41 ---
+3-41   Chapter 3:   Modeling in the Time Domain 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Founded in 1807, John Wiley & Sons, Inc. has been a valued source of knowledge and understanding 
+for more than 200 years, helping people around the world meet their needs and fulfill their 
+aspirations. Our company is built on a foundation of principles that include responsibility to the 
+communities we serve and where we live and work. In 2008, we launched a Corporate Citizenship 
+Initiative, a global effort to address the environmental, social, economic, and ethical challenges we 
+face in our business. Among the issues we are addressing are carbon impact, paper specifications and 
+procurement, ethical conduct within our business and among our vendors, and community and 
+charitable support. For more information, please visit our website:  www.wiley.com/go/citizenship. 
+Copyright ©   2011 by John Wiley & Sons, Inc. 
+ 
+No part of this publication may be reproduced, stored in a retrieval system or transmitted in any form 
+or by any means, electronic, mechanical, photocopying recording, scanning or otherwise, except as 
+permitted under Sections 107 or 108 of the 1976 United States Copyright Act, without either the 
+prior written permission of the Publisher or authorization through payment of the appropriate per-
+copy fee to the Copyright Clearance Center, 222 Rosewood Drive, Danvers, MA 01923, (978) 750-
+8400, fax (978) 646-8600. Requests to the Publisher for permission should be addressed to the 
+Permissions Department, John Wiley & Sons, Inc., 111 River Street, Hoboken, NJ  07030-5774, (201) 
+748-6011, fax (201) 748-6008 or online at http://www.wiley.com/go/permissions.  
+ 
+Evaluation copies are provided to qualified academics and professionals for review purposes only, for 
+use in their courses during the next academic year.  These copies are licensed and may not be sold or 
+transferred to a third party. Upon completion of the review period, please return the evaluation copy 
+to Wiley.  Return instructions and a free of charge return shipping label are available at 
+www.wiley.com/go/returnlabel . Outside of the United States, please contact your local 
+representative.  
+ISBN 13    978-0470-54756-4 
+ 
+ 

@@ -1,0 +1,295 @@
+--- p1 ---
+Given name: Family name:
+Student number :
+MCMASTER UNIVERSITY
+Department of Electrical and Computer Engineering
+COMP ENG 4TL4 and ECE 6TL4 (Digital Signal Processing)
+Instructor: Dr. Ratnasingham Tharmarasa
+MIDTERM TEST
+October 27, 2022
+Duration: 2 hours
+This is a closed book exam. No reference material of any kind i s permitted.
+This examination paper consists of 6 pages and 4 questions. Please bring any discrepancy
+to the attention of an invigilator. You are responsible for ensuring t hat your copy of the test
+is complete. The number in brackets at the start of each question is the number of points
+the question is worth. Please write your name and student number o n this exam and the
+answer sheet.
+Answer all questions.
+Answer all questions on the Answer Sheet. This paper must be r eturned with
+your answers.
+For instructor’s use:
+Score
+1 (30)
+2 (25)
+3 (20)
+4 (25)
+Total (100)
+Page 1 of 6
+--- p2 ---
+page 2
+1. (a) [3] The discrete-time signal x[n] = 2 . 8 cos((π/ 8)n) is quantized with a resolution
+∆ = 0 . 2. What is the minimum number of bits required in the A/D converter to
+avoid peak clipping? Show your work.
+(b) [10] In Lab #1 you wrote a MATLAB function to implement a 3-bit un iform
+rounding quantizer. The quantization levels used by a student are g iven in Table
+1. For example, the value 0.1 will be quantized as 0.125. Figure 1 shows the
+histogram of the signal that was quantized. Fill the count values in Table 2 of
+the expected histogram of the error introduced by the quantizat ion of that signal.
+Justify your answer.
+Note that the error is deﬁned as (input value - quantized value) .
+You can answer on the question sheet (Table 2) only for this qu estion.
+-1 -0.8 -0.6 -0.4 -0.2 0 0.2 0.4 0.6 0.8
+Input signal
+0
+10
+20
+30
+40
+50
+60
+70Count
+Figure 1 . Signal histogram
+T able 1. Quantized levels
+Input Quantized
+value value
+(-∞ -0.75] -0.875
+(-0.75 -0.50] -0.625
+(-0.50 -0.25] -0.375
+(-0.25 0] -0.125
+(0 0.25] 0.125
+(0.25 0.50] 0.375
+(0.50 0.75] 0.625
+(0.75 ∞ ) 0.875
+T able 2. Error histogram
+Bin Count
+[-0.125 -0.100]
+(-0.100 -0.075]
+(-0.075 -0.050]
+(-0.050 -0.025]
+(-0.025 0.000]
+(0.000 0.025]
+(0.025 0.050]
+(0.050 0.075]
+(0.075 0.100]
+(0.100 0.125]
+--- p3 ---
+page 3
+(c) [5] You are asked to develop a 2-bit nonuniform quantizer for an input signal with
+histogram Figure 2 to minimize the average error. Write down the qua ntization
+levels that you would use for this nonuniform quantizer. You have to provide the
+input ranges and the corresponding quantized levels, similar to the T able 1.
+-1 -0.8 -0.6 -0.4 -0.2 0 0.2 0.4 0.6 0.8 1
+Input signal
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1000Count
+Figure 2 . Signal histogram of the input to the nonuniform quantizer
+(d) A discrete-time processing system of continuous-time signals is shown in Figure 3.
+We assume that the C/D and D/C converters have the same sampling rate. The
+sequence x[n] = cos( ωn ), − π ≤ ω ≤ π was obtained by sampling the continuous-
+time signal xc(t) = cos(2 πf 0t) at a samping period of T s. Assume the discrete-
+time system is the identity system, i.e., y[n] = x[n]. The D/C converter is an
+ideal reconstruction system and it creates a continuous-time out put signal yr(t) =
+cos(2πf 1t).
+i. [8] What should be the values of ω and f1 for each of the following cases?
+A. f0 = 3000 Hz, T = 1/ 8000 s.
+B. f0 = 4000 Hz, T = 1/ 6000 s.
+ii. [4] What are the periods of discrete signal x[n] obtained for the above two
+cases?
+x[n]xc(t)
+T
+y[n] yr( t)
+C/D 
+T
+D/CDiscrete-time
+system
+ 
+Figure 3 . Discrete-time processing of continuous-time signals.
+--- p4 ---
+page 4
+2. (a) Consider a LTI system with transfer function h[n] = 0 . 5δ[n] − 2δ[n− 2] + 5δ[n+ 4].
+i. [4] What is the output at n = 1, i.e., y[1], for the following input?
+x[n] = 2 δ[n + 1] + δ[n] + 4δ[n − 1]
+ii. [4] What is the output at n = 100, i.e., y[100], for the following input?
+x[n] = 2 u[n] + 20u[n − 100] + 10u[n − 200]
+(b) Consider a LTI system with the following diﬀerence equation:
+2y[n] − 2y[n − 2] = x[n] + x[n − 2]
+i. [5] Find y[3] for input x[n] = 2 u[n] with y[− 1] = 3 and y[0] = 2.
+ii. [2] Is it possible to ﬁnd y[21] for input x[n] = 2 u[n] if only one initial condition
+y[− 1] = 3 is given? Justify your answer.
+iii. [2] Is it possible to ﬁnd y[40] for input x[n] = 2 u[n] if only one initial condition
+y[− 1] = 3 is given? Justify your answer.
+(c) [4] Specify whether or not the following systems are linear and/o r time-invariant.
+You do not need to justify your answer.
+i. y[n] = ( x[n])2
+ii. y[n] = x[2n]
+(d) [4] Determine whether or not the LTI system with the following imp ulse response
+is stable and/or causal. Justify your answer.
+h[n] = 2 n
+9∑
+k=− 1
+δ[n − k]
+--- p5 ---
+page 5
+3. (a) [7] Given signal x[n] = 3 ej π
+4 n + cos( 7π
+8 n) + ej π
+8 n + 2e− j 2π
+3 n and the system transfer
+function (DTFT of the impulse response)
+H(ω ) =
+{
+3ejω/ 2, |ω | ≤ π/ 2
+0, π/ 2 < |ω |< π , (1)
+ﬁnd the response y[n]. Show your work .
+(b) [7] Find the DTFT of the following signal.
+Hint: check the DTFT pairs table (Table 3).
+0
+1
+2
+3x[n]
+-5 0 5 10 15
+n
+Figure 4 . Discrete-time signal
+(c) [6] DTFT of a continuous time signal sampled at the sampling rate 2 000 Hz, which
+is higher than the Nyquist rate, is
+X(ω ) =
+
+
+
+0 |ω | ≤ π/ 5
+2, π/ 5 < |ω | ≤ 3π/ 5
+0, 3π/ 5 < |ω |< π
+(2)
+Sketch the DTFT obtained when the discrete signal is down sampled b y factor of
+2. Show your work .
+--- p6 ---
+page 6
+4. (a) [3] DTFT of a signal x[n] is X(ω ) = 4 e
+π
+2 ω + π
+4 . What is the z-transform of x[n] at
+z = 1ej π
+6 ?
+(b) [5] Find the z-transform of a signal x[n] = 4 nu[n] + 3nu[− n − 1].
+(c) [5] Find the z-transform of a signal x[n] = (1 / 3)nu[n + 1].
+(d) [7] Find the output y[n] of a LTI system with transfer function H(z) = 1 + z− 2
+for the input x[n]:
+x[n] = 2 δ[n − 1] − δ[n − 4]
+(e) [5] Consider a LTI system with transfer function:
+H(z) = 1
+(1 − 0. 2z− 1)(1 − 3z− 1)
+with ROC 0 . 2 < |z|< 3.
+i. Is this system stable? Justify your answer.
+ii. Is this system causal? Justify your answer.
+End of examination
+Total pages: 6
+Total marks: 100
+--- p7 ---
+page 7
+Useful Facts
+1 Complex Numbers
+ej(ωn +φ ) = cos( ωn + φ) + j sin(ωn + φ)
+cos(ωn + φ) = 1
+2
+{
+ej(ωn +φ ) + e− j(ωn +φ )}
+sin(ωn + φ) = 1
+2j
+{
+ej(ωn +φ ) − e− j(ωn +φ )}
+2 Convolution
+x[n] ∗ h[n] =
+∞∑
+k=−∞
+x[k]h[n − k] Linear convolution
+3 DTFT
+X (ω ) =
+∞∑
+n=−∞
+x[n]e− jωn DTFT
+x[n] = 1
+2π
+∫ π
+− π
+X (ω ) ejωn dω Inverse DTFT
+4 z-Transform
+X(z) =
+∞∑
+n=−∞
+x[n]z− n z-transform
+x[n] = 1
+2πj
+∮
+X(z)zn− 1dz Inverse z-transform
+T able 3. DTFT Pairs
+Sequence x[n] Fourier Transform X(ω )
+δ[n] 1
+1 ( −∞ < n < ∞ ) ∑ ∞
+k=−∞ 2πδ(ω + 2πk )
+sin(ω cn)
+πn X(ω ) =
+{
+1, |ω |< |ω c|
+0, ω c < |ω | ≤ π
+x[n] =
+{
+1, 0 ≤ n ≤ M
+0, otherwise
+sin(ω (M +1)/ 2)
+sin(ω/ 2) e− jωM/ 2
+ejω 0n ∑ ∞
+k=−∞ 2πδ(ω − ω 0 + 2πk )
+--- p8 ---
+page 8
+T able 4. DTFT Properties
+Sequence x[n] Fourier Transform X(ω )
+a x[n] + b y[n] a X(ω ) + b Y (ω )
+x∗[n] X ∗(− ω )
+x∗[− n] X ∗(ω )
+x[n − m] e− jωm X(ω )
+ejνn x[n] X(ω − ν)
+x[− n] X(− ω )
+n x[n] j dX(ω )
+dω
+x[n] ∗ h[n] X(ω )H(ω )
+x[n]w[n] 1
+2π
+∫ π
+− π X(ν)W (ω − ν) dν
+∑ ∞
+n=−∞ |x[n]|2 1
+2π
+∫ π
+− π |X(ω )|2 dω
+T able 5. z-Transform Pairs
+Sequence x[n] Z-Transform X(z) ROC
+δ[n] 1 All z
+δ[n − m] z− m all z except 0 (if m > 0) or ∞ (if m < 0)
+anu[n] 1
+1− az− 1 |z|> |a|
+− anu[− n − 1] 1
+1− az− 1 |z|< |a|{
+an 0 ≤ n ≤ N − 1
+0 otherwise
+1− aN z− N
+1− az− 1 |z|> 0
+T able 6. z-Transform Properties
+Sequence z-Transform X(z) ROC
+ax1[n] + bx2[n] aX1(z) + bX2(z) ROC = ROC x1 ∩ ROCx2
+x[n − m] z− mX(z) ROC = ROC x except for
+possible addition/deletion of 0 or ∞
+zn
+0 x[n] X(z/z 0) ROC = |z0| ROCx
+x[− n] X(1/z ) ROC = 1/ROC x
+nx[n] − z dX(z)
+dz ROC = ROC x
+x1[n] ∗ x2[n] X1(z)X2(z) ROC = ROC x1 ∩ ROCx2

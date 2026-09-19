@@ -1,0 +1,5754 @@
+--- p1 ---
+E1C02 11/03/2010 11:29:12 Page 33
+Modeling in the
+Frequency Domain 2
+Chapter Learning Outcomes
+After completing this chapter, the student will be able to:
+/C15Find the Laplace transform of time functions and the inverse Laplace transform
+(Sections 2.1–2.2)
+/C15Find the transfer function from a differential equation and solve the differential
+equation using the transfer function (Section 2.3)
+/C15Find the transfer function for linear, time-invariant electrical networks (Section 2.4)
+/C15Find the transfer function for linear, time-invariant translational mechanical systems
+(Section 2.5)
+/C15Find the transfer function for linear, time-invariant rotational mechanical systems
+(Section 2.6)
+/C15Find the transfer functions for gear systems with no loss and for gear systems with
+loss (Section 2.7)
+/C15Find the transfer function for linear, time-invariant electromechanical systems
+(Section 2.8)
+/C15Produce analogous electrical and mechanical circuits (Section 2.9)
+/C15Linearize a nonlinear system in order to ﬁnd the transfer function (Sections 2.10–
+2.11)
+33
+--- p2 ---
+E1C02 11/03/2010 11:29:16 Page 34
+Case Study Learning Outcomes
+You will be able to demonstrate your knowledge of the chapter objectives with case
+studies as follows:
+/C15Given the antenna azimuth position control system shown on the front endpapers,
+you will be able to ﬁnd the transfer function of each subsystem.
+/C15Given a model of a human leg or a nonlinear electrical circuit, you will be able to
+linearize the model and then ﬁnd the transfer function.
+2.1 Introduction
+In Chapter 1, we discussed the analysis and design sequence that included obtaining
+the system’s schematic and demonstrated this step for a position control system. To
+obtain a schematic, the control systems engineer must often make many simplifying
+assumptions in order to keep the ensuing model manageable and still approximate
+physical reality.
+The next step is to develop mathematical models from schematics of physical
+systems. We will discuss two methods: (1) transfer functions in the frequency domain
+and (2) state equations in the time domain. These topics are covered in this chapter
+and in Chapter 3, respectively. As we proceed, we will notice that in every case the
+first step in developing a mathematical model is to apply the fundamental physical
+laws of science and engineering. For example, when we model electrical networks,
+Ohm’s law and Kirchhoff’s laws, which are basic laws of electric networks, will be
+applied initially. We will sum voltages in a loop or sum currents at a node. When we
+study mechanical systems, we will use Newton’s laws as the fundamental guiding
+principles. Here we will sum forces or torques. From these equations we will obtain
+the relationship between the system’s output and input.
+In Chapter 1 we saw that a differential equation can describe the relationship
+between the input and output of a system. The form of the differential equation and its
+coefficients are a formulation or description of the system. Although the differential
+equation relates the system to its input and output, it is not a satisfying representation
+from a system perspective. Looking at Eq. (1.2), a general, nth-order, linear, time-
+invariant differential equation, we see t hat the system parameters, which are the
+coefficients, as well as the output,c(t), and the input,r(t), appear throughout the equation.
+We would prefer a mathematical representation such as that shown in
+Figure 2.1(a), where the input, output, and system are distinct and separate parts.
+Also, we would like to represent conveniently the interconnection of several sub-
+systems. For example, we would like to representcascaded interconnections, as shown
+FIGURE 2.1 a. Block diagram
+representation of a system; b.
+block diagram representation
+of an interconnection of
+subsystems
+SystemInput Output
+(  )
+Subsystem
+(  )
+SubsystemInput Subsystem Output
+a
+b
+r(t)
+r(t)
+c(t)
+c(t)
+Note:  The input, r(t), stands for reference input. 
+ The output, c(t), stands for controlled variable.
+34 Chapter 2 Modeling in the Frequency Domain
+--- p3 ---
+E1C02 11/03/2010 11:29:16 Page 35
+in Figure 2.1(b), where a mathematical function, called a transfer function, is inside
+each block, and block functions can easily be combined to yield Figure 2.1 ( a) for
+ease of analysis and design. This convenience cannot be obtained with the
+differential equation.
+2.2 Laplace Transform Review
+A system represented by a differential equation is difficult to model as a block
+diagram. Thus, we now lay the groundwork for the Laplace transform, with which we
+can represent the input, output, and system as separate entities. Further, their
+interrelationship will be simply algebraic. Let us first define the Laplace transform
+and then show how it simplifies the representation of physical systems (Nilsson, 1996).
+The Laplace transform is defined as
+L½ f ðtÞ/C138 ¼FðsÞ¼
+Z 1
+0/C0
+f ðtÞe/C0 st dt ð2:1Þ
+wheres ¼ s þ jv, a complex variable. Thus, knowingf(t) and that the integral in Eq. (2.1)
+exists, we can find a function,F(s), that is called the Laplace transformof f(t).1
+The notation for the lower limit means that even iff(t) is discontinuous att ¼ 0,
+we can start the integration prior to the discontinuity as long as the integral
+converges. Thus, we can find the Laplace transform of impulse functions. This
+property has distinct advantages when applying the Laplace transform to the
+solution of differential equations where the initial conditions are discontinuous
+at t ¼ 0. Using differential equations, we have to solve for the initial conditions after
+the discontinuity knowing the initial conditions before the discontinuity. Using the
+Laplace transform we need only know the initial conditions before the discontinuity.
+See Kailath (1980) for a more detailed discussion.
+The inverse Laplace transform, which allows us to find f(t) given F(s), is
+L/C0 1½FðsÞ/C138 ¼1
+2pj
+Z sþj1
+s/C0 j1
+FðsÞestds ¼ f ðtÞuðtÞ ð2:2Þ
+where
+uðtÞ¼ 1 t > 0
+¼ 0 t < 0
+is the unit step function. Multiplication of f(t)b y u(t) yields a time function that is
+zero for t < 0.
+Using Eq. (2.1), it is possible to derive a table relating f(t)t o F(s) for specific
+cases. Table 2.1 shows the results for a representative sample of functions. If we use
+the tables, we do not have to use Eq. (2.2), which requires complex integration, to
+find f(t) given F(s).
+1 The Laplace transform exists if the integral of Eq. (2.1) converges. The integral will converge ifR 1
+0/C0 jf ðtÞje/C0 s1 t dt < 1.I f jf ðtÞj < Mes2 t ; 0 < t < 1, the integral will converge if 1 > s1 > s2.W ec a l ls2
+the abscissa of convergence, and it is the smallest value ofs, where s ¼ s þ jv, for which the integral exists.
+2.2 Laplace Transform Review 35
+--- p4 ---
+E1C02 11/03/2010 11:29:17 Page 36
+In the following example we demonstrate the use of Eq. (2.1) to find the
+Laplace transform of a time function.
+Example 2.1
+Laplace Transform of a Time Function
+PROBLEM: Find the Laplace transform of f ðtÞ¼ Ae/C0 atuðtÞ.
+SOLUTION: Since the time function does not contain an impulse function, we can
+replace the lower limit of Eq. (2.1) with 0. Hence,
+FðsÞ¼
+Z 1
+0
+f ðtÞe/C0 st dt ¼
+Z 1
+0
+Ae/C0 ate/C0 st dt ¼ A
+Z 1
+0
+e/C0ð sþaÞt dt
+¼/C0 A
+s þ a e/C0ð sþaÞt
+/C12/C12/C12/C12
+1
+t¼0
+¼ A
+s þ a ð2:3Þ
+In addition to the Laplace transform table, Table 2.1, we can use Laplace
+transform theorems, listed in Table 2.2, to assist in transforming between f(t) and
+F(s). In the next example, we demonstrate the use of the Laplace transform
+theorems shown in Table 2.2 to find f(t) given F(s).
+Example 2.2
+Inverse Laplace Transform
+PROBLEM: Find the inverse Laplace transform of F1ðsÞ¼ 1=ðs þ 3Þ2.
+SOLUTION: For this example we make use of the frequency shift theorem, Item 4
+of Table 2.2, and the Laplace transform of f ðtÞ¼ tuðtÞ, Item 3 of Table 2.1. If the
+inverse transform of FðsÞ¼ 1=s2 is tu(t), the inverse transform of Fðs þ aÞ¼
+1=ðs þ aÞ2 is e/C0 attuðtÞ. Hence, f 1ðtÞ¼ e/C0 3ttuðtÞ.
+TABLE 2.1 Laplace transform table
+Item no. f(t) F(s)
+1. d(t)1
+2. u(t) 1
+s
+3. tu(t) 1
+s2
+4. tnuðtÞ n!
+sn þ 1
+5. e/C0 atuðtÞ 1
+s þ a
+6. sin vtuðtÞ v
+s2 þ v2
+7. cos vtuðtÞ s
+s2 þ v2
+36 Chapter 2 Modeling in the Frequency Domain
+--- p5 ---
+E1C02 11/03/2010 11:29:18 Page 37
+Partial-Fraction Expansion
+To find the inverse Laplace transform of a complicated function, we can convert the
+function to a sum of simpler terms for which we know the Laplace transform of each
+term. The result is called a partial-fraction expansion .I f F1ðsÞ¼ NðsÞ=DðsÞ, where
+the order of N(s) is less than the order of D(s), then a partial-fraction expansion can
+be made. If the order of N(s) is greater than or equal to the order of D(s), then N(s)
+must be divided by D(s) successively until the result has a remainder whose
+numerator is of order less than its denominator. For example, if
+F1ðsÞ¼ s3 þ 2s2 þ 6s þ 7
+s2 þ s þ 5 ð2:4Þ
+we must perform the indicated division until we obtain a remainder whose numera-
+tor is of order less than its denominator. Hence,
+F1ðsÞ¼ s þ 1 þ 2
+s2 þ s þ 5 ð2:5Þ
+Taking the inverse Laplace transform, using Item 1 of Table 2.1, along with the
+differentiation theorem (Item 7) and the linearity theorem (Item 3 of Table 2.2), we obtain
+f 1ðtÞ¼ ddðtÞ
+dt þ dðtÞþ L/C0 1 2
+s2 þ s þ 5
+/C20/C21
+ð2:6Þ
+Using partial-fraction expansion, we will be able to expand functions like FðsÞ¼
+2=ðs2 þ s þ 5Þ into a sum of terms and then find the inverse Laplace transform for
+each term. We will now consider three cases and show for each case how anF(s) can be
+expanded into partial fractions.
+TABLE 2.2 Laplace transform theorems
+Item no. Theorem Name
+1. L½ f ðtÞ/C138 ¼FðsÞ¼ R 1
+0/C0 f ðtÞe/C0 st dt Definition
+2. L½kf ðtÞ/C138 ¼ kFðsÞ Linearity theorem
+3. L½ f 1ðtÞþ f 2ðtÞ/C138 ¼F1ðsÞþ F2ðsÞ Linearity theorem
+4. L½e/C0 at f ðtÞ/C138 ¼ Fðs þ aÞ Frequency shift theorem
+5. L½ f ðt /C0 TÞ/C138 ¼ e/C0 sT FðsÞ Time shift theorem
+6. L½ f ðatÞ/C138 ¼ 1
+a F s
+a
+/C16/C17
+Scaling theorem
+7. L df
+dt
+/C20/C21
+¼ sFðsÞ/C0 f ð0/C0Þ Differentiation theorem
+8. L d2f
+dt2
+"#
+¼ s2FðsÞ/C0 sf ð0/C0Þ /C0 f 0ð0/C0Þ Differentiation theorem
+9. L dnf
+dtn
+/C20/C21
+¼ snFðsÞ/C0
+Xn
+k¼1
+sn/C0 kf k/C0 1ð0/C0Þ Differentiation theorem
+10. L
+R t
+0/C0 f ðtÞdt
+/C2/C3
+¼ FðsÞ
+s
+Integration theorem
+11. f ð1Þ ¼ lim
+s!0
+sFðsÞ Final value theorem1
+12. f ð0þÞ ¼ lim
+s!1
+sFðsÞ Initial value theorem2
+1For this theorem to yield correct finite results, all roots of the denominator ofF(s) must have negative real
+parts, and no more than one can be at the origin.
+2For this theorem to be valid, f(t) must be continuous or have a step discontinuity at t ¼ 0 (that is, no
+impulses or their derivatives at t ¼ 0).
+2.2 Laplace Transform Review 37
+--- p6 ---
+E1C02 11/03/2010 11:29:18 Page 38
+Case 1. Roots of the Denominator of F(s) Are Real and Distinct An example of an
+F(s) with real and distinct roots in the denominator is
+FðsÞ¼ 2
+ðs þ 1Þðs þ 2Þ ð2:7Þ
+The roots of the denominator are distinct, since each factor is raised only to unity
+power. We can write the partial-fraction expansion as a sum of terms where each
+factor of the original denominator forms the denominator of each term, and
+constants, called residues, form the numerators. Hence,
+FðsÞ¼ 2
+ðs þ 1Þðs þ 2Þ ¼ K1
+ðs þ 1Þ þ K2
+ðs þ 2Þ ð2:8Þ
+To find K1, we first multiply Eq. (2.8) by ðs þ 1Þ, which isolates K1. Thus,
+2
+ðs þ 2Þ ¼ K1 þ ðs þ 1ÞK2
+ðs þ 2Þ ð2:9Þ
+Letting s approach /C0 1 eliminates the last term and yieldsK1 ¼ 2. Similarly,K2 can be
+found by multiplying Eq. (2.8) byðs þ 2Þ a n dt h e nl e t t i n gs approach/C0 2; hence,K2 ¼/C0 2.
+Each component part of Eq. (2.8) is an F(s) in Table 2.1. Hence,f(t) is the sum
+of the inverse Laplace transform of each term, or
+f ðtÞ¼ð 2e/C0 t /C0 2e/C0 2tÞuðtÞð 2:10Þ
+In general, then, given anF(s) whose denominator has real and distinct roots, a
+partial-fraction expansion,
+FðsÞ¼ NðsÞ
+DðsÞ ¼ NðsÞ
+ðs þ p1Þðs þ p2Þ/C1/C1/C1ðs þ pmÞ/C1/C1/C1ðs þ pnÞ
+¼ K1
+ðs þ p1Þ þ K2
+ðs þ p2Þ þ/C1/C1/C1þKm
+ðs þ pmÞ þ/C1/C1/C1þKn
+ðs þ pnÞ ð2:11Þ
+can be made if the order of N(s) is less than the order of D(s). To evaluate each
+residue, Ki, we multiply Eq. (2.11) by the denominator of the corresponding partial
+fraction. Thus, if we want to find Km, we multiply Eq. (2.11) by ðs þ pmÞ and get
+ðs þ pmÞFðsÞ¼ ðs þ pmÞNðsÞ
+ðs þ p1Þðs þ p2Þ/C1/C1/C1ðs þ pmÞ/C1/C1/C1ðs þ pnÞ
+¼ð s þ pmÞ K1
+ðs þ p1Þ þð s þ pmÞ K2
+ðs þ p2Þ þ/C1/C1/C1þKm þ/C1/C1/C1
+þð s þ pmÞ Kn
+ðs þ pnÞ ð2:12Þ
+If we let s approach /C0 pm, all terms on the right-hand side of Eq. (2.12) go to zero
+except the term Km, leaving
+ðs þ pmÞNðsÞ
+ðs þ p1Þðs þ p2Þ/C1/C1/C1ðs þ pmÞ/C1/C1/C1ðs þ pnÞ
+/C12/C12/C12/C12
+s!/C0 pm
+¼ Km ð2:13Þ
+The following example demonstrates the use of the partial-fraction expansion
+to solve a differential equation. We will see that the Laplace transform reduces the
+task of finding the solution to simple algebra.
+38 Chapter 2 Modeling in the Frequency Domain
+--- p7 ---
+E1C02 11/03/2010 11:29:19 Page 39
+Example 2.3
+Laplace Transform Solution of a Differential Equation
+PROBLEM: Given the following differential equation, solve for y(t) if all initial
+conditions are zero. Use the Laplace transform.
+d2y
+dt2 þ 12 dy
+dt þ 32y ¼ 32uðtÞð 2:14Þ
+SOLUTION: Substitute the corresponding F(s) for each term in Eq. (2.14), using
+Item 2 in Table 2.1, Items 7 and 8 in Table 2.2, and the initial conditions ofy(t)a n d
+dy(t)=dt given by yð0/C0Þ ¼ 0 and _yð0/C0Þ ¼ 0, respectively. Hence, the Laplace
+transform of Eq. (2.14) is
+s2YðsÞþ 12sYðsÞþ 32YðsÞ¼ 32
+s ð2:15Þ
+Solving for the response, Y(s), yields
+YðsÞ¼ 32
+sðs2 þ 12s þ 32Þ ¼ 32
+sðs þ 4Þðs þ 8Þ ð2:16Þ
+To solve fory(t), we notice that Eq. (2.16) does not match any of the terms in Table
+2.1. Thus, we form the partial-fraction expansion of the right-hand term and match
+each of the resulting terms with F(s) in Table 2.1. Therefore,
+YðsÞ¼ 32
+sðs þ 4Þðs þ 8Þ ¼ K1
+s þ K2
+ðs þ 4Þ þ K3
+ðs þ 8Þ ð2:17Þ
+where, from Eq. (2.13),
+K1 ¼ 32
+ðs þ 4Þðs þ 8Þ
+/C12/C12/C12/C12
+s!0
+¼ 1 ð2:18aÞ
+K2 ¼ 32
+sðs þ 8Þ
+/C12/C12/C12/C12
+s!/C0 4
+¼/C0 2 ð2:18bÞ
+K3 ¼ 32
+sðs þ 4Þ
+/C12/C12/C12/C12
+s!/C0 8
+¼ 1 ð2:18cÞ
+Hence,
+YðsÞ¼ 1
+s /C0 2
+ðs þ 4Þ þ 1
+ðs þ 8Þ ð2:19Þ
+Since each of the three component parts of Eq. (2.19) is represented as an
+F(s) in Table 2.1, y(t) is the sum of the inverse Laplace transforms of each term.
+Hence,
+yðtÞ¼ð 1 /C0 2e/C0 4t þ e/C0 8tÞuðtÞð 2:20Þ
+2.2 Laplace Transform Review 39
+--- p8 ---
+E1C02 11/03/2010 11:29:19 Page 40
+Students who are using MATLAB should now run ch2p1 through ch2p8
+in Appendix B. This is your ﬁrst MATLAB exercise. You will learn how
+to use MATLAB to (1) represent polynomials, (2) ﬁnd roots of poly-
+nomials, (3) multiply polynomials, and (4) ﬁnd partial-fraction
+expansions. Finally, Example 2.3 will be solved using MATLAB.
+The u(t) in Eq. (2.20) shows that the response is zero until t ¼ 0. Unless
+otherwise specified, all inputs to systems in the text will not start until t ¼ 0. Thus,
+output responses will also be zero until t ¼ 0. For convenience, we will leave off the
+u(t) notation from now on. Accordingly, we write the output response as
+yðtÞ¼ 1 /C0 2e/C0 4t þ e/C0 8t ð2:21Þ
+Case 2. Roots of the Denominator of F(s) Are Real and Repeated An example of
+an F(s) with real and repeated roots in the denominator is
+FðsÞ¼ 2
+ðs þ 1Þðs þ 2Þ2 ð2:22Þ
+The roots of ðs þ 2Þ2 in the denominator are repeated, since the factor is raised to an
+integer power higher than 1. In this case, the denominator root at /C0 2i sa multiple
+root of multiplicity 2.
+We can write the partial-fraction expansion as a sum of terms, where each
+factor of the denominator forms the denominator of each term. In addition, each
+multiple root generates additional terms consisting of denominator factors of
+reduced multiplicity. For example, if
+FðsÞ¼ 2
+ðs þ 1Þðs þ 2Þ2 ¼ K1
+ðs þ 1Þ þ K2
+ðs þ 2Þ2 þ K3
+ðs þ 2Þ ð2:23Þ
+then K1 ¼ 2, which can be found as previously described. K2 can be isolated by
+multiplying Eq. (2.23) by ðs þ 2Þ2, yielding
+2
+s þ 1 ¼ð s þ 2Þ2 K1
+ðs þ 1Þ þ K2 þð s þ 2ÞK3 ð2:24Þ
+Letting s approach /C0 2; K2 ¼/C0 2. To findK3 we see that if we differentiate Eq. (2.24)
+with respect to s,
+/C0 2
+ðs þ 1Þ2 ¼ ðs þ 2Þs
+ðs þ 1Þ2 K1 þ K3 ð2:25Þ
+K3 is isolated and can be found if we let s approach /C0 2. Hence, K3 ¼/C0 2.
+Each component part of Eq. (2.23) is anF(s) in Table 2.1; hence,f(t) is the sum
+of the inverse Laplace transform of each term, or
+f ðtÞ¼ 2e/C0 t /C0 2te/C0 2t /C0 2e/C0 2t ð2:26Þ
+If the denominator root is of higher multiplicity than 2, successive differentiation
+would isolate each residue in the expansion of the multiple root.
+TryIt 2.1
+Use the following MATLAB
+and Control System Toolbox
+statement to form the linear,
+time-invariant (LTI) transfer
+function of Eq. (2.22).
+F = zpk([],[/C0 1 /C0 2 /C0 2],2 )
+TryIt 2.2
+Use the following MATLAB
+statements to help you get
+Eq. (2.26).
+numf = 2;
+denf = poly ([/C0 1 /C0 2 /C0 2]);
+[ k,p,k]= residue...
+(numf,denf)
+40 Chapter 2 Modeling in the Frequency Domain
+--- p9 ---
+E1C02 11/03/2010 11:29:19 Page 41
+In general, then, given anF(s) whose denominator has real and repeated roots,
+a partial-fraction expansion,
+FðsÞ¼ NðsÞ
+DðsÞ
+¼ NðsÞ
+ðs þ p1Þrðs þ p2Þ/C1/C1/C1ðs þ pnÞ
+¼ K1
+ðs þ p1Þr þ K2
+ðs þ p1Þr/C0 1 þ/C1/C1/C1þKr
+ðs þ p1Þ
+þ Krþ1
+ðs þ p2Þ þ/C1/C1/C1þKn
+ðs þ pnÞ ð2:27Þ
+can be made if the order ofN(s) is less than the order ofD(s) and the repeated roots
+are of multiplicityr at /C0 p1. To findK1 through Kr for the roots of multiplicity greater
+than unity, first multiply Eq. (2.27) by ðs þ p1Þr getting F1ðsÞ, which is
+F1ðsÞ¼ð s þ p1ÞrFðsÞ
+¼ ðs þ p1ÞrNðsÞ
+ðs þ p1Þrðs þ p2Þ/C1/C1/C1ðs þ pnÞ
+¼ K1 þð s þ p1ÞK2 þð s þ p1Þ2K3 þ/C1/C1/C1þðs þ p1Þr/C0 1Kr
+þ Krþ1ðs þ p1Þr
+ðs þ p2Þ þ/C1/C1/C1þKnðs þ p1Þr
+ðs þ pnÞ ð2:28Þ
+Immediately, we can solve forK1 if we let s approach /C0 p1. We can solve forK2 if we
+differentiate Eq. (2.28) with respect to s and then let s approach /C0 p1. Subsequent
+differentiation will allow us to find K3 through Kr. The general expression for K1
+through Kr for the multiple roots is
+Ki ¼ 1
+ði /C0 1Þ!
+di/C0 1F1ðsÞ
+dsi/C0 1
+/C12/C12/C12/C12
+s!/C0 p1
+i ¼ 1; 2; ... ; r; 0! ¼ 1 ð2:29Þ
+Case 3. Roots of the Denominator of F(s) Are Complex or Imaginary An example
+of F(s) with complex roots in the denominator is
+FðsÞ¼ 3
+sðs2 þ 2s þ 5Þ ð2:30Þ
+This function can be expanded in the following form:
+3
+sðs2 þ 2s þ 5Þ ¼ K1
+s þ K2s þ K3
+s2 þ 2s þ 5 ð2:31Þ
+K1 is found in the usual way to be 3
+5. K2 and K3 can be found by first multiplying
+Eq. (2.31) by the lowest common denominator, sðs2 þ 2s þ 5Þ, and clearing the
+fractions. After simplification with K1 ¼ 3
+5, we obtain
+3 ¼ K2 þ 3
+5
+/C18/C19
+s2 þ K3 þ 6
+5
+/C18/C19
+s þ 3 ð2:32Þ
+TryIt 2.3
+Use the following MATLAB
+and Control System Toolbox
+statement to form the LTI
+transfer function of Eq. (2.30).
+F=t f([3] , [1250 ] )
+2.2 Laplace Transform Review 41
+--- p10 ---
+E1C02 11/03/2010 11:29:20 Page 42
+Balancing coefficients, K2 þ 3
+5
+/C0/C1
+¼ 0 and K3 þ 6
+5
+/C0/C1
+¼ 0. Hence K2 ¼/C0 3
+5 and K3 ¼
+/C0 6
+5. Thus,
+FðsÞ¼ 3
+sðs2 þ 2s þ 5Þ ¼ 3=5
+s /C0 3
+5
+s þ 2
+s2 þ 2s þ 5 ð2:33Þ
+The last term can be shown to be the sum of the Laplace transforms of an
+exponentially damped sine and cosine. Using Item 7 in Table 2.1 and Items 2 and 4 in
+Table 2.2, we get
+L½Ae/C0 atcos vt/C138¼ Aðs þ aÞ
+ðs þ aÞ2 þ v2
+ð2:34Þ
+Similarly,
+L½Be/C0 atsin vt/C138¼ Bv
+ðs þ aÞ2 þ v2
+ð2:35Þ
+Adding Eqs. (2.34) and (2.35), we get
+L½Ae/C0 atcos vt þ Be/C0 atsin vt/C138¼Aðs þ aÞþ Bv
+ðs þ aÞ2 þ v2
+ð2:36Þ
+We now convert the last term of Eq. (2.33) to the form suggested by Eq. (2.36)
+by completing the squares in the denominator and adjusting terms in the numerator
+without changing its value. Hence,
+FðsÞ¼ 3=5
+s /C0 3
+5
+ðs þ 1Þþð 1=2Þð2Þ
+ðs þ 1Þ2 þ 22 ð2:37Þ
+Comparing Eq. (2.37) to Table 2.1 and Eq. (2.36), we find
+f ðtÞ¼ 3
+5 /C0 3
+5 e/C0 t cos 2t þ 1
+2 sin 2t
+/C18/C19
+ð2:38Þ
+In order to visualize the solution, an alternate form of f(t), obtained by
+trigonometric identities, is preferable. Using the amplitudes of the cos and sin
+terms, we factor out
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+12 þð 1=2Þ2
+q
+from the term in parentheses and obtain
+f ðtÞ¼ 3
+5 /C0 3
+5
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+12 þð 1=2Þ2
+q
+e/C0 t 1ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+12 þð 1=2Þ2
+q cos 2t þ 1=2ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+12 þð 1=2Þ2
+q sin 2t
+0
+B@
+1
+CA ð2:39Þ
+Letting 1=
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+12 þð 1=2Þ2
+q
+¼ cos f and ð1=2Þ=
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+12 þð 1=2Þ2
+q
+¼ sin f,
+f ðtÞ¼ 3
+5 /C0 3
+5
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+12 þð 1=2Þ2
+q
+e/C0 tðcos f cos 2t þ sin f sin 2tÞð 2:40Þ
+or
+f ðtÞ¼ 0:6 /C0 0:671e/C0 tcosð2t /C0 fÞð 2:41Þ
+TryIt 2.4
+Use the following MATLAB
+and Symbolic Math Toolbox
+statements to get Eq. (2.38)
+from Eq. (2.30).
+syms s
+f = ilaplace...
+(3/(s *(s^2+2 *s+5 )));
+pretty(f)
+42 Chapter 2 Modeling in the Frequency Domain
+--- p11 ---
+E1C02 11/03/2010 11:29:21 Page 43
+where f ¼ arctan 0:5 ¼ 26:57/C14. Thus, f(t) is a constant plus an exponentially damped
+sinusoid.
+In general, then, given an F(s) whose denominator has complex or purely
+imaginary roots, a partial-fraction expansion,
+FðsÞ¼ NðsÞ
+DðsÞ ¼ NðsÞ
+ðs þ p1Þðs2 þ as þ bÞ/C1/C1/C1
+¼ K1
+ðs þ p1Þ þ ðK2s þ K3Þ
+ðs2 þ as þ bÞ þ/C1/C1/C1 ð2:42Þ
+can be made if the order of N(s) is less than the order of D(s) p1 is real, and ðs2 þ
+as þ bÞ has complex or purely imaginary roots. The complex or imaginary roots are
+expanded with ðK2s þ K3Þ terms in the numerator rather than just simply Ki,a si n
+the case of real roots. The Ki’s in Eq. (2.42) are found through balancing the
+coefficients of the equation after clearing fractions. After completing the squares on
+ðs2 þ as þ bÞ and adjusting the numerator, ðK2s þ K3Þ=ðs2 þ as þ bÞ can be put into
+the form shown on the right-hand side of Eq. (2.36).
+Finally, the case of purely imaginary roots arises if a ¼ 0 in Eq. (2.42). The
+calculations are the same.
+Another method that follows the technique used for the partial-fraction
+expansion of F(s) with real roots in the denominator can be used for complex
+and imaginary roots. However, the residues of the complex and imaginary roots are
+themselves complex conjugates. Then, after taking the inverse Laplace transform,
+the resulting terms can be identified as
+eju þ e/C0 ju
+2 ¼ cos u ð2:43Þ
+and
+eju /C0 e/C0 ju
+2j ¼ sin u ð2:44Þ
+For example, the previous F(s) can also be expanded in partial fractions as
+FðsÞ¼ 3
+sðs2 þ 2s þ 5Þ ¼ 3
+sðs þ 1 þ j2Þðs þ 1 /C0 j2Þ
+¼ K1
+s þ K2
+s þ 1 þ j2 þ K3
+s þ 1 /C0 j2 ð2:45Þ
+Finding K2,
+K2 ¼ 3
+sðs þ 1 /C0 j2Þ
+/C12/C12/C12/C12
+s!/C0 1/C0 j2
+¼/C0 3
+20 ð2 þ j1Þð 2:46Þ
+Similarly, K3 is found to be the complex conjugate of K2,a n d K1 is found as
+previously described. Hence,
+FðsÞ¼ 3=5
+s /C0 3
+20
+2 þ j1
+s þ 1 þ j2 þ 2 /C0 j1
+s þ 1 /C0 j2
+/C18/C19
+ð2:47Þ
+from which
+f ðtÞ¼ 3
+5 /C0 3
+20 ð2 þ j1Þe/C0ð 1þj2Þt þð 2 /C0 j1Þe/C0ð 1/C0 j2Þt
+hi
+¼ 3
+5 /C0 3
+20 e/C0 t 4 ej2t þ e/C0 j2t
+2
+/C18/C19
+þ 2 ej2t þ e/C0 j2t
+2j
+/C18/C19/C20/C21
+ð2:48Þ
+TryIt 2.5
+Use the following MATLAB
+statements to help you get
+Eq. (2.47).
+numf = 3
+denf = [1250 ]
+[k,p,k] = residue...
+(numf,denf)
+2.2 Laplace Transform Review 43
+--- p12 ---
+E1C02 11/03/2010 11:29:21 Page 44
+Using Eqs. (2.43) and (2.44), we get
+f ðtÞ¼ 3
+5 /C0 3
+5 e/C0 t cos 2t þ 1
+2 sin 2t
+/C18/C19
+¼ 0:6 /C0 0:671e/C0 tcosð2t /C0 fÞð 2:49Þ
+where f ¼ arctan 0:5 ¼ 26:57/C14.
+Students who are performing the MATLAB exercises and want to
+explore the added capability of MATLAB’ s Symbolic Math Toolbox
+should now run ch2sp1 and ch2sp2 in Appendix F at www.wiley.com/
+college/nise. You will learn how to construct symbolic objects and
+then ﬁnd the inverse Laplace and Laplace transforms of frequency
+and time functions, respectively. The examples in Case 2 and Case 3
+in this section will be solved using the Symbolic Math Toolbox.
+Skill-Assessment Exercise 2.1
+PROBLEM: Find the Laplace transform of f ðtÞ¼ te/C0 5t.
+ANSWER: FðsÞ¼ 1=ðs þ 5Þ2
+The complete solution is at www.wiley.com/college/nise.
+Skill-Assessment Exercise 2.2
+PROBLEM: Find the inverse Laplace transform of FðsÞ¼ 10=½sðs þ 2Þðs þ 3Þ2/C138.
+ANSWER: f ðtÞ¼ 5
+9 /C0 5e/C0 2t þ 10
+3 te/C0 3t þ 40
+9 e/C0 3t
+The complete solution is at www.wiley.com/college/nise.
+2.3 The Transfer Function
+In the previous section we defined the Laplace transform and its inverse. We presented
+the idea of the partial-fraction expansion and applied the concepts to the solution of
+differential equations. We are now ready to formulate the system representation
+shown in Figure 2.1 by establishing a viable definition for a function that algebraically
+relates a system’s output to its input. This function will allow separation of the input,
+system, and output into three separate and distinct parts, unlike the differential
+equation. The function will also allow us to algebraically combine mathematical
+representations of subsystems to yield a total system representation.
+Let us begin by writing a general nth-order, linear, time-invariant differential
+equation,
+an
+dncðtÞ
+dtn þ an/C0 1
+dn/C0 1cðtÞ
+dtn/C0 1 þ/C1/C1/C1þa0cðtÞ¼ bm
+dmrðtÞ
+dtm þ bm/C0 1
+dm/C0 1rðtÞ
+dtm/C0 1 þ/C1/C1/C1þb0rðtÞ
+ð2:50Þ
+44 Chapter 2 Modeling in the Frequency Domain
+--- p13 ---
+E1C02 11/03/2010 11:29:21 Page 45
+where c(t) is the output, r(t) is the input, and the ai’s, bi’s, and the form of the
+differential equation represent the system. Taking the Laplace transform of both sides,
+ansnCðsÞþ an/C0 1sn/C0 1CðsÞþ/C1/C1/C1þa0CðsÞþ initial condition
+terms involving cðtÞ
+¼ bmsmRðsÞþ bm/C0 1sm/C0 1RðsÞþ/C1/C1/C1þb0RðsÞþ initial condition
+terms involving rðtÞ ð2:51Þ
+Equation (2.51) is a purely algebraic expression. If we assume that all initial
+conditions are zero , Eq. (2.51) reduces to
+ðansn þ an/C0 1sn/C0 1 þ/C1/C1/C1þa0ÞCðsÞ¼ð bmsm þ bm/C0 1sm/C0 1 þ/C1/C1/C1þb0ÞRðsÞð 2:52Þ
+Now form the ratio of the output transform,C(s), divided by the input transform,R(s):
+CðsÞ
+RðsÞ ¼ GðsÞ¼ ðbmsm þ bm/C0 1sm/C0 1 þ/C1/C1/C1þb0Þ
+ðansn þ an/C0 1sn/C0 1 þ/C1/C1/C1þa0Þ ð2:53Þ
+Notice that Eq. (2.53) separates the output,C(s), the input, R(s), and the system, the
+ratio of polynomials ins on the right. We call this ratio,G(s), the transfer function and
+evaluate it with zero initial conditions .
+The transfer function can be represented as a block diagram, as
+shown in Figure 2.2, with the input on the left, the output on the right, and
+the system transfer function inside the block. Notice that the denomina-
+tor of the transfer function is identical to the characteristic polynomial of
+the differential equation. Also, we can find the output,C(s)b yu s i n g
+CðsÞ¼ RðsÞGðsÞð 2:54Þ
+Let us apply the concept of a transfer function to an example and then use the result to
+find the response of the system.
+Example 2.4
+Transfer Function for a Differential Equation
+PROBLEM: Find the transfer function represented by
+dcðtÞ
+dt þ 2cðtÞ¼ rðtÞð 2:55Þ
+SOLUTION: Taking the Laplace transform of both sides, assuming zero initial
+conditions, we have
+sCðsÞþ 2CðsÞ¼ RðsÞð 2:56Þ
+The transfer function, G(s), is
+GðsÞ¼ CðsÞ
+RðsÞ ¼ 1
+s þ 2 ð2:57Þ
+C(s)R(s) (bmsm + bm–1sm–1 + . . . + b0)
+(ansn + an–1sn–1 + . . . + a0)
+FIGURE 2.2 Block diagram of a transfer
+function
+2.3 The Transfer Function 45
+--- p14 ---
+E1C02 11/03/2010 11:29:22 Page 46
+Students who are using MATLAB should now run ch2p9 through ch2p12
+in Appendix B. You will learn how to use MATLAB to create transfer
+functions with numerators and denominators in polynomial or fac-
+tored form. You will also learn how to convert between polynomial
+and factored forms. Finally, you will learn how to use MATLAB to
+plot time functions.
+Students who are performing the MATLAB exercises and want to
+explore the added capability of MATLAB’ s Symbolic Math Toolbox
+should now run ch2sp3 in Appendix F at www.wiley.com/college/
+nise. You will learn how to use the Symbolic Math Toolbox to
+simplify the input of complicated transfer functions as well as
+improve readability. You will learn how to enter a symbolic trans-
+fer function and convert it to a linear,time-invariant(LTI)
+object as presented in Appendix B, ch2p9.
+Example 2.5
+System Response from the Transfer Function
+PROBLEM: Use the result of Example 2.4 to find the response, c(t) to an input,
+rðtÞ¼ uðtÞ, a unit step, assuming zero initial conditions.
+SOLUTION: To solve the problem, we use Eq. (2.54), where GðsÞ¼ 1=ðs þ 2Þ as
+found in Example 2.4. SincerðtÞ¼ uðtÞ; RðsÞ¼ 1=s, from Table 2.1. Since the initial
+conditions are zero,
+CðsÞ¼ RðsÞGðsÞ¼ 1
+sðs þ 2Þ ð2:58Þ
+Expanding by partial fractions, we get
+CðsÞ¼ 1=2
+s /C0 1=2
+s þ 2 ð2:59Þ
+Finally, taking the inverse Laplace transform of each term yields
+cðtÞ¼ 1
+2 /C0 1
+2 e/C0 2t ð2:60Þ
+Skill-Assessment Exercise 2.3
+PROBLEM: Find the transfer function, GðsÞ¼ CðsÞ=RðsÞ, corresponding to the
+differential equation d3c
+dt3 þ 3 d2c
+dt2 þ 7 dc
+dt þ 5c ¼ d2r
+dt2 þ 4 dr
+dt þ 3r.
+ANSWER: GðsÞ¼ CðsÞ
+RðsÞ ¼ s2 þ 4s þ 3
+s3 þ 3s2 þ 7s þ 5
+The complete solution is at www.wiley.com/college/nise.
+TryIt 2.6
+Use the following MATLAB
+and Symbolic Math Toolbox
+statements to help you get
+Eq. (2.60).
+syms s
+C=1 /(s *(s+2))
+C = ilaplace (C)
+TryIt 2.7
+Use the following MATLAB
+statements to plot Eq. (2.60)
+for t from 0 to 1 sat intervals of
+0.01 s.
+t = 0:0.01:1;
+plot...
+(t,(1/2 -1/2*exp(-2* t )))
+46 Chapter 2 Modeling in the Frequency Domain
+--- p15 ---
+E1C02 11/03/2010 11:29:22 Page 47
+Skill-Assessment Exercise 2.4
+PROBLEM: Find the differential equation corresponding to the transfer function,
+GðsÞ¼ 2s þ 1
+s2 þ 6s þ 2
+ANSWER:
+d2c
+dt2 þ 6 dc
+dt þ 2c ¼ 2 dr
+dt þ r
+The complete solution is at www.wiley.com/college/nise.
+Skill-Assessment Exercise 2.5
+PROBLEM: Find the ramp response for a system whose transfer function is
+GðsÞ¼ s
+ðs þ 4Þðs þ 8Þ
+ANSWER: cðtÞ¼ 1
+32 /C0 1
+16 e/C0 4t þ 1
+32 e/C0 8t
+The complete solution is at www.wiley.com/college/nise.
+In general, a physical system that can be represented by a linear, time-invariant
+differential equation can be modeled as a transfer function. The rest of this chapter will
+bedevotedtothetaskofmodelingindividualsubsystems.Wewilllearnhowtorepresent
+electrical networks, translational mechanical systems, rotational mechanical systems,
+and electromechanical systems as transfer functions. As the need arises, the reader can
+consult the Bibliography at the end of the chapter for discussions of other types of
+systems, such as pneumatic, hydraulic, and heat-transfer systems (Cannon, 1967).
+2.4 Electrical Network Transfer Functions
+In this section, we formally apply the transfer function to the mathematical modeling
+of electric circuits including passive networks and operational amplifier circuits.
+Subsequent sections cover mechanical and electromechanical systems.
+Equivalent circuits for the electric networks that we work with first consist of
+three passive linear components: resistors, capacitors, and inductors. 2 Table 2.3
+summarizes the components and the relationships between voltage and current and
+between voltage and charge under zero initial conditions.
+We now combine electrical components into circuits, decide on the input and
+output, and find the transfer function. Our guiding principles are Kirchhoff’s laws.
+We sum voltages around loops or sum currents at nodes, depending on which
+technique involves the least effort in algebraic manipulation, and then equate the
+result to zero. From these relationships we can write the differential equations for
+the circuit. Then we can take the Laplace transforms of the differential equations
+and finally solve for the transfer function.
+2 Passive means that there is no internal source of energy.
+2.4 Electrical Network Transfer Functions 47
+--- p16 ---
+E1C02 11/03/2010 11:29:23 Page 48
+Simple Circuits via Mesh Analysis
+Transfer functions can be obtained using Kirchhoff’s voltage law and summing
+voltages around loops or meshes. 3 We call this method loop or mesh analysis and
+demonstrate it in the following example.
+Example 2.6
+Transfer Function—Single Loop via the Differential Equation
+PROBLEM: Find the transfer function relating the capacitor voltage, VCðsÞ,t o
+the input voltage, V(s) in Figure 2.3.
+SOLUTION: In any problem, the designer must first decide what the input and
+output should be. In this network, several variables could have been chosen to be
+the output—for example, the inductor voltage, the capacitor voltage, the resistor
+voltage, or the current. The problem statement, however, is clear in this case: We
+are to treat the capacitor voltage as the output and the applied voltage as the input.
+Summing the voltages around the loop, assuming zero initial conditions,
+yields the integro-differential equation for this network as
+L diðtÞ
+dt þ RiðtÞþ 1
+C
+Z t
+0
+iðtÞdt ¼ vðtÞð 2:61Þ
+Changing variables from current to charge using iðtÞ¼ dqðtÞ=dt yields
+L d2qðtÞ
+dt2 þ R dqðtÞ
+dt þ 1
+C qðtÞ¼ vðtÞð 2:62Þ
+From the voltage-charge relationship for a capacitor in Table 2.3,
+qðtÞ¼ CvCðtÞð 2:63Þ
+Substituting Eq. (2.63) into Eq. (2.62) yields
+LC d2vCðtÞ
+dt2 þ RC dvCðtÞ
+dt þ vCðtÞ¼ vðtÞð 2:64Þ
+3 A particular loop that resembles the spaces in a screen or fence is called a mesh.
+RL
+–v(t)
+i(t)
+vC (t)C
++
++–
+FIGURE 2.3 RLC network
+TABLE 2.3 Voltage-current, voltage-charge, and impedance relationships for capacitors, resistors, and inductors
+Component V oltage-current Current-voltage V oltage-charge
+Impedance
+Z(s) ¼ V(s)=I(s)
+Admittance
+Y(s) ¼ I(s)=V(s)
+Capacitor
+vðtÞ¼ 1
+C
+Z 1
+0
+iðtÞdt iðtÞ¼ C dvðtÞ
+dt vðtÞ¼ 1
+C qðtÞ 1
+Cs
+Cs
+Resistor
+vðtÞ¼ RiðtÞ iðtÞ¼ 1
+R vðtÞ vðtÞ¼ R dqðtÞ
+dt R 1
+R ¼ G
+Inductor
+vðtÞ¼ L diðtÞ
+dt iðtÞ¼ 1
+L
+Z 1
+0
+vðtÞdt vðtÞ¼ L d2qðtÞ
+dt2 Ls 1
+Ls
+Note: The following set of symbols and units is used throughout this book:v(t) /C0 V (volts), i(t) /C0 A (amps), q(t) /C0 Q (coulombs), C /C0 F (farads),
+R /C0 V (ohms), G /C0 V (mhos), L /C0 H (henries).
+48 Chapter 2 Modeling in the Frequency Domain
+--- p17 ---
+E1C02 11/03/2010 11:29:24 Page 49
+Taking the Laplace transform assuming zero initial conditions, rearranging terms,
+and simplifying yields
+ðLCs2 þ RCs þ 1ÞVCðsÞ¼ VðsÞð 2:65Þ
+Solving for the transfer function, VCðsÞ=VðsÞ, we obtain
+VCðsÞ
+VðsÞ ¼ 1=LC
+s2 þ R
+L s þ 1
+LC
+ð2:66Þ
+as shown in Figure 2.4.
+Let us now develop a technique for simplifying the solution for future
+problems. First, take the Laplace transform of the equations in the voltage-current
+column of Table 2.3 assuming zero initial conditions.
+For the capacitor,
+VðsÞ¼ 1
+Cs IðsÞ ð2:67Þ
+For the resistor,
+VðsÞ¼ RIðsÞð 2:68Þ
+For the inductor,
+VðsÞ¼ LsIðsÞð 2:69Þ
+Now define the following transfer function:
+VðsÞ
+IðsÞ ¼ ZðsÞ ð2:70Þ
+Notice that this function is similar to the definition of resistance, that is, the ratio of
+voltage to current. But, unlike resistance, this function is applicable to capacitors and
+inductors and carries information on the dynamic behavior of the component, since it
+represents an equivalent differential equation. We call this particular transfer function
+impedance. The impedance for each of the electrical elements is shown in Table 2.3.
+Let us now demonstrate how the concept of impedance simplifies the solution
+for the transfer function. The Laplace transform of Eq. (2.61), assuming zero initial
+conditions, is
+Ls þ R þ 1
+Cs
+/C18/C19
+IðsÞ¼ VðsÞð 2:71Þ
+Notice that Eq. (2.71), which is in the form
+½Sum of impedances/C138IðsÞ¼½ Sum of applied voltages/C138ð 2:72Þ
+suggests the series circuit shown in Figure 2.5. Also notice that the circuit of
+Figure 2.5 could have been obtained immediately from the circuit of Figure 2.3
+simply by replacing each element with its impedance. We call this altered circuit
+the transformed circuit. Finally, notice that the transformed circuit leads imme-
+diately to Eq. (2.71) if we add impedances in series as we add resistors in series.
+Thus, rather than writing the differential equation first and then taking the
+1
+LCV(s) VC (s)
+s2 + R
+L s + 1
+LC
+FIGURE 2.4 Block diagram of
+series RLC electrical network
+RLs
+I(s)
+1
+CsV(s) +– –
+VC (s)
++
+FIGURE 2.5 Laplace-transformed
+network
+2.4 Electrical Network Transfer Functions 49
+--- p18 ---
+E1C02 11/03/2010 11:29:25 Page 50
+Laplace transform, we can draw the transformed circuit and obtain the Laplace
+transform of the differential equation simply by applying Kirchhoff’s voltage law to
+the transformed circuit. We summarize the steps as follows:
+1. Redraw the original network showing all time variables, such as v(t), i(t), and
+vCðtÞ, as Laplace transforms V(s), I(s), and VCðsÞ, respectively.
+2. Replace the component values with their impedance values. This replacement is
+similar to the case of dc circuits, where we represent resistors with their resistance
+values.
+We now redo Example 2.6 using the transform methods just described and bypass
+the writing of the differential equation.
+Example 2.7
+Transfer Function—Single Loop via Transform Methods
+PROBLEM: Repeat Example 2.6 using mesh analysis and transform methods
+without writing a differential equation.
+SOLUTION: Using Figure 2.5 and writing a mesh equation using the impedances as
+we would use resistor values in a purely resistive circuit, we obtain
+Ls þ R þ 1
+Cs
+/C18/C19
+IðsÞ¼ VðsÞð 2:73Þ
+Solving for I(s)/V(s),
+IðsÞ
+VðsÞ ¼ 1
+Ls þ R þ 1
+Cs
+ð2:74Þ
+But the voltage across the capacitor, VC ðsÞ, is the product of the current and the
+impedance of the capacitor. Thus,
+VCðsÞ¼ IðsÞ 1
+Cs ð2:75Þ
+Solving Eq. (2.75) for I(s), substituting I(s) into Eq. (2.74), and simplifying yields
+the same result as Eq. (2.66).
+Simple Circuits via Nodal Analysis
+Transfer functions also can be obtained using Kirchhoff’s current law and summing
+currents flowing from nodes. We call this method nodal analysis. We now demon-
+strate this principle by redoing Example 2.6 using Kirchhoff’s current law and the
+transform methods just described to bypass writing the differential equation.
+Example 2.8
+Transfer Function—Single Node via Transform Methods
+PROBLEM: Repeat Example 2.6 using nodal analysis and without writing a
+differential equation.
+50 Chapter 2 Modeling in the Frequency Domain
+--- p19 ---
+E1C02 11/03/2010 11:29:25 Page 51
+SOLUTION: The transfer function can be obtained by summing currents flowing out
+of the node whose voltage isVCðsÞ in Figure 2.5. We assume that currents leaving the
+node are positive and currents entering the node are negative. The currents consist of
+the current through the capacitor and the current flowing through the series resistor
+and inductor. From Eq. (2.70), each IðsÞ¼ VðsÞ=ZðsÞ. Hence,
+VCðsÞ
+I=Cs þ VCðsÞ/C0 VðsÞ
+R þ Ls ¼ 0 ð2:76Þ
+where VCðsÞ=ð1=CsÞ is the current flowing out of the node through the capacitor,
+and ½VCðsÞ/C0 VðsÞ/C138=ðR þ LsÞ is the current flowing out of the node through the
+series resistor and inductor. Solving Eq. (2.76) for the transfer function,VCðsÞ=VðsÞ,
+we arrive at the same result as Eq. (2.66).
+Simple Circuits via Voltage Division
+Example 2.6 can be solved directly by using voltage division on the transformed
+network. We now demonstrate this technique.
+Example 2.9
+Transfer Function—Single Loop via Voltage Division
+PROBLEM: Repeat Example 2.6 using voltage division and the transformed
+circuit.
+SOLUTION: The voltage across the capacitor is some proportion of the input
+voltage, namely the impedance of the capacitor divided by the sum of the
+impedances. Thus,
+VC ðsÞ¼ 1=Cs
+Ls þ R þ 1
+Cs
+/C18/C19 VðsÞð 2:77Þ
+Solving for the transfer function, VC ðsÞ=VðsÞ, yields the same result as Eq. (2.66).
+Review Examples 2.6 through 2.9. Which method do you think is easiest for
+this circuit?
+The previous example involves a simple, single-loop electrical network. Many
+electrical networks consist of multiple loops and nodes, and for these circuits we
+must write and solve simultaneous differential equations in order to find the transfer
+function, or solve for the output.
+Complex Circuits via Mesh Analysis
+To solve complex electrical networks—those with multiple loops and nodes—using
+mesh analysis, we can perform the following steps:
+1. Replace passive element values with their impedances.
+2. Replace all sources and time variables with their Laplace transform.
+3. Assume a transform current and a current direction in each mesh.
+2.4 Electrical Network Transfer Functions 51
+--- p20 ---
+E1C02 11/03/2010 11:29:25 Page 52
+4. Write Kirchhoff’s voltage law around each mesh.
+5. Solve the simultaneous equations for the output.
+6. Form the transfer function.
+Let us look at an example.
+Example 2.10
+Transfer Function—Multiple Loops
+PROBLEM: Given the network of Figure 2.6( a), find the transfer function,
+I2ðsÞ=VðsÞ.
+SOLUTION: The first step in the solution is to convert the network into Laplace
+transforms for impedances and circuit variables, assuming zero initial conditions.
+The result is shown in Figure 2.6(b). The circuit with which we are dealing requires
+two simultaneous equations to solve for the transfer function. These equations can
+be found by summing voltages around each mesh through which the assumed
+currents, I1ðsÞ and I2ðsÞ, flow. Around Mesh 1, where I1ðsÞ flows,
+R1I1ðsÞþ LsI1ðsÞ/C0 LsI2ðsÞ¼ VðsÞð 2:78Þ
+Around Mesh 2, where I2ðsÞ flows,
+LsI2ðsÞþ R2I2ðsÞþ 1
+Cs I2ðsÞ/C0 LsI1ðsÞ¼ 0 ð2:79Þ
+FIGURE 2.6 a. Two-loop
+electrical network;
+b. transformed two-loop
+electrical network;
+c. block diagram
+52 Chapter 2 Modeling in the Frequency Domain
+--- p21 ---
+E1C02 11/03/2010 11:29:26 Page 53
+Combining terms, Eqs. (2.78) and (2.79) become simultaneous equations in I1ðsÞ
+and I2ðsÞ:
+ðR1 þ LsÞI1ðsÞ/C0 LsI2ðsÞ¼ VðsÞð 2:80aÞ
+/C0 LsI1ðsÞþ Ls þ R2 þ 1
+Cs
+/C18/C19
+I2ðsÞ¼ 0 ð2:80bÞ
+We can use Cramer’s rule (or any other method for solving simultaneous
+equations) to solve Eq. (2.80) for I2ðsÞ.4 Hence,
+I2ðsÞ¼
+/C12/C12/C12/C12/C12
+ðR1 þ LsÞ VðsÞ
+/C0 Ls 0
+/C12/C12/C12/C12/C12
+D ¼ LsVðsÞ
+D ð2:81Þ
+where
+D ¼
+ðR1 þ LsÞ/C0 Ls
+/C0 Ls Ls þ R2 þ 1
+Cs
+/C18/C19
+/C12/C12/C12/C12/C12/C12/C12
+/C12/C12/C12/C12/C12/C12/C12
+Forming the transfer function, G(s), yields
+GðsÞ¼ I2ðsÞ
+VðsÞ ¼ Ls
+D ¼ LCs2
+ðR1 þ R2ÞLCs2 þð R1R2C þ LÞs þ R1
+ð2:82Þ
+as shown in Figure 2.6( c).
+We have succeeded in modeling a physical network as a transfer function: The
+network of Figure 2.6(a) is now modeled as the transfer function of Figure 2.6( c).
+Before leaving the example, we notice a pattern first illustrated by Eq. (2.72). The
+form that Eq. (2.80) take is
+Sum of
+impedances
+around Mesh 1
+2
+4
+3
+5I1ðsÞ/C0
+Sum of
+impedances
+common to the
+two meshes
+2
+6664
+3
+7775I2ðsÞ¼
+Sum of applied
+voltages around
+Mesh 1
+2
+4
+3
+5 ð2:83aÞ
+/C0
+Sum of
+impedances
+common to the
+two meshes
+2
+6664
+3
+7775I1ðsÞþ
+Sum of
+impedances
+around Mesh 2
+2
+4
+3
+5I2ðsÞ¼
+Sum of applied
+voltages around
+Mesh 2
+2
+4
+3
+5 ð2:83bÞ
+Recognizing the form will help us write such equations rapidly; for example, mechani-
+cal equations of motion (covered in Sections 2.5 and 2.6) have the same form.
+Students who are performing the MATLAB exercises and want to explore
+the added capability of MATLAB’s Symbolic Math Toolbox should now
+run ch2sp4 in Appendix F at www.wiley.com/college/nise, where
+Example 2.10 is solved. You will learn how to use the Symbolic
+Math Toolbox to solve simultaneous equations using Cramer’ s
+rule. Speciﬁcally, the Symbolic Math Toolbox will be used to solve
+for the transfer function in Eq. (2.82) using Eq. (2.80).
+4 See Appendix G (Section G.4) at www.wiley.com/college/nise for Cramer’s rule.
+2.4 Electrical Network Transfer Functions 53
+--- p22 ---
+E1C02 11/03/2010 11:29:26 Page 54
+Complex Circuits via Nodal Analysis
+Often, the easiest way to find the transfer function is to use nodal analysis rather than
+mesh analysis. The number of simultaneous differential equations that must be
+written is equal to the number of nodes whose voltage is unknown. In the previous
+example we wrote simultaneous mesh equations using Kirchhoff’s voltage law. For
+multiple nodes we use Kirchhoff’s current law and sum currents flowing from each
+node. Again, as a convention, currents flowing from the node are assumed to be
+positive, and currents flowing into the node are assumed to be negative.
+Before progressing to an example, let us first define admittance, Y(s), as the
+reciprocal of impedance, or
+YðsÞ¼ 1
+ZðsÞ ¼ IðsÞ
+VðsÞ ð2:84Þ
+When writing nodal equations, it can be more convenient to represent circuit
+elements by their admittance. Admittances for the basic electrical components
+are shown in Table 2.3. Let us look at an example.
+Example 2.11
+Transfer Function—Multiple Nodes
+PROBLEM: Find the transfer function, VCðsÞ=VðsÞ, for the circuit in Figure 2.6(b).
+Use nodal analysis.
+SOLUTION: For this problem, we sum currents at the nodes rather than sum
+voltages around the meshes. From Figure 2.6(b) the sum of currents flowing from
+the nodes marked VLðsÞ and VCðsÞ are, respectively,
+VLðsÞ/C0 VðsÞ
+R1
+þ VLðsÞ
+Ls þ VLðsÞ/C0 VCðsÞ
+R2
+¼ 0 ð2:85aÞ
+CsVCðsÞþ VCðsÞ/C0 VLðsÞ
+R2
+¼ 0 ð2:85bÞ
+Rearranging and expressing the resistances as conductances, 5 G1 ¼ 1=R1 and
+G2 ¼ 1=R2, we obtain,
+G1 þ G2 þ 1
+Ls
+/C18/C19
+VLðsÞ/C0 G2VCðsÞ¼ VðsÞG1 ð2:86aÞ
+/C0 G2VLðsÞþð G2 þ CsÞVCðsÞ¼ 0 ð2:86bÞ
+Solving for the transfer function, VCðsÞ=VðsÞ, yields
+VCðsÞ
+VðsÞ ¼
+G1G2
+C s
+ðG1 þ G2Þs2 þ G1G2L þ C
+LC s þ G2
+LC
+ð2:87Þ
+as shown in Figure 2.7.
+5 In general, admittance is complex. The real part is called conductance and the imaginary part is called
+susceptance. But when we take the reciprocal of resistance to obtain the admittance, a purely real quantity
+results. The reciprocal of resistance is called conductance.
+G1G2
+CV(s) VC(s)
+(G1 + G2)s2 + 
+G1G2L + C s + LC
+ G2
+LC
+s
+FIGURE 2.7 Block diagram of the network of
+Figure 2.6
+54 Chapter 2 Modeling in the Frequency Domain
+--- p23 ---
+E1C02 11/03/2010 11:29:27 Page 55
+Another way to write node equations is to replace voltage sources by
+current sources. A voltage source presents a constant voltage to any load;
+conversely, a current source delivers a co nstant current to any load. Practically,
+a current source can be constructed f rom a voltage source by placing a large
+resistance in series with the voltage s ource. Thus, variations in the load do not
+appreciably change the current, beca use the current is determined approxi-
+mately by the large series resistor and the voltage source. Theoretically, we rely
+on Norton’s theorem, which states that a voltage source, V(s), in series with an
+impedance, ZsðsÞ, can be replaced by a current source, IðsÞ¼ VðsÞ=ZsðsÞ,i n
+parallel with ZsðsÞ.
+In order to handle multiple-node electrical networks, we can perform the
+following steps:
+1. Replace passive element values with their admittances.
+2. Replace all sources and time variables with their Laplace transform.
+3. Replace transformed voltage sources with transformed current sources.
+4. Write Kirchhoff’s current law at each node.
+5. Solve the simultaneous equations for the output.
+6. Form the transfer function.
+Let us look at an example.
+Example 2.12
+Transfer Function—Multiple Nodes with Current Sources
+PROBLEM: For the network of Figure 2.6, find the transfer function,
+VCðsÞ=VðsÞ, using nodal analysis and a transformed circuit with current
+sources.
+SOLUTION: Convert all impedances to admittances and all voltage
+sources in series with an impedance to current sources in parallel with
+an admittance using Norton’s theorem.
+Redrawing Figure 2.6( b) to reflect the changes, we obtain Fig-
+ure 2.8, where G1 ¼ 1=R1; G2 ¼ 1=R2, and the node voltages—the
+voltages across the inductor and the capacitor—have been identified
+as VLðsÞ and VCðsÞ, respectively. Using the general relationship,
+IðsÞ¼ YðsÞVðsÞ, and summing currents at the node VLðsÞ,
+G1VLðsÞþ 1
+Ls VLðsÞþ G2½VLðsÞ/C0 VCðsÞ/C138 ¼VðsÞG1 ð2:88Þ
+Summing the currents at the node VCðsÞ yields
+CsVCðsÞþ G2½VCðsÞ/C0 VLðsÞ/C138 ¼0 ð2:89Þ
+Combining terms, Eqs. (2.88) and (2.89) become simultaneous equations in VCðsÞ
+and VLðsÞ, which are identical to Eq. (2.86) and lead to the same solution as Eq. (2.87).
+An advantage of drawing this circuit lies in the form of Eq. (2.86) and its
+direct relationship to Figure 2.8, namely
+1
+LsV(s)G1 G1 Cs
+VL(s) G2 VC(s)
+FIGURE 2.8 Transformed network
+ready for nodal analysis
+2.4 Electrical Network Transfer Functions 55
+--- p24 ---
+E1C02 11/03/2010 11:29:27 Page 56
+Sum of admittances
+connected to Node 1
+/C20/C21
+VLðsÞ/C0
+Sum of admittances
+common to the two
+nodes
+2
+4
+3
+5VCðsÞ¼ Sum of applied
+currents at Node 1
+/C20/C21
+ð2:90aÞ
+/C0
+Sum of admittances
+common to the two
+nodes
+2
+4
+3
+5VLðsÞþ Sum of admittances
+connected to Node 2
+/C20/C21
+VCðsÞ¼ Sum of applied
+currents at Node 2
+/C20/C21
+ð2:90bÞ
+A Problem-Solving Technique
+In all of the previous examples, we have seen a repeating pattern in the equations
+that we can use to our advantage. If we recognize this pattern, we need not write the
+equations component by component; we can sum impedances around a mesh in the
+case of mesh equations or sum admittances at a node in the case of node equations.
+Let us now look at a three-loop electrical network and write the mesh equations by
+inspection to demonstrate the process.
+Example 2.13
+Mesh Equations via Inspection
+PROBLEM: Write, but do not solve, the mesh equations for the network shown in
+Figure 2.9.
+SOLUTION: Each of the previous problems has illustrated that the mesh
+equations and nodal equations have a predictable form. We use that knowledge
+to solve this three-loop problem. The equa tion for Mesh 1 will have the following
+form:
+FIGURE 2.9 Three-loop
+electrical network
+V(s)
+14 s
+1s
+2s
+1
+I1(s) I2(s)
+I3(s)
+3s+–
+56 Chapter 2 Modeling in the Frequency Domain
+--- p25 ---
+E1C02 11/03/2010 11:29:28 Page 57
+Sum of
+impedances
+around Mesh 1
+2
+64
+3
+75I1ðsÞ/C0
+Sum of
+impedances
+common to
+Mesh 1 and
+Mesh 2
+2
+66666664
+3
+77777775
+I2ðsÞ
+/C0
+Sum of
+impedances
+common to
+Mesh 1 and
+Mesh 3
+2
+66666664
+3
+77777775
+I3ðsÞ¼
+Sum of applied
+voltages around
+Mesh 1
+2
+64
+3
+75
+ð2:91Þ
+Similarly, Meshes 2 and 3, respectively, are
+/C0
+Sum of
+impedances
+common to
+Mesh 1 and
+Mesh 2
+2
+6666664
+3
+7777775
+I1ðsÞþ
+Sum of
+impedances
+around Mesh 2
+2
+64
+3
+75I2ðsÞ/C0
+Sum of
+impedances
+common to
+Mesh 2 and
+Mesh 3
+2
+6666664
+3
+7777775
+I3ðsÞ¼
+Sum of appied
+voltages around
+Mesh 2
+2
+64
+3
+75
+ð2:92Þ
+and
+/C0
+Sum of
+impedances
+common to
+Mesh 1 and
+Mesh 3
+2
+666666664
+3
+777777775
+I1ðsÞ/C0
+Sum of
+impedances
+common to
+Mesh 2 and
+Mesh 3
+2
+666666664
+3
+777777775
+I2ðsÞ
+þ
+Sum of
+impedances
+around Mesh 3
+2
+664
+3
+775I3ðsÞ¼
+Sum of applied
+voltages around
+Mesh 3
+2
+664
+3
+775
+ð2:93Þ
+Substituting the values from Figure 2.9 into Eqs. (2.91) through (2.93) yields
+þð2s þ 2ÞI1ðsÞ/C0ð 2s þ 1ÞI2ðsÞ/C0 I3ðsÞ¼ VðsÞð 2:94aÞ
+/C0ð 2s þ 1ÞI1ðsÞþð 9s þ 1ÞI2ðsÞ/C0 4sI3ðsÞ¼ 0 ð2:94bÞ
+/C0 I1ðsÞ/C0 4sI2ðsÞþ 4s þ 1 þ 1
+s
+/C0/C1
+I3ðsÞ¼ 0 ð2:94cÞ
+which can be solved simultaneously for any desired transfer function, for
+example, I3ðsÞ=VðsÞ.
+TryIt 2.8
+Use the following MATLAB
+and Symbolic Math Toolbox
+statements to help you solve for
+the electrical currents in Eq.
+(2.94).
+syms sI 1I 2I 3V
+A=[(2* s + 2) -(2* s + 1) ...
+/C0 1
+/C0 (2* s + 1) (9* s + 1) ...
+/C0 4* s
+/C0 1 /C0 4* s...
+( 4 * s+1+1 / s ) ];
+B=[I1;I2;I3];
+C=[V;0;0];
+B = inv(A)*C;
+pretty(B)
+2.4 Electrical Network Transfer Functions 57
+--- p26 ---
+E1C02 11/03/2010 11:29:28 Page 58
+Passive electrical circuits were the topic of discussion up to this point. We now
+discuss a class of active circuits that can be used to implement transfer functions.
+These are circuits built around an operational amplifier.
+Operational Ampliﬁers
+An operational amplifier, pictured in Figure 2.10(a), is an electronic amplifier used as
+a basic building block to implement transfer functions. It has the following
+characteristics:
+1. Differential input, V2ðtÞ/C0 v1ðtÞ
+2. High input impedance, Zi ¼1 (ideal)
+3. Low output impedance, Zo ¼ 0 (ideal)
+4. High constant gain amplification, A ¼1 (ideal)
+The output, voðtÞ, is given by
+voðtÞ¼ Aðv2ðtÞ/C0 v1ðtÞÞ ð 2:95Þ
+Inverting Operational Ampliﬁer
+If v2ðtÞ is grounded, the amplifier is called an inverting operational amplifier ,a s
+shown in Figure 2.10( b). For the inverting operational amplifier, we have
+voðtÞ¼/C0 Av1ðtÞð 2:96Þ
+If two impedances are connected to the inverting operational amplifier as
+shown in Figure 2.10(c), we can derive an interesting result if the amplifier has the
+characteristics mentioned in the beginning of this subsection. If the input impedance
+to the amplifier is high, then by Kirchhoff’s current law,IaðsÞ¼ 0a n dI1ðsÞ¼/C0 I2ðsÞ.
+A
+(a)
+(c)
++v1(t)
++v2(t)
+vo(t)
+Vi(s) I2(s)
+Vo(s)
+I1(s) Ia(s)
+Z1(s)
+A
+(b)
+vo(t)
+v1(t)
+V1(s)
+Z2(s)
++V
+–V
++
+–
++
+–
++
+–
+FIGURE 2.10 a. Operational amplifier; b. schematic for an inverting operational amplifier;
+c. inverting operational amplifier configured for transfer function realization. Typically, the
+amplifier gain, A, is omitted.
+58 Chapter 2 Modeling in the Frequency Domain
+--- p27 ---
+E1C02 11/03/2010 11:29:29 Page 59
+Also, since the gain A is large, v1ðtÞ/C25 0. Thus, I1ðsÞ¼ ViðsÞ=Z1ðsÞ,a n d /C0 I2ðsÞ¼
+/C0 VoðsÞ=Z2ðsÞ. Equating the two currents,VoðsÞ=Z2ðsÞ¼/C0 ViðsÞ=Z1ðsÞ, or the transfer
+function of the inverting operational amplifier configured as shown in Figure 2.10(c)i s
+VoðsÞ
+ViðsÞ ¼/C0 Z2ðsÞ
+Z1ðsÞ ð2:97Þ
+Example 2.14
+Transfer Function—Inverting Operational Ampliﬁer Circuit
+PROBLEM: Find the transfer function, VoðsÞ=ViðsÞ, for the circuit given in
+Figure 2.11.
+SOLUTION: The transfer function of the operational amplifier circuit is given by
+Eq. (2.97). Since the admittances of parallel components add, Z1ðsÞ is the recipro-
+cal of the sum of the admittances, or
+Z1ðsÞ¼ 1
+C1s þ 1
+R1
+¼ 1
+5:6 /C2 10/C0 6s þ 1
+360 /C2 103
+¼ 360 /C2 103
+2:016s þ 1 ð2:98Þ
+For Z2ðsÞ the impedances add, or
+Z2ðsÞ¼ R2 þ 1
+C2s ¼ 220 /C2 103 þ 107
+s ð2:99Þ
+Substituting Eqs. (2.98) and (2.99) into Eq. (2.97) and simplifying, we get
+VoðsÞ
+ViðsÞ ¼/C0 1:232 s2 þ 45:95s þ 22:55
+s ð2:100Þ
+The resulting circuit is called a PID controller and can be used to improve the
+performance of a control system. We explore this possibility further in Chapter 9.
+Noninverting Operational Ampliﬁer
+Another circuit that can be analyzed for its transfer function is the noninverting
+operational amplifier circuit shown in Figure 2.12. We now derive the transfer
+R2 =
+220 kΩ
+vo(t)
+C2 =
+0.1 μFC1 =
+5.6 μF
+R1 =
+360 kΩ
+vi(t) v1(t)
+μ
+μ
++
+–
+FIGURE 2.11 Inverting operational
+amplifier circuit for Example 2.14
+2.4 Electrical Network Transfer Functions 59
+--- p28 ---
+E1C02 11/03/2010 11:29:30 Page 60
+function. We see that
+VoðsÞ¼ AðViðsÞ/C0 V1ðsÞÞ ð 2:101Þ
+But, using voltage division,
+V1ðsÞ¼ Z1ðsÞ
+Z1ðsÞþ Z2ðsÞ VoðsÞð 2:102Þ
+Substituting Eq. (2.102) into Eq. (2.101), rearranging, and simplifying, we obtain
+VoðsÞ
+ViðsÞ ¼ A
+1 þ AZ1ðsÞ=ðZ1ðsÞþ Z2ðsÞÞ ð2:103Þ
+For large A, we disregard unity in the denominator and Eq. (2.103) becomes
+VoðsÞ
+ViðsÞ ¼ Z1ðsÞþ Z2ðsÞ
+Z1ðsÞ ð2:104Þ
+Let us now look at an example.
+Example 2.15
+Transfer Function—Noninverting Operational Ampliﬁer Circuit
+PROBLEM: Find the transfer function, VoðsÞ=ViðsÞ, for the circuit given in
+Figure 2.13.
+SOLUTION: We find each of the impedance functions,Z1ðsÞ and Z2ðsÞ, and then
+substitute them into Eq. (2.104). Thus,
+Z1ðsÞ¼ R1 þ 1
+C1s ð2:105Þ
+and
+Z2ðsÞ¼ R2ð1=C2sÞ
+R2 þð 1=C2sÞ ð2:106Þ
+Substituting Eqs. (2.105) and (2.106) into Eq. (2.104) yields
+VoðsÞ
+ViðsÞ ¼ C2C1R2R1s2 þð C2R2 þ C1R2 þ C1R1Þs þ 1
+C2C1R2R1s2 þð C2R2 þ C1R1Þs þ 1 ð2:107Þ
+Skill-Assessment Exercise 2.6
+PROBLEM: Find the transfer function, GðsÞ¼ VLðsÞ=VðsÞ, for the circuit given in
+Figure 2.14. Solve the problem two ways—mesh analysis and nodal analysis. Show
+that the two methods yield the same result.
+–
++
+Z2(s)
+Z1(s)
+V1(s)
+Vi(s)
+Vo(s)
+FIGURE 2.12 General
+noninverting operational
+amplifier circuit
+R2
+R1
+v1(t)
+vi(t)
+vo(t)
+C2
+C1
+–
++
+FIGURE 2.13 Noninverting
+operational amplifier circuit for
+Example 2.15
+60 Chapter 2 Modeling in the Frequency Domain
+--- p29 ---
+E1C02 11/03/2010 11:29:31 Page 61
+ANSWER: VLðsÞ=VðsÞ¼ð s2 þ 2s þ 1Þ=ðs2 þ 5s þ 2Þ 
+The complete solution is at www.wiley.com/college/nise.
+Skill-Assessment Exercise 2.7
+PROBLEM: If Z1ðsÞ is the impedance of a 10 mF capacitor and Z2ðsÞ is the
+impedance of a 100 k V resistor, find the transfer function, GðsÞ¼ VoðsÞ=ViðsÞ,
+if these components are used with (a) an inverting operational amplifier and (b) a
+noninverting amplifier as shown in Figures 2.10(c) and 2.12, respectively.
+ANSWER: GðsÞ¼/C0 s for an inverting operational amplifier; GðsÞ¼ s þ 1 for a
+noninverting operational amplifier.
+The complete solution is at www.wiley.com/college/nise.
+In this section, we found transfer functions for multiple-loop and multiple-node
+electrical networks, as well as operational amplifier circuits. We developed mesh and
+nodal equations, noted their form, and wrote them by inspection. In the next section
+we begin our work with mechanical systems. We will see that many of the concepts
+applied to electrical networks can also be applied to mechanical systems via analo-
+gies—from basic concepts to writing the describing equations by inspection. This
+revelation will give you the confidence to move beyond this textbook and study
+systems not covered here, such as hydraulic or pneumatic systems.
+2.5 Translational Mechanical System
+Transfer Functions
+We have shown that electrical networks can be modeled by a transfer function,G(s),
+that algebraically relates the Laplace transform of the output to the Laplace transform
+of the input. Now we will do the same for mechanical systems. In this section we
+concentrate on translational mechanical systems. In the next section we extend the
+concepts to rotational mechanical systems. Notice that the end product, shown in
+Figure 2.2, will be mathematically indistinguishable from an electrical network.
+Hence, an electrical network can be interfaced to a mechanical system by cascading
+their transfer functions, provided that one system is not loaded by the other. 6
+6 The concept of loading is explained further in Chapter 5.
++
+–
+v(t) vL(t)
+1Ω1Ω
+1H
+1 H 1 H+–
+FIGURE 2.14 Electric circuit for Skill-
+Assessment Exercise 2.6
+2.5 Translational Mechanical System Transfer Functions 61
+--- p30 ---
+E1C02 11/03/2010 11:29:33 Page 62
+Mechanical systems parallel electrical networks to such an extent that there are
+analogies between electrical and mechanical components and variables. Mechanical
+systems, like electrical networks, have three passive, linear components. Two of
+them, the spring and the mass, are energy-storage elements; one of them, the viscous
+damper, dissipates energy. The two energy-storage elements are analogous to the
+two electrical energy-storage elements, the inductor and capacitor. The energy
+dissipator is analogous to electrical resistance. Let us take a look at these mechanical
+elements, which are shown in Table 2.4. In the table, K, f v, and M are called spring
+constant, coefficient of viscous friction , and mass, respectively.
+We now create analogies between electrical and mechanical systems by
+comparing Tables 2.3 and 2.4. Comparing the force-velocity column of Table 2.4
+to the voltage-current column of Table 2.3, we see that mechanical force is analogous
+to electrical voltage and mechanical velocity is analogous to electrical current.
+Comparing the force-displacement column of Table 2.4 with the voltage-charge
+column of Table 2.3 leads to the analogy between the mechanical displacement and
+electrical charge. We also see that the spring is analogous to the capacitor, the
+viscous damper is analogous to the resistor, and the mass is analogous to the
+inductor. Thus, summing forces written in terms of velocity is analogous to summing
+voltages written in terms of current, and the resulting mechanical differential
+equations are analogous to mesh equations. If the forces are written in terms of
+displacement, the resulting mechanical equations resemble, but are not analogous
+to, the mesh equations. We, however, will use this model for mechanical systems so
+that we can write equations directly in terms of displacement.
+Another analogy can be drawn by comparing the force-velocity column of
+Table 2.4 to the current-voltage column of Table 2.3 in reverse order. Here the
+analogy is between force and current and between velocity and voltage. Also, the
+TABLE 2.4 Force-velocity, force-displacement, and impedance translational relationships
+for springs, viscous dampers, and mass
+Component Force-velocity Force-displacement
+Impedence
+ZM ðsÞ¼ FðsÞ=XðsÞ
+K
+Spring
+x(t)
+f(t) f ðtÞ¼ K R t
+0 vðtÞdt f ðtÞ¼ KxðtÞ K
+fv
+Viscous damper
+x(t)
+f(t) f ðtÞ¼ f vvðtÞ f ðtÞ¼ f v
+dxðtÞ
+dt f vs
+Mass
+x(t)
+f(t)M
+f ðtÞ¼ M dvðtÞ
+dt f ðtÞ¼ M d2xðtÞ
+dt2 Ms2
+Note: The following set of symbols and units is used throughout this book: f ðtÞ¼ N ðnewtonsÞ,
+xðtÞ¼ m ðmetersÞ, vðtÞ¼ m/s ðmeters/secondÞ, K ¼ N/m ðnewtons/meterÞ, f v ¼ N-s/mðnewton-seconds/
+meterÞ, M ¼ kg ðkilograms¼ newton-seconds2/meterÞ.
+62 Chapter 2 Modeling in the Frequency Domain
+--- p31 ---
+E1C02 11/03/2010 11:29:35 Page 63
+spring is analogous to the inductor, the viscous damper is analogous to the resistor,
+and the mass is analogous to the capacitor. Thus, summing forces written in terms of
+velocity is analogous to summing currents written in terms of voltage and the
+resulting mechanical differential equations are analogous to nodal equations. We
+will discuss these analogies in more detail in Section 2.9.
+We are now ready to find transfer functions for translational mechanical
+systems. Our first example, shown in Figure 2.15( a), is similar to the simple RLC
+network of Example 2.6 (see Figure 2.3). The mechanical system requires just one
+differential equation, called the equation of motion , to describe it. We will begin by
+assuming a positive direction of motion, for example, to the right. This assumed
+positive direction of motion is similar to assuming a current direction in an electrical
+loop. Using our assumed direction of positive motion, we first draw a free-body
+diagram, placing on the body all forces that act on the body either in the direction of
+motion or opposite to it. Next we use Newton’s law to form a differential equation of
+motion by summing the forces and setting the sum equal to zero. Finally, assuming
+zero initial conditions, we take the Laplace transform of the differential equation,
+separate the variables, and arrive at the transfer function. An example follows.
+Example 2.16
+Transfer Function—One Equation of Motion
+PROBLEM: Find the transfer function, XðsÞ=FðsÞ, for the system of Figure 2.15(a).
+SOLUTION: Begin the solution by drawing the free-body diagram shown in Figure
+2.16(a). Place on the mass all forces felt by the mass. We assume the mass is
+traveling toward the right. Thus, only the applied force points to the right; all other
+forces impede the motion and act to oppose it. Hence, the spring, viscous damper,
+and the force due to acceleration point to the left.
+We now write the differential equation of motion using Newton’s law to sum
+to zero all of the forces shown on the mass in Figure 2.16( a):
+M d2xðtÞ
+dt2 þ f v
+dxðtÞ
+dt þ KxðtÞ¼ f ðtÞð 2:108Þ
+(a)( b)
+X(s)F(s)
+K
+f(t)
+x(t)
+fv
+M 1
+Ms2 + fvs + K
+FIGURE 2.15 a. Mass, spring,
+and damper system; b. block
+diagram
+F(s)
+(b)
+fvsX(s)
+Ms2X(s)
+KX(s)
+f(t)
+(a)
+fv
+M
+Kx(t)
+dx
+dt
+d2x
+dt2
+M M
+X(s)x(t)
+FIGURE 2.16 a. Free-body
+diagram of mass, spring, and
+damper system; b. trans-
+formed free-body diagram
+2.5 Translational Mechanical System Transfer Functions 63
+--- p32 ---
+E1C02 11/03/2010 11:29:36 Page 64
+Taking the Laplace transform, assuming zero initial conditions,
+Ms2XðsÞþ f vsXðsÞþ KX ðsÞ¼ FðsÞð 2:109Þ
+or
+ðMs2 þ f vs þ KÞXðsÞ¼ FðsÞð 2:110Þ
+Solving for the transfer function yields
+GðsÞ¼ XðsÞ
+FðsÞ ¼ 1
+Ms2 þ f vs þ K ð2:111Þ
+which is represented in Figure 2.15( b).
+Now can we parallel our work with electrical networks by circumventing the
+writing of differential equations and by defining impedances for mechanical
+components? If so, we can apply to mechanical systems the problem-solving
+techniques learned in the previous section. Taking the Laplace transform of the
+force-displacement column in Table 2.4, we obtain for the spring,
+FðsÞ¼ KX ðsÞð 2:112Þ
+for the viscous damper,
+FðsÞ¼ fvsXðsÞð 2:113Þ
+and for the mass,
+FðsÞ¼ Ms2XðsÞ ð2:114Þ
+If we define impedance for mechanical components as
+ZMðsÞ¼ FðsÞ
+XðsÞ ð2:115Þ
+and apply the definition to Eqs. (2.112) through (2.114), we arrive at the impedances
+of each component as summarized in Table 2.4 ( Raven, 1995 ).7
+Replacing each force in Figure 2.16(a) by its Laplace transform, which is in the
+format
+FðsÞ¼ ZMðsÞXðsÞð 2:116Þ
+we obtain Figure 2.16( b), from which we could have obtained Eq. (2.109) immedi-
+ately without writing the differential equation. From now on we use this approach.
+7 Notice that the impedance column of Table 2.4 is not a direct analogy to the impedance column of
+Table 2.3, since the denominator of Eq. (2.115) is displacement. A direct analogy could be derived by
+defining mechanical impedance in terms of velocity as FðsÞ=VðsÞ. We chose Eq. (2.115) as a convenient
+definition for writing the equations of motion in terms of displacement, rather than velocity. The
+alternative, however, is available.
+64 Chapter 2 Modeling in the Frequency Domain
+--- p33 ---
+E1C02 11/03/2010 11:29:36 Page 65
+Finally, notice that Eq. (2.110) is of the form
+Sum of impedances½/C138 XðsÞ¼ Sum of applied forces½/C138 ð 2:117Þ
+which is similar, but not analogous, to a mesh equation (see footnote 7).
+Many mechanical systems are similar to multiple-loop and multiple-node
+electrical networks, where more than one simultaneous differential equation is
+required to describe the system. In mechanical systems, the number of equations of
+motion required is equal to the number of linearly independent motions. Linear
+independence implies that a point of motion in a system can still move if all other
+points of motion are held still. Another name for the number of linearly independent
+motions is the number of degrees of freedom. This discussion is not meant to imply
+that these motions are not coupled to one another; in general, they are. For example,
+in a two-loop electrical network, each loop current depends on the other loop
+current, but if we open-circuit just one of the loops, the other current can still exist if
+there is a voltage source in that loop. Similarly, in a mechanical system with two
+degrees of freedom, one point of motion can be held still while the other point of
+motion moves under the influence of an applied force.
+In order to work such a problem, we draw the free-body diagram for each point
+of motion and then use superposition. For each free-body diagram we begin by holding
+all other points of motion still and finding the forces acting on the body due only to its
+own motion. Then we hold the body still and activate the other points of motion one at
+a time, placing on the original body the forces created by the adjacent motion.
+Using Newton’s law, we sum the forces on each body and set the sum to zero.
+The result is a system of simultaneous equations of motion. As Laplace transforms,
+these equations are then solved for the output variable of interest in terms of the
+input variable from which the transfer function is evaluated. Example 2.17 demon-
+strates this problem-solving technique.
+Example 2.17
+Transfer Function—Two Degrees of Freedom
+PROBLEM: Find the transfer function,X2ðsÞ=FðsÞ, for the system of Figure 2.17(a).
+8 Friction shown here and throughout the book, unless otherwise indicated, is viscous friction. Thus, fv1
+and fv2 are not Coulomb friction, but arise because of a viscous interface.
+K1 K3
+f(t)
+fv3
+fv1 fv2
+M1 M2K2
+x1(t) x2(t)
+(a)
+(fv3
+s+K2)
+Δ
+X2(s)F(s)
+(b)
+FIGURE 2.17 a. Two-
+degrees-of-freedom
+translational
+mechanical system;8
+b. block diagram
+Virtual Experiment 2.1
+Automobile Suspension
+Put theory into practice
+exploring the dynamics of
+another two degree of free-
+dom system—an automobile
+suspension system driving
+over a bumpy road demon-
+strated with the Quanser
+Active Suspension System
+modeled in LabVIEW .
+Virtual experiments are found
+on WileyPLUS.
+2.5 Translational Mechanical System Transfer Functions 65
+--- p34 ---
+E1C02 11/03/2010 11:29:37 Page 66
+SOLUTION: The system has two degrees of freedom, since each mass can be moved
+in the horizontal direction while the other is held still. Thus, two simultaneous
+equations of motion will be required to describe the system. The two equations
+come from free-body diagrams of each mass. Superposition is used to draw the free-
+body diagrams. For example, the forces on M1 are due to (1) its own motion and
+(2) the motion of M2 transmitted to M1 through the system. We will consider these
+two sources separately.
+If we hold M2 still and move M1 to the right, we see the forces shown in
+Figure 2.18(a). If we holdM1 still and moveM2 to the right, we see the forces shown
+in Figure 2.18(b). The total force on M1 is the superposition, or sum, of the forces
+just discussed. This result is shown in Figure 2.18(c). ForM2, we proceed in a similar
+fashion: First we move M2 to the right while holding M1 still; then we move M1 to
+the right and hold M2 still. For each case we evaluate the forces on M2. The results
+appear in Figure 2.19.
+The Laplace transform of the equations of motion can now be written from
+Figures 2.18(c) and 2.19( c)a s
+M1s2ðfv1  þ  fv3 Þs þð K1 þ K2Þ
+/C2/C3
+X1ðsÞ/C0ð fv3 s þ K2ÞX2ðsÞ¼ FðsÞð 2:118aÞ
+/C0ð fv3 s þ K2ÞX1ðsÞþ M2s2 þð fv2 þ fv3 Þs þð K2 þ  K3Þ
+/C2/C3
+X2ðsÞ¼ 0 ð2:118bÞ
+FIGURE 2.18 a. Forces on
+M1 due only to motion ofM1;
+b. forces on M1 due only to
+motion of M2; c. all forces
+on M1
+K1X1(s)
+fv1
+sX1(s)
+F(s)
+M1s2X1(s)
+a
+fv3
+sX1(s)
+K2X1(s)
+(b)
+fv3
+sX2(s)
+K2X2(s)
+(K1 + K2)X1(s)
+F(s)
+M1s2X1(s)
+(fv1 
++ fv3
+)sX1(s)
+fv3
+sX2(s)
+K2X2(s)
+(c)
+(  )
+M1 M1
+M1
+FIGURE 2.19 a. Forces on
+M2 due only to motion ofM2;
+b. forces on M2 due only to
+motion of M1; c. all forces
+on M2
+K2X2(s)
+fv2
+sX2(s)
+M2s2X2(s)
+fv3
+sX2(s)
+(a)
+K3X2(s)
+(b)
+fv3
+sX1(s)
+(K2 + K3)X2(s)
+M2s2X2(s)
+(fv2 + fv3)sX2(s)
+fv3
+sX1(s)
+K2X1(s)
+(c)
+K2X1(s)
+M2 M2
+M2
+66 Chapter 2 Modeling in the Frequency Domain
+--- p35 ---
+E1C02 11/03/2010 11:29:37 Page 67
+From this, the transfer function, X2ðsÞ=FðsÞ,i s
+X2ðsÞ
+FðsÞ ¼ GðsÞ¼ ðfv3 s þ K2Þ
+D ð2:119Þ
+as shown in Figure 2.17( b) where
+D ¼
+M1s2 þð fv1 þ fv3 Þs þð K1 þ K2Þ
+/C2/C3
+/C0ð fv3 s þ K2Þ
+/C0ð fv3 s þ K2Þ M2s2 þð fv2 þ fv3 Þs þð K2 þ K3Þ
+/C2/C3
+/C12/C12/C12/C12/C12
+/C12/C12/C12/C12/C12
+Notice again, in Eq. (2.118), that the form of the equations is similar to
+electrical mesh equations:
+Sum of
+impedances
+connected
+to the motion
+at x1
+2
+666664
+3
+777775
+X1ðsÞ/C0
+Sum of
+impedances
+between
+x1 and x2
+2
+6664
+3
+7775 X2ðsÞ¼
+Sum of
+applied forces
+at x1
+2
+4
+3
+5 ð2:120aÞ
+/C0
+Sum of
+impedances
+between
+x1 and x2
+2
+6664
+3
+7775 X1ðsÞþ
+Sum of
+impedances
+connected
+to the motion
+at x2
+2
+666664
+3
+777775
+X2ðsÞ¼
+Sum of
+applied forces
+at x2
+2
+4
+3
+5 ð2:120bÞ
+The pattern shown in Eq. (2.120) should now be familiar to us. Let us use the concept
+to write the equations of motion of a three-degrees-of-freedom mechanical network
+by inspection, without drawing the free-body diagram.
+Example 2.18
+Equations of Motion by Inspection
+PROBLEM: Write, but do not solve, the equations of motion for the mechanical
+network of Figure 2.20.
+x2(t)
+x3(t)
+f(t)
+x1(t)
+fv1 fv2
+K1 K2
+fv3
+M2M1
+fv4
+M3
+FIGURE 2.20 Three-
+degrees-of-freedom
+translational mechanical
+system
+2.5 Translational Mechanical System Transfer Functions 67
+--- p36 ---
+E1C02 11/03/2010 11:29:38 Page 68
+SOLUTION: The system has three degrees of freedom, since each of the three
+masses can be moved independently while the others are held still. The form of the
+equations will be similar to electrical mesh equations. For M1,
+Sum of
+impedances
+connected
+to the motion
+at x1
+2
+666664
+3
+777775
+X1ðsÞ/C0
+Sum of
+impedances
+between
+x1 and x2
+2
+6664
+3
+7775 X2ðsÞ
+/C0
+Sum of
+impedances
+between
+x1 and x3
+2
+6664
+3
+7775 X3ðsÞ¼
+Sum of
+applied forces
+at x1
+2
+4
+3
+5
+ð2:121Þ
+Similarly, for M2 and M3, respectively,
+/C0
+Sum of
+impedances
+between
+x1 and x2
+2
+6664
+3
+7775 X1ðsÞþ
+Sum of
+impedances
+connected
+to the motion
+at x2
+2
+666664
+3
+777775
+X2ðsÞ
+/C0
+Sum of
+impedances
+between
+x2 and x3
+2
+6664
+3
+7775 X3ðsÞ¼
+Sum of
+applied forces
+at x2
+2
+4
+3
+5
+ð2:122Þ
+/C0
+Sum of
+impedances
+between
+x1 and x3
+2
+6664
+3
+7775 X1ðsÞ/C0
+Sum of
+impedances
+between
+x2 and x3
+2
+6664
+3
+7775 X2ðsÞ
+þ
+Sum of
+impedances
+connected
+to the motion
+at x3
+2
+666664
+3
+777775
+X3ðsÞ¼
+Sum of
+applied forces
+at x3
+2
+4
+3
+5
+ð2:123Þ
+M1 has two springs, two viscous dampers, and mass associated with its motion.
+There is one spring between M1 and M2 and one viscous damper between M1 and
+M3. Thus, using Eq. (2.121),
+M1s2 þð fv1 þ fv3 Þs þð K1 þ K2Þ
+/C2/C3
+X1ðsÞ/C0 K2X2ðsÞ/C0 fv3 sX3ðsÞ¼ 0 ð2:124Þ
+Similarly, using Eq. (2.122) for M2,
+/C0 K2X1ðsÞþ M2s2 þð fv2 þ fv4 Þs þ K2
+/C2/C3
+X2ðsÞ/C0 fv4 sX3ðsÞ¼ FðsÞð 2:125Þ
+68 Chapter 2 Modeling in the Frequency Domain
+--- p37 ---
+E1C02 11/03/2010 11:29:38 Page 69
+and using Eq. (2.123) for M3,
+/C0  fv3 sX1ðsÞ/C0 fv4 sX2ðsÞþ M3s2 þð fv3 þ fv4 Þs
+/C2/C3
+X3ðsÞ¼ 0 ð2:126Þ
+Equations (2.124) through (2.126) are the equations of motion. We can solve them
+for any displacement, X1ðsÞ; X2ðsÞ;  or X3ðsÞ, or transfer function.
+Skill-Assessment Exercise 2.8
+PROBLEM: Find the transfer function, GðsÞ¼ X2ðsÞ=FðsÞ, for the translational
+mechanical system shown in Figure 2.21.
+ANSWER: GðsÞ¼ 3s þ 1
+sðs3 þ 7s2 þ 5s þ 1Þ
+The complete solution is at www.wiley.com/college/nise.
+2.6 Rotational Mechanical System
+Transfer Functions
+Having covered electrical and translat ional mechanical systems, we now move on
+to consider rotational mechanical syste ms. Rotational mecha nical systems are
+handled the same way as translational mechanical systems, except that torque
+replaces force and angular displacement r eplaces translational displacement. The
+mechanical components for rotational systems are the same as those for transla-
+tional systems, except that the components undergo rotation instead of translation.
+Table 2.5 shows the components along with the relationships between torque and
+angular velocity, as well as angular displacement. Notice that the symbols for the
+fv1
+= 1 N-s/m
+fv2
+= 1 N-s/m fv4
+= 1 N-s/m
+fv3
+= 1 N-s/m
+K= 1 N/m
+M1 = 1 kg M2 = 1 kg
+x1(t)
+f (t)
+x2(t)
+FIGURE 2.21 Translational
+mechanical system for Skill-
+Assessment Exercise 2.8
+2.6 Rotational Mechanical System Transfer Functions 69
+--- p38 ---
+E1C02 11/03/2010 11:29:41 Page 70
+components look the same as translati onal symbols, but they are undergoing
+rotation and not translation.
+Also notice that the term associated with the mass is replaced by inertia. The
+values of K, D,a n d J are called spring constant , coefficient of viscous friction , and
+moment of inertia , respectively. The impedances of the mechanical components are
+also summarized in the last column of Table 2.5. The values can be found by taking
+the Laplace transform, assuming zero initial conditions, of the torque-angular
+displacement column of Table 2.5.
+The concept of degrees of freedom carries over to rotational systems, except
+that we test a point of motion by rotating it while holding still all other points of
+motion. The number of points of motion t hat can be rotated while all others are
+held still equals the number of equations of motion required to describe the
+system.
+Writing the equations of motion for rotational systems is similar to writing
+them for translational systems; the only difference is that the free-body diagram
+consists of torques rather than forces. We obtain these torques using superposition.
+First, we rotate a body while holding all other points still and place on its free-body
+diagram all torques due to the body’s own motion. Then, holding the body still, we
+rotate adjacent points of motion one at a time and add the torques due to the
+adjacent motion to the free-body diagram. The process is repeated for each point of
+motion. For each free-body diagram, these torques are summed and set equal to zero
+to form the equations of motion.
+Two examples will demonstrate the solution of rotational systems. The first one
+uses free-body diagrams; the second uses the concept of impedances to write the
+equations of motion by inspection.
+TABLE 2.5 Torque-angular velocity, torque-angular displacement, and impedance rotational
+relationships for springs, viscous dampers, and inertia
+Component
+Torque-angular
+velocity
+Torque-angular
+displacement
+Impedence
+ZM (s) ¼ T(s)=u(s)
+K
+Spring
+T(t)    (t)θ
+TðtÞ¼ K R t
+0 vðtÞdt TðtÞ¼ KuðtÞ K
+D
+Viscous
+damper
+T(t)    (t)θ
+TðtÞ¼ DvðtÞ TðtÞ¼ D duðtÞ
+dt Ds
+J
+Inertia
+T(t)    (t)θ
+TðtÞ¼ J dvðtÞ
+dt TðtÞ¼ J d2uðtÞ
+dt2 Js2
+Note: The following set of symbols and units is used throughout this book: TðtÞ/C0 N-m ðnewton-metersÞ,
+uðtÞ/C0 rad ðradiansÞ, vðtÞ/C0 rad/sðradians/secondÞ, K /C0 N-m/radðnewton- meters/radianÞ, D /C0 N-m-s/rad
+ðnewton- meters-seconds/radianÞ. J /C0 kg-m2ðkilograms-meters2 /C0 newton-meters-seconds2/radianÞ.
+70 Chapter 2 Modeling in the Frequency Domain
+--- p39 ---
+E1C02 11/03/2010 11:29:42 Page 71
+Example 2.19
+Transfer Function—Two Equations of Motion
+PROBLEM: Find the transfer function, u2ðsÞ=TðsÞ, for the rotational system shown
+in Figure 2.22(a). The rod is supported by bearings at either end and is undergoing
+torsion. A torque is applied at the left, and the displacement is measured at the
+right.
+SOLUTION: First, obtain the schematic from the physical system. Even though
+torsion occurs throughout the rod in Figure 2.22(a), 9 we approximate the system
+by assuming that the torsion acts like a spring concentrated at one particular point
+in the rod, with an inertia J1 to the left and an inertia J2 to the right. 10 We also
+assume that the damping inside the flexible shaft is negligible. The schematic is
+shown in Figure 2.22(b). There are two degrees of freedom, since each inertia can
+be rotated while the other is held still. Hence, it will take two simultaneous
+equations to solve the system.
+Next, draw a free-body diagram of J1, using superposition. Figure 2.23( a)
+shows the torques on J1 if J2 is held still and J1 rotated. Figure 2.23(b) shows the
+torques on J1 if J1 is held still and J2 rotated. Finally, the sum of Figures 2.23(a)a n d
+2.23(b) is shown in Figure 2.23( c), the final free-body diagram for J1. The same
+process is repeated in Figure 2.24 for J2.
+θ 1(t) θ 2(t)
+D1 K D2
+T(t)
+(b)
+θ1(t)T(t)       θ 2(t)
+Bearing
+D1
+Bearing
+D2Torsion
+(a)
+J2
+J1 J2 J1
+K
+Δ
+(c)
+T(s) 2(s)θ FIGURE 2.22 a. Physical
+system; b. schematic;
+c. block diagram
+9 In this case the parameter is referred to as a distributed parameter.
+10 The parameter is now referred to as a lumped parameter.
+(a)
+J1
+K
+T(s)
+(b)( c)
+D1sθ1(s)
+θ1(s)
+Kθ 2(s)
+Kθ1(s)
+D1sθ1(s)
+J1s2θ1(s)T(s)
+Directionθ1(s)
+J1 J1
+J1s2θ1(s)
+Kθ 2(s)
+Directionθ1(s)Directionθ1(s)
+FIGURE 2.23 a. Torques on
+J1 due only to the motion ofJ1;
+b. torques onJ1 due only to the
+motion ofJ2; c. final free-body
+diagram for J1
+2.6 Rotational Mechanical System Transfer Functions 71
+--- p40 ---
+E1C02 11/03/2010 11:29:42 Page 72
+Summing torques respectively from Figures 2.23(c) and 2.24(c) we obtain the
+equations of motion,
+ðJ1s2 þ D1s þ KÞu1ðsÞ/C0 Ku2ðsÞ¼ TðsÞð 2:127aÞ
+/C0 Ku1ðsÞþð J2s2 þ D2s þ KÞu2ðsÞ¼ 0 ð2:127bÞ
+from which the required transfer function is found to be
+u2ðsÞ
+TðsÞ ¼ K
+D ð2:128Þ
+as shown in Figure 2.22( c), where
+D ¼
+/C12/C12/C12/C12/C12
+ðJ1s2 þ D1s þ KÞ/C0 K
+/C0 K ðJ2s2 þ D2s þ KÞ
+/C12/C12/C12/C12/C12
+Notice that Eq. (2.127) have that now well-known form
+Sum of
+impedances
+connected
+to the motion
+at u1
+2
+66664
+3
+77775
+u1ðsÞ/C0
+Sum of
+impedances
+between
+u1 and u2
+2
+664
+3
+775u2ðsÞ¼
+Sum of
+applied torques
+at u1
+2
+4
+3
+5 ð2:129aÞ
+/C0
+Sum of
+impedances
+between
+u1 and u2
+2
+664
+3
+775u1ðsÞþ
+Sum of
+impedances
+connected
+to the motion
+at u2
+2
+66664
+3
+77775
+u2ðsÞ¼
+Sum of
+applied torques
+at u2
+2
+4
+3
+5 ð2:129bÞ
+Example 2.20
+Equations of Motion By Inspection
+PROBLEM: Write, but do not solve, the Laplace transform of the equations of
+motion for the system shown in Figure 2.25.
+FIGURE 2.24 a. Torques on
+J2 due only to the motion of
+J2; b. torques on J2 due only
+to the motion of J1; c. final
+free-body diagram for J2
+θ2(s)
+D2s
+Kθ
+J2
+θ2(s)
+J2s2
+(a)( b)( c)
+θ2(s) θ2(s)
+θ2(s)
+2(s)
+Kθ1(s)
+J2
+Kθ1(s)
+θ2(s)
+D2s
+J2s2
+θ2(s)
+Kθ2(s)
+DirectionDirectionDirection
+J2
+FIGURE 2.25 Three-degrees-
+of-freedom rotational
+system
+θ1(t) T(t) θ 2(t) θ 3(t)
+D1 K D2 D3
+J2J1 J3
+TryIt 2.9
+Use the following MATLAB
+and Symbolic Math Toolbox
+statements to help you get
+Eq. (2.128).
+syms s J1 D1 K T J2 D2...
+theta1 theta2
+A=[(J1* s^2+D1* s+K)/C0 K
+/C0 K (J2* s^2+D2* s+K)];
+B=[theta 1
+theta 2];
+C=[T
+0];
+B = inv(A)*C;
+theta2 = B(2);
+’theta2’
+pretty (theta 2)
+72 Chapter 2 Modeling in the Frequency Domain
+--- p41 ---
+E1C02 11/03/2010 11:29:43 Page 73
+SOLUTION: The equations will take on the following form, similar to electrical
+mesh equations:
+Sum of
+impedances
+connected
+to the motion
+at u1
+2
+666664
+3
+777775
+u1ðsÞ/C0
+Sum of
+impedances
+between
+u1 and u2
+2
+6664
+3
+7775u2ðsÞ
+/C0
+Sum of
+impedances
+between
+u1 and u3
+2
+6664
+3
+7775u3ðsÞ¼
+Sum of
+applied torques
+at u1
+2
+4
+3
+5
+ð2:130aÞ
+/C0
+Sum of
+impedances
+between
+u1 and u2
+2
+6664
+3
+7775u1ðsÞþ
+Sum of
+impedances
+connected
+to the motion
+at u2
+2
+666664
+3
+777775
+u2ðsÞ
+/C0
+Sum of
+impedances
+between
+u2 and u3
+2
+6664
+3
+7775u3ðsÞ¼
+Sum of
+applied torques
+at u2
+2
+4
+3
+5
+ð2:130bÞ
+/C0
+Sum of
+impedances
+between
+u1 and u3
+2
+6664
+3
+7775u1ðsÞ/C0
+Sum of
+impedances
+between
+u2 and u3
+2
+6664
+3
+7775u2ðsÞ
+þ
+Sum of
+impedances
+connected
+to the motion
+at u3
+2
+666664
+3
+777775
+u3ðsÞ¼
+Sum of
+applied torques
+at u3
+2
+4
+3
+5
+ð2:130cÞ
+Hence,
+ðJ1s2 þ D1s þ KÞu1ðsÞ/C0 Ku2ðsÞ/C0 0u3ðsÞ¼ TðsÞ
+/C0 Ku1ðsÞþ ðJ2s2 þ D2s þ KÞu2ðsÞ/C0 D2su3ðsÞ¼ 0
+/C0 0u1ðsÞ/C0 D2su2ðsÞþ ðJ3s2 þ D3s þ D2sÞu3ðsÞ¼ 0
+ð2:131a; b; cÞ
+2.6 Rotational Mechanical System Transfer Functions 73
+--- p42 ---
+E1C02 11/03/2010 11:29:43 Page 74
+Skill-Assessment Exercise 2.9
+PROBLEM: Find the transfer function, GðsÞ¼ u2ðsÞ=TðsÞ, for the rotational
+mechanical system shown in Figure 2.26.
+ANSWER: GðsÞ¼ 1
+2s2 þ s þ 1
+The complete solution is at www.wiley.com/college/nise.
+2.7 Transfer Functions for Systems with Gears
+Now that we are able to find the transfe r function for rotational systems, we
+realize that these systems, especially those driven by motors, are rarely seen
+without associated gear trains drivi ng the load. This section covers this
+important topic.
+Gears provide mechanical advantage to rotational systems. Anyone who has
+ridden a 10-speed bicycle knows the effect of gearing. Going uphill, you shift to
+provide more torque and less speed. On the straightaway, you shift to obtain more
+speed and less torque. Thus, gears allow you to match the drive system and the
+load—a trade-off between speed and torque.
+For many applications, gears exhibit backlash, which occurs because of the
+loose fit between two meshed gears. The drive gear rotates through a small angle
+before making contact with the meshed gear. The result is that the angular rotation
+of the output gear does not occur until a small angular rotation of the input gear has
+occurred. In this section, we idealize the behavior of gears and assume that there is
+no backlash.
+The linearized interaction between two gears is depicted in Figure 2.27. An
+input gear with radius r1 and N1 teeth is rotated through angle u1ðtÞ due to a
+torque, T1ðtÞ. An output gear with radius r2 and N2 teeth responds by rotating
+through angle u2ðtÞ and delivering a torque, T2ðtÞ. Let us now find the relation-
+ship between the rotation of Gear 1, u1ðtÞ, and Gear 2, u2ðtÞ.
+From Figure 2.27, as the gears turn, the distance traveled along each gear’s
+circumference is the same. Thus,
+r1u1 ¼ r2u2 ð2:132Þ
+FIGURE 2.26 Rotational
+mechanical system for Skill-
+Assessment Exercise 2.9
+1 N-m/rad
+1 N-m/rad
+1 N-m-s/rad
+1 N-m-s/rad
+θ2(t)T(t)
+1 kg-m2
+r2
+θ
+Input
+drive gear,
+Gear 1 Output
+driven gear,
+Gear 2
+r1
+N1
+N2
+T1(t) 1(t) θ T2(t)2(t)
+FIGURE 2.27 A gear system
+74 Chapter 2 Modeling in the Frequency Domain
+--- p43 ---
+E1C02 11/03/2010 11:29:43 Page 75
+or
+u2
+u1
+¼ r1
+r2
+¼ N1
+N2
+ð2:133Þ
+since the ratio of the number of teeth along the circumference is in the same
+proportion as the ratio of the radii. We conclude that the ratio of the angular
+displacement of the gears is inversely proportional to the ratio of the number of
+teeth.
+What is the relationship between the input torque, T1, and the delivered
+torque, T2? If we assume the gears are lossless, that is they do not absorb or store
+energy, the energy into Gear 1 equals the energy out of Gear 2. 11 Since the
+translational energy of force times displacement becomes the rotational energy
+of torque times angular displacement,
+T1u1 ¼ T2u2 ð2:134Þ
+Solving Eq. (2.134) for the ratio of the torques and using Eq. (2.133), we get
+T2
+T1
+¼ u1
+u2
+¼ N2
+N1
+ð2:135Þ
+Thus, the torques are directly proportional to the ratio of the number
+of teeth. All results are summarized in Figure 2.28.
+Let us see what happens to mechanical impedances that are
+driven by gears. Figure 2.29(a) shows gears driving a rotational inertia,
+spring, and viscous damper. For clarity, the gears are shown by an end-
+on view. We want to represent Figure 2.29(a) as an equivalent system at
+u1 without the gears. In other words, can the mechanical impedances be
+reflected from the output to the input, thereby eliminating the gears?
+θ1 θ2N1
+N2
+(a)
+T1 T2N2
+N1
+(b)
+FIGURE 2.28 Transfer functions for a. angular
+displacement in lossless gears and b. torque in
+lossless gears
+11 This is equivalent to saying that the gears have negligible inertia and damping.
+θ
+J
+D
+θ1(t)T1(t)
+N1
+N2
+(a)
+θ2(t) DT1(t) N2
+N1
+K
+(b)
+θ1(t)T1(t)
+J
+2N1
+N2
+2N1
+N2
+K
+(c)
+2N1
+N2
+D
+J
+2(t)
+K
+FIGURE 2.29 a. Rotational
+system driven by gears;
+b. equivalent system at the
+output after reflection of input
+torque; c. equivalent system at
+the input after reflection of
+impedances
+2.7 Transfer Functions for Systems with Gears 75
+--- p44 ---
+E1C02 11/03/2010 11:29:43 Page 76
+From Figure 2.28(b), T1 can be reflected to the output by multiplying byN2=N1.
+The result is shown in Figure 2.29(b), from which we write the equation of motion as
+ðJs2 þ Ds þ KÞu2ðsÞ¼ T1ðsÞ N2
+N1
+ð2:136Þ
+Now convert u2ðsÞ into an equivalent u1ðsÞ, so that Eq. (2.136) will look as if it were
+written at the input. Using Figure 2.28( a) to obtain u2ðsÞ in terms of u1ðsÞ, we get
+ðJs2 þ Ds þ KÞ N1
+N2
+u1ðsÞ¼ T1ðsÞ N2
+N1
+ð2:137Þ
+After simplification,
+J N1
+N2
+/C18/C192
+s2 þ D N1
+N2
+/C18/C192
+s þ K N1
+N2
+/C18/C192"#
+u1ðsÞ¼ T1ðsÞð 2:138Þ
+which suggests the equivalent system at the input and without gears shown in
+Figure 2.29(c). Thus, the load can be thought of as having been reflected from the
+output to the input.
+Generalizing the results, we can make the following statement: Rotational
+mechanical impedances can be reflected through gear trains by multiplying the
+mechanical impedance by the ratio
+Number of teeth of
+gear on destination shaft
+Number of teeth of
+gear on source shaft
+0
+B@
+1
+CA
+2
+where the impedance to be reflected is attached to the source shaft and is being
+reflected to the destination shaft. The next example demonstrates the application of
+the concept of reflected impedances as we find the transfer function of a rotational
+mechanical system with gears.
+Example 2.21
+Transfer Function—System with Lossless Gears
+PROBLEM: Find the transfer function,u2ðsÞ=T1ðsÞ, for the system of Figure 2.30(a).
+θ2(t)
+J2
+θ1(t)T1(t)
+N1
+N2
+K2
+D2 θ2(t)
+Je
+T1(t)
+Ke = K2
+(b)
+N2
+N1
+De = D1
+2
++ D2
+2
++ J2
+D1
+(a)
+Je = J1
+J1
+Jes2 + Des + Ke
+(c)
+T1(s) θ2(s)θ
+N2
+N1
+N2
+N1
+N2/N1
+FIGURE 2.30 a. Rotational mechanical system with gears;b. system after reflection of torques and impedances to the output
+shaft; c. block diagram
+76 Chapter 2 Modeling in the Frequency Domain
+--- p45 ---
+E1C02 11/03/2010 11:29:43 Page 77
+SOLUTION: It may be tempting at this point to search for two simultaneous
+equations corresponding to each inertia. The inertias, however, do not undergo
+linearly independent motion, since they are tied together by the gears. Thus, there
+is only one degree of freedom and hence one equation of motion.
+Let us first reflect the impedances ( J1 and D1) and torque (T1) on the input
+shaft to the output as shown in Figure 2.30(b), where the impedances are reflected
+by ðN2=N1Þ2 and the torque is reflected by ( N2=N1). The equation of motion can
+now be written as
+ðJes2 þ Des þ KeÞu2ðsÞ¼ T1ðsÞ N2
+N1
+ð2:139Þ
+where
+Je ¼ J1
+N2
+N1
+/C18/C192
+þ J2; De ¼ D1
+N2
+N1
+/C18/C192
+þ D2; Ke ¼ K2
+Solving for u2ðsÞ=T1ðsÞ, the transfer function is found to be
+GðsÞ¼ u2ðsÞ
+T1ðsÞ ¼ N2=N1
+Jes2 þ Des þ Ke
+ð2:140Þ
+as shown in Figure 2.30( c).
+In order to eliminate gears with large radii, a gear train is used
+to implement large gear ratios by cascading smaller gear ratios. A
+schematic diagram of a gear train is shown in Figure 2.31. Next to
+each rotation, the angular displacement relative to u1 has been
+calculated. From Figure 2.31,
+u4 ¼ N1N3N5
+N2N4N6
+u1 ð2:141Þ
+For gear trains, we conclude that the equivalent gear ratio is the
+product of the individual gear ratios. We now apply this result to solve
+for the transfer function of a system that does not have lossless gears.
+Example 2.22
+Transfer Function—Gears with Loss
+PROBLEM: Find the transfer function,u1ðsÞ=T1ðsÞ, for the system of Figure 2.32(a).
+θ
+N1
+N3
+N5
+N2
+N4
+N6
+θ2
+θ3
+θ4 = N5
+N6
+θ3 = N1 N3 N5
+N2 N4 N6
+θ1
+= N3
+N4
+θ2 = N1 N3
+N2 N4
+θ1
+= N1
+N2
+θ1
+1
+FIGURE 2.31 Gear train
+θ1(t)T1(t)
+N1
+J1,  D1
+N2 N3
+D2,  J2 J3
+J5
+N4
+J4
+Je
+De
+Je = J1 + (J2 + J3) N1
+N2
+2
++ (J4 + J5) N1N3
+N2N4
+2
+N1
+N2
+2
+(a)( b)
+θ1(t)T1(t)
+De = D1 + D2
+1
+Jes2 + Des
+T1(s) 1(s)θ
+(c)
+FIGURE 2.32
+a. System using a gear
+train; b. equivalent
+system at the input;
+c. block diagram
+2.7 Transfer Functions for Systems with Gears 77
+--- p46 ---
+E1C02 11/03/2010 11:29:44 Page 78
+SOLUTION: This system, which uses a gear train, does not have lossless gears. All of
+the gears have inertia, and for some shafts there is viscous friction. To solve the
+problem, we want to reflect all of the impedances to the input shaft, u1.T h e
+gear ratio is not the same for all impedances. For example, D2 is reflected
+only through one gear ratio as D2ðN1=N2Þ2, whereas J4 plus J5 is reflected through
+two gear ratios as ðJ4 þ J5Þð N3=N4ÞðN1=N2Þ½/C138 2. The result of reflecting all imped-
+ances to u1 is shown in Figure 2.32( b), from which the equation of motion is
+ðJes2 þ DesÞu1ðsÞ¼ T1ðsÞð 2:142Þ
+where
+Je ¼ J1 þð J2 þ J3Þ N1
+N2
+/C18/C192
+þð J4 þ J5Þ N1N3
+N2N4
+/C18/C19 2
+and
+De ¼ D1 þ D2
+N1
+N2
+/C18/C192
+From Eq. (2.142), the transfer function is
+GðsÞ¼ u1ðsÞ
+T1ðsÞ ¼ 1
+Jes2 þ Des ð2:143Þ
+as shown in Figure 2.32( c).
+Skill-Assessment Exercise 2.10
+PROBLEM: Find the transfer function, GðsÞ¼ u2ðsÞ=TðsÞ, for the rotational
+mechanical system with gears shown in Figure 2.33.
+ANSWER: GðsÞ¼ 1=2
+s2 þ s þ 1
+The complete solution is at www.wiley.com/college/nise.
+1 N-m-s/rad
+4 N-m/rad
+θ2(t)
+T(t)
+1 kg-m2
+N2 =5 0
+N1 =2 5
+FIGURE 2.33 Rotational mechanical system with gears for Skill-Assessment
+Exercise 2.10
+78 Chapter 2 Modeling in the Frequency Domain
+--- p47 ---
+E1C02 11/03/2010 11:29:44 Page 79
+2.8 Electromechanical System
+Transfer Functions
+In the last section we talked about rotational systems with gears, which completed
+our discussion of purely mechanical systems. Now, we move to systems that are
+hybrids of electrical and mechanical variables, the electromechanical systems. We
+have seen one application of an electromechanical system in Chapter 1, the antenna
+azimuth position control system. Other applications for systems with electrome-
+chanical components are robot controls, sun and star trackers, and computer tape
+and disk-drive position controls. An example of a control system that uses electro-
+mechanical components is shown in Figure 2.34.
+A motor is an electromechanical component that yields a displacement output
+for a voltage input, that is, a mechanical output generated by an electrical input.
+We will derive the transfer function for one particular kind of electromechanical
+system, the armature-controlled dc servomotor ( Mablekos, 1980 ). The motor’s
+schematic is shown in Figure 2.35( a), and the transfer function we will derive
+appears in Figure 2.35( b).
+FIGURE 2.34 NASA flight
+simulator robot arm with
+electromechanical control
+system components.
+Armature
+circuit
+vb(t)
+Ra La
+Rotor
+Tm(t)
+m(t)
+Fixed
+field
+G(s)
+m(s)Ea(s)
+θ
+θ
+(a)( b)
+ia(t)
+ea(t)
+++
+––
+FIGURE 2.35 DC motor: a. schematic;12 b. block diagram
+12 See Appendix I at www.wiley.com/college/nise for a derivation of this schematic and its parameters.
+2.8 Electromechanical System Transfer Functions 79
+--- p48 ---
+E1C02 11/03/2010 11:29:45 Page 80
+In Figure 2.35( a) a magnetic field is developed by stationary permanent
+magnets or a stationary electromagnet called the fixed field. A rotating circuit
+called the armature, through which current iaðtÞ flows, passes through this magnetic
+field at right angles and feels a force, F ¼ BliaðtÞ, where B is the magnetic field
+strength and l is the length of the conductor. The resulting torque turns therotor, the
+rotating member of the motor.
+There is another phenomenon that occurs in the motor: A conductor moving at
+right angles to a magnetic field generates a voltage at the terminals of the conductor
+equal to e ¼ Blv, where e is the voltage and v is the velocity of the conductor normal
+to the magnetic field. Since the current-carrying armature is rotating in a magnetic
+field, its voltage is proportional to speed. Thus,
+vbðtÞ¼ Kb
+dumðtÞ
+dt ð2:144Þ
+We call vbðtÞ the back electromotive force (back emf); K b is a constant of
+proportionality called the back emf constant; and dumðtÞ=dt ¼ vmðtÞ is the angular
+velocity of the motor. Taking the Laplace transform, we get
+VbðsÞ¼ KbsumðsÞð 2:145Þ
+The relationship between the armature current, iaðtÞ, the applied armature
+voltage, eaðtÞ, and the back emf,vbðtÞ, is found by writing a loop equation around the
+Laplace transformed armature circuit (see Figure 3.5( a)):
+RaIaðsÞþ LasIaðsÞþ VbðsÞ¼ EaðsÞð 2:146Þ
+The torque developed by the motor is proportional to the armature current; thus,
+TmðsÞ¼ KtIaðsÞð 2:147Þ
+where Tm is the torque developed by the motor, and Kt is a constant of proportion-
+ality, called the motor torque constant, which depends on the motor and magnetic
+field characteristics. In a consistent set of units, the value ofKt is equal to the value of
+Kb. Rearranging Eq. (2.147) yields
+IaðsÞ¼ 1
+Kt
+TmðsÞð 2:148Þ
+To find the transfer function of the motor, we first substitute Eqs. (2.145) and
+(2.148) into (2.146), yielding
+ðRa þ LasÞTmðsÞ
+Kt
+þ KbsumðsÞ¼ EaðsÞð 2:149Þ
+Now we must find TmðsÞ in terms of umðsÞ if we are to separate the input and
+output variables and obtain the transfer function, umðsÞ=EaðsÞ.
+Figure 2.36 shows a typical equivalent mechanical loading on a motor.
+Jm is the equivalent inertia at the armature and includes both the armature
+inertia and, as we will see later, the load inertia reflected to the armature.
+Tm(t)
+Jm
+Dm
+θm(t)
+FIGURE 2.36 Typical equivalent
+mechanical loading on a motor
+80 Chapter 2 Modeling in the Frequency Domain
+--- p49 ---
+E1C02 11/03/2010 11:29:47 Page 81
+Dm is the equivalent viscous damping at t he armature and includes both the
+armature viscous damping and, as we will see later, the load viscous damping
+reflected to the armature. From Figure 2.36,
+TmðsÞ¼ð Jms2 þ DmsÞumðsÞð 2:150Þ
+Substituting Eq. (2.150) into Eq. (2.149) yields
+ðRa þ LasÞðJms2 þ DmsÞumðsÞ
+Kt
+þ KbsumðsÞ¼ EaðsÞð 2:151Þ
+If we assume that the armature inductance, La, is small compared to the armature
+resistance, Ra, which is usual for a dc motor, Eq. (2.151) becomes
+Ra
+Kt
+ðJms þ DmÞþ Kb
+/C20/C21
+sumðsÞ¼ EaðsÞð 2:152Þ
+After simplification, the desired transfer function, umðsÞ=EaðsÞ, is found to be
+umðsÞ
+EaðsÞ ¼ Kt=ðRaJmÞ
+ss þ 1
+Jm
+ðDm þ KtKb
+Ra
+Þ
+/C20/C21 ð2:153Þ13
+Even though the form of Eq. (2.153) is relatively simple, namely
+umðsÞ
+EaðsÞ ¼ K
+sðs þ aÞ ð2:154Þ
+the reader may be concerned about how to evaluate the constants.
+Let us first discuss the mechanical constants,Jm and Dm. Consider
+Figure 2.37, which shows a motor with inertia Ja and damping Da at the
+armature driving a load consisting of inertia JL and damping DL.
+Assuming that all inertia and damping values shown are known, JL
+and DL can be reflected back to the armature as some equivalent inertia
+and damping to be added to Ja and Da, respectively. Thus, the equiv-
+alent inertia, Jm, and equivalent damping, Dm, at the armature are
+Jm ¼ Ja þ JL
+N1
+N2
+/C18/C192
+; Dm ¼ Da þ DL
+N1
+N2
+/C18/C192
+ð2:155Þ14
+Now that we have evaluated the mechanical constants,Jm and Dm, what about
+the electrical constants in the transfer function of Eq. (2.153)? We will show that
+these constants can be obtained through a dynamometer test of the motor, where a
+dynamometer measures the torque and speed of a motor under the condition of a
+JL
+DL
+N2
+N1Motor
+Ja, Da
+FIGURE 2.37 DC motor driving a rotational
+mechanical load
+13 The units for the electrical constants are Kt ¼ N-m-A (newton-meters/ampere), and Kb ¼ V-s/rad
+(volt-seconds/radian).
+14 If the values of the mechanical constants are not known, motor constants can be determined through
+laboratory testing using transient response or frequency response data. The concept of transient response
+is covered in Chapter 4; frequency response is covered in Chapter 10.
+2.8 Electromechanical System Transfer Functions 81
+--- p50 ---
+E1C02 11/03/2010 11:29:47 Page 82
+constant applied voltage. Let us first develop the relationships that dictate the use of
+a dynamometer.
+Substituting Eqs. (2.145) and (2.148) into Eq. (2.146), with La ¼ 0, yields
+Ra
+Kt
+TmðsÞþ KbsumðsÞ¼ EaðsÞð 2:156Þ
+Taking the inverse Laplace transform, we get
+Ra
+Kt
+TmðtÞþ KbvmðtÞ¼ eaðtÞð 2:157Þ
+where the inverse Laplace transform of sumðsÞ is dumðtÞ=dt or, alternately, vmðtÞ.
+If a dc voltage, ea, is applied, the motor will turn at a constant angular velocity,
+vm, with a constant torque, Tm. Hence, dropping the functional relationship based
+on time from Eq. (2.157), the following relationship exists when the motor is
+operating at steady state with a dc voltage input:
+Ra
+Kt
+Tm þ Kbvm ¼ ea ð2:158Þ
+Solving for Tm yields
+Tm ¼/C0 KbKt
+Ra
+vm þ Kt
+Ra
+ea ð2:159Þ
+Equation (2.159) is a straight line, Tm vs. vm, and is shown in
+Figure 2.38. This plot is called the torque-speed curve. The torque axis
+intercept occurs when the angular velocity reaches zero. That value of
+torque is called the stall torque, Tstall. Thus,
+Tstall ¼ Kt
+Ra
+ea ð2:160Þ
+The angular velocity occurring when the torque is zero is called the no-
+load speed, vno-load. Thus,
+vno-load ¼ ea
+Kb
+ð2:161Þ
+The electrical constants of the motor’s transfer function can now be found
+from Eqs. (2.160) and (2.161) as
+Kt
+Ra
+¼ Tstall
+ea
+ð2:162Þ
+and
+Kb ¼ ea
+vno-load
+ð2:163Þ
+The electrical constants,Kt=Ra and Kb, can be found from a dynamometer test of the
+motor, which would yield Tstall and vno-load for a given ea.
+Tm
+ea1
+ea2
+Tstall
+Torque
+ω
+Speed
+no-load
+ωm
+FIGURE 2.38 Torque-speed curves with
+an armature voltage, ea, as a parameter
+82 Chapter 2 Modeling in the Frequency Domain
+--- p51 ---
+E1C02 11/03/2010 11:29:47 Page 83
+Example 2.23
+Transfer Function—DC Motor and Load
+PROBLEM: Given the system and torque-speed curve of Figure 2.39( a) and ( b),
+find the transfer function, uLðsÞ=EaðsÞ.
+SOLUTION: Begin by finding the mechanical constants, Jm and Dm, in Eq. (2.153).
+From Eq. (2.155), the total inertia at the armature of the motor is
+Jm ¼ Ja þ JL
+N1
+N2
+/C18/C192
+¼ 5 þ 700 1
+10
+/C18/C192
+¼ 12 ð2:164Þ
+and the total damping at the armature of the motor is
+Dm ¼ Da þ DL
+N1
+N2
+/C18/C192
+¼ 2 þ 800 1
+10
+/C18/C192
+¼ 10 ð2:165Þ
+Now we will find the electrical constants, Kt=Ra and Kb. From the torque-
+speed curve of Figure 2.39( b),
+Tstall ¼ 500 ð2:166Þ
+vno-load ¼ 50 ð2:167Þ
+ea ¼ 100 ð2:168Þ
+Hence the electrical constants are
+Kt
+Ra
+¼ Tstall
+ea
+¼ 500
+100 ¼ 5 ð2:169Þ
+Virtual Experiment 2.2
+Open-Loop
+Servo Motor
+Put theory into practice explor-
+ing the dynamics of the Quanser
+Rotary Servo System modeled
+in LabVIEW . It is particularly
+important to know how a servo
+motor behaveswhenusingthem
+in high-precision applications
+such as hard disk drives.
+Virtual experiments are found
+on WileyPLUS.
+Tm
+ea = 100 V
+500Torque
+(N-m)
+50
+Speed (rad/s)
+ω
+ia(t)
+ea(t)
+Ra
+m(t)θ
+Fixed
+field
+(a)
+L(t)θ
+N1 = 100
+N2 = 1000
+Da = 2 N-m s/rad
+Ja = 5 kg-m2 JL = 700 kg-m2
+DL = 800 N-m s/rad
+(b)
+m
++
+–
+0.0417
+s(s + 1.667)
+(c)
+Ea (s) θL (s)θ
+FIGURE 2.39 a. DC motor and load; b. torque-speed curve; c. block diagram
+2.8 Electromechanical System Transfer Functions 83
+--- p52 ---
+E1C02 11/03/2010 11:29:48 Page 84
+and
+Kb ¼ ea
+vno-load
+¼ 100
+50 ¼ 2 ð2:170Þ
+Substituting Eqs. (2.164), (2.165), (2.169), and (2.170) into Eq. (2.153) yield
+umðsÞ
+EaðsÞ ¼ 5=12
+ss þ 1
+12 10 þð 5Þð2Þ½/C138
+/C26/C27 ¼ 0:417
+sðs þ 1:667Þ ð2:171Þ
+In order to find uLðsÞ=EaðsÞ, we use the gear ratio, N1=N2 ¼ 1=10, and find
+uLðsÞ
+EaðsÞ ¼ 0:0417
+sðs þ 1:667Þ ð2:172Þ
+as shown in Figure 2.39( c).
+Skill-Assessment Exercise 2.11
+PROBLEM: Find the transfer function, GðsÞ¼ uLðsÞ=EaðsÞ, for the motor and load
+shown in Figure 2.40. The torque-speed curve is given by Tm ¼/C0 8vm þ 200 when
+the input voltage is 100 volts.
+ANSWER: GðsÞ¼ 1=20
+ss þð 15=2Þ½/C138
+The complete solution is at www.wiley.com/college/nise.
+2.9 Electric Circuit Analogs
+In this section, we show the commonality of systems from the various disciplines
+by demonstrating that the mechanical systems with which we worked can be
+represented by equivalent electric circuits. We have pointed out the similarity
+between the equations resulting from Kir chhoff’s laws for electrical systems and
+the equations of motion of mechanical systems. We now show this commonality
+even more convincingly by producing electric circuit equivalents for mechanical
+systems. The variables of the electric c ircuits behave exactly as the analogous
+FIGURE 2.40 Electro-
+mechanical system for
+Skill-Assessment Exercise
+2.11
++
+–
+ea(t)
+Ja = 1 kg-m2
+Da = 5 N-m-s/rad DL = 800 N-m-s/rad
+JL = 400 kg-m2
+N2 = 100
+N1 =2 0
+N4 = 100
+N3 =2 5
+θL(t)
+Motor
+84 Chapter 2 Modeling in the Frequency Domain
+--- p53 ---
+E1C02 11/03/2010 11:29:48 Page 85
+variables of the mechanical systems. In fact, converting mechanical systems to
+electrical networks before writing the describing equations is a problem-solving
+approach that you may want to pursue.
+An electric circuit that is analogous to a system from another discipline is
+called an electric circuit analog. Analogs can be obtained by comparing the
+describing equations, such as the equations of motion of a mechanical system,
+with either electrical mesh or nodal equations. When compared with mesh
+equations, the resulting electrical circuit is called a series analog. When com-
+pared with nodal equations, the resu lting electrical circuit is called a parallel
+analog.
+Series Analog
+Consider the translational mechanical system shown in Figure 2.41( a), whose
+equation of motion is
+ðMs2 þ fvs þ KÞXðsÞ¼ FðsÞð 2:173Þ
+Kirchhoff’s mesh equation for the simple series RLC network shown in
+Figure 2.41( b)i s
+Ls þ R þ 1
+Cs
+/C18/C19
+IðsÞ¼ EðsÞð 2:174Þ
+As we previously pointed out, Eq. (2.173) is not directly analogous to
+Eq. (2.174) because displacement and current are not analogous. We can create
+a direct analogy by operating on Eq. (2.173) to convert displacement to velocity by
+dividing and multiplying the left-hand side by s, yielding
+Ms2 þ fvs þ K
+s sXðsÞ¼ Ms þ fv þ K
+s
+/C18/C19
+VðsÞ¼ FðsÞð 2:175Þ
+Comparing Eqs. 2.174 and 2.175, we recognize the sum of impedances and
+draw the circuit shown in Figure 2.41( c). The conversions are summarized in
+Figure 2.41( d).
+When we have more than one degree of freedom, the impedances
+associated with a motion appear as ser ies electrical elements in a mesh, but
++
+fvM
+–
+f(t)
+v(t)
+1
+K
++
+RL
+e(t)
+i(t)
+C
+(c)
+(b)
+f(t)
+K
+fv
+(a)
+x(t)
+(d)
+mass = M
+viscous damper = fv
+spring = K
+applied force =  f(t)
+velocity = v(t)
+inductor            =   M henries
+resistor             =  fv  ohms
+capacitor          =    1
+voltage source  =   f(t)
+mesh current    =   v(t)
+K
+M +–
++–
+–
+farads
+FIGURE 2.41 Development
+of series analog: a. mechanical
+system; b. desired
+electrical representation;
+c. series analog; d. parameters
+for series analog
+2.9 Electric Circuit Analogs 85
+--- p54 ---
+E1C02 11/03/2010 11:29:48 Page 86
+the impedances between adjacent motions are drawn as series electrical
+impedances between the two corresponding meshes. We demonstrate with
+an example.
+Example 2.24
+Converting a Mechanical System to a Series Analog
+PROBLEM: Draw a series analog for the mechanical system of Figure 2.17( a).
+SOLUTION: Equations (2.118) are analogous to electrical mesh equations after
+conversion to velocity. Thus,
+M1s þð fv1 þ fv3 Þþ ðK1 þ K2Þ
+s
+/C20/C21
+V1ðsÞ/C0 fv3 þ K2
+s
+/C18/C19
+V2ðsÞ¼ FðsÞð 2:176aÞ
+/C0 fv3 þ K2
+s
+/C18/C19
+V1ðsÞþ M2s þð fv2 þ fv3 Þþ ðK2 þ K3Þ
+s
+/C20/C21
+V2ðsÞ¼ 0 ð2:176bÞ
+Coefficients represent sums of electrical impedance. Mechanical impedances
+associated with M1 form the first mesh, where impedances between the two masses
+are common to the two loops. Impedances associated with M2 form the second
+mesh. The result is shown in Figure 2.42, where v1ðtÞ and v2ðtÞ are the velocities of
+M1 and M2, respectively.
+Parallel Analog
+A system can also be converted to an equivalent parallel analog. Consider the
+translational mechanical system shown in Figure 2.43(a), whose equation of motion
+is given by Eq. (2.175). Kirchhoff’s nodal equation for the simple parallel RLC
+network shown in Figure 2.43( b)i s
+Cs þ 1
+R þ 1
+Ls
+/C18/C19
+EðsÞ¼ IðsÞð 2:177Þ
+Comparing Eqs. (2.175) and (2.177), we identify the sum of admittances and draw the
+circuit shown in Figure 2.43(c). The conversions are summarized in Figure 2.43( d).
+FIGURE 2.42 Series analog of
+mechanical system of
+Figure 2.17(a)
+v2(t)
+fv3
+1
+K2
+M1
+1
+K1 M2fv1
+1
+K3
+fv2
+v1(t)
+f(t) +–
+86 Chapter 2 Modeling in the Frequency Domain
+--- p55 ---
+E1C02 11/03/2010 11:29:48 Page 87
+When we have more than one degree of freedom, the components associated
+with a motion appear as parallel electrical elements connected to a node, but the
+components of adjacent motions are drawn as parallel electrical elements between
+two corresponding nodes. We demonstrate with an example.
+Example 2.25
+Converting a Mechanical System to a Parallel Analog
+PROBLEM: Draw a parallel analog for the mechanical system of Figure 2.17( a).
+SOLUTION: Equation (2.176) is also analogousto electrical node equations. Coeffi-
+cients represent sums of electrical admittances. Admittances associated withM1 form
+the elements connected to the first node, where mechanical admittances between the
+two masses are common to the two nodes. Mechanical admittances associated withM2
+form the elements connected to the second node. The result is shown in Figure 2.44,
+where v1ðtÞ and v2ðtÞ are the velocities ofM1 and M2, respectively.
+Skill-Assessment Exercise 2.12
+PROBLEM: Draw a series and parallel analog for the rotational mechanical system
+of Figure 2.22.
+ANSWER: The complete solution is at www.wiley.com/college/nise.
+i(t)
+(c)
+(b)
+(d)
+mass = M
+viscous damper = fv
+spring = K
+applied force =  f(t)
+velocity = v(t)
+capacitor          =  M farads
+resistor             =  fv  
+ohms
+inductor            =  1  henries
+current source  = f(t)
+node voltage     = v(t)
+1
+C RL
+e(t)
+f(t) M
+v(t)
+1
+fv
+1
+K
+K
+f(t)
+K
+fv
+(a)
+x(t)
+M
+FIGURE 2.43 Development of
+parallel analog: a. mechanical
+system; b. desired electrical
+representation; c. parallel
+analog; d. parameters for
+parallel analog
+f(t) M1
+v1(t)
+1
+fv1
+1
+K1
+M2
+1
+fv3
+1
+K2
+1
+fv2
+1
+K3
+v2(t)
+FIGURE 2.44 Parallel
+analog of mechanical system
+of Figure 2.17(a)
+2.9 Electric Circuit Analogs 87
+--- p56 ---
+E1C02 11/03/2010 11:29:48 Page 88
+2.10 Nonlinearities
+The models thus far are developed from systems that can be described approxi-
+mately by linear, time-invariant differential equations. An assumption of linearity
+was implicit in the development of these models. In this section, we formally define
+the terms linear and nonlinear and show how to distinguish between the two. In
+Section 2.11, we show how to approximate a nonlinear system as a linear system so
+that we can use the modeling techniques previously covered in this chapter ( Hsu,
+1968).
+A linear system possesses two properties: superposition and homogeneity. The
+property of superposition means that the output response of a system to the sum of
+inputs is the sum of the responses to the individual inputs. Thus, if an input of r1ðtÞ
+yields an output ofc1ðtÞ and an input ofr2(t) yields an output ofc2ðtÞ, then an input of
+r1ðtÞþ r2ðtÞ yields an output of c1ðtÞþ c2ðtÞ. The property of homogeneity describes
+the response of the system to a multiplication of the input by a scalar. Specifically, in
+a linear system, the property of homogeneity is demonstrated if for an input of r1ðtÞ
+that yields an output of c1ðtÞ, an input of Ar1ðtÞ yields an output of Ac1ðtÞ; that is,
+multiplication of an input by a scalar yields a response that is multiplied by the same
+scalar.
+We can visualize linearity as shown in Figure 2.45. Figure
+2.45(a) is a linear system where the output is always 1
+2 the
+input, or f ðxÞ¼ 0:5x, regardless of the value ofx. Thus each of
+the two properties of linear systems applies. For example, an
+input of 1 yields an output of 1
+2 and an input of 2 yields an
+output of 1. Using superposition, an input that is the sum of the
+original inputs, or 3, should yield an output that is the sum of
+the individual outputs, or 1.5. From Figure 2.45(a), an input of
+3 does indeed yield an output of 1.5.
+To test the property of homogeneity, assume an input
+of 2, which yields an output of 1. Multiplying this input by
+2 should yield an output of twice as much, or 2. From
+Figure 2.45( a), an input of 4 does indeed yield an output of 2. The reader can
+verify that the properties of linearity ce rtainly do not apply to the relationship
+s h o w ni nF i g u r e2 . 4 5 (b).
+Figure 2.46 shows some examples of physical nonlinearities. An electronic
+amplifier is linear over a specific range but exhibits the nonlinearity calledsaturation
+at high input voltages. A motor that does not respond at very low input voltages due
+to frictional forces exhibits a nonlinearity called dead zone. Gears that do not fit
+tightly exhibit a nonlinearity called backlash: The input moves over a small range
+Output
+Input
+x
+01 2 3 4
+1
+2
+Output
+Input
+x
+0
+(a) (b)
+f(x) f(x)
+1
+2
+1234
+FIGURE 2.45 a. Linear system; b. nonlinear system
+FIGURE 2.46 Some physical
+nonlinearities
+Output
+Input
+x
+Output
+Input
+x
+Output
+Input
+x
+f(x) f(x) f(x)
+Amplifier saturation Motor dead zone Backlash in gears
+88 Chapter 2 Modeling in the Frequency Domain
+--- p57 ---
+E1C02 11/03/2010 11:29:48 Page 89
+without the output responding. The reader should verify that the curves shown in
+Figure 2.46 do not fit the definitions of linearity over their entire range. Another
+example of a nonlinear subsystem is a phase detector, used in a phase-locked loop in
+an FM radio receiver, whose output response is the sine of the input.
+A designer can often make a linear approximation to a nonlinear system.
+Linear approximations simplify the analysis and design of a system and are used as
+long as the results yield a good approximation to reality. For example, a linear
+relationship can be established at a point on the nonlinear curve if the range of input
+values about that point is small and the origin is translated to that point. Electronic
+amplifiers are an example of physical devices that perform linear amplification with
+small excursions about a point.
+2.11 Linearization
+The electrical and mechanical systems covered thus far were assumed to be
+linear. However, if any nonlinear com ponents are present, we must linearize
+the system before we can find the transfer function. In the last section, we
+defined and discussed nonlinearities; in this section, we show how to obtain
+linear approximations to nonlinear s ystems in order to obtain transfer
+functions.
+The first step is to recognize the nonlinear component and write the
+nonlinear differential equation. When we linearize a nonlinear differential
+equation, we linearize it for small-signal inputs about the steady-state solution
+when the small-signal input is equal to zero. This steady-state solution is called
+equilibrium and is selected as the second step in the linearization process. For
+example, when a pendulum is at rest, it is at equilibrium. The angular
+displacement is described by a nonlinea r differential equation, but it can be
+expressed with a linear differential equa tion for small excursions about this
+equilibrium point.
+Next we linearize the nonlinear differential equation, and then we take the
+Laplace transform of the linearized differential equation, assuming zero initial
+conditions. Finally, we separate input and output variables and form the transfer
+function. Let us first see how to linearize a function; later, we will apply the method
+to the linearization of a differential equation.
+If we assume a nonlinear system operating at point A, x0; f ðx0Þ½/C138 in
+Figure 2.47, small changes in the input can be related to changes in the
+output about the point by way of the slope of the curve at the point A.
+Thus, if the slope of the curve at point A is ma, then small excursions of
+the input about point A, dx, yield small changes in the output, df ðxÞ,
+related by the slope at point A. Thus,
+f ðxÞ/C0 f ðx0Þ½/C138 /C25 maðx /C0 x0Þð 2:178Þ
+from which
+df ðxÞ/C25 madx ð2:179Þ
+and
+f ðxÞ/C25 f ðx0Þþ maðx /C0 x0Þ/C25 f ðx0Þþ madx ð2:180Þ
+Output
+Input
+xx00 x
+δ
+δ  x
+f(x)
+~ f(x)
+f(x0)
+f(x)
+A
+~
+FIGURE 2.47 Linearization about
+point A
+2.11 Linearization 89
+--- p58 ---
+E1C02 11/03/2010 11:29:49 Page 90
+This relationship is shown graphically in Figure 2.47, where a new set of axes, dx
+and df ðxÞ, is created at the point A, and f(x) is approximately equal to f ðx0Þ, the
+ordinate of the new origin, plus small excursions, madx, away from point A. Let us
+look at an example.
+Example 2.26
+Linearizing a Function
+PROBLEM: Linearize f ðxÞ¼ 5 cos x about x ¼ p=2.
+SOLUTION: We first find that the derivative of f(x)i s df =dx ¼ð /C0 5 sinxÞ.A t
+x ¼ p=2, the derivative is /C0 5. Also f ðx0Þ¼ f ðp=2Þ¼ 5 cosðp=2Þ¼ 0. Thus, from
+Eq. (2.180), the system can be represented asf ðxÞ¼/C0 5 dx for small excursions of x
+about p=2. The process is shown graphically in Figure 2.48, where the cosine curve
+does indeed look like a straight line of slope /C0 5 near p=2.
+The previous discussion can be formalized using the Taylor series expansion,
+which expresses the value of a function in terms of the value of that function at a
+particular point, the excursion away from that point, and derivatives evaluated at
+that point. The Taylor series is shown in Eq. (2.181).
+f ðxÞ¼ f ðx0Þþ df
+dx
+/C12/C12/C12/C12
+x¼x0
+ðx /C0 x0Þ
+1! þ d2f
+dx2
+/C12/C12/C12/C12
+x¼x0
+ðx /C0 x0Þ2
+2! þ/C1/C1/C1 ð 2:181Þ
+For small excursions of x from x0, we can neglect higher-order terms. The resulting
+approximation yields a straight-line relationship between the change in f(x) and the
+excursions away from x0. Neglecting the higher-order terms in Eq. (2.181), we get
+f ðxÞ/C0 f ðx0Þ/C25 df
+dx
+/C12/C12/C12/C12
+x¼x0
+ðx /C0 x0Þ ð2:182Þ
+FIGURE 2.48 Linearization
+of 5 cos x about x ¼ p=2
+x
+4321
+1
+2
+3
+xδ
+Slope = –5
+δ
+/2π
+0
+5
+f(x)
+f(x)
+–1
+–4
+4
+–3 –2 –1
+–2
+–3
+–4
+–5
+90 Chapter 2 Modeling in the Frequency Domain
+--- p59 ---
+E1C02 11/03/2010 11:29:49 Page 91
+or
+df ðxÞ/C25 mjx¼x0 dx ð2:183Þ
+which is a linear relationship betweendf ðxÞ and dx for small excursions away fromx0.
+It is interesting to note that Eqs. (2.182) and (2.183) are identical to Eqs. (2.178) and
+(2.179), which we derived intuitively. The following examples illustrate linearization.
+The first example demonstrates linearization of a differential equation, and the
+second example applies linearization to finding a transfer function.
+Example 2.27
+Linearizing a Differential Equation
+PROBLEM: Linearize Eq. (2.184) for small excursions about x ¼ p=4.
+d2x
+dt2 þ 2 dx
+dt þ cos x ¼ 0 ð2:184Þ
+SOLUTION: The presence of the term cos x makes this equation nonlinear. Since
+we want to linearize the equation about x ¼ p=4, we let x ¼ dx þ p=4, where dx is
+the small excursion about p=4, and substitute x into Eq. (2.184):
+d2 dx þ p
+4
+/C16/C17
+dt2 þ 2
+d dx þ p
+4
+/C16/C17
+dt þ cos dx þ p
+4
+/C16/C17
+¼ 0 ð2:185Þ
+But d2 dx þ p
+4
+/C16/C17
+dt2 ¼ d2dx
+dt2 ð2:186Þ
+and d dx þ p
+4
+/C16/C17
+dt ¼ ddx
+dt ð2:187Þ
+Finally, the term cosðdx þð p=4ÞÞ can be linearized with the truncated Taylor series.
+Substituting f ðxÞ¼ cosðdx þð p=4ÞÞ; f ðx0Þ¼ f ðp=4Þ¼ cosðp=4Þ; and ðx /C0 x0Þ¼ dx
+into Eq. (2.182) yields
+cos dx þ p
+4
+/C16/C17
+/C0 cos p
+4
+/C16/C17
+¼ d cos x
+dx
+/C12/C12/C12/C12
+x¼p
+4
+dx ¼/C0 sin p
+4
+/C16/C17
+dx ð2:188Þ
+Solving Eq. (2.188) for cos ðdx þð p=4ÞÞ, we get
+cos dx þ p
+4
+/C16/C17
+¼ cos p
+4
+/C16/C17
+/C0 sin p
+4
+/C16/C17
+dx ¼
+ﬃﬃ ﬃ
+2
+p
+2 /C0
+ﬃﬃ ﬃ
+2
+p
+2 dx ð2:189Þ
+Substituting Eqs. (2.186), (2.187), and (2.189) into Eq. (2.185) yields the following
+linearized differential equation:
+d2dx
+dt2 þ 2 ddx
+dt /C0
+ﬃﬃ ﬃ
+2
+p
+2 dx ¼/C0
+ﬃﬃ ﬃ
+2
+p
+2 ð2:190Þ
+This equation can now be solved for dx, from which we can obtain x ¼ dx þð p=4Þ.
+Even though the nonlinear Eq.(2.184) is homogeneous, the linearized Eq. (2.190)
+is not homogeneous. Eq. (2.190) has a forcing function on its right-hand side. This
+additional term can be thought of as an input to a system represented by Eq. (2.184).
+2.11 Linearization 91
+--- p60 ---
+E1C02 11/03/2010 11:29:49 Page 92
+Another observation about Eq. (2.190) is the negative sign on the left-hand
+side. The study of differential equations tells us that since the roots of the
+characteristic equation are positive, the homogeneous solution grows without
+bound instead of diminishing to zero. Thus, this system linearized around x ¼
+p=4 is not stable.
+Example 2.28
+Transfer Function—Nonlinear Electrical Network
+PROBLEM: Find the transfer function,VLðsÞ=VðsÞ, for the electrical network
+shown in Figure 2.49, which contains a nonlinear resistor whose voltage-
+current relationship is defined by ir ¼ 2e0:1vr, where ir and vr are the resistor
+current and voltage, respectively. Also, v(t) in Figure 2.49 is a small-signal
+source.
+SOLUTION: We will use Kirchhoff’s voltage law to sum the voltages in the
+loop to obtain the nonlinear differential equation, but first we must solve for
+the voltage across the nonlinear resistor. Taking the natural log of the
+resistor’s current-voltage relationship, we getvr ¼ 10 ln1
+2 ir. Applying Kirchh-
+off’s voltage law around the loop, where ir ¼ i, yields
+L di
+dt þ 10 ln1
+2 i /C0 20 ¼ vðtÞð 2:191Þ
+Next, letus evaluate the equilibrium solution. First, set the small-signal
+source, v(t), equal to zero. Now evaluate the steady-state current. With vðtÞ¼ 0,
+the circuit consists of a 20 V battery i n series with the inductor and nonlinear
+resistor. In the steady state, the voltage across the inductor will be zero, since
+vLðtÞ¼ Ldi=dt and di=dt is zero in the steady state, given a constant battery
+source. Hence, the resistor voltage, vr, is 20 V . Using the characteristics of the
+resistor, ir ¼ 2e0:1vr ,w ef i n dt h a t ir ¼ i ¼ 14:78 amps. This current, i0,i st h e
+equilibrium value of the network current. Hence i ¼ i0 þ di. Substituting this
+current into Eq. (2.191) yields
+L dði0 þ diÞ
+dt þ 10 ln 1
+2 ði0 þ diÞ/C0 20 ¼ vðtÞð 2:192Þ
+Using Eq. (2.182) to linearize ln 1
+2 ði0 þ diÞ, we get
+ln 1
+2 ði0 þ diÞ/C0 ln 1
+2 i0 ¼ d ln 1
+2 i
+/C0/C1
+di
+/C12/C12/C12/C12
+i¼i0
+di ¼ 1
+i
+/C12/C12/C12/C12
+i¼i0
+di ¼ 1
+i0
+di ð2:193Þ
+or
+ln 1
+2 ði0 þ diÞ¼ ln i0
+2 þ 1
+i0
+di ð2:194Þ
+Substituting into Eq. (2.192), the linearized equation becomes
+L ddi
+dt þ 10 ln i0
+2 þ 1
+i0
+di
+/C18/C19
+/C0 20 ¼ vðtÞð 2:195Þ
+vL(t)1 H
+Nonlinear
+resistor
+20 V
+v(t)
+i(t)
++
++–
+–
+r
+FIGURE 2.49 Nonlinear
+electrical network
+92 Chapter 2 Modeling in the Frequency Domain
+--- p61 ---
+E1C02 11/03/2010 11:29:50 Page 93
+Letting L ¼ 1a n d i0 ¼ 14:78, the final linearized differential equation is
+ddi
+dt þ 0:677di ¼ vðtÞð 2:196Þ
+Taking the Laplace transform with zero initial conditions and solving fordiðsÞ,w e
+get
+diðsÞ¼ VðsÞ
+s þ 0:677 ð2:197Þ
+But the voltage across the inductor about the equilibrium point is
+vLðtÞ¼ L d
+dt ði0 þ diÞ¼ L ddi
+dt ð2:198Þ
+Taking the Laplace transform,
+VLðsÞ¼ LsdiðsÞ¼ sdiðsÞð 2:199Þ
+Substituting Eq. (2.197) into Eq. (2.199) yields
+VLðsÞ¼ s VðsÞ
+s þ 0:677 ð2:200Þ
+from which the final transfer function is
+VLðsÞ
+VðsÞ ¼ s
+s þ 0:677 ð2:201Þ
+for small excursions about i ¼ 14:78 or, equivalently, about vðtÞ¼ 0.
+Skill-Assessment Exercise 2.13
+PROBLEM: Find the linearized transfer function, GðsÞ¼ VðsÞ=IðsÞ, for the elec-
+trical network shown in Figure 2.50. The network contains a nonlinear resistor
+whose voltage-current relationship is defined by ir ¼ evr. The current source,i(t), is
+a small-signal generator.
+ANSWER: GðsÞ¼ 1
+s þ 2
+The complete solution is at www.wiley.com/college/nise.
+2 A i(t)
+v(t)
+Nonlinear
+resistor r 1 F
+FIGURE 2.50 Nonlinear
+electric circuit for Skill-
+Assessment Exercise 2.13
+2.11 Linearization 93
+--- p62 ---
+E1C02 11/03/2010 11:29:50 Page 94
+Case Studies
+Antenna Control: Transfer Functions
+This chapter showed that physical systems can be modeled mathematically with
+transfer functions. Typically, systems are composed of subsystems of different
+types, such as electrical, mechanical, and electromechanical.
+The first case study uses our ongoing example of the antenna azimuth position
+control system to show how to represent each subsystem as a transfer function.
+PROBLEM: Find the transfer function for each subsystem of the antenna
+azimuth position control system schem atic shown on the front endpapers. Use
+Configuration 1.
+SOLUTION: First, we identify the individual subsystems for which we must find
+transfer functions; they are summarized in Table 2.6. We proceed to find the
+transfer function for each subsystem.
+Input Potentiometer; Output Potentiometer
+Since the input and output potentiometers are configured in the same way, their
+transfer functions will be the same. Weneglect the dynamics for the potentiometers
+and simply find the relationship between the output voltage and the input angular
+displacement. In the center position the output voltage is zero. Five turns toward
+either the positive 10 volts or the negative 10 volts yields a voltage change of 10
+volts. Thus, the transfer function, ViðsÞ=uiðsÞ, for the potentiometers is found by
+dividing the voltage change by the angular displacement:
+ViðsÞ
+uiðsÞ ¼ 10
+10p ¼ 1
+p ð2:202Þ
+Preampliﬁer; Power Ampliﬁer
+The transfer functions of the amplifiers are given in the problem statement. Two
+phenomena are neglected. First, we assume that saturation is never reached.
+Second, the dynamics of the preamplifier are neglected, since its speed of response
+is typically much greater than that of the power amplifier. The transfer functions of
+both amplifiers are given in the problem statement and are the ratio of the Laplace
+transforms of the output voltage divided by the input voltage. Hence, for the
+TABLE 2.6 Subsystems of the antenna azimuth position control system
+Subsystem Input Output
+Input potentiometer Angular rotation from user, uiðtÞ Voltage to preamp,viðtÞ
+Preamp Voltage from potentiometers,
+veðtÞ¼ viðtÞ/C0 v0ðtÞ
+Voltage to power amp,vpðtÞ
+Power amp Voltage from preamp, vpðtÞ Voltage to motor, eaðtÞ
+Motor Voltage from power amp, eaðtÞ Angular rotation to load,
+u0ðtÞ
+Output potentiometer Angular rotation from load, u0ðtÞ Voltage to preamp,v0(t)
+94 Chapter 2 Modeling in the Frequency Domain
+--- p63 ---
+E1C02 11/03/2010 11:29:50 Page 95
+preamplifier,
+VpðsÞ
+VeðsÞ ¼ K ð2:203Þ
+and for the power amplifier,
+EaðsÞ
+VpðsÞ ¼ 100
+s þ 100 ð2:204Þ
+Motor and Load
+T h em o t o ra n di t sl o a da r en e x t .T h et r a n s f er function relating the armature displace-
+ment to the armature voltage is given in Eq. (2.153). The equivalent inertia,Jm,i s
+Jm ¼ Ja þ JL
+25
+250
+/C18/C192
+¼ 0:02 þ 1 1
+100 ¼ 0:03 ð2:205Þ
+where JL ¼ 1 is the load inertia at u0. The equivalent viscous damping, Dm, at the
+armature is
+Dm ¼ Da þ DL
+25
+250
+/C18/C192
+¼ 0:01 þ 1 1
+100 ¼ 0:02 ð2:206Þ
+where DL is the load viscous damping at u0. From the problem statement, Kt ¼ 0:5
+N-m/A, Kb ¼ 0:5 V-s/rad, and the armature resistanceRa ¼ 8 ohms. These quantit-
+ies along with Jm and Dm are substituted into Eq. (2.153), yielding the transfer
+function of the motor from the armature voltage to the armature displacement, or
+umðsÞ
+EaðsÞ ¼ Kt=ðRaJmÞ
+ss þ 1
+Jm
+Dm þ KtKb
+Ra
+/C18/C19/C20/C21 ¼ 2:083
+sðs þ 1:71Þ ð2:207Þ
+To complete the transfer function of the motor, we multiply by the gear ratio to
+arrive at the transfer function relating load displacement to armature voltage:
+u0ðsÞ
+EaðsÞ ¼ 0:1 umðsÞ
+EaðsÞ ¼ 0:2083
+sðs þ 1:71Þ ð2:208Þ
+The results are summarized in the block diagram and table of block diagram
+parameters (Configuration 1) shown on the front endpapers.
+CHALLENGE: We now give you a problem to test your knowledge of this chapter’s
+objectives: Referring to the antenna azimuth position control system schematic
+shown on the front endpapers, evaluate the transfer function of each subsystem.
+Use Configuration 2. Record your results in the table of block diagram parameters
+shown on the front endpapers for use in subsequent chapters’ case study challenges.
+Transfer Function of a Human Leg
+In this case study we find the transfer function of a biological system. The system is
+a human leg, which pivots from the hip joint. In this problem, the component of
+weight is nonlinear, so the system requires linearization before the evaluation of
+the transfer function.
+Case Studies 95
+--- p64 ---
+E1C02 11/03/2010 11:29:50 Page 96
+PROBLEM: The transfer function of a human leg relates the output angular
+rotation about the hip joint to the input torque supplied by the leg muscle. A
+simplified model for the leg is shown in Figure 2.51. The model assumes an
+applied muscular torque, Tm(t), viscous damping, D, at the hip joint, and
+inertia, J, around the hip joint.15 Also, a component of the weight of the leg,
+Mg, where M is the mass of the leg and g is the acceleration due to gravity,
+creates a nonlinear torque. If we assume that the leg is of uniform density,
+the weight can be applied at L/2, where L is the length of the leg ( Milsum,
+1966). Do the following:
+a. Evaluate the nonlinear torque.
+b. Find the transfer function, uðsÞ=TmðsÞ, for small angles of rotation,
+where uðsÞ is the angular rotation of the leg about the hip joint.
+SOLUTION: First, calculate the torque due to the weight. The total weight of
+the leg is Mg acting vertically. The component of the weight in the direction
+of rotation is Mg sin u. This force is applied at a distance L=2 from the hip
+joint. Hence the torque in the direction of rotation, TW (t), is MgðL=2Þ sin u.
+Next, draw a free-body diagram of the leg, showing the applied torque,
+Tm(t), the torque due to the weight, TW (t), and the opposing torques due to
+inertia and viscous damping (see Figure 2.52).
+Summing torques, we get
+J d2u
+dt2 þ D du
+dt þ Mg L
+2 sin u ¼ TmðtÞð 2:209Þ
+We linearize the system about the equilibrium point, u ¼ 0, the vertical
+position of the leg. Using Eq. (2.182), we get
+sin u /C0 sin0 ¼ð cos0 Þdu ð2:210Þ
+from which, sin u ¼ du. Also, Jd 2u=dt2 ¼ Jd 2du=dt2 and Dd u=dt ¼ Dd du=dt.
+Hence Eq. (2.209) becomes
+J d2du
+dt2 þ D ddu
+dt þ Mg L
+2 du ¼ TmðtÞð 2:211Þ
+Notice that the torque due to the weight approximates a spring torque on the leg.
+Taking the Laplace transform with zero initial conditions yields
+Js2 þ Ds þ Mg L
+2
+/C18/C19
+duðsÞ¼ TmðsÞð 2:212Þ
+from which the transfer function is
+duðsÞ
+TmðsÞ ¼ 1=J
+s2 þ D
+J s þ MgL
+2J
+ð2:213Þ
+LegTm(t)
+θd2
+J D
+dt2θ
+TW(t)
+dt
+θd
+FIGURE 2.52 Free-body diagram of
+leg model
+Tm
+θ
+Mg sin θ
+Mg
+Leg
+Hip joint
+L/2
+L/2
+FIGURE 2.51 Cylinder model of a
+human leg.
+15 For emphasis, J is not around the center of mass, as we previously assumed for inertia in mechanical
+rotation.
+96 Chapter 2 Modeling in the Frequency Domain
+--- p65 ---
+E1C02 11/03/2010 11:29:52 Page 97
+for small excursions about the equilibrium point, u ¼ 0.
+CHALLENGE: We now introduce a case study challenge to test your
+knowledge of this chapter’s objectives. Although the physical
+system is different from a human leg, the problem demonstrates
+the same principles: linearization followed by transfer function
+evaluation.
+Given the nonlinear electrical network shown in Figure 2.53, find
+the transfer function relating the output nonlinear resistor voltage,
+Vr(s), to the input source voltage, V(s).
+Summary
+In this chapter, we discussed how to find a mathematical model, called a transfer
+function, for linear, time-invariant electrical, mechanical, and electromechanical
+systems. The transfer function is defined as GðsÞ¼ CðsÞ=RðsÞ, or the ratio of the
+Laplace transform of the output to the Laplace transform of the input. This relation-
+ship is algebraic and also adapts itself to modeling interconnected subsystems.
+We realize that the physical world consists of more systems than we illustrated
+in this chapter. For example, we could apply transfer function modeling to hydraulic,
+pneumatic, heat, and even economic systems. Of course, we must assume these
+systems to be linear, or make linear approximations, in order to use this modeling
+technique.
+Now that we have our transfer function, we can evaluate its response to a
+specified input. System response will be covered in Chapter 4. For those pursuing the
+state-space approach, we continue our discussion of modeling in Chapter 3, where
+we use the time domain rather than the frequency domain.
+Review Questions
+1. What mathematical model permits easy interconnection of physical systems?
+2. To what classification of systems can the transfer function be best applied?
+3. What transformation turns the solution of differential equations into algebraic
+manipulations?
+4. Define the transfer function.
+5. What assumption is made concerning initial conditions when dealing with
+transfer functions?
+6. What do we call the mechanical equations written in order to evaluate the
+transfer function?
+7. If we understand the form the mechanical equations take, what step do we avoid
+in evaluating the transfer function?
+8. Why do transfer functions for mechanical networks look identical to transfer
+functions for electrical networks?
+1 H
+5 V
+Nonlinear
+resistorv(t)
+i(t)
+vr(t) = 2ir
+2(t)
++
++
+–
+–
+r
+FIGURE 2.53 Nonlinear electric circuit
+Review Questions 97
+--- p66 ---
+E1C02 11/03/2010 11:29:54 Page 98
+9. What function do gears perform?
+10. What are the component parts of the mechanical constants of a motor’s
+transfer function?
+11. The motor’s transfer function relates armature displacement to armature
+voltage. How can the transfer function that relates load displacement and
+armature voltage be determined?
+12. Summarize the steps taken to linearize a nonlinear system.
+Problems
+1. Derive the Laplace transform for the following time
+functions: [Section: 2.2]
+a. u(t)
+b. tu(t)
+c. sin vtu ðtÞ
+d. cos vtu ðtÞ
+2. Using the Laplace transform pairs
+of Table 2.1 and the Laplace trans-
+form theorems of Table 2.2, derive
+the Laplace transforms for the fol-
+lowing time functions: [Section: 2.2]
+a. e/C0 atsin vtu ðtÞ
+b. e/C0 atcos vtu ðtÞ
+c. t3uðtÞ
+3. Repeat Problem 18 in Chapter 1, using Laplace
+transforms. Assume that the forcing functions are
+zero prior to t ¼ 0/C0 . [Section: 2.2]
+4. Repeat Problem 19 in Chapter 1, using Laplace
+transforms. Use the following initial conditions
+f o re a c hp a r ta sf o l l o w s :( a )xð0Þ¼ 4; x0ð0Þ¼/C0 4;
+(b) xð0Þ¼ 4; x0ð0Þ¼ 1; (c)xð0Þ¼ 2; x0ð0Þ¼ 3, where
+x0ð0Þ¼ dx
+dt ð0Þ. Assume that the forcing functions are
+zero prior to t ¼ 0/C0 . [Section: 2.2]
+5. Use MATLAB and the Symbolic Math
+Toolbox to ﬁnd the Laplace
+transform of the following
+time functions: [Section: 2.2]
+a. fðtÞ¼ 8t2cosð3t þ 45/C14Þ
+b. fðtÞ¼ 3te/C0 2tsinð4t þ 60/C14Þ
+6. Use MATLAB and the Symbolic Math
+Toolbox to ﬁnd the inverse
+Laplace transform of the following
+frequency functions: [Section: 2.2]
+a. GðsÞ¼ ðs2 þ 3s þ 10Þðs þ 5Þ
+ðs þ 3Þðs þ 4Þðs2 þ 2s þ 100Þ
+b. GðsÞ¼ s3 þ 4s2 þ 2s þ 6
+ðs þ 8Þðs2 þ 8s þ 3Þðs2 þ 5s þ 7Þ
+7. A system is described by the following differential
+equation:
+d3y
+dt3 þ 3 d2y
+dt2 þ 5 dy
+dt þ y ¼ d3x
+dt3 þ 4 d2x
+dt2 þ 6 dx
+dt þ 8x
+Find the expression for the transfer function of the
+system, YðsÞ=XðsÞ. [Section: 2.3]
+8. For each of the following transfer functions, write
+the corresponding differential equation. [Section:
+2.3]
+a. XðsÞ
+FðsÞ ¼ 7
+s2 þ 5s þ 10
+b. XðsÞ
+FðsÞ ¼ 15
+ðs þ 10Þðs þ 11Þ
+c. XðsÞ
+FðsÞ ¼ s þ 3
+s3 þ 11s2 þ 12s þ 18
+9. Write the differential equation for the system shown
+in Figure P2.1. [Section: 2.3]
+s5 + 2s4 + 4s3 + s2 + 4
+s6 + 7s5 + 3s4 + 2s3 + s2 + 5
+C(s)R(s)
+FIGURE P2.1
+10. Write the differential equation that
+is mathematically equivalent to the
+98 Chapter 2 Modeling in the Frequency Domain
+--- p67 ---
+E1C02 11/03/2010 11:29:54 Page 99
+block diagram shown in Figure P2.2. Assume that
+rðtÞ¼ 3t3. [Section: 2.3]
+s4 + 3s3 + 2s2 + s + 1
+s5 + 4s4 + 3s3 + 2s2 + 3s + 2
+C(s)R(s)
+FIGURE P2.2
+11. A system is described by the following differential
+equation: [Section 2.3]
+d2x
+dt2 þ 2 dx
+dt þ 3x ¼ 1
+with the initial conditions xð0Þ¼ 1; _xð0Þ¼/C0 1.
+Show a block diagram of the system, giving its
+transfer function and all pertinent inputs and out-
+puts. (Hint: the initial conditions will show up as
+added inputs to an effective system with zero initial
+conditions.)
+12. Use MATLAB to generate the transfer
+function: [Section: 2.3]
+GðsÞ¼ 5ðs þ 15Þðs þ 26Þðs þ 72Þ
+sðs þ 55Þðs2 þ 5s þ 30Þðs þ 56Þðs2 þ 27s þ 52Þ
+in the following ways:
+a. the ratio of factors;
+b. the ratio of polynomials.
+13. Repeat Problem 12 for the following
+transfer function: [Section: 2.3]
+GðsÞ¼ s4 þ 25s3 þ 20s2 þ 15s þ 42
+s5 þ 13s4 þ 9s3 þ 37s2 þ 35s þ 50
+14. Use MATLAB to generate the partial-
+fraction expansion of the following
+function: [Section: 2.3]
+FðsÞ¼ 104ðs þ 5Þðs þ 70Þ
+sðs þ 45Þðs þ 55Þðs2 þ 7s þ 110Þðs2 þ 6s þ 95Þ
+15. Use MATLAB and the Symbolic Math
+Toolbox to input and form LTI ob-
+jects in polynomial and factored form
+for the following frequency functions:
+[Section: 2.3]
+a. GðsÞ¼ 45ðs2 þ 37s þ 74Þðs3 þ 28s2 þ 32s þ 16Þ
+ðs þ 39Þðs þ 47Þðs2 þ 2s þ 100Þðs3 þ 27s2 þ 18s þ 15Þ
+b. GðsÞ¼ 56ðs þ 14Þðs3 þ 49s2 þ 62s þ 53Þ
+ðs3 þ 81s2 þ 76s þ 65Þðs2 þ 88s þ 33Þðs2 þ 56s þ 77Þ
+16. Find the transfer function, GðsÞ¼ VoðsÞ=ViðsÞ, for
+each network shown in Figure P2.3. [Section: 2.4]
+1 Ω 1 Ω
++
+1H
+1 Ω
+vo(t)vi(t) +–
+–
+(a)
++
+1 H
+1 F vo(t)
+1 Ω
+vi(t) +–
+–
+(b)
+FIGURE P2.3
+17. Find the transfer function, GðsÞ¼ VLðsÞ=VðsÞ,
+for each network shown in Figure P2.4. [Section: 2.4]
+1 F2 Ω
+1 F vL(t)
++v(t)
+2 Ω 2 Ω
+2 H
++–
+–
+vL(t)
++
+–
+(b)
+v(t) 2
+2 H
+2 H
+Ω
+2Ω
+(a)
++–
+FIGURE P2.4
+18. Find the transfer function,GðsÞ¼ VoðsÞ=
+ViðsÞ, for each network shown in
+Figure P2.5. Solve the problem using
+mesh analysis. [Section: 2.4]
++ –
+vi(t)
+vo(t)
+1 1
+2 H 3 H
+2 FΩ
+(a)
++–
+1 F 1 Fvi(t) vo(t)
++
+1 Ω
++– –
+(b)
+1 H
+1 H
+1 H
+FIGURE P2.5
+19. Repeat Problem 18 using nodal equations. [Section:
+2.4]
+20. a. Write, but do not solve, the mesh and nodal
+equations for the network of Figure P2.6. [Sec-
+tion: 2.4]
+b. Use MATLAB, the Symbolic Math
+Toolbox, and the equations found
+inpartatosolveforthetransfer
+function,GðsÞ¼ V oðsÞ=V ðsÞ. Use both the
+Problems 99
+--- p68 ---
+E1C02 11/03/2010 11:29:55 Page 100
+mesh and nodal equations and show
+that either set yields the same transfer
+function. [Section: 2.4]
+2 Ω 4 Ω
+8 Ω
+2 Ω
+4 H
+6 H
+1
+9 F
+v(t) vo(t)
++
+–
++–
+FIGURE P2.6
+21. Find the transfer function, GðsÞ¼ VoðsÞ=ViðsÞ, for
+each operational amplifier circuit shown in Figure
+P2.7. [Section: 2.4]
+100 kΩ
+100 kΩ
+100 kΩ 2 μFμ
+2 μFμ
+vi(t)
+vo(t)
+v1(t)
+(b)
++
+–
+100 kΩ
+500 kΩ 2 μFμ
+2 μFμ
+vi(t)
+vo(t)
+v1(t)
+(a)
++
+–
+FIGURE P2.7
+22. Find the transfer function, GðsÞ¼ VoðsÞ=ViðsÞ, for
+each operational amplifier circuit shown in Figure
+P2.8. [Section: 2.4]
+v1(t)
+vi(t)
+vo(t)
+vi(t)
+110 kΩ
+400 kΩ
+4  Fμ
+4  Fμ
+4 μFμ
+(a)
+(b)
++
+–
+110 kΩ
+600 kΩ
+600 kΩ
+400 kΩ
+4 μFμ
+vo(t)
+v1(t)
++
+–
+FIGURE P2.8
+23. Find the transfer function, GðsÞ¼ X1ðsÞ=FðsÞ, for
+the translational mechanical system shown in Figure
+P2.9. [Section: 2.5]
+4 N-s/m 5 N/m
+f(t)5 kg
+x1(t)
+FIGURE P2.9
+24. Find the transfer function, GðsÞ¼ X2ðsÞ=FðsÞ, for
+the translational mechanical network shown in
+Figure P2.10. [Section: 2.5]
+f(t)
+x2(t)x1(t)
+Frictionless
+1 N/m
+1 kg 1 kg1 N-s/m
+FIGURE P2.10
+100 Chapter 2 Modeling in the Frequency Domain
+--- p69 ---
+E1C02 11/03/2010 11:29:55 Page 101
+25. Find the transfer function, GðsÞ¼
+X2ðsÞ=FðsÞ, for the translational
+mechanical system shown in Figure
+P2.11. (Hint: place a zero mass at
+x2(t).) [Section: 2.5]
+2 N-s/m2 N/m
+f(t) 10 kg
+x2(t)
+5 N-s/m
+FIGURE P2.11
+26. For the system of Figure P2.12 find the transfer
+function, GðsÞ¼ X1ðsÞ=FðsÞ. [Section: 2.5]
+4 N/m
+3 N-s/m3 N-s/m
+f(t)
+2 N-s/m
+5 N/mx1(t) x2(t)
+1 kg 2 kg fv3 =fv1 = fv2 =M1 = M2 =
+K1 = K2 =
+FIGURE P2.12
+27. Find the transfer function, GðsÞ¼ X3ðsÞ=FðsÞ, for
+the translational mechanical system shown in Figure
+P2.13. [Section: 2.5]
+2 N-s/m
+2 N-s/m
+6 N/m
+6 N/m
+Frictionless
+f(t)
+2 N-s/m
+4 kg
+4 kg 4 kg
+x2(t) x3(t)
+x1(t)
+FIGURE P2.13
+28. Find the transfer function, X3ðsÞ=FðsÞ, for each
+system shown in Figure P2.14. [Section: 2.5]
+fv1 = 4 N-s/m
+fv2 = 4 N-s/m
+fv4 = 4 N-s/ m
+fv3 = 4  N-s/mK= 5 N/m
+M1 =4  k g M2 = 4 kg
+x1(t)
+f (t)
+x2(t)
+x3(t)
+(a)
+4 N-s/m
+1 N/m
+f(t)
+16 N-s/m 15 N/m
+M1 = 8 kg
+x1(t) x2(t)
+x3(t)
+M2=3 kg
+Frictionless Frictionless
+Frictionless
+(b)
+FIGURE P2.14
+29. Write, but do not solve, the equations of motion for
+the translational mechanical system shown in Figure
+P2.15. [Section: 2.5]
+f(t)
+x1(t) x2(t)
+x3(t)
+K1 = 5 N/m
+K2 = 4 N/m
+fv2 = 2 N-s/m
+fv1 = 2 N-s/m
+M1 = 4 kg
+fv3 = 3 N-s/m
+K3 = 4 N/m
+M3 = 5 kg
+M2 = 5 kg
+Frictionless
+FIGURE P2.15
+30. For each of the rotational mechanical systems
+shown in Figure P2.16, write, but do not solve, the
+equations of motion. [Section: 2.6]
+θ1(t) θ2(t)T(t)
+5 kg-m2 3 kg-m2
+9 N-m/rad
+8 N-m-s/rad
+3 N-m/rad
+1 N-m-s/rad
+(a)
+J1 J2 J3
+D1
+K1 K3
+K2
+D2T(t)
+(b)
+FIGURE P2.16
+31. For the rotational mechanical system
+s h o w ni nF i g u r eP 2 . 1 7 ,f i n dt h et r a n s f e r
+function GðsÞ¼ u2ðsÞ=TðsÞ [Section:
+2.6]
+Problems 101
+--- p70 ---
+E1C02 11/03/2010 11:29:55 Page 102
+1 N-m-s/rad
+1 N-m-s/rad
+1 N-m/rad
+1 N-m-s/rad
+θ2(t)T(t)
+1 kg-m2
+FIGURE P2.17
+32. For the rotational mechanical system with gears
+shown in Figure P2.18, find the transfer function,
+GðsÞ¼ u3ðsÞ=TðsÞ. The gears have inertia and bear-
+ing friction as shown. [Section: 2.7]
+N2
+N4
+θ 3(t)
+N3
+N1
+T(t)
+J2, D2
+J4, D4
+J1, D1
+J3, D3
+J5, D5
+FIGURE P2.18
+33. For the rotational system shown in Figure P2.19, find
+the transfer function,GðsÞ¼ u2ðsÞ=TðsÞ. [Section: 2.7]
+J1 = 2 kg-m2
+J2 = 1 kg-m2
+J3 = 16 kg-m2
+K = 64 N-m/rad
+N1 = 4
+T(t)
+D1 = 1 N-m-s/rad
+N2 = 12
+D2 = 2 N-m-s/rad
+N3 = 4
+N4 = 16
+θ 2(t)
+D3 = 32 N-m-s/rad
+FIGURE P2.19
+34. Find the transfer function, GðsÞ¼ u2ðsÞ=TðsÞ, for
+the rotational mechanical system shown in Figure
+P2.20. [Section: 2.7]
+N1 = 5
+N3 = 25
+N2 = 50
+θ
+1000 N-m-s/rad
+250 N-m/rad
+200 kg-m2
+3 kg-m2
+2(t)
+T(t)
+200 kg-m2
+3 N-m/rad
+FIGURE P2.20
+35. Find the transfer function, GðsÞ¼ u4ðsÞ=TðsÞ, for
+the rotational system shown in Figure P2.21.
+[Section: 2.7]
+θ3(t)θ2(t)
+N3 = 23N2 = 110
+2 N-m/rad
+N1 = 26 N4 = 120
+26 N-m-s/radT(t) θ1(t) θ4(t)
+FIGURE P2.21
+36. For the rotational system shown in Figure P2.22,
+find the transfer function, GðsÞ¼ uLðsÞ=TðsÞ. [Sec-
+tion: 2.7]
+3 N-m/rad
+0.04 N-m-s/rad
+2 N-m-s/rad
+θL(t)T(t)
+1 kg-m2N2 =3 3
+N1 =1 1 N4 =1 0
+N3 =5 0
+FIGURE P2.22
+37. For the rotational system shown in
+Figure P2.23, write the equations of
+motion from which the transfer func-
+tion, GðsÞ¼ u1ðsÞ=TðsÞ, can be found.
+[Section: 2.7]
+K
+N1
+N4
+DL
+J4
+J1 D N3
+J3
+N2
+J2
+Ja
+θT(t) 1(t)
+JL
+FIGURE P2.23
+38. Given the rotational system shown in Figure P2.24,
+find the transfer function, GðsÞ¼ u6ðsÞ=u1ðsÞ.
+[Section: 2.7]
+102 Chapter 2 Modeling in the Frequency Domain
+--- p71 ---
+E1C02 11/03/2010 11:29:55 Page 103
+θ1(t)
+N1
+J1, D
+N2 N3
+J3
+K1
+N4
+K2
+D T(t) θ6(t)
+D
+J2, D
+J4, D
+J5 J6
+FIGURE P2.24
+39. In the system shown in Figure P2.25, the inertia,J,o f
+radius,r, is constrained to move only about the station-
+ary axis A. A viscous damping force of translational
+value f v exists between the bodies J and M. If an
+external force, f(t), is applied to the mass, find the
+transfer function,GðsÞ¼ uðsÞ=FðsÞ.[ S e c t i o n s :2 . 5 ;2 . 6 ]
+K
+fv
+f(t)Mfv
+θ
+r
+J
+A
+M
+(t)
+FIGURE P2.25
+40. For the combined translational and rotational sys-
+tem shown in Figure P2.26, find the transfer func-
+tion, GðsÞ¼ XðsÞ=TðsÞ. [Sections: 2.5; 2.6; 2.7]
+D2 = 1 N-m-s/rad
+3 kg-m2 N1 = 10
+N4 = 60
+N2 = 20
+Radius = 2 m
+1 N-m-s/rad J = 3 kg-m2
+Ideal
+gear 1:1
+3 N/m2 N-s/m
+T(t)
+x(t)
+N3 = 30
+2 kg
+FIGURE P2.26
+41. Given the combined translational and
+rotational system shown in Figure
+P2.27, find the transfer function,
+GðsÞ¼ XðsÞ=TðsÞ. [Sections: 2.5; 2.6]
+D3
+J2Radius = r
+K1 Ideal
+gear 1:1
+K2
+M
+fv
+J1 J3
+T(t)
+x(t)
+FIGURE P2.27
+42. For the motor, load, and torque-speed curve shown
+in Figure P2.28, find the transfer function,
+GðsÞ¼ uLðsÞ=EaðsÞ. [Section: 2.8]
+  J2  = 18 kg-m2
+N1 = 50
+N2 = 150
+Ra
+ea(t)
+θL(t)
++
+D1 =  8 N-m-s/rad
+D2 = 36 N-m-s/rad
+T (N-m)
+100
+ 50 V
+150     (rad/s)ω
+θ
+J1 = 5 kg-m2
+–
+FIGURE P2.28
+43. The motor whose torque-speed characteristics are
+shown in Figure P2.29 drives the load shown in the
+diagram. Some of the gears have inertia. Find the
+transfer function, GðsÞ¼ u2ðsÞ=EaðsÞ. [Section: 2.8]
+J = 2 kg-m2 2
+N1 = 10
+N2 = 20 N3 = 10
+θ2
+J    16 kg-m4 2
+D = 32 N-m-s/rad
+T(N-m)
+5
+RPM
+5 V
+600
+π
+J    1 kg-m1     = 2
+J    2 kg-m3 2=
+=
+(t)
+N4 = 20
+ea(t) Motor
++
+–
+FIGURE P2.29
+Problems 103
+--- p72 ---
+E1C02 11/03/2010 11:29:56 Page 104
+44. A dc motor develops 55 N-m of torque at a speed
+of 600 rad/s when 12 volts are applied. It stalls out
+at this voltage with 100 N-m of torque. If the
+inertia and damping of the armature are 7 kg-m 2
+and 3 N-m-s/rad, respectively, find the transfer
+function, GðsÞ¼ uLðsÞ=EaðsÞ, of this motor if it
+drives an inertia load of 105 kg-m 2 through a gear
+train, as shown in Figure P2.30. [Section: 2.8]
+N1 = 12
+N2 = 25 N3 = 25
+θL
+θm
+Load
+(t)
+(t)
+N4 = 72
+ea(t) Motor
++
+–
+FIGURE P2.30
+45. In this chapter, we derived the
+transfer function of a dc motor
+relating the angular displace-
+ment output to the armature
+voltage input. Often we want to control the out-
+put torque rather than the displacement. Derive
+the transfer function of the motor that relates
+output torque to input armature voltage.
+[Section: 2.8]
+46. Find the transfer function, GðsÞ¼ XðsÞ=EaðsÞ, for
+the system shown in Figure P2.31. [Sections: 2.5–2.8]
+N2 = 20
+Radius = 2 m
+ D = 1 N-m-s/rad
+N1 = 10ea(t)
+J = 1 kg-m2
+Ideal
+gear 1:1
+ fv = 1 N-s/m
+x(t)Ja   = 1 kg-m2
+Da  = 1 N-m-s/rad
+Ra  = 1
+Kb  = 1 V-s/rad
+Kt  = 1 N-m/A
+Ω
+   M = 1 kg
+Motor
++
+For the motor:
+–
+FIGURE P2.31
+47. Find the series and parallel analogs for the transla-
+tional mechanical system shown in Figure 2.20 in the
+text. [Section: 2.9]
+48. Find the series and parallel analogs for the rota-
+tional mechanical systems shown in Figure P2.16(b)
+in the problems. [Section: 2.9]
+49. A system’s output,c, is related to the system’s input,
+r, by the straight-line relationship, c ¼ 5r þ 7. Is the
+system linear? [Section: 2.10]
+50. Consider the differential equation
+d2x
+dt2 þ 3 dx
+dt þ 2x ¼ f ðxÞ
+where f(x) is the input and is a function of the
+output, x. If f ðxÞ¼ sinx, linearize the differential
+equation for small excursions. [Section: 2.10]
+a. x ¼ 0
+b. x ¼ p
+51. Consider the differential equation
+d3x
+dt3 þ 10 d2x
+dt2 þ 31 dx
+dt þ 30x ¼ f ðxÞ
+where f(x) is the input and is a function of the
+output, x.I f f ðxÞ¼ e/C0 x, linearize the differential
+equation for x near 0. [Section: 2.10]
+52. Many systems are piecewise linear. That is, over a
+large range of variable values, the system can be
+described linearly. A system with amplifier satura-
+tion is one such example. Given the differential
+equation
+d2x
+dt2 þ 17 dx
+dt þ 50x ¼ f ðxÞ
+assume that f(x) is as shown in Figure P2.32. Write
+the differential equation for each of the following
+ranges of x: [Section: 2.10]
+a. /C01 < x < /C0 3
+b. /C0 3 < x < 3
+c. 3 < x < 1
+–33
+–6
+6
+x
+f(x)
+FIGURE P2.32
+104 Chapter 2 Modeling in the Frequency Domain
+--- p73 ---
+E1C02 11/03/2010 11:29:56 Page 105
+53. For the translational mechanical system
+with a nonlinear spring shown in Figure
+P2.33, find the transfer function,
+GðsÞ¼ XðsÞ=FðsÞ, for small excursions
+around f ðtÞ¼ 1. The spring is defined by xsðtÞ¼
+1 /C0 e/C0 f s ðtÞ,w h e r exsðtÞ is the spring displacement
+and f sðtÞ is the spring force. [Section: 2.10]
+x(t)
+f(t)
+1 N-s/m
+Nonlinear
+spring
+1 kg
+FIGURE P2.33
+54. Consider the restaurant plate dispenser shown in
+Figure P2.34, which consists of a vertical stack of
+dishes supported by a compressed spring. As each
+plate is removed, the reduced weight on the
+dispenser causes the remaining plates to rise.
+Assume that the mass of the system minus the
+top plate is M, the viscous friction between
+the piston and the sides of the cylinder is f v,
+the spring constant is K,a n dt h ew e i g h to fa
+single plate is WD. Find the transfer function,
+YðsÞ=FðsÞ,w h e r e F(s) is the step reduction in
+force felt when the top plate is removed, and
+Y(s) is the vertical displacement of the dispenser
+in an upward direction.
+Piston
+y(t)
+Plates
+FIGURE P2.34 Plate dispenser
+55. Each inner ear in a human has a set of three nearly
+perpendicular semicircular canals of about 0.28 mm
+in diameter filled with fluid. Hair-cell transducers
+that deflect with skull movements and whose main
+purpose is to work as attitude sensors as well as help
+us maintain our sense of direction and equilibrium
+are attached to the canals. As the hair cells move,
+they deflect a waterproof flap called the cupula. It
+has been shown that the skull and cupula move-
+ments are related by the following equation ( Mil-
+sum, 1966 ):
+J €f þ b _f þ kf ¼ð aJÞ €c
+where
+J ¼ moment of inertia of the fluid in the
+thin tube ðconstantÞ
+b ¼ torque per unit relative angular velocity
+ðconstantÞ
+k ¼ torque per unit relative angular
+displacement ðconstantÞ
+a ¼ constant
+fðtÞ¼ angular deflection of the cupulaðoutputÞ
+€cðtÞ¼ skull’s angular accelerationðinputÞ
+Find the transfer function FðsÞ
+€CðsÞ
+.
+56. Diabetes is an illness that has risen to epidemic propor-
+tions, affecting about 3% of the total world population
+in 2003. A differential equation model that describes
+the total population size of diabetics is
+dCðtÞ
+dt ¼/C0 ð l þ m þ d þ g þ nÞCðtÞþ lNðtÞ
+dNðtÞ
+dt ¼/C0 ð n þ dÞCðtÞ/C0 mNðtÞþ IðtÞ
+with the initial conditionsCð0Þ¼ C0 and Nð0Þ¼ N0
+and
+IðtÞ¼ the system input: the number of new
+cases of diabetes
+CðtÞ¼ number of diabetics with complications
+NðtÞ¼ the system output: the total number of
+diabetics with and without complications
+m ¼ natural mortality rateðconstantÞ
+l ¼ probability of developing a complication
+ðconstantÞ
+d ¼ mortality rate due to complications
+ðconstantÞ
+n ¼ rate at which patients with complications
+become severely disabledðconstantÞ
+g ¼ rate at which complications are cured
+ðconstantÞ
+Problems 105
+--- p74 ---
+E1C02 11/03/2010 11:29:57 Page 106
+Assume the following values for parameters:n ¼ d ¼
+0:05=yr; m ¼ 0:02=yr; g ¼ 0:08=yr; l ¼ 0:7, with ini-
+tial conditionsC0 ¼ 47,000,500 andN0 ¼, 61,100,500.
+Assume also that diabetic incidence is constantIðtÞ¼
+I ¼ 6 /C2 106 (Boutayeb, 2004).
+a. Draw a block diagram of the system showing the
+output N(s), the input I(s), the transfer function,
+and the initial conditions.
+b. Use any method to find the analytic expression
+for N(t) for t /C210.
+57. The circuit shown in Figure P2.35(a) is excited with
+the pulse shown in Figure P2.35( b).
++
+4 F
+2 Ω
+vo(t)
+5 msec
+Vin
+3 V
+t
+vin(t)
+(a)( b)
++
+– –
+FIGURE P2.35
+The Laplace transform can be used to calculatevoðtÞ
+in two different ways: The ‘‘exact’’ method is per-
+formed by writing viðtÞ¼ 3½uðtÞ/C0 uðt /C0 0:005Þ/C138,
+from which we use the Laplace transform to obtain
+VinðsÞ¼ 3 1 /C0 e/C0 0:005s
+s
+(Hint: look at Item 5 in Table 2.2, the time shift
+theorem.) In the second approach the pulse is approxi-
+mated by an impulse input having the same area
+(energy) as the original input. From Figure P2.35(b):
+vinðtÞ/C25ð 3V Þð5m s e cÞ dðtÞ¼ 0:015dðtÞ.I nt h i sc a s e ,
+VinðsÞ¼ 0:015. This approximation can be used as
+long as the width of the pulse of Figure P2.35( b)i s
+much smaller than the circuit’s smallest time constant.
+(Here, t ¼ RC ¼ð 2VÞð4F Þ¼ 8s e c/C29 5 msec.)
+a. Assuming the capacitor is initially discharged,
+obtain an analytic expression for voðtÞ using both
+methods.
+b. Plot the results of both methods using any means
+available to you, and compare both outputs.
+Discuss the differences.
+58. In a magnetic levitation experiment a metallic ob-
+ject is held up in the air suspended under an electro-
+magnet. The vertical displacement of the object can
+be described by the following nonlinear differential
+equation (Galv~ao, 2003):
+m d2H
+dt2 ¼ mg /C0 k I2
+H2
+where
+m ¼ mass of the metallic object
+g ¼ gravity acceleration constant
+k ¼ a positive constant
+H ¼ distance between the electromagnet and
+the metallic object ðoutput signalÞ
+I ¼ electromagnet0s current ðinput signalÞ
+a. Show that a system’s equilibrium will be achieved
+when H0 ¼ I0
+ﬃﬃﬃﬃ ﬃ
+k
+mg
+q
+.
+b. Linearize the equation about the equilibrium
+point found in Part a and show that the resulting
+transfer function obtained from the linearized
+differential equation can be expressed as
+dHðsÞ
+dIðsÞ ¼/C0 a
+s2 /C0 b2
+with a > 0. Hint: to perform the linearization, define
+dH ¼ HðtÞ/C0 H0 and dI ¼ IðtÞ/C0 I0; substitute into
+the original equation. This will give
+m d2ðH0 þ dHÞ
+dt2 ¼ mg /C0 k ðI0 þ dIÞ2
+ðH0 þ dHÞ2 ¼ g
+Now get a first-order Taylor’s series approximation on
+the right-hand side of the equation. Namely, calculate
+m d2dH
+dt2 ¼ @g
+@dH
+/C12/C12/C12/C12
+dH¼0; dI¼0
+dH þ @g
+@dI
+/C12/C12/C12/C12
+dH¼0; dI¼0
+dI
+59. Figure P2.36 shows a quarter-car model commonly
+used for analyzing suspension systems. The car’s tire
+is considered to act as a spring without damping, as
+shown. The parameters of the model are (Lin, 1997)
+Mb ¼ car’s body mass
+Mus ¼ wheel’s mass
+Ka ¼ strut’s spring constant
+Kt ¼ tire’s spring constant
+f v ¼ strut’s damping constant
+r ¼ road disturbance ðinputÞ
+xs ¼ car’s vertical displacement
+xw ¼ wheel’s vertical displacement
+106 Chapter 2 Modeling in the Frequency Domain
+--- p75 ---
+E1C02 11/03/2010 11:29:57 Page 107
+Obtain the transfer function from the road distur-
+bance to the car’s vertical displacement XsðsÞ
+RðsÞ .
+Car Body
+Mb fv Ka
+Mus
+xw
+xs
+kt
+Wheel r
+O
+FIGURE P2.36 Quarter-car model used for suspension design.
+(# 1997 IEEE)
+60. Enzymes are large proteins that biological systems
+use to increase the rate at which reactions occur. For
+example, food is usually composed of large mole-
+cules that are hard to digest; enzymes break down
+the large molecules into small nutrients as part of
+the digestive process. One such enzyme is amylase,
+contained in human saliva. It is commonly known
+that if you place a piece of uncooked pasta in your
+mouth its taste will change from paper-like to sweet
+as amylase breaks down the carbohydrates into
+sugars. Enzyme breakdown is often expressed by
+the following relation:
+S þ E @
+ks
+k1
+C !
+k1
+P
+In this expression a substrate ( S) interacts with an
+enzyme (E) to form a combined product ( C)a ta
+rate k1. The intermediate co mpound is reversible
+and gets disassociated at a rate k/C0 1. Simultaneously
+some of the compound is transformed into the final
+product (P)a tar a t e k2. The kinetics describing this
+reaction are known as the Michaelis-Menten equations
+and consist of four nonlinear differential equations.
+However, under some conditions these equations can
+be simplified. Let E0 and S0 be the initial concentra-
+tions of enzyme and substrate,respectively. It is gener-
+ally accepted that under some energetic conditions or
+when the enzyme concentration is very bigðE0 /C29 S0Þ,
+the kinetics for this reaction are given by
+dS
+dt ¼ kcð eKsC /C0 SÞ
+dC
+dt ¼ kcðS /C0 eKM CÞ
+dP
+dt ¼ k2C
+where the following constant terms are used
+(Schnell, 2004):
+kc ¼ k1E0
+eKs ¼ k /C0 1
+kc
+and
+eKM ¼ eKs þ k2
+kc
+a. Assuming the initial conditions for the reaction
+are Sð0Þ¼ S0; Eð0Þ¼ E0; Cð0Þ¼ Pð0Þ¼ 0, find
+the Laplace transform expressions for S, C, and
+P: LfSg; LfCg, and LfPg, respectively.
+b. Use the final theorem to find Sð1Þ; Cð1Þ, and
+Pð1Þ.
+61. Humans are able to stand on two legs through a
+complex feedback system that includes several sensory
+inputs—equilibrium and visual along with muscle ac-
+tuation. In order to gain a better understanding of the
+workings of the postural feedback mechanism, an
+individual is asked to stand on a platform to which
+sensors are attached at the base. Vibration actuators are
+attached with straps to the individual’s calves. As the
+vibration actuators are stimulated, the individual sways
+and movements are recorded.It was hypothesized that
+the human postural dynamics are analogous to those of
+a cart with a balancing standing pole attached (inverted
+pendulum). In that case, thedynamics can be described
+by the following two equations:
+J d2u
+dt2 ¼ mgl sin uðtÞþ Tbal þ TdðtÞ
+TbalðtÞ¼/C0 mgl sin uðtÞþ kJuðtÞ/C0 hJ _uðtÞ
+/C0 rJ
+Zt
+0
+uðtÞdt
+where m is the individual’s mass; l is the height of
+the individual’s center of gravity; g is the gravita-
+tional constant; J is the individual’s equivalent
+moment of inertia; h; r,a n d k are constants given
+by the body’s postural control system; uðtÞ is the
+Problems 107
+--- p76 ---
+E1C02 11/03/2010 11:29:58 Page 108
+individual’s angle with respect to a vertical line;
+Tbal(t) is the torque generated by the body muscles
+to maintain balance; and TdðtÞ is the external
+torque input disturbance. Find the transfer func-
+tion QðsÞ
+TdðsÞ (Johansson, 1988 ).
+62. Figure P2.37 shows a crane hoisting a load. Al-
+though the actual system’s model is highly non-
+linear, if the rope is considered to be stiff with a
+fixed length L, the system can be modeled using the
+following equations:
+mL€xLa ¼ mLgf
+mT €xT ¼ f T /C0 mLgf
+xLa ¼ xT /C0 xL
+xL ¼ Lf
+wheremL is the mass of the load,mT is the mass of the
+cart, xT and xL are displacements as defined in the
+figure,f is the rope angle with respect to the vertical,
+and f T is the force applied to the cart (Marttinen, 1990).
+a. Obtain the transfer function from cart velocity to
+rope angle FðsÞ
+VT ðsÞ.
+b. Assume that the cart is driven at a constant
+velocity V0 and obtain an expression for the
+resulting fðtÞ. Show that under this condition,
+the load will sway with a frequency v0 ¼
+ﬃﬃﬃ ﬃg
+L
+r
+.
+c. Find the transfer function from the applied force
+to the cart’s position, XT ðsÞ
+FT ðsÞ.
+d. Show that if a constant force is applied to the cart,
+its velocity will increase without bound ast !1 .
+fT
+L
+mLxLa xL
+f
+x
+mT
+T
+FIGURE P2.37 (# 1990 IEEE)
+63. In 1978, Malthus developed a model for human
+growth population that is also commonly used to
+model bacterial growth as follows. Let N(t) be the
+population density observed at time t. Let K be the
+rate of reproduction per unit time. Neglecting pop-
+ulation deaths, the population density at a time
+t þ Dt (with small Dt) is given by
+Nðt þ DtÞ/C25 NðtÞþ KNðtÞDt
+which also can be written as
+Nðt þ DtÞ/C0 NðtÞ
+Dt ¼ KNðtÞ
+Since N(t) can be considered to be a very large
+number, letting Dt ! 0 gives the following differen-
+tial equation ( Edelstein-Keshet, 2005):
+dNðtÞ
+dt ¼ KNðtÞ
+a. Assuming an initial population Nð0Þ¼ N0, solve
+the differential equation by finding N(t).
+b. Find the time at which the population is double
+the initial population.
+64. Blood vessel blockages can in some instances be
+diagnosed through noninvasive techniques such as
+the use of sensitive microphones to detect flow
+acoustic anomalies. In order to predict the sound
+properties of the left coronary artery, a model has
+been developed that partitions the artery into 14
+segments, as shown in Figure P2.38( a).
+(a)
+1
+2
+3
+4
+5
+6
+78
+9
+10
+11
+12
+13
+14
+108 Chapter 2 Modeling in the Frequency Domain
+--- p77 ---
+E1C02 11/03/2010 11:30:2 Page 109
+Pu P1
+P6
+P10
+Q11
+Q13Q14
+P13 Z13
+P14
+P11
+P12
+P7
+P8
+Z7
+Z9
+P4
+P4
+P5
+P2
+P3
+Q1
+Q2
+Q7
+Q
+4
+Q
+6
+Q3
+Q03
+Z3
+Z5
+Z6
+(c)
+P1
+Q1
+R L
+C
+P2
+(b)
+Q2
+FIGURE P2.38 (# 1990 IEEE)
+Each segment is then modeled through the anal-
+ogous electrical circuit of Figure P2.38( b), resulting
+in the total model shown in Figure P2.38( c), where
+eight terminal resistances ( Z) have been added. In
+the electrical model, pressure is analogous to volt-
+age and blood flow is analogous to current. As an
+example, for Segment 3 it was experimentally veri-
+fied that R3 ¼ 4176 V; C3 ¼ 0:98 mF; L3 ¼ 140:6H ,
+and Z3 ¼ 308; 163 V (Wang, 1990).
+a. For Segment 3, find the transfer function from
+input pressure to blood flow through Z3; Q03ðsÞ
+P2ðsÞ .
+b. It is well known in circuit analysis that if a
+constant input is applied to a circuit such as
+the one of Figure P2.38( b), the capacitor can be
+substituted by an open circuit and the inductor
+can be substituted by a short circuit as time
+approaches infinity. Use this fact to calculate
+the flow through Z3 after a constant unit pres-
+sure pulse is applied and time approaches
+infinity.
+c. Verify the result obtained in Part b using the
+transfer function obtained in Part a and applying
+the final value theorem.
+65. In order to design an underwater vehicle that has
+the characteristics of both a long-range transit vehi-
+cle (torpedo-like) and a highly maneuverable low-
+speed vehicle (boxlike), researchers have developed
+a thruster that mimics that of squid jet locomotion
+(Krieg, 2008). It has been demonstrated there that
+the average normalized thrust due to a command
+step input, UðsÞ¼
+Tref^
+s , is given by:
+TðtÞ¼ Tref^ð1 /C0 e/C0 ltÞþ a sinð2pft Þ
+where Tref^ is the reference or desired thrust, l is
+the system’s damping constant,a is the amplitude of
+the oscillation caused by the pumping action
+of the actuator, f is the actuator frequency, and
+T(t) is the average resulting normalized thrust. Find
+the thruster’s transfer functionTðsÞ
+UðsÞ. Show all steps.
+66. The Gompertz growth model is commonly used to
+model tumor cell growth. Let v(t) be the tumor’s
+volume, then
+dvðtÞ
+dt ¼ le/C0 atvðtÞ
+where l and a are two appropriate constants
+(Edelstein-Keshet, 2005).
+a. Verify that the solution to this equation is given
+by vðtÞ¼ v0el=að1/C0 e/C0 at Þ, where v0 is the initial
+tumor volume.
+b. This model takes into account the fact that when
+nutrients and oxygen are scarce at the tumor’s
+core, its growth is impaired. Find the final pre-
+dicted tumor volume (let t !1 ).
+c. For a specific mouse tumor, it was experimen-
+tally found that l ¼ 2:5 days; a ¼ 0:1 days with
+v0 ¼ 50 /C2 10/C0 3 mm3 (Chignola, 2005 ). Use any
+method available to make a plot of v(t)v s . t.
+d. Check the result obtained in Partb with the results
+from the graph from Part c.
+PROGRESSIVE ANALYSIS AND DESIGN PROBLEMS
+67. High-speed rail pantograph. Problem 21 in Chap-
+ter 1 discusses active control of a pantograph
+mechanism for high-speed rail systems. The dia-
+gram for the pantograph and catenary coupling is
+shown in Figure P2.39( a). Assume the simplified
+model shown in Figure P2.39(b), where the catenary
+is represented by the spring, Kave (O’Connor, 1997).
+Problems 109
+--- p78 ---
+E1C02 11/03/2010 11:30:3 Page 110
+a. Find the transfer function, G1ðsÞ¼ YcatðsÞ=
+FupðsÞ, where ycatðtÞ is the catenary displacement
+and f upðtÞ is the upward force applied to the
+pantograph under active control.
+b. Find the transfer function G2ðsÞ¼ YhðsÞ=FupðsÞ,
+where yhðtÞ is the pantograph head displacement.
+c. Find the transfer function, GðsÞ¼ð YhðsÞ/C0
+YcatðsÞÞ=FupðsÞ.
+68. Control of HIV/AIDS. HIV inflicts its damage by
+infecting healthy CD4 þ T cells (a type of white
+blood cell) that are necessary to fight infection. As
+the virus embeds in a T cell and the immune system
+produces more of these cells to fight the infection,
+the virus propagates in an opportunistic fashion. As
+we now develop a simple HIV model, refer to Figure
+P2.40. Normally T cells are produced at a rate s and
+die at a rate d. The HIV virus is present in the
+bloodstream in the infected individual. These
+viruses in the bloodstream, called free viruses, infect
+healthy T cells at a rate b. Also, the viruses repro-
+duce through the T cell multiplication process or
+otherwise at a rate k. Free viruses die at a rate c.
+Infected T cells die at a rate m.
+s
+Healthy cell Free virus Infected cell
+d
+k
+β
+c m
+FIGURE P2.40 (# 2004 IEEE)
+A simple mathematical model that illustrates
+these interactions is given by the following equa-
+tions (Craig, 2004):
+dT
+dt ¼ s /C0 dT /C0 bTv
+dT/C3
+dt ¼ bTv /C0 mT/C3
+dv
+dt ¼ kT/C3 /C0 cv
+Span
+Messenger wire
+Ks
+Mh
+Kh fvh
+Mf
+Contact wire
+Pantograph shoe
+Head mass
+Head suspension
+Frame mass
+Frame
+suspension
+Direction
+of travel
+TowerTower
+Mh = 9.1 kg
+Mf = 17.2 kg
+Kf fvf
+fvf = 30 N-s/m
+fvh = 130 N-s/m
+Ks = 82.3 × 103 N/m
+Kh =7 × 103 N/m
+Kave = 1.535 × 106 N/m
+fup(t)
+yf(t)
+yh(t)
+ycat(t)
+Droppers
+(b)(a)
+FIGURE P2.39 a. Coupling of pantograph and catenary;b. simplified representation showing the active-control force (Reprinted
+with permission of ASME.)
+110 Chapter 2 Modeling in the Frequency Domain
+--- p79 ---
+E1C02 11/03/2010 11:30:4 Page 111
+where
+T ¼ number of healthy T cells
+T/C3 ¼ number of infected T cells
+v ¼ number of free viruses
+a. The system is nonlinear; thus linearization is
+necessary to find transfer functions as you will
+do in subsequent chapters. The nonlinear nature
+of this model can be seen from the above equa-
+tions. Determine which of these equations are
+linear, which are nonlinear, and explain why.
+b. The system has two equilibrium points. Show
+that these are given by
+ðT0; T/C3
+0; v0Þ¼ s
+d ; 0; 0
+/C16/C17
+and
+ðT0; T/C3
+0; v0Þ¼ cm
+bk ; s
+m /C0 cd
+bk ; sk
+cm /C0 d
+b
+/C18/C19
+69. Hybrid vehicle. Problem 23 in Chapter 1 discusses
+the cruise control of serial, parallel, and split-
+power hybrid electric vehicles (HEVs). The func-
+tional block diagrams developed for these HEVs
+indicated that the speed of a vehicle depends upon
+the balance between the motive forces (developed
+by the gasoline engine and/or the electric motor)
+and running resistive force s. The resistive forces
+include the aerodynamic drag, rolling resistance,
+and climbing resistance. Figure P2.41 illustrates
+the running resistances for a car moving uphill
+(Bosch, 2007 ).
+FL
+S
+α
+G
+FSt
+½ FRO
+½ FRO
+FIGURE P2.41 Running resistances
+The total running resistance, Fw, is calculated as
+Fw ¼ FRo þ FL þ FSt, where FRo is the rolling resist-
+ance, FL is the aerodynamic drag, and FSt is the
+climbing resistance. The aerodynamic drag is propor-
+tional to the square of the sum of car velocity,v, and
+the head-wind velocity,vhw,o rv þ vhw. The other two
+resistances are functions of car weight, G, and the
+gradient of the road (given by the gradient angle,a),
+as seen from the following equations:
+FRo ¼ fG cos a ¼ fm gcos a
+where
+f ¼ coefficient of rolling resistance;
+m ¼ car mass; in kg;
+g ¼ gravitational acceleration; in m/s2:
+FL ¼ 0:5rCwAv þ vhwðÞ 2
+where
+r ¼ air density; in kg/m3;
+Cw ¼ coefficient of aerodynamic drag;
+A ¼ largest cross-section of the car; in kg/m2:
+FSt ¼ G sin a ¼ mg sin a
+T h em o t i v ef o r c e ,F, available at the drive wheels
+is:
+F ¼ Titot
+r htot ¼ Phtot
+v
+where
+T ¼ motive torque;
+P ¼ motive power;
+i tot ¼ total transmission ratio;
+r ¼ tire radius;
+htot ¼ total drive-train efficiency:
+The surplus force,F /C0 Fw, accelerates the vehicle (or
+retards it whenFw > F). Lettinga ¼ F /C0 Fw
+km /C1m , wherea
+is the acceleration and km is a coefficient that com-
+pensates for the apparent increase in vehicle mass due
+to rotating masses (wheels, flywheel, crankshaft, etc.):
+a. Show that car acceleration, 16 a, may be deter-
+mined from the equation:
+F ¼ fm gcos a þ mg sin a þ 0:5rCwAv þ vhwðÞ 2 þ km ma
+16 Other quantities, such as top speed, climbing ability, etc., may also be
+calculated by manipulation from that equation.
+Problems 111
+--- p80 ---
+E1C02 11/03/2010 11:30:6 Page 112
+b. Assuming constant acceleration and using the
+average value for speed, find the average motive
+force,Fav(in N), and power,Pav(in kW) the carneeds
+to accelerate from 40 to 60 km/h in 4 seconds on a
+level road, a ¼ 0/C14ðÞ , under windless conditions,
+wherevhw ¼ 0. You are given the following parame-
+ters: m ¼ 1590 kg, A ¼ 2m 2, f ¼ 0:011, r ¼
+1:2 kg/m3, Cw ¼ 0:3, htot ¼ 0:9; km ¼ 1:2. Further-
+more, calculate the additional power,Padd,t h ec a r
+needs after reaching 60 km/h to maintain its speed
+while climbing a hill with a gradienta ¼ 5/C14.
+c. The equation derived in Parta describes the non-
+linear car motion dynamics whereFtðÞ is the input to
+the system, andvtðÞ the resulting output. Given that
+the aerodynamic drag is proportional tov2 under
+windless conditions, linearize the resulting equation
+of motion around an average speed,vo ¼ 50 km/h,
+when the car travels on a level road,17 wherea ¼ 0/C14.
+(Hint: Expandv2 /C0 v2
+0 in a truncated Taylor series).
+Write that equation of motion and represent it with a
+block diagram in which the blockGv represents the
+vehicle dynamics. The output of that block is the car
+speed,v(t), and the input is the excess motive force,
+Fe tðÞ , defined as:Fe ¼ F /C0 FSt /C0 FRo þ Fo,w h e r e
+Fo the constant component of the linearized aerody-
+namic drag.
+d. Use the equation in Part c to find the vehicle
+transfer function: Gv sðÞ ¼ VsðÞ =Fe sðÞ .
+Cyber Exploration Laboratory
+Experiment 2.1
+Objectives To learn to use MATLAB to (1) generate polynomials, (2) manipu-
+late polynomials, (3) generate transfer functions, (4) manipulate transfer functions,
+and (5) perform partial-fraction expansions.
+Minimum Required Software Packages MATLAB and the Control System
+Toolbox
+Prelab
+1. Calculate the following by hand or with a calculator:
+a. The roots of P1 ¼ s6 þ 7s5 þ 2s4 þ 9s3 þ 10s2 þ 12s þ 15
+b. The roots of P2 ¼ s6 þ 9s5 þ 8s4 þ 9s3 þ 12s2 þ 15s þ 20
+c. P3 ¼ P1 þ P2; P4 ¼ P1 /C0 P2; P5 ¼ P1P2
+2. Calculate by hand or with a calculator the polynomial
+P6 ¼ð s þ 7Þðs þ 8Þðs þ 3Þðs þ 5Þðs þ 9Þðs þ 10Þ
+3. Calculate by hand or with a calculator the following transfer functions:
+a. G1ðsÞ¼ 20ðs þ 2Þðs þ 3Þðs þ 6Þðs þ 8Þ
+sðs þ 7Þðs þ 9Þðs þ 10Þðs þ 15Þ,
+represented as a numerator polynomial divided by a denominator polynomial.
+b. G2ðsÞ¼ s4 þ 17s3 þ 99s2 þ 223s þ 140
+s5 þ 32s4 þ 363s3 þ 2092s2 þ 5052s þ 4320,
+expressed as factors in the numerator divided by factors in the denominator,
+similar to the form of G1ðsÞ in Prelab 3 a.
+c. G3ðsÞ¼ G1ðsÞþ G2ðsÞ; G4ðsÞ¼ G1ðsÞ/C0 G2ðsÞ; G5ðsÞ¼ G1ðsÞG2ðsÞ
+expressed as factors divided by factors and expressed as polynomials divided
+by polynomials.
+17 Note that on a level road the climbing resistance is FSt ¼ 0,
+since sin a ¼ sin 0/C14¼ 0.
+112 Chapter 2 Modeling in the Frequency Domain
+--- p81 ---
+E1C02 11/03/2010 11:30:6 Page 113
+4. Calculate by hand or with a calculator the partial-fraction expansion of the
+following transfer functions:
+a. G6 ¼ 5ðs þ 2Þ
+sðs2 þ 8s þ 15Þ
+b. G7 ¼ 5ðs þ 2Þ
+sðs2 þ 6s þ 9Þ
+c. G8 ¼ 5ðs þ 2Þ
+sðs2 þ 6s þ 34Þ
+Lab
+1. Use MATLAB to find P3, P4,a n d P5 in Prelab 1.
+2. Use only one MATLAB command to find P6 in Prelab 2.
+3. Use only two MATLAB commands to find G1ðsÞ in Prelab 3 a represented as a
+polynomial divided by a polynomial.
+4. Use only two MATLAB commands to find G2(s) expressed as factors in the
+numerator divided by factors in the denominator.
+5. Using various combinations of G1ðsÞ and G2(s), find G3(s), G4ðsÞ, and G5ðsÞ.
+Various combinations implies mixing and matchingG1ðsÞ and G2(s) expressed as
+factors and polynomials. For example, in findingG3(s), G1ðsÞ can be expressed in
+factored form and G2(s) can be expressed in polynomial form. Another combi-
+nation is G1ðsÞ and G2(s) both expressed as polynomials. Still another combina-
+tion is G1ðsÞand G2(s) both expressed in factored form.
+6. Use MATLAB to evaluate the partial fraction expansions shown in Prelab 4.
+Postlab
+1. Discuss your findings for Lab 5. What can you conclude?
+2. Discuss the use of MATLAB to manipulate t ransfer functions and polynomials.
+Discuss any shortcomings in using MATLAB to evaluate partial fraction expansions.
+Experiment 2.2
+Objectives To learn to use MATLAB and the Symbolic Math Toolbox to (1) find
+Laplace transforms for time functions, (2) find time functions from Laplace trans-
+forms, (3) create LTI transfer functions from symbolic transfer functions, and (4)
+perform solutions of symbolic simultaneous equations.
+Minimum Required Software Packages MATLAB, the Symbolic
+Math Toolbox, and the Control System Toolbox
+Prelab
+1. Using a hand calculation, find the Laplace transform of:
+f ðtÞ¼ 0:0075 /C0 0:00034e/C0 2:5t cosð22tÞþ 0:087e/C0 2:5t sinð22tÞ/C0 0:0072e/C0 8t
+2. Using a hand calculation, find the inverse Laplace transform of
+FðsÞ¼ 2ðs þ 3Þðs þ 5Þðs þ 7Þ
+sðs þ 8Þðs2 þ 10s þ 100Þ
+3. Use a hand calculation to solve the circuit for the loop currents shown in
+Figure P2.42.
++
+–V(t)
+1 F5
+1 H
+1 H 2 Ω
+2 Ω
+5 Ω
+1 F3
+1 Ω
+1 F4
+3(t)i
+1(t)i 2(t)i
+FIGURE P2.42
+Cyber Exploration Laboratory 113
+--- p82 ---
+E1C02 11/03/2010 11:30:7 Page 114
+Lab
+1. Use MATLAB and the Symbolic Math Toolbox to
+a. Generate symbolically the time function f(t) shown in Prelab 1.
+b. Generate symbolically F(s) shown in Prelab 2. Obtain your result symboli-
+cally in both factored and polynomial forms.
+c. Find the Laplace transform of f(t) shown in Prelab 1.
+d. Find the inverse Laplace transform of F(s) shown in Prelab 2.
+e. Generate an LTI transfer function for your symbolic representation ofF(s)i n
+Prelab 2 in both polynomial form and factored form. Start with the F(s) you
+generated symbolically.
+f. Solve for the loop currents in Prelab 3.
+Postlab
+1. Discuss the advantages and disadvantages between the Symbolic Math Toolbox
+and MATLAB alone to convert a transfer function from factored form to
+polynomial form and vice versa.
+2. Discuss the advantages and disadvantages of using the Symbolic Math Toolbox to
+generate LTI transfer functions.
+3. Discuss the advantages of using the Symbolic Math Toolbox to solve simulta-
+neous equations of the type generated by the electrical network in Prelab 3. Is it
+possible to solve the equations via MATLAB alone? Explain.
+4. Discuss any other observations you had using the Symbolic Math Toolbox.
+Experiment 2.3
+Objective To learn to use LabVIEW to generate and manipulate polynomials
+and transfer functions.
+Minimum Required Software Packages LabVIEW and the LabVIEW
+Control Design and Simulation Module.
+Prelab
+1. Study Appendix D, Sections D.1 through Section D.4, Example D.1.
+2. Perform by hand the calculations stated in Prelab 1 of Experiment 2.1.
+3. Find by a hand calculation the polynomial whose roots are: /C0 7; /C0 8; /C0 3; /C0 5;
+/C0 9; and /C0 10.
+4. Perform by hand a partial-fraction expansion of GsðÞ ¼ 5s þ 10
+s3 þ 8s2 þ 15s.
+5. Find by a hand calculation G1 sðÞ þ G2 sðÞ ; G1 sðÞ /C0 G2 sðÞ ; and G1 sðÞ G2 sðÞ , where
+G1 sðÞ ¼ 1
+s2 þ s þ 2 and G2 sðÞ ¼ s þ 1
+s2 þ 4s þ 3.
+Lab
+1. Open the LabVIEW functions palette and select theMathematics/Polynomialpalette.
+2. Generate the polynomials enumerated in Prelab 1a and lb of Experiment 2.1.
+3. Generate the polynomial operations stated in Prelab 1c of Experiment 2.1.
+4. Generate a polynomial whose roots are thoses t a t e di nP r e l a b3o ft h i se x p e r i m e n t .
+114 Chapter 2 Modeling in the Frequency Domain
+--- p83 ---
+E1C02 11/03/2010 11:30:7 Page 115
+5. Generate the partial fraction expansion of the transfer function given in Prelab 4
+of this experiment.
+6. Using the Control Design and Simulation/Control Design/Model Construction
+palette, construct the two transfer functions enumerated in Prelab 5.
+7. Using the Control Design and Simulation/Control Design/Model Inter-
+connection palette, display the results of the mathematical operations enumer-
+ated in Prelab 5 of this experiment.
+Postlab
+1. Compare the polynomial operations obtained in Lab 3 to those obtained in
+Prelab 2.
+2. Compare the polynomial displayed in Lab 4 with that calculated in Prelab 3.
+3. Compare the partial-fraction expansion obtained in Lab 5 with that calculated in
+Prelab 4.
+4. Compare the results of the mathematical operations found in Lab 7 to those
+calculated in Prelab 5.
+Bibliography
+Aggarwal, J. K. Notes on Nonlinear Systems . Van Nostrand Reinhold, New York, 1972.
+Bosch, R. GmbH, Bosch Automotive Handbook, 7th ed. John Wiley & Sons Ltd., UK, 2007.
+Boutayeb, A., Twizell, E. H., Achouayb, K., and Chetouani, A. Mathematical Model for the
+Burden of Diabetes and Its Complications. BioMedical Engineering OnLine , 2004, Re-
+trieved from http://www.biomedical-engineering-online.com/content/3/1/20, pp. 1–19.
+Cannon, R. H., Jr., Dynamics of Physical Systems . McGraw-Hill, New York, 1967.
+Carlson, L. E., and Griggs, G. E. Aluminum Catenary System Quarterly Report . Technical
+Report Contract Number DOT-FR-9154, U.S. Department of Transportation, 1980.
+Chignola, R., and Foroni, R. I. Estimating the Growth Kinetics of Experimental Tumors from
+as Few as Two Determinations of Tumor Size: Implications for Clinical Oncology. IEEE
+Transactions on Biomedical Engineering , vol. 52, no. 5, May 2005, pp. 808–815.
+Cochin, I. Analysis and Design of Dynamic Systems . Harper and Row, New York, 1980.
+Cook, P . A. Nonlinear Dynamical Systems . Prentice Hall, United Kingdom, 1986.
+Craig, I. K., Xia, X., and Venter, J. W. Introducing HIV/AIDS Education into the Electrical
+Engineering Curriculum at the University of Pretoria. IEEE Transactions on Education ,
+vol. 47, no. 1, February 2004, pp. 65–73.
+Davis, S. A., and Ledgerwood, B. K. Electromechanical Components for Servomechanisms .
+McGraw-Hill, New York, 1961.
+Doebelin, E. O. Measurement Systems Application and Design . McGraw-Hill, New York,
+1983.
+Dorf, R. Introduction to Electric Circuits , 2d ed. Wiley, New York, 1993.
+D’Souza, A. Design of Control Systems . Prentice Hall, Upper Saddle River, NJ, 1988.
+Edelstein-Keshet, L. Mathematical Models in Biology . Society for Industrial and Applied
+Mathematics, Philadelphia, PA, 2005.
+Elkins, J. A. A Method for Predicting the Dynamic Response of a Pantograph Running at
+Constant Speed under a Finite Length of Overhead Equipment. Technical Report TN
+DA36, British Railways, 1976.
+Franklin, G. F., Powell, J. D., and Emami-Naeini, A.Feedback Control of Dynamic Systems .
+Addison-Wesley, Reading, MA, 1986.
+Bibliography 115
+--- p84 ---
+E1C02 11/03/2010 11:30:7 Page 116
+Galv~ao, R. K. H., Yoneyama, T., and de Ara/C19ujo, F. M. U. A Simple Technique for Identifying a
+Linearized Model for a Didactic Magnetic Levitation System. IEEE Transactions on
+Education, vol. 46, no. 1, February 2003, pp. 22–25.
+Hsu, J. C., and Meyer, A. U.Modern Control Principles and Applications. McGraw-Hill, New
+York, 1968.
+Johansson, R., Magnusson, M., and ˚Akesson, M. Identification of Human Postural Dynamics.
+IEEE Transactions on Biomedical Engineering, vol. 35, no. 10, October 1988, pp. 858–869.
+Kailath, T. Linear Systems. Prentice Hall, Upper Saddle River, NJ, 1980.
+Kermurjian, A. From the Moon Rover to the Mars Rover.The Planetary Report, July/August
+1990, pp. 4–11.
+Krieg, M., and Mohseni, K. Developing a Transient Model for Squid Inspired Thrusters, and
+Incorporation into Underwater Robot Control Design. 2008 IEEE/RSJ Int. Conf. on
+Intelligent Robots and Systems, France , September 2008.
+Kuo, F. F. Network Analysis and Synthesis . Wiley, New York, 1966.
+Lago, G., and Benningfield, L. M. Control System Theory . Ronald Press, New York, 1962.
+Lin, J.-S., and Kanellakopoulos, I. Nonlinear Design of Active Suspensions. IEEE Control
+Systems Magazine, vol. 17, issue 3, June 1997, pp. 45–59.
+Mablekos, V E. Electric Machine Theory for Power Engineers . Harper & Row, Cambridge,
+MA, 1980.
+Marttinen, A., Virkkunen, J., and Salminen, R. T. Control Study with Pilot Crane. IEEE
+Transactions on Education , vol. 33, no. 3, August 1990, pp. 298–305.
+Milsum, J. H. Biological Control Systems Analysis . McGraw-Hill, New York, 1966.
+Minorsky, N. Theory of Nonlinear Control Systems . McGraw-Hill, New York, 1969.
+Nilsson, J. W., and Riedel, S. A.Electric Circuits, 5th ed. Addison-Wesley, Reading, MA, 1996.
+O’Connor, D. N., Eppinger, S. D., Seering, W. P ., and Wormly, D. N. Active Control of a High-
+Speed Pantograph. Journal of Dynamic Systems, Measurements, and Control , vol. 119,
+March 1997, pp. l–4.
+Ogata, K. Modern Control Engineering, 2d ed. Prentice Hall, Upper Saddle River, NJ, 1990.
+Raven, F. H. Automatic Control Engineering , 5th ed. McGraw-Hill, New York, 1995.
+Schnell, S., and Mendoza, C. The Condition for Pseudo-First-Order Kinetics in Enzymatic
+Reactions Is Independent of the Initial Enzyme Concentration. Biophysical Chemistry
+(107), 2004, pp. 165–174.
+Van Valkenburg, M. E. Network Analysis. Prentice Hall, Upper Saddle River, NJ, 1974.
+Vidyasagar, M. Nonlinear Systems Analysis . Prentice Hall, Upper Saddle River, NJ, 1978.
+Wang, J. Z., Tie, B., Welkowitz, W., Semmlow, J. L., and Kostis, J. B. Modeling Sound
+Generation in Stenosed Coronary Arteries. IEEE Transactions on Biomedical Engineer-
+ing, vol. 37, no. 11, November 1990, pp. 1087–1094.
+116 Chapter 2 Modeling in the Frequency Domain

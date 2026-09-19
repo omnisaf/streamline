@@ -1,0 +1,285 @@
+--- p1 ---
+Introduction and Overview
+R. Tharmarasa
+Department of Electrical and Computer Engineering
+McMaster University
+September 2026
+--- p2 ---
+Welcome!
+Comp Eng 4TL4
+Digital Signal Processing
+(DSP)
+Fall 2026
+Instructor: Dr. R. Tharmarasa (Thamas)
+Oﬃce: ITB-A211
+Email: thamas@mcmaster.ca
+Web: http://www.ece.mcmaster.ca/ ∼ thamas
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 2 / 22
+--- p3 ---
+Teaching Assistants
+➠ Aleksandar Velinovic, velina1@mcmaster.ca
+➠ Ping Li, li3270@mcmaster.ca
+➠ Shanggeeth Kanagalingam, kanagals@mcmaster.ca
+➠ Zhili Huang, huanz77@mcmaster.ca
+➠ Kevin Le, let36@mcmaster.ca
+☞ Oﬃce Hours and Contact Info are posted on Avenue to Learn.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 3 / 22
+--- p4 ---
+Email Instructions
+➠ Please do not send emails to the instructor or TAs via Avenue, but only usin g
+your and their McMaster email addresses.
+➛ E-mail subject line should start with: CompEng 4TL4
+➛ Please include in your email your full name and student ID num ber
+➠ Instructors’ email addresses:
+thamas@mcmaster.ca
+➠ TA contact info is posted on the course website.
+➠ Y ou can contact the instructor or TAs on Microsoft Teams.
+➛ MS Teams is preferred over email.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 4 / 22
+--- p5 ---
+Oﬃce Hours
+➠ Instructor’s oﬃce hours:
+➛ Every week at least one hour (see Avenue to Learn)
+➛ By appointment
+➛ Will be available on MS Teams most of the time.
+➠ TAs will oﬀer oﬃce hours starting from Sep. 14.
+➛ in ITB 157 and on MS Teams.
+➠ Y ou can contact the instructor and the TAs on MS Teams even out side the
+oﬃce hours.
+➛ But please do not expect an immediate response.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 5 / 22
+--- p6 ---
+Lectures and Tutorials
+Lectures:
+Wednesday 12:30 pm – 2:20 pm, HH 109 & 9:30 am – 10:20 am, HH 109
+Tutorials:
+Friday 10:30 am – 11:20 am, KTH B135
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 6 / 22
+--- p7 ---
+Labs
+➠ Start from Sep. 21
+➠ 3 hours every other week
+➛ L01 Monday, 2:30-5:20 pm
+➛ L02 Tuesday, 2:30-5:20 pm
+➛ L03 Wednesday, 2:30-5:20 pm
+➛ L04 Thursday, 2:30-5:20 pm
+➛ L05 Friday, 2:30-5:20 pm
+➛ L06 Friday, 2:30-5:2 0pm
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 7 / 22
+--- p8 ---
+Course Resources
+➠ Text Books:
+Alan V . Oppenheim and Ronald W . Schafer,Discrete-Time Signal Processing,
+2nd or 3rd ed., Pearson Prentice Hall (ISBN 0131988425)
+➠ Reference Books:
+John G. Proakis and Dimitris G. Manolakis, Digital Signal Processing,
+Pearson Prentice Hall, 4th ed., 2007 (ISBN 0131873741).
+James H. McClellan, Ronald Schafer and Mark Y oder, DSP First, 2nd ed.,
+2016 (ISBN 0136019250)
+➠ Course Website:
+http://avenue.mcmaster.ca
+➠ Please check the course website regularly for announcement s, oﬃce hours,
+lecture notes, tutorial notes, lab questions, homework/pr actice questions, past
+exams etc.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 8 / 22
+--- p9 ---
+Software
+➠ MATLAB with Signal Processing Toolbox
+➛ Univeristy oﬀers free license to Matlab
+https://www.mathworks.com/academia/tah-portal/
+mcmaster-university-31501097.html
+➛ Y ou can use the online version as well:
+https://www.mathworks.com/products/matlab-online.html
+➠ Code Composer Studio
+➛ Available on lab machines
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 9 / 22
+--- p10 ---
+What is this course all about?
+➠ This course introduces the fundamentals of processing disc rete-time systems.
+Perform various processing operations on digital signals a nd systems
+Gain knowledge in
+digital ﬁltering
+implementation of linear shift-invariant discrete-time s ystems
+frequency domain representations
+adaptive systems
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 10 / 22
+--- p11 ---
+Course Outline (approximate)
+➠ Introduction, discrete-time signals and systems
+➛ Sampling of continuous-time signals
+➛ Quantization
+➠ Time-domain analysis
+➛ Linear time-invariant systems and properties
+➠ Frequency domain analysis and the DTFT
+➠ The z-transform
+➠ The discrete Fourier transform
+➛ Fast Fourier transform
+➠ Classical ﬁlter theory and discrete-time ﬁltering impleme ntations
+➛ Optimum approximations of FIR ﬁlters
+➛ IIR ﬁlter designs
+➠ Random Signal Analysis
+➛ Short-time Fourier transform
+➛ Estimation of power spectral density
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 11 / 22
+--- p12 ---
+Assessment
+Labs 25% Five labs ( 1 individual, 4 pair )
+max( Quizzes, Final Exam) 10% More than 10 pop quizzes
+max( Midterm Test, Final Exam) 30% Nov. 05, 7:00 pm
+Final Exam 35%
+➠ No make-up midterm tests will be granted.
+➠ The weight of the midterm test will be transferred to the ﬁnal exam.
+➠ The weight of any missed labs will not be transferred to the ﬁnal exam.
+➠ To pass the course, the ﬁnal exam mark must be at least 30% .
+➠ We may have bonus quizzes.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 12 / 22
+--- p13 ---
+Assessment: Quizzes
+Multiple choice questions on Avenue to Learn
+Best 70% of the quizzes
+Example 1: participate in 9 quizzes out of 10 quizzes
+70% of 10 is 7
+If the marks for 9 quizzes are ( 10, 8, 6, 10, 4, 8, 6, 10, 10), the ﬁnal marks for the
+quizzes is
+10 + 10 + 10 + 10 + 8 + 8 + 6
+7 = 8.86 ( out of 10 ) (1)
+Example 2: participate in 6 quizzes out of 10 quizzes
+70% of 10 is 7
+If the marks for 6 quizzes are ( 10, 10, 10, 10, 10, 2), the ﬁnal marks for the quizzes is
+10 + 10 + 10 + 10 + 10 + 2
+7 = 7.4286 ( out of 10 ) (2)
+Marks for a quiz:
+10 marks for each quiz
+2 marks for attendance
+8 marks for answering all the questions correctly
+Example: 4 questions → 2 marks for each correct answer
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 13 / 22
+--- p14 ---
+Assessment: Max
+Example 1:
+Labs: 23 (out of 25), quizzes: 9 (out of 10), midterm test: 22 (out of 30) , ﬁnal
+exam: 21 (out of 35)
+Final marks
+= 23 + max( 9,21/ 35 ∗ 10) + max( 22,21/ 35 ∗ 30) + 21 (3)
+= 23 + max( 9,6) + max( 22,18) + 21 (4)
+= 23 + 9 + 22 + 21 (5)
+= 75 (6)
+Example 2:
+Labs: 23 (out of 25), quizzes: 0 (out of 10), midterm test: 0 (out of 30) , ﬁnal
+exam: 21 (out of 35)
+Final marks
+= 23 + max( 0,21/ 35 ∗ 10) + max( 0,21/ 35 ∗ 30) + 22 (7)
+= 23 + max( 0,6) + max( 0,18) + 21 (8)
+= 23 + 6 + 18 + 21 (9)
+= 68 (10)
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 14 / 22
+--- p15 ---
+Assessment: Max (2)
+Example 3:
+Labs: 23 (out of 25), quizzes: 9 (out of 10), midterm test: 22 (out of 30) , ﬁnal
+exam: 16 (out of 35)
+Final marks
+= 23 + max( 9,16/ 35 ∗ 10) + max( 22,16/ 35 ∗ 30) + 16 (11)
+= 23 + max( 9,4.57) + max( 22,13.71) + 16 (12)
+= 23 + 9 + 22 + 16 (13)
+= 70 (14)
+Example 4:
+Labs: 23 (out of 25), quizzes: 0 (out of 10), midterm test: 0 (out of 30) , ﬁnal
+exam: 16 (out of 35)
+Final marks
+= 23 + max( 0,16/ 35 ∗ 10) + max( 0,16/ 35 ∗ 30) + 16 (15)
+= 23 + max( 0,4.57) + max( 0,13.71) + 16 (16)
+= 23 + 4.57 + 13.71 + 16 (17)
+= 57.28 (18)
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 15 / 22
+--- p16 ---
+Assessment: Max (3)
+Example 5:
+Labs: 18 (out of 25), quizzes: 8 (out of 10), midterm test: 15 (out of 30) , ﬁnal
+exam: 12 (out of 35)
+Final marks
+= 18 + max( 8,12/ 35 ∗ 10) + max( 15,12/ 35 ∗ 30) + 12 (19)
+= 18 + max( 8,3.42) + max( 15,10.28) + 12 (20)
+= 18 + 8 + 15 + 12 (21)
+= 53 (22)
+Example 6:
+Labs: 18 (out of 25), quizzes: 0 (out of 10), midterm test: 0 (out of 30) , ﬁnal
+exam: 12 (out of 35)
+Final marks
+= 18 + max( 0,12/ 35 ∗ 10) + max( 0,12/ 35 ∗ 30) + 12 (23)
+= 18 + max( 0,3.42) + max( 0,10.28) + 12 (24)
+= 18 + 3.42 + 10.28 + 10 (25)
+= 41.7 (26)
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 16 / 22
+--- p17 ---
+Laboratories
+➠ Labs start the week of September 21st
+➠ There are 5 labs in all, worth 25% of the course mark.
+Lab 1: Sept. 21 – Oct. 02; Lab 2: Oct. 05 – Oct. 23; Lab 3: Oct. 26 –
+Nov. 06; Lab 4: Nov. 09 – 20; Lab 5: Nov. 23 – Dec. 04
+First lab is an individual lab
+Y ou can complete the other labs with one lab partner
+Lab partner should be from the same section .
+➠ Each lab will be posted online at least one week before the lab starts.
+➠ Y ou must attend the lab section to which you have been assigne d.
+➠ Y ou must demonstrate the MATLAB codes and DSP processor output to your
+TA by the end of your lab session.
+➠ The source code and the report have to be submitted electroni cally on Avenue
+by the due date speciﬁed in the lab instructions.
+➠ Each pair of students should complete one lab report togethe r.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 17 / 22
+--- p18 ---
+TOP HAT
+➠ Create a student account with your McMaster email.
+➠ Join this course with code “310958”
+➠ It is free, DO NOT PAY
+➠ During the class time you can use your phone or laptop to respo nse on TOP
+HAT.
+➠ It will be used for
+Taking attendance (only for instructor’s record)
+Anonymous poll during the class discussion
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 18 / 22
+--- p19 ---
+Homework/Practice Questions
+➠ Homework/Practice questions will be posted on the website.
+➠ These questions are not marked, however, students are encou raged to solve
+them to gain valuable problem solving experience.
+➠ Solutions to some homework problems will be discussed at the tutorial.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 19 / 22
+--- p20 ---
+How To Succeed?
+➠ STUDY! STUDY! STUDY!
+➠ Attend lectures and pay attention in class.
+➛ Lecture notes posted on the web are not complete! Be prepared to take
+additional notes in class;
+➠ Review lecture notes at home.
+➠ Read the material assigned from the textbook.
+➠ Solve homework exercises; attend tutorials.
+➠ Complete the lab assignments.
+➠ Solve additional problems.
+➠ If you do not understand, do not wait!!! Attend tutorial and o ﬃce hours if you
+need help.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 20 / 22
+--- p21 ---
+Academic Dishonesty
+➠ Academic dishonesty is taken extremely seriously.
+➠ All cases of academic dishonesty will be reported to the Oﬃce of Academic
+Integrity.
+➠ On the ﬁrst oﬀence, the standard penalty is a zero on the work i n question.
+➠ Subsequent oﬀences are much more serious: the student is typ ically assigned
+an F in the course, with a transcript notation indicating the F is for academic
+dishonesty.
+➠ For more information, please visit:
+http://www.mcmaster.ca/policy/ac ethics.htm
+http://www.mcmaster.ca/academicintegrity/students.cfm
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 21 / 22
+--- p22 ---
+Academic Dishonesty Involving Copying in Lab Assignments
+➠ A student who submits an assignment containing portions whi ch are not their
+own work will receive a mark of 0 for the whole assignment.
+➠ A student who provides a portion of his/her assignment to ano ther student to
+copy, commits an act of academic dishonesty, and will receiv e a mark of 0 for
+the whole assignment.
+➠ All incidents will be reported to the Oﬃce of Academic Integr ity.
+➠ Electronic screening of all submitted code will be performe d.
+T opic 0: Introduction and Overview CompEng 4TL4 - Fall 2026 22 / 22

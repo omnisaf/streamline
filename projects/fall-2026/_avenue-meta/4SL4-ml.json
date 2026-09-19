@@ -1,0 +1,659 @@
+{
+ "toc": {
+  "Modules": [
+   {
+    "IsHidden": false,
+    "SortOrder": -2,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/",
+    "ModuleId": 5770251,
+    "Title": "Echo360",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": -1,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/lti/Mac-4573401",
+      "CompletionType": 2,
+      "TopicId": 5770252,
+      "Identifier": "5770252",
+      "TypeIdentifier": "Link",
+      "Title": "echo360  ",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/d2l/common/dialogs/quickLink/quickLink.d2l?ou=807802&type=lti&rcode=Mac-4573400&srcou=807802",
+      "ToolId": 390000,
+      "ToolItemId": 144,
+      "ActivityType": 7,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-07T21:22:01.543Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-07T21:21:07.420Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 52,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/",
+    "ModuleId": 5770210,
+    "Title": "Course Outline",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 53,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4573346",
+      "CompletionType": 2,
+      "TopicId": 5770219,
+      "Identifier": "5770219",
+      "TypeIdentifier": "File",
+      "Title": "CompEng_4SL4_outline_2026-27",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/CompEng_4SL4_outline_2026-27.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-07T21:03:51.633Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-07T21:01:07.573Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 106,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/",
+    "ModuleId": 5768751,
+    "Title": "Lecture Notes",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 109,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4573165",
+      "CompletionType": 2,
+      "TopicId": 5770002,
+      "Identifier": "5770002",
+      "TypeIdentifier": "File",
+      "Title": "Topic 0 Introduction",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/Topic 0 Introduction.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-07T20:37:55.177Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 111,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4586119",
+      "CompletionType": 2,
+      "TopicId": 5782715,
+      "Identifier": "5782715",
+      "TypeIdentifier": "File",
+      "Title": "Topic 1a Supervised Learning General Framework",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/Topic 1a Supervised Learning General Framework.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-10T16:57:42.417Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 167,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4588421",
+      "CompletionType": 2,
+      "TopicId": 5784204,
+      "Identifier": "5784204",
+      "TypeIdentifier": "File",
+      "Title": "Topic 1b Supervised Learning General Framework",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/Topic 1b Supervised Learning General Framework.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-11T14:47:24.417Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 169,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4590621",
+      "CompletionType": 2,
+      "TopicId": 5785830,
+      "Identifier": "5785830",
+      "TypeIdentifier": "File",
+      "Title": "Topic 2a Linear Regression",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/Topic 2a Linear Regression.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-12T01:27:59.763Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 171,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4590622",
+      "CompletionType": 2,
+      "TopicId": 5785831,
+      "Identifier": "5785831",
+      "TypeIdentifier": "File",
+      "Title": "Topic 2b Linear Regression",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/Topic 2b Linear Regression.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-12T01:28:02.180Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 173,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4590623",
+      "CompletionType": 2,
+      "TopicId": 5785832,
+      "Identifier": "5785832",
+      "TypeIdentifier": "File",
+      "Title": "Topic 2c LInear Regression",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/Topic 2c LInear Regression.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-12T01:27:56.827Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-07T14:48:18.173Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 212,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/",
+    "ModuleId": 5770213,
+    "Title": "Lab Assignments",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 213,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4590745",
+      "CompletionType": 2,
+      "TopicId": 5785836,
+      "Identifier": "5785836",
+      "TypeIdentifier": "File",
+      "Title": "Lab 1",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/Lab 1.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-12T01:49:22.187Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-07T21:01:53.403Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 266,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/",
+    "ModuleId": 5770215,
+    "Title": "Practice Problems",
+    "Modules": [
+     {
+      "IsHidden": false,
+      "SortOrder": 317,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "PacingStartDate": null,
+      "PacingEndDate": null,
+      "DefaultPath": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/",
+      "ModuleId": 5785847,
+      "Title": "Linear Regression",
+      "Modules": [],
+      "Topics": [
+       {
+        "IsExempt": false,
+        "IsHidden": false,
+        "SortOrder": 318,
+        "StartDateTime": null,
+        "EndDateTime": null,
+        "IsLocked": false,
+        "IsBroken": false,
+        "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4590760",
+        "CompletionType": 2,
+        "TopicId": 5785848,
+        "Identifier": "5785848",
+        "TypeIdentifier": "File",
+        "Title": "PQLinRegr",
+        "Bookmarked": false,
+        "Unread": true,
+        "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/PQLinRegr.pdf",
+        "ToolId": null,
+        "ToolItemId": null,
+        "ActivityType": 1,
+        "GradeItemId": null,
+        "LastModifiedDate": "2026-09-12T02:01:17.340Z",
+        "Description": {
+         "Text": "",
+         "Html": ""
+        }
+       },
+       {
+        "IsExempt": false,
+        "IsHidden": false,
+        "SortOrder": 320,
+        "StartDateTime": null,
+        "EndDateTime": null,
+        "IsLocked": false,
+        "IsBroken": false,
+        "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4590761",
+        "CompletionType": 2,
+        "TopicId": 5785849,
+        "Identifier": "5785849",
+        "TypeIdentifier": "File",
+        "Title": "Solutions PQLinRegr",
+        "Bookmarked": false,
+        "Unread": true,
+        "Url": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/Solutions PQLinRegr.pdf",
+        "ToolId": null,
+        "ToolItemId": null,
+        "ActivityType": 1,
+        "GradeItemId": null,
+        "LastModifiedDate": "2026-09-12T02:01:13.540Z",
+        "Description": {
+         "Text": "",
+         "Html": ""
+        }
+       }
+      ],
+      "LastModifiedDate": "2026-09-12T02:01:19.137Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "Topics": [],
+    "LastModifiedDate": "2026-09-07T21:02:14.237Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 372,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/807802-COMPENG_4SL4_chenjun_2269/",
+    "ModuleId": 5770220,
+    "Title": "Office Hours",
+    "Modules": [],
+    "Topics": [],
+    "LastModifiedDate": "2026-09-09T19:40:22.167Z",
+    "Description": {
+     "Text": "Ruibin Li, Monday, 8:30AM - 9:30AM\r\nAhmad Emam, Tuesday, 9:00AM - 10:00AM \r\nJiayi Cheng, Thursday, 10:00AM - 11:00AM\r\nSara Abdelhak, Friday, 9:30AM - 10:30AM\r\n\r\n\r\n",
+     "Html": "<p><span>Ruibin Li, Monday, 8:30AM - 9:30AM</span></p>\r\n<p><span>Ahmad Emam, Tuesday, 9:00AM - 10:00AM&#160;</span></p>\r\n<p><span>Jiayi Cheng, Thursday, 10:00AM - 11:00AM</span></p>\r\n<p><span>Sara Abdelhak, Friday, 9:30AM - 10:30AM</span></p>\r\n<div>\r\n<div></div>\r\n</div>"
+    }
+   }
+  ]
+ },
+ "news": [
+  {
+   "PinnedDate": null,
+   "Id": 1083929,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45374,
+   "CreatedDate": "2026-09-12T01:52:35.603Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-12T01:52:35.603Z",
+   "Title": "Lab 1",
+   "Body": {
+    "Text": "Lab 1 has been posted.\r\nDue date: Saturday, October 3, 2026.",
+    "Html": "<p>Lab 1 has been posted.</p>\r\n<p>Due date: Saturday, October 3, 2026.</p>"
+   },
+   "StartDate": "2026-09-12T01:50:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1082562,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45374,
+   "CreatedDate": "2026-09-08T21:38:33.593Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-08T21:38:33.593Z",
+   "Title": "Office Hours",
+   "Body": {
+    "Text": "Ruibin Lin, Monday, 8:30AM - 9:30AM\r\nAhmad Emam, Tuesday, 9:00AM - 10:00AM \r\nJiayi Cheng, Thursday, 10:00AM - 11:00AM\r\nSara Abdelhak, Friday, 9:30AM - 10:30AM",
+    "Html": "<p>Ruibin Lin, Monday, 8:30AM - 9:30AM</p>\r\n<p>Ahmad Emam, Tuesday, 9:00AM - 10:00AM&#160;</p>\r\n<p>Jiayi Cheng, Thursday, 10:00AM - 11:00AM</p>\r\n<p>Sara Abdelhak, Friday, 9:30AM - 10:30AM</p>"
+   },
+   "StartDate": "2026-09-08T21:38:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1081745,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45374,
+   "CreatedDate": "2026-09-07T21:00:21.217Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-07T21:00:21.217Z",
+   "Title": "Tutorial and Lab",
+   "Body": {
+    "Text": "Tutorials and labs start the week of September 14.",
+    "Html": "<p>Tutorials and labs start the week of September 14.</p>"
+   },
+   "StartDate": "2026-09-07T20:59:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1081573,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45374,
+   "CreatedDate": "2026-09-07T14:47:55.077Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-07T14:47:55.077Z",
+   "Title": "Friday Lecture Classroom Change",
+   "Body": {
+    "Text": "\r\n\r\nCOMPENG 4SL4 (Fr, 11:30-12:20) has been moved from MDCL 1309 to BSB 106 .\r\n\r\n",
+    "Html": "<div>\r\n<div>\r\n<p><span>COMPENG 4SL4</span>&#160;(Fr, 11:30-12:20) has been moved from MDCL 1309 to BSB 106 .</p>\r\n</div>\r\n</div>"
+   },
+   "StartDate": "2026-09-07T14:44:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  }
+ ],
+ "dropbox": [
+  {
+   "Id": 368464,
+   "CategoryId": null,
+   "Name": "Assignment 1",
+   "CustomInstructions": {
+    "Text": "Please submit your report (in PDF format), your Python script (.py file), and a short video explaining your work. Upload all submission files directly to the Assignment Box on Avenue. ",
+    "Html": "<p>Please submit your report (in PDF format), your Python script (.py file), and a short video explaining your work. Upload all submission files directly to the Assignment Box on Avenue.&#160;</p>"
+   },
+   "Attachments": [
+    {
+     "FileId": 39457044,
+     "FileName": "Lab 1.pdf",
+     "Size": 130580
+    }
+   ],
+   "TotalFiles": -1,
+   "UnreadFiles": -1,
+   "FlaggedFiles": -1,
+   "TotalUsers": -1,
+   "TotalUsersWithSubmissions": -1,
+   "TotalUsersWithFeedback": -1,
+   "Availability": null,
+   "IsHidden": false,
+   "Assessment": {
+    "ScoreDenominator": 100,
+    "Rubrics": []
+   },
+   "DropboxType": 2,
+   "GroupTypeId": null,
+   "DueDate": "2026-10-04T03:59:59.000Z",
+   "DisplayInCalendar": false,
+   "NotificationEmail": null,
+   "LinkAttachments": [],
+   "ActivityId": "https://ids.brightspace.com/activities/dropbox/Mac-4590738",
+   "IsAnonymous": false,
+   "SubmissionType": 0,
+   "CompletionType": 0,
+   "AllowableFileType": 0,
+   "CustomAllowableFileTypes": null,
+   "GradeItemId": 924149,
+   "AllowOnlyUsersWithSpecialAccess": null
+  }
+ ],
+ "quizzes": {
+  "Objects": [],
+  "Next": null
+ },
+ "grades": [
+  {
+   "MaxPoints": 100,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/807802/grades/schemes/0",
+   "Id": 924149,
+   "Name": "Assignment 1",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 0,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 10,
+   "AssociatedTool": {
+    "ToolId": 2000,
+    "ToolItemId": 368464
+   },
+   "IsHidden": false
+  }
+ ],
+ "gradeSchemes": [],
+ "calendar": {
+  "Objects": [
+   {
+    "CalendarEventId": 2169150,
+    "OrgUnitId": 807802,
+    "CreatorUserId": 0,
+    "Title": "Assignment 1",
+    "Description": "<p>Please submit your report (in PDF format), your Python script (.py file), and a short video explaining your work. Upload all submission files directly to the Assignment Box on Avenue.&#160;</p>",
+    "CalendarEventViewUrl": "https://avenue.cllmcmaster.ca/d2l/le/calendar/807802/event/2403863/detailsview",
+    "IsAllDayEvent": false,
+    "GroupId": null,
+    "StartDateTime": "2026-10-04T03:59:59.000Z",
+    "EndDateTime": "2026-10-04T03:59:59.000Z",
+    "IsRecurring": false,
+    "RecurrenceInfo": null,
+    "StartDay": null,
+    "EndDay": null,
+    "LocationId": null,
+    "LocationName": "",
+    "OrgUnitName": "COMPENG 4SL4:Fundamentals of Machine Learning",
+    "OrgUnitCode": "COMPENG_4SL4_chenjun_2269",
+    "IsAssociatedWithEntity": true,
+    "AssociatedEntity": {
+     "AssociatedEntityType": "D2L.LE.Dropbox.Dropbox",
+     "AssociatedEntityId": 368464,
+     "Link": "https://avenue.cllmcmaster.ca/d2l/lms/dropbox/user/folder_submit_files.d2l?ou=807802&db=368464"
+    },
+    "HasVisibilityRestrictions": false,
+    "VisibilityRestrictions": {
+     "Type": 1,
+     "Range": null,
+     "HiddenRangeUnitType": null,
+     "StartDate": null,
+     "EndDate": null
+    },
+    "Presenters": [],
+    "EventType": 6
+   }
+  ],
+  "Next": null
+ },
+ "overview": {
+  "__err": 404
+ },
+ "forums": []
+}

@@ -1,0 +1,95 @@
+--- p1 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+Practice Questions for Linear Regression
+Questions
+Q1) Consider a regression problem (without regularization) withD = 1 (i.e., just one feature)
+and squared error as loss function. The training examples are (1 , 1), (2, 3), and (4, 3),
+where the ﬁrst component is the feature and the second component is the target. The
+validation set contains the examples (−2, 0) and (3, 2). We choose the following model
+for the prediction function
+f(x) =w0 +w1x.
+a) Write the formula of the training error in terms of w. Then compute the training
+error for w = (−1, 2)T . Show your work.
+b) Can you determine without training the model if it is possible to achieve a training
+error of 0? Justify your answer.
+c) Compute the parameter vector obtained after training, using the analytical formula
+for the solution. Show your work. Use the following formula for the inverse of a
+2-by-2 matrix:
+if A =
+(a b
+c d
+)
+, and det(A)⁄= 0 then A−1 =
+( d
+det(A)
+−b
+det(A)
+−c
+det(A)
+a
+det(A)
+)
+,
+where det(A) denotes the determinant of the matrix. Thus, det(A) =ad−bc.
+d) Compute the training error and validation error for the prediction function obtained
+at c).
+e) Consider training your model using batch gradient descent with w(0) = (0, 0)T and
+α = 0.2. Compute w(1) and w(2). Compute the value of the cost for w(0), w(1)
+and w(2). Is the cost decreasing? Show your work.
+f) If batch gradient descent is used and w(0) = (0, 0)T , ﬁnd for which values of the
+learning rate α the cost decreases after the ﬁrst iteration, i.e., C(w(1))<C(w(0)).
+g) Consider solving the least squares problem using stochastic gradient descent with
+w(0) = (0, 0)T and α = 0.02. Compute w(1) and w(2). Assume that after shuﬄing
+the examples at the beginning of the ﬁrst epoch, their order is not changed. Com-
+pute the value of the cost for w(0), w(1) and w(2). Is the cost decreasing? Show
+your work.
+h) Now train the model with regularization with λ = 0.2. Find the parameter vector
+(using the formula) then compute the training and validation errors. Show your
+work. Since there is only one feature, you do not need to use standardization.
+Q2) Consider a regression problem with the same training and validation sets as in Question
+Q1. This time, you want to train the following model
+f(x) =b +ax +ax2,
+wherea andb are parameters. Train the model by minimizing the training error. Then
+compute the training, the validation errors, and the predicted label for x = 2.
+1 of 2
+--- p2 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4
+Q3) Consider a regression problem, where the number of features is D = 2 and squared
+error is the loss function. The training set consists of three examples with feature
+vectors (2, 4)T , (0, 3)T and (−1, 2)T with targets 3, 1 and 2, respectively. For each of
+the following models, show the parameter vector obtained after training (use the formula
+and replace all the known values). Consider training by minimizing the training error.
+a) f(x) =w0 +w1x1 +w2x2.
+b) f(x) =w0 +w1x1 +w2x2 +w3x1x2.
+c) f(x) =b +ax2
+1 +cx1x2.
+d) f(x) =a +cx2
+1 +bx1x2 +cx2.
+e) f(x) =w2 +w0x1 +w1x2 +w0x2.
+Q4) Consider a regression problem, where the number of features is D = 2 and squared
+error is the loss function. The training set consists of three examples with feature
+vectors (−2, 4)T , (0, 3)T and (−1, 2)T with targets 3, 1 and 2, respectively. Consider the
+following model for the prediction function
+f(x) =w0 +w1x +w2x2
+Train the model with regularization with λ = 0.5. First you need to standardize the
+features.
+a) Show the feature vectors in the training set obtained after standardization.
+b) Show the parameter vector obtained after training (write the formula, replace all
+known values and perform as many computations as you can).
+c) Show how you will compute the prediction for the new example x = (3, 1)T .
+Q5) You want to predict the price of a house based on the number of rooms (feature x1) and
+its area (feature x2). You decide to use the following model
+f(x1,x 2) =w0 +w1x1 +w2x2 +w3x1x2 +w4x2
+1
+and train the model by minimizing the training error (with squared error as the error
+function). Your training set consists of six houses with the following information: house
+1 has 3 rooms and 300 m 2 area; house 2 has 3 rooms and 200 m 2 area; house 3 has 2
+rooms and 150 m 2 area; house 4 has 4 rooms and 320 m 2 area; house 5 has 2 rooms
+and 180 m 2 area; house 6 has 3 rooms and 250 m 2 area. Their prices are 800, 700, 550,
+900, 650, and 780 thousands of dollars, respectively. Write the formula for the optimal
+parameter vector and compute the matrix X and the vector t involved in the formula.
+Use numpy to perform the computations. Then calculate the predicted price for a house
+with 2 rooms and 170 m 2 area.
+2 of 2

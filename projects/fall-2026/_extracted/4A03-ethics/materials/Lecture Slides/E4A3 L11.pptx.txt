@@ -1,0 +1,409 @@
+--- slide 1 ---
+ 
+                                             ENG 4A03 – Ethics, Equity, and Law in Engineering       
+  
+                                   L11 – Special Topics in Law            11.1	Risk Management            11.2	Environmental Law     
+                
+--- slide 2 ---
+ 
+                                                  11.1       	Risk Management   
+                              Risk  
+       Risks are bad things that could happen under certain conditions (or, in some contexts, “risk” refers specifically to the        chance        a thing happens rather than to the        whole circumstance including the chance and impact)     
+      Risk Mitigation  
+       Risk        mitigation is taking steps to reducing the impact of risks or the chance they’ll happen  
+                
+--- slide 3 ---
+ 
+                                                  11.1       	Risk Management   
+                              Risk Management Steps  
+       Risk management isn’t just risk mitigation, it’s        the whole system that this takes place in:  
+       Identifying risks  
+       Assessing risks  
+       Developing and assessing mitigation strategies  
+       Implementing mitigation strategies (if applicable)  
+       Verifying effectiveness (if applicable)  
+       (the final two are “if applicable” because sometimes “nothing” is the best thing to do)     
+                
+--- slide 4 ---
+ 
+                                                  11.1       	Risk Management   
+                              Risk Management Steps  
+       Identify Risks  
+       Figure out what could go wrong  
+       Assessing risks  
+       Find out how bad the risk could be, and how likely it is to happen  
+       Organize in a risk matrix (if you’d like to compare risks against each other to decide which to prioritize looking into)  
+       Develop &amp; assess mitigation strategies  
+       Determine what you could do about a risk  
+       Perform a cost-benefit analysis (CBA) on implementing the strategy to see if it’s worth pursuing  
+       Implement mitigation strategies (if the CBA of doing so indicates it’s a good use of resources)  
+       Put the plan into action to reduce the risks (or their impact)  
+       Verify effectiveness (if we implemented it)  
+       Check how well the mitigation strategy is working  
+                
+--- slide 5 ---
+ 
+                                                  11.1       	Risk Management   
+                              Types of risks  
+       Risks come in many forms, e.g.,  
+       Safety risks – someone could get hurt  
+       Project success risks – this might not work  
+       Economic risks – we might lose resources  
+       Legal risks – we might get sued or charged  
+      Risk Mitigation Methods  
+       There’s many ways to reduce risks, and which is most appropriate depends on the type of risk and the situation  
+       e.g.,  
+       requiring workers attend a training course and wear PPE might be appropriate for a safety risk,  
+       rewording a contract might help with a legal risk, etc.  
+     
+                
+--- slide 6 ---
+ 
+                                                Example Quiz Question  
+                                      Which of the following are examples of risk management activities engineers are professionally expected to be able to perform, implement, or consult about?  
+              a) Identifying when parts of a contract leave their client open to potential legal liability.                     
+              b) Determining how successful the new safety system has been at reducing the chance of a serious worker injury.                     
+              c) Both of the above                
+              d) None of the above  
+            
+                
+--- slide 7 ---
+ 
+                                                Example Quiz Question  
+                                      Which of the following are examples of risk management activities engineers are professionally expected to be able to perform, implement, or consult about?  
+              a) Identifying when parts of a contract leave their client open to potential legal liability.                  – This is an example of identifying risks, part of risk management in contract  
+              b) Determining how successful the new safety system has been at reducing the chance of a serious worker injury.                  – this is an example of verifying effectiveness, an aspect of risk management.  
+              c) Both of the above                
+              d) None of the above  
+            
+                
+--- slide 8 ---
+ 
+                                                  11.1b       	Hazard Analysis   
+                              In the context of workplace health &amp; safety, risk management takes the form of         Hazard Analysis     
+      Hazard  
+       A hazard is a safety risk – a risk where the potential impact involves “damage, harm, or adverse health effects on something or someone.”  
+      Examples of hazards from the         Canadian Centre for Occupational Health &amp; Safety       :  
+     
+                                              
+--- slide 9 ---
+ 
+                                                  11.1b       	Hazard Analysis   
+                                   Hazard Analysis  
+       Same steps as regular risk management, but mitigation methods are called “controls”  
+      Hierarchy of Controls   
+       Some mitigation methods are superior to others for hazards, other things equal  
+       i.e., you’d always actually want to        implement only the strategies with the best CBA results, but when assessing them, remember that the ones higher on the hierarchy are more likely to be effective.  
+       Click the link under the image to learn about each!     
+                                                                                  CCOHS: Hazard and Risk - Hierarchy of Controls   
+                
+--- slide 10 ---
+ 
+                                                Example Quiz Question  
+                                           In performing hazard analysis on a partially-automated assembly line, an engineer is considering risk mitigation strategies to deal with the risk that an infrared counting laser could reflect off of a shiny part and do eye damage to workers near the machine, who might have retinas burned when they don’t blink in response to the laser being outside of the visible spectrum (i.e., EM radiation they can’t see).  Other things equal (i.e., if each of these had an identical impact on productivity, identical cost, etc. and working only on the basis of highest priority in hazard analysis), which risk mitigation strategy of the following should the engineer prioritize?  
+              a) Requiring workers to wear goggles that protect them from laser radiation, eliminating the chance for damage to their eyes                  
+              b) Implementing an automatic system involving a sensor that detects when the laser is hitting a shiny part with the potential for dangerous reflections and cuts the laser power when that happens.                  
+              c) Mandating that people stand only in certain locations around the counting machine by marking potentially dangerous locations with floor paint                  
+              d) Replacing the infrared laser with a visible one that has less danger when it hits your eye because it triggers a blink reaction.                          
+                
+--- slide 11 ---
+ 
+                                                Example Quiz Question  
+                                           In performing hazard analysis on a partially-automated assembly line, an engineer is considering risk mitigation strategies to deal with the risk that an infrared counting laser could reflect off of a shiny part and do eye damage to workers near the machine, who might have retinas burned when they don’t blink in response to the laser being outside of the visible spectrum (i.e., EM radiation they can’t see).  Other things equal (i.e., if each of these had an identical impact on productivity, identical cost, etc. and working only on the basis of highest control effectiveness in hazard analysis), which risk mitigation strategy of the following should the engineer prioritize?  
+              a) Requiring workers to wear goggles that protect them from laser radiation, eliminating the chance for damage to their eyes            Answer: False           – Despite using the word “eliminate”, this is an example of requiring PPE to address the hazard, and that should be your last resort when other approaches are available that would address the risk.  
+              b) Implementing an automatic system involving a sensor that detects when the laser is hitting a shiny part with the potential for dangerous reflections and cuts the laser power when that happens.            Answer: False           – This is an engineering control, which is a decent approach in general, but there are better options.  
+              c) Mandating that people stand only in certain locations around the counting machine by marking potentially dangerous locations with floor paint            Answer: False           – This is an administrative control, which is better than PPE, but not as good as engineering controls.  
+              d) Replacing the infrared laser with a visible one that has less danger when it hits your eye because it triggers a blink reaction.            Answer: True           – This is an elimination because it removes the hazard (or at least a substitution that replaces it with a lesser one, depending on whether we mean the hazard of “receiving eye damage from a laser” or “receiving bad eye damage from a laser which doesn’t trigger a blink response”), and this is the best (or second best) approach to address a hazard  
+                
+--- slide 12 ---
+ 
+                                                  11.1c       	Risk Management in Contract   
+                              Risk Management in Contract     
+       Contracting to do work often involves substantial risk, but writing the contract carefully can remove a lot of excess risk  
+       Some ways to mitigate risk with contract terms:  
+       Clarify meaning of terms        to avoid the chance it’s misinterpreted (and you get a ruling based on the rule of contra proferentem)  
+       Use liquidated damages provisions        to ensure damages resulting from breaches are clear and foreseeable  
+       Use disclaimers        to ensure the limits of your advice or services are clear  
+       Get things in writing        to avoid problems with clarity or proof  
+       Turn gratuitous promises into contracts        by getting them sealed or giving something in exchange to avoid problems with        gratuitous promises     
+       Force majeure provisions (next)  
+       ADR (after that)     
+     
+                
+--- slide 13 ---
+ 
+                                                  11.1c       	Force Majure Provisions   
+                              Force Majeure Provisions  
+       A force majeure provision is a term in the contract that explains how to deal with a foreseeable but uncertain and uncontrollable future event that would make performance impossible (or at least very difficult), such as an extreme weather event, war, riot, flood, insurrection, global pandemic, etc.     
+       Force Majeure        is French for “superior strength” because insurance policies have historically called extreme weather events “acts of God” (although force majeure is broader than weather events)  
+      Remedy:  
+       Depends on what it specified; potentially anything from providing more resources to discharge  
+       e.g.,   
+       more time to complete the contract in the event of a labour shortage,  
+       discharge in event of global pandemic lockdown,  
+       etc.  
+                
+--- slide 14 ---
+ 
+                                                Example Quiz Question  
+                                           Which of the following contract terms would qualify as “force majeure provisions”?  
+              a) “The city will be responsible for providing extra resources for XYZ to address removal of hazardous substances discovered during excavation, if any.”                        
+              b) “In the event that the permit is delayed through no fault of           BuildCo          , then the construction deadline will be correspondingly extended.”                         
+              c) Both of the above                         
+              d) None of the above                
+                
+--- slide 15 ---
+ 
+                                                Example Quiz Question  
+                                           Which of the following contract terms would qualify as “force majeure provisions”?  
+              a) “The city will be responsible for providing extra resources for XYZ to address removal of hazardous substances discovered during excavation, if any.”                  Answer: False           – This gives the contractor extra resources to deal with an anticipated (but unknown) condition during the project.  
+              b) “In the event that the permit is delayed through no fault of           BuildCo          , then the construction deadline will be correspondingly extended.”                   Answer: False           – This gives the contractor extra resources (time) to deal with an anticipated (but unknown) condition during the project.  
+              c) Both of the above                   Answer: True           – These both give the contractor extra resources (money or time) to deal with an anticipated (but unknown) condition during the project.  
+              d) None of the above                  Answer: False           – At least one of the above is true  
+                
+--- slide 16 ---
+ 
+                                                Example Quiz Question  
+                                           Which of the following contract terms would qualify as “force majeure provisions”?  
+              a) “XYZ will have to pay the Thompson $5000 per day late in completing this contract to compensate from expected lost profit on the resulting business.”                           
+              b) “          EngCo           accepts no responsibility for any damages suffered by any third party as a result of reliance on this report.”                            
+              c) Both of the above                           
+              d) None of the above                           
+                
+--- slide 17 ---
+ 
+                                                Example Quiz Question  
+                                           Which of the following contract terms would qualify as “force majeure provisions”?  
+              a) “XYZ will have to pay the Thompson $5000 per day late in completing this contract to compensate from expected lost profit on the resulting business.”                  Answer: False           – This is a liquidated damages provision  
+              b) “          EngCo           accepts no responsibility for any damages suffered by any third party as a result of reliance on this report.”                   Answer: False           – This is a disclaimer  
+              c) Both of the above                  Answer: False           – At least one of the above is false  
+              d) None of the above                  Answer: True           – These are a liquidated damages provision and a disclaimer, respectively  
+                
+--- slide 18 ---
+ 
+                                                  11.1d       	Alternative Dispute Resolution (ADR)   
+                              Standard Dispute Resolution     
+       In contracting, the standard way to resolve a dispute is with a        lawsuit        (i.e., suing them)  
+       Lawsuits are expensive and time consuming, but fair  
+       Lawsuits work even if the other person is non-cooperative (they don’t need to agree to be sued)  
+      Alternative Dispute Resolution (ADR)  
+       ADR means using a technique other than a lawsuit to resolve the dispute less formally (and probably faster and cheaper than suing)  
+       In order f       rom least to most formal:  
+       Negotiation  
+       Mediation  
+       Project Neutral  
+       Dispute Resolution Board (DRB)  
+       Arbitration  
+                
+--- slide 19 ---
+ 
+                                                  11.1d       	Alternative Dispute Resolution (ADR)   
+                              Negotiation  
+       just talk it over with the other person  
+       least formal, lest time consuming, least expensive  
+       Negotiation should usually be your first step in a dispute, but often breaks down (and if you’re not careful, might damage the situation preventing other steps prior to a lawsuit)  
+      Mediation  
+       Like negotiation, mediation means talking it over to come to an agreement  
+       Unlike negotiation, mediation employs the help of a mediator – someone (usually with some legal knowledge) to help the discussion and give advice on how you should resolve it  
+       should be a neutral 3       rd        party, and work towards a fair resolution, rather than represent the interests of only one party     
+     
+                
+--- slide 20 ---
+ 
+                                                  11.1d       	Alternative Dispute Resolution (ADR)   
+                              Project Neutral  
+       A “project neutral” is a neutral 3       rd        party to the two parties in dispute who listens to the issues and hears your reasons, and then makes a decision about how to resolve it  
+       Unlike mediators, project neutrals decide the outcome of the dispute  
+       Usually, but not always, resolving disputes using a project neutral is something you decide in advance (and build into the contract)  
+       If built into the contract, disobeying the project neutral’s decision for how to resolve things would be a clear breach of contract, but would not be legally enforceable any more than any other breach of contract – you’d need to sue and get the court to enforce it if the other party refuses to comply with the project neutral’s decision  
+      Dispute Resolution Board (DRB)  
+       Exactly like a project neutral, but made up of multiple people who collectively hear the dispute and make a decision.  
+       (i.e., a m       ulti       -person project neutral)      
+     
+                
+--- slide 21 ---
+ 
+                                                  11.1d       	Alternative Dispute Resolution (ADR)   
+                              Arbitration  
+       Like a lawsuit, but run by some private company instead of the government  
+       Arbitration can be very flexible about the rules required and the process it will follow (which often makes it cheaper than a lawsuit), and can also keep proceedings more confidential than suing, all of which make it quite attractive for resolving disputes if you’re a large corporations   
+       Like the other        ADR methods, s       till needs the other party to agree before arbitration can proceed (unlike a lawsuit)  
+                
+--- slide 22 ---
+ 
+                                                  11.1d       	Alternative Dispute Resolution (ADR)   
+                                   The New York Convention  
+       Unlike a DRB or project neutral, the legal system of most* countries will uphold arbitration decisions in a similar way to court decisions (at least as far as imposing the ruling on the parties to the arbitration)  
+       *at least, any country who’s signed on to the        1958 New York Convention        agreement:     
+                                                                                                                                                                                                                                      This tends to make arbitration        more        enforceable than lawsuits for international business disputes (since signing countries have at least        agreed        to uphold arbitration decisions with their legal systems)  
+                
+--- slide 23 ---
+ 
+                                                Example Quiz Question  
+                                           In a contract dispute with a person in an international jurisdiction who is uncooperative with the resolution process, in a contract which didn’t require any dispute resolution method in particular, which dispute resolution strategy is most viable?  
+              a) Negotiation                           
+              b) Mediation                           
+              c) Arbitration                           
+              d) Litigation   
+                
+--- slide 24 ---
+ 
+                                                Example Quiz Question  
+                                           In a contract dispute with a person in an international jurisdiction who is uncooperative with the resolution process, in a contract which didn’t require any dispute resolution method in particular, which dispute resolution strategy is most viable?  
+              a) Negotiation                  Answer: False           – Uncooperative persons can’t have disputes resolved this way since they won’t agree to participate.  
+              b) Mediation                  Answer: False           – Uncooperative persons can’t have disputes resolved this way since they won’t agree to participate.  
+              c) Arbitration                  Answer: False           – Uncooperative persons can’t have disputes resolved this way since they won’t agree to participate.  
+              d) Litigation                  Answer: True           – Though it has enforcement problems with parties in international jurisdictions, with an uncooperative person litigation (i.e., suing them) is the only option because it is the only one that doesn’t require them to agree to resolve the dispute.  
+                
+--- slide 25 ---
+ 
+                                                Example Quiz Question  
+                                           Which of the following is an example of risk mitigation in contract by agreeing on ADR?  
+              a) Writing in a contract term that mandates the use of a DRB.                           
+              b) A contract term that clarifies who will be responsible for site safety.                           
+              c) Both of the above                           
+              d) None of the above                           
+                
+--- slide 26 ---
+ 
+                                                Example Quiz Question  
+                                           Which of the following is an example of risk mitigation in contract by agreeing on ADR?  
+              a) Writing in a contract term that mandates the use of a DRB.                  Answer: True           – A dispute resolution board is an example of alternative dispute resolution.  
+              b) A contract term that clarifies who will be responsible for site safety.                  Answer: False           – this is risk management but not alternative dispute resolution  
+              c) Both of the above                  Answer: False           – At least one of the above is false  
+              d) None of the above                  Answer: False           – At least one of the above is true  
+                
+--- slide 27 ---
+ 
+                                                  11.2       	Environmental Law   
+                              Jurisdiction for environmental law  
+       Where is the environment covered in the division of powers laid out in the constitution?  
+       It is       n’t       !     
+                                                                                                                                                                                                          Federal Authority:  
+                                                                                                                                                                                                          Provincial Authority:  
+                                                                                                                                                                                                        Trade &amp; Commerce  
+       Taxation  
+       Postal Service  
+       Census &amp; Statistics  
+       Defence  
+       Navigation &amp; Shipping  
+       Currency &amp; Coinage  
+       Banking &amp; Money  
+     Quarantine  
+     Fisheries  
+     Weights&amp; Measures  
+     Patents &amp; Copyright  
+     Indians &amp; Reserves  
+     Citizenship  
+     Marriage &amp; Divorce  
+     Criminal Law  
+     Penitentiaries  
+                                                                                                                                                                                                        Direct Provincial Taxation  
+     Prisons  
+     Hospitals  
+     Municipalities  
+     Formalization of Marriage  
+     Property &amp; Civil Rights  
+     Education  
+     Incorporation of Companies  
+     Natural Resources  
+     “Matters of a merely local or private nature”  
+                                                         style.visibility                                       
+--- slide 28 ---
+ 
+                                                  11.2       	Environmental Law   
+                              Jurisdiction  
+       With no clear exclusive right to legislate regarding the environment, provincial and federal governments have both found ways to write laws regarding it  
+       Provincial jurisdiction  
+       Environment legislation is usually part of local works and undertakings  
+       Federal jurisdiction  
+       Environment legislation may fall under federal authority regarding things that are “for the benefit of Canada or for at least 2 provinces”  
+       Perhaps under other        federal authority, like shipping, or criminal law  
+      What if they overlap?  
+       Follow both  
+      What if they conflict?  
+       Follow the federal one   
+       (or maybe say it’s out of their authority and ignore the federal law, but who would be so bold?)     
+                
+--- slide 29 ---
+ 
+                                                  11.2       	Environmental Law   
+                              R. v. Hydro-Québec (1997 SCC         decision       )  
+       Background:  
+       Hydro-Québec was charged with two infractions under the Canadian Environmental Protectional Act (CEPA, a federal law) for dumping polychlorinated biphenyls (PCBs) into the river in 1990.  
+       Circumstances:  
+       Hydro-Québec argued that it didn’t have to comply with this, because the federal government doesn’t have authority to make laws regarding the environment  
+       Result:  
+       The SCC ruled that this aspect of CEPA        was        within the federal government’s authority to legislate criminal law  
+     
+                
+--- slide 30 ---
+ 
+                                                  11.2b       	ECCC and CEPA   
+                              Environment and Climate Change Canada (ECCC)  
+       Is the body that oversees CEPA (and         over a dozen other laws        relating to the environment)  
+      The Canadian Environmental Protection Act (CEPA)  
+        CEPA 1999        is “t       he primary element of the legislative framework for protecting the Canadian environment and human health.   
+       A key aspect of CEPA 1999 is the prevention and management of risks posed by toxic and other harmful substances.   
+       CEPA 1999 also manages environmental and human health impacts of   
+       products of biotechnology,   
+       marine pollution,   
+       disposal at sea,   
+       vehicle, engine and equipment emissions,   
+       fuels,   
+       hazardous wastes,   
+       environmental emergencies and   
+       other sources of pollution.   
+                
+--- slide 31 ---
+ 
+                                                  11.2b       	ECCC and CEPA   
+                              CEPA 1999         Guiding Principles        – Can you tell what each of these mean?  
+       Sustainable development  
+       Pollution prevention  
+       Virtual elimination  
+       Ecosystem approach  
+       Precautionary principle  
+       Intergovernmental cooperation  
+       National standards  
+       Polluter pays principle  
+       Science-       based decision-making     
+                
+--- slide 32 ---
+ 
+                                                Example Quiz Question  
+                                           Which level of Canadian government has explicit authority to create environmental law under the constitution?  
+              a) Provincial governments        
+              b) The Federal government        
+              c) Both of the above  
+              d) None of the above  
+                
+--- slide 33 ---
+ 
+                                                Example Quiz Question  
+                                           Which level of Canadian government has explicit authority to create environmental law under the constitution?  
+              a) Provincial governments            Answer: False   
+              b) The Federal government           Answer: False   
+              c) Both of the above           Answer: False        
+              d) None of the above            Answer: True           – The constitution doesn’t give any branch of government explicit authority to make laws regarding the environment.  Both federal and provincial governments have found implicit authority to make laws in this area, e.g., under criminal law authority of the federal government, or the local works &amp; undertakings authority of provincial governments.  
+                
+--- slide 34 ---
+ 
+                                                Example Quiz Question  
+                                           Which of the following are guiding principles of CEPA 1999?  
+              a) Sustainable development                            
+              b) Harassment prevention                            
+              c) Both of the above                            
+              d) None of the above   
+            
+                
+--- slide 35 ---
+ 
+                                                Example Quiz Question  
+                                           Which of the following are guiding principles of CEPA 1999?  
+              a) Sustainable development                   Answer: True           – CEPA section 3 lists as one of the act’s guiding principles “Sustainable development: The Government of Canada's environmental protection strategies are driven by a vision of environmentally sustainable economic development. This vision depends on a clean, healthy environment and a strong, healthy economy that meets the needs of the present generation without compromising the ability of future generations to meet their own needs.”  
+              b) Harassment prevention                   Answer: False           – This is not a guiding principle of CEPA.  
+              c) Both of the above                   Answer: False           – At least one of the above is false  
+              d) None of the above                  Answer: False           – At least one of the above is true  
+            
+                

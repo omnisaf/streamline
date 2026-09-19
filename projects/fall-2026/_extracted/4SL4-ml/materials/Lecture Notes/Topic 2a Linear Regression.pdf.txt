@@ -1,0 +1,611 @@
+--- p1 ---
+Topic 2. Linear Regression. Part 1
+Jun Chen
+Electrical and Computer Engineering
+McMaster University
+©Jun Chen
+September 12, 2026
+Jun Chen (McMaster University) Machine Learning September 12, 2026 1 / 25
+--- p2 ---
+Notations for the Regression Problem
+Assume that we have a regression problem where the input features
+take numerical values.
+LetDdenote the number of features.
+Denote the features:x 1,x 2,···,x D.
+They form aD-dimensional feature vector:x= (x 1,···,x D)T .
+The training set consists ofNtraining examples: (x (i),t (i)) for
+i= 1,···,N.
+The targett (i) takes values on a continuous scale.
+We want to design a predictor function to predict the target based on
+the feature vectorx.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 2 / 25
+--- p3 ---
+Notations for Linear Regression
+Inlinear regression, the predictor functionfhas the form:
+f(x 1,···,x D) =w 0 +w 1x1 +w 2x2 +···+w DxD.(1)
+Letw= (w 0,w 1,···,w D)T denote thevector of parameters—
+they are decided via training (or learning) based on the training
+examples.
+w0 is also calledbiasorintercept.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 3 / 25
+--- p4 ---
+Example
+Task: Predict the selling price of a used car based on its mileage
+We havedata— examples of used cars for which the mileage and the
+selling price are known:
+Car 1: 100 000 km, 9 000$
+Car 2: 50 000 km, 14 000$
+Car 3: 80 000 km, 8 000$
+Car 4: 200 000 km, 3 000$
+Car 5: 160 000 km, 6 000$
+Car 6: 120 000 km, 5 000$
+Jun Chen (McMaster University) Machine Learning September 12, 2026 4 / 25
+--- p5 ---
+Model Training
+A commonloss/error functionisℓ sqr (y,t) = (y−t) 2.
+Training loss/error:
+C(w) = 1
+N
+N∑︂
+i=1
+(︂
+w0 +w 1x (i)
+1 +w 2x (i)
+2 +···+w Dx (i)
+D −t (i)
+)︂2
+.(2)
+Training the model means optimizing the parameter vector w.
+This can be done by finding the parameter vectorwfor which the
+training error is the smallest.
+In other words, by solving the following optimization problem
+minimizewC(w).(3)
+C(w) is calledthe objective functionorthe cost function.
+Linear regression trained by solving (3) is referred to asleast squares
+linear regression.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 5 / 25
+--- p6 ---
+Computing the Training Error with Vectorization
+Vectorizationmeans using matrix and vector operations instead of
+loops when writing code.
+Lety (i) denote the prediction for examplei, fori= 1,···,N. Then
+y=
+⎛
+⎜⎝
+y (1)
+...
+y (N)
+⎞
+⎟⎠ =
+⎛
+⎜⎝
+1x (1)
+1 ···x (1)
+D
+... ... ...
+1x (N)
+1 ···x (N)
+D
+⎞
+⎟⎠
+⏞ ⏟⏟ ⏞
+=X
+⎛
+⎜⎜⎜⎝
+w0
+w1
+...
+wD
+⎞
+⎟⎟⎟⎠ =Xw.(4)
+Thetraining erroris
+C(w) = 1
+N
+{︂
+(y (1)−t (1))2 + (y (2)−t (2))2 +···+ (y (N)−t (N))2
+}︂
+= 1
+N (y−t) T (y−t) = 1
+N (Xw−t) T (Xw−t).(5)
+Jun Chen (McMaster University) Machine Learning September 12, 2026 6 / 25
+--- p7 ---
+Gradient of Cost Function
+The cost functionC(w) is quadratic and convex.
+The solution to the minimization problem can be found by solving
+∇C(w) =0.
+The gradient of the cost function is
+∇C(w) =
+(︃ ∂C
+∂w0
+, ∂C
+∂w1
+,···, ∂C
+∂wD
+)︃T
+.
+Denotex (i)
+0 = 1 for convenience.
+For 0≤j≤D:
+∂C
+∂wj
+= 2
+N
+N∑︂
+i=1
+(︂
+w0x (i)
+0 +w 1x (i)
+1 +···+w Dx (i)
+D −t (i)
+)︂
+x (i)
+j .
+Jun Chen (McMaster University) Machine Learning September 12, 2026 7 / 25
+--- p8 ---
+Gradient of Cost Function
+∇C(w) = 2
+N
+(︂
+XT Xw−X T t
+)︂
+(6)
+where
+X=
+⎛
+⎜⎝
+1x (1)
+1 ···x (1)
+D
+... ... ...
+1x (N)
+1 ···x (N)
+D
+⎞
+⎟⎠,t=
+⎛
+⎜⎝
+t(1)
+...
+t(N)
+⎞
+⎟⎠.
+Equation∇C(w) =0can be written in matrix form as:
+(XT X)w=X T t.(7)
+Jun Chen (McMaster University) Machine Learning September 12, 2026 8 / 25
+--- p9 ---
+Proof of Eq. (6) (Optional)
+Let’s start with the cost in matrix form
+C(w) = 1
+N (Xw−t) T (Xw−t) = 1
+N
+(︂
+(Xw)T−t T
+)︂
+(Xw−t)
+= 1
+N
+(︂
+(Xw)T Xw−(Xw) T t−t T Xw+t T t
+)︂
+= 1
+N
+(︂
+wT XT Xw−w T XT t−(t T Xw)T +t T t
+)︂
+= 1
+N
+(︂
+wT XT Xw−2w T XT t+t T t
+)︂
+Then
+∇C(w) = 1
+N
+(︂
+2XT Xw−2X T t
+)︂
+= 2
+N
+(︂
+XT Xw−X T t
+)︂
+Another proof is given in Appendix A3 (pages 21-25)
+Jun Chen (McMaster University) Machine Learning September 12, 2026 9 / 25
+--- p10 ---
+Analytical Solution to Least Squares Linear Regression
+WhenX T Xis nonsingular, thesolution to the problem (3)is
+w= (X T X)−1XT t.(8)
+The matrixX T Xis nonsingular iff the rank ofXisD+ 1
+(rank(X) =D+ 1).
+The rank of a matrix is the maximum number of linearly independent
+rows (which is equal to the maximum number of linearly independent
+columns).
+Jun Chen (McMaster University) Machine Learning September 12, 2026 10 / 25
+--- p11 ---
+Analytical Solution to Least Squares Linear Regression
+IfX T Xis singular, eq. (7) has an infinite number of solutions. One
+solution can be found by using thepseudoinverseofX T X, denoted
+(XT X)+:
+w= (X T X)+XT t.(9)
+WhenX T Xis nonsingular,its pseudoinverse coincides with its
+inverse, thus the solutions given by (8) and (9) are identical.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 11 / 25
+--- p12 ---
+Time Complexity of Analytical Solution
+Recall that whenX T Xis nonsingular, the solution to the least
+squares linear regression problem is
+w= (X T X)−1XT t.(10)
+What is the time complexity for computing the solution with (10)?
+ComputingX T Xwith the straightforward algorithm takesO(ND 2).
+The matrix inversion takesO(D 3) time.
+This approach is slow ifDis very large.
+Matrix inversion could lead to numerical issues if the determinant is
+very close to 0.
+Another option is to use aniterative approach(to be discussed
+later).
+Jun Chen (McMaster University) Machine Learning September 12, 2026 12 / 25
+--- p13 ---
+One-hot Encoding
+Categorical features can be converted to numerical usingone-hot
+encoding.
+If the total number of categories isK, thenreplace the categorical
+featureby the followingKbinary features
+isInCategory1, isInCategory2,···, isInCategoryK.
+Assign the value1 for true and 0 for false.
+Note that their sum is 1 all the time, therefore, one of the binary
+features is redundant (it can be obtained from the otherK−1, thus
+does not improve the predictions).
+Therefore,one of the binary features could be excluded when
+making predictions.
+In certain prediction models (such as least squares), the redundant
+feature could generate issues, therefore it should be excluded.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 13 / 25
+--- p14 ---
+One-hot Encoding. Example
+Predict the price of a used car
+One of the features is the“brand”.
+Possible categories are“Toyota”, “Subaru” and “Mazda”.
+Replace the feature “brand”by binary features“isToyota?”,
+“isSubaru?” and “isMazda?”.
+with values1 for yes, 0 for no.
+Use only “isToyota?” and “isSubaru?”, along with the other
+numerical features, when performing linear regression.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 14 / 25
+--- p15 ---
+Basis Expansions
+We have considered a model, where the prediction function is a linear
+function ofx.
+How to increase the model capacity?
+Answer: Use a more complex prediction function (hence
+nonlinear).
+One approach to obtain a nonlinear prediction function is
+to consider functionsϕ 1(x),···,ϕ K (x) and
+apply the linear model to the vector Φ(x) = (ϕ 1(x),···,ϕ K (x))T :
+f(x) =w 0 +w 1ϕ1(x) +w 2ϕ2(x) +···+w KϕK (x).
+The RHS is called alinear basis expansioninx.
+ϕ1(x),···,ϕ K (x) are calledbasis functions.
+The training proceeds as in linear regression, after replacingx (i) by
+Φ(x(i) ) for each examplei.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 15 / 25
+--- p16 ---
+Examples of Basis Functions
+Widely used basis functions:
+ϕk(x) =x k;
+ϕk(x) =x 2
+j orϕ k(x) =x j xm;
+ϕk(x) =ln(x j) or√xj, etc. (functions of single inputs).
+Note thatxcan be a part of the new feature vector Φ(x).
+Jun Chen (McMaster University) Machine Learning September 12, 2026 16 / 25
+--- p17 ---
+Appendices
+A1) Rules for Partial Derivatives
+A2) Computation of the gradient∇C(w)
+A3) Another Proof of Equation (6)
+Jun Chen (McMaster University) Machine Learning September 12, 2026 17 / 25
+--- p18 ---
+A1) Rules for Partial Derivatives: Sum Rule
+Sum rule for derivatives:
+(h1(w) +h 2(w))′ =h′
+1(w) +h′
+2(w) (11)
+Sum rule for partial derivatives: for eachj,0≤j≤D,
+∂[h1(w) +h 2(w)]
+∂wj
+= ∂h1(w)
+∂wj
++ ∂h2(w)
+∂wj
+Jun Chen (McMaster University) Machine Learning September 12, 2026 18 / 25
+--- p19 ---
+A1) Rules for Partial Derivatives: Chain Rule
+Chain rule for derivatives:
+(g(h(w))′ =g′(h(w))·h ′(w) (12)
+Chain rule for partial derivatives whengis a function of one variable
+andhis a function of multiple variables: for eachj,0≤j≤D,
+∂[g(h(w))]
+∂wj
+=g′(h(w))· ∂h(w)
+∂wj
+Jun Chen (McMaster University) Machine Learning September 12, 2026 19 / 25
+--- p20 ---
+A2) Gradient of the Cost Function
+C(w) = 1
+N
+N∑︂
+i=1
+[︂
+wT x(i)−t (i)
+⏞ ⏟⏟ ⏞
+hi (w)
+]︂2
+= 1
+N
+N∑︂
+i=1
+[hi(w)]2.
+hi(w) =w 0x (i)
+0 +w 1x (i)
+1 +w 2x (i)
+2 +···+w j x (i)
+j +···+w Dx (i)
+D −t (i).
+The gradient of the cost function is
+∇C(w) =
+(︃ ∂C
+∂w0
+, ∂C
+∂w1
+,···, ∂C
+∂wD
+)︃T
+.
+For eachj,0≤j≤D:
+∂C
+∂wj
+= 1
+N
+N∑︂
+i=1
+∂
+∂wj
+[hi(w)]2 = 1
+N
+N∑︂
+i=1
+2hi(w)· ∂hi(w)
+∂wj
+= 2
+N
+N∑︂
+i=1
+hi(w)·x (i)
+j .
+Jun Chen (McMaster University) Machine Learning September 12, 2026 20 / 25
+--- p21 ---
+A3) Another Proof of Equation (6)
+∂C
+∂wj
+= 2
+N
+N∑︂
+i=1
+hi(w)·x (i)
+j
+= 2
+N
+N∑︂
+i=1
+[︂
+w0x (i)
+0 +w 1x (i)
+1 +···+w Dx (i)
+D −t (i)
+]︂
+x (i)
+j
+= 2
+N
+N∑︂
+i=1
+[︂
+w0x (i)
+0 x (i)
+j +w 1x (i)
+1 x (i)
+j +···+w Dx (i)
+D x (i)
+j −t (i) x (i)
+j
+]︂
+Jun Chen (McMaster University) Machine Learning September 12, 2026 21 / 25
+--- p22 ---
+A3) (Optional) Proof of Equation (4)
+∂C
+∂wj
+= 2
+N
+{︂[︂
+x (1)
+0 x (1)
+j +x (2)
+0 x (2)
+j +···+x (N)
+0 x (N)
+j
+]︂
+⏞ ⏟⏟ ⏞
+Aj0
+w0
++
+[︂
+x (1)
+1 x (1)
+j +x (2)
+1 x (2)
+j +···+x (N)
+1 x (N)
+j
+]︂
+⏞ ⏟⏟ ⏞
+Aj1
+w1
++···+
++
+[︂
+x (1)
+D x (1)
+j +x (2)
+D x (2)
+j +···+x (N)
+D x (N)
+j
+]︂
+⏞ ⏟⏟ ⏞
+AjD
+wD
+−
+[︂
+t(1)x (1)
+j +t (2)x (2)
+j +···+t (N) x (N)
+j
+]︂
+⏞ ⏟⏟ ⏞
+cj
+}︂
+⇒ ∂C
+∂wj
+= 2
+N (Aj0 w0 +A j1 w1 +···+A jDwD−c j)
+Jun Chen (McMaster University) Machine Learning September 12, 2026 22 / 25
+--- p23 ---
+A3) (Optional) Proof of Equation (4)
+∂C
+∂wj
+= 2
+N (Aj0 w0 +A j1 w1 +···+A jDwD−c j)
+⎛
+⎜⎝
+∂C
+∂w0
+...
+∂C
+∂wD
+⎞
+⎟⎠ = 2
+N
+⎛
+⎜⎜⎜⎜⎜⎜⎝
+⎛
+⎜⎝
+A00 A01 ···A 0D
+... ... ...
+AD0 AD1 ···A DD
+⎞
+⎟⎠
+⏞ ⏟⏟ ⏞
+A
+⎛
+⎜⎝
+w0
+...
+wD
+⎞
+⎟⎠
+⏞ ⏟⏟ ⏞
+w
+−
+⎛
+⎜⎝
+c0
+...
+cD
+⎞
+⎟⎠
+⏞ ⏟⏟ ⏞
+c
+⎞
+⎟⎟⎟⎟⎟⎟⎠
+Next we prove the following CLAIM:
+A=X T Xandc=X T t
+Jun Chen (McMaster University) Machine Learning September 12, 2026 23 / 25
+--- p24 ---
+A3) Proof of Claim. Step 1
+XT X=
+⎛
+⎜⎜⎜⎜⎜⎜⎜⎜⎜⎝
+x (1)
+0 ···x (N)
+0
+x (1)
+1 ···x (N)
+1
+... ...
+x (1)
+j ···x (N)
+j
+... ...
+x (1)
+D ···x (N)
+D
+⎞
+⎟⎟⎟⎟⎟⎟⎟⎟⎟⎠
+⎛
+⎜⎝
+x (1)
+0 x (1)
+1 ···x (1)
+k ···x (1)
+D
+... ... ... ...
+x (N)
+0 x (N)
+1 ···x (N)
+k ···x (N)
+D
+⎞
+⎟⎠
+XT XhasD+ 1 rows andD+ 1 columns.
+rowj(XT )colk(X) =x (1)
+k x (1)
+j +x (2)
+k x (2)
+j +···+x (N)
+k x (N)
+j =A jk
+⇒A=X T X
+Jun Chen (McMaster University) Machine Learning September 12, 2026 24 / 25
+--- p25 ---
+A3) Proof of Claim. Step 2
+XT t=
+⎛
+⎜⎜⎜⎜⎜⎜⎜⎜⎜⎝
+x (1)
+0 ···x (N)
+0
+x (1)
+1 ···x (N)
+1
+... ...
+x (1)
+j ···x (N)
+j
+... ...
+x (1)
+D ···x (N)
+D
+⎞
+⎟⎟⎟⎟⎟⎟⎟⎟⎟⎠
+⎛
+⎜⎝
+t(1)
+...
+t(N)
+⎞
+⎟⎠
+rowj(XT )t=t (1)x (1)
+j +t (2)x (2)
+j +···+t (N) x (N)
+j =c j
+⇒c=X T t
+Q.E.D.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 25 / 25

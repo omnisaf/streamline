@@ -1,0 +1,40 @@
+--- p1 ---
+Marking Scheme for Lab 1 (CoE 4TL4) 
+ 
+Total: 
+MATLAB code demo:  30 
+Report:    10 
+___________________________________ 
+Mark Breakdowns: 
+MATLAB code demo:  
+Q1: 6  
+Q2: 6    
+Q3: 6    
+Q4: 12 
+Report:  
+Q1: 1.5 
+Q2: 1.5 
+Q3: 3 
+Q4: 4 
+ 
+----------------------------- 
+Demo/Report 
+Q1:   
+• Explanations in parts b & c are for the report 
+• The rest is tested in the demo 
+ 
+• Have plots in seconds rather than in instances    
+ 
+Q2:  
+• All questions are tested in the demo 
+--- p2 ---
+  
+Q3:      
+• All questions are tested in the demo 
+Q4:    
+• Statistical description in part f is for the report 
+• Require all the plots of part f for the demo 
+• Results comparison in part g is for the report 
+• The rest is tested in the demo 
+ 
+ 

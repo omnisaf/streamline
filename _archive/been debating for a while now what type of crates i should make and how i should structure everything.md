@@ -1,0 +1,21 @@
+
+highest ROI, best option to start with before carving out the others?
+not mood, mood is a decision made within the folders from a choice of multiple different moods that should be selected based on what the dj intuively feels about the unique mood of that specific track- its different combinations of choices for drum structure, melodies, groove, used sound selection or sample use, mood and atmosphere / vibe; all these different unique combination of sounds create a unique mood that should be selected intuitively in the moment based on how the previous song landed, the way it changed and effected the energy of the crowd (energy as a full complex meaning, not simply as a magnitude of energy of the crowd, but rather the nuanced type of energy), and all this in the greater context of the set and the night so far; the 'mood' of a track needs to change and flow over time to create and go on the journey you wish for; if you're guiding its trajectory through each specific song selection, obviously you want to look at different moods / options next to each other and feel out the best option; but imagine doing specifically from a crate that has a pre determined energy impact, drum texture impact change, melodic shift, ect ect
+
+and then select mood within that
+
+and this obviously is beneficial for both selecting in the moment (1 master crate of tracks for either a specific set or my master 'recents' folder which is just tracks i think are sauce and i throw in there, master growing stack) + 'weapon arsenal' (4x4 hard bassy electro)  (GROOVY IN A TRANCE) (WUBBY BASS SUBTLE STANK FACE) [only genres or specific types of songs for unique cases like (BEST RAP TRAP BEATS)] (CLASSIC POPPY) (SUPER 2STEPPY) (PHO-TA-TA-PHO-TA)->[those specific brazillian kinda syncopated rhythm used in many bassy queer tracks or remix] ect ect
+
+you will clear out the create creates beneficial for that feeling of dropping one interesting genre tracks and then feeling like mixing out now with some sort of specific drums of bassline (add some suave or extra swing and detail on this right now...) (oh half time wobbler just played, lemme throw on a hard 4x4 to chop it back up ect)
+
+so 1) BENEFICIAL FOR GUIDANCE ON PURE RAW SPUR OF THE MOMENT SELECTION:
+
+2) ALSO BENEFICIAL FOR WHEN YOU'RE BUILDING NEW SETS WITH NEW SONGS IN ADVANCE, HAVING LISTS OF SONGS YOU CAN GO LOOK TO AND CHOOSE FROM WHEN GETTING NEW TRACKS YOU WANT TO PLAY AND THEN TRANSITION OUT OF (BUT GENRE CREATES LOWER ON UR CRATE LISTS CAN BE USEFUL FOR THIS TOO)
+
+be a demon at both
+
+as u start working on these and using them while spinning, you'll make more connecction and natural intuition that works in a positive feedback loop with also improving the greater structure and nuances of your actual guided structure and system which then helps you select better and better and you'll learn and make more connections and improve natural intuition
+
+feed past play histories and library collection, this line of thinking in this specific document (check lists for more insights), any other context u can think of / provide, and then ask it to do a grill-me
+
+grill-me skill but modified for like abstract idea thinking like for concepts / lines of thinking like this; asking philosophical, nuanced, artistic question that provoke this type of system and flow type thinking and applying loose dynamic malleable frameworks onto abstract concepts such as music selection and story telling through set mood and journey ect, need a grill me that not only makes user decide and select and think about parts of structures and rigid systems, but develop unique connections and frameworks and carve out unique 5D algorithms of thinking for abstract concepts; in this case the abstract concepts are to improve upon the rough and very solid starting 'school of thought' and corrosponding framework put out here about 2 layers of selection, first based on one type of category / organization criteria / layer (ex. used here was first layer: drum impact, drum or output energy texture, specific type of song) being used first and selected from custom listed and named folders, so choosing based on pre layout impact types / outcomes your hoping that you select based on your current state, and then within that decision you select based on song itself which is full of 

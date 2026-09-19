@@ -1,0 +1,159 @@
+--- p1 ---
+Review
+T utorial 0
+Portions©R. Tharmarasa and Zhili Huang
+Department of Electrical and Computer Engineering
+McMaster University
+September 2026
+--- p2 ---
+Sinusoidal Signal McMasterLogo-eps-converted-to.pdf
+𝐴cos(𝜔𝑡+𝜙)
+amplitude:
+frequency (in radians/s):
+frequency (in Hz):
+phase:
+period (in sec):
+2 cos(0.4𝑡+0.8𝜋)
+amplitude:
+frequency (in Hz):
+phase:
+period (in sec):
+𝐴cos(𝜔(𝑡−𝑡 𝑚))=𝐴cos(𝜔𝑡+𝜙)
+𝜙=
+If peak occurs at𝑡 𝑝, the phase𝜙=
+Review CompEng 4TL4 - Fall 2024 2 / 5
+--- p3 ---
+Sinusoidal Signal McMasterLogo-eps-converted-to.pdf
+𝐴cos(𝜔𝑡+𝜙)
+amplitude:𝐴
+frequency (in radians/s):𝜔
+frequency (in Hz):𝜔/(2𝜋)
+phase:𝜙
+period (in sec): 2𝜋/𝜔
+2 cos(0.4𝑡+0.8𝜋)
+amplitude: 2
+frequency (in Hz): 0.4/2𝜋
+phase: 0.8𝜋
+period (in sec): 2𝜋/0.4
+𝐴cos(𝜔(𝑡−𝑡 𝑚))=𝐴cos(𝜔𝑡+𝜙)
+𝜙=−𝜔𝑡 𝑚
+If peak occurs at𝑡 𝑝, the phase𝜙=−𝜔𝑡 𝑝
+Review CompEng 4TL4 - Fall 2024 2 / 5
+--- p4 ---
+Sinusoidal Signal (2) McMasterLogo-eps-converted-to.pdf
+0 1 2 3 4 5 6 7 8
+-6
+-4
+-2
+0
+2
+4
+6
+period:
+𝜔:
+phase:
+amplitude:
+Review CompEng 4TL4 - Fall 2024 3 / 5
+--- p5 ---
+Sinusoidal Signal (2) McMasterLogo-eps-converted-to.pdf
+0 1 2 3 4 5 6 7 8
+-6
+-4
+-2
+0
+2
+4
+6
+period: 4 s
+𝜔:𝜋/2
+phase:−𝜔𝑡 𝑝 =𝜋/2∗0.5=−𝜋/4
+amplitude: 6
+Review CompEng 4TL4 - Fall 2024 3 / 5
+--- p6 ---
+Complex Numbers McMasterLogo-eps-converted-to.pdf
+𝑥+𝑗𝑦=𝑟𝑒 𝑗 𝜃
+𝑟=
+𝜃=
+𝑟𝑒 𝑗 𝜃 =𝑥+𝑗𝑦
+𝑥=
+𝑦=
+𝑟𝑒 𝑗 𝜃 =𝑟cos(𝜃)+𝑗𝑟sin(𝜃)
+R{𝑟𝑒 𝑗 𝜃}=
+I{𝑟𝑒 𝑗 𝜃}=
+|𝑟𝑒 𝑗 𝜃|=
+∠𝑟𝑒 𝑗 𝜃 =
+𝑒 𝑗 𝜃 =cos(𝜃)+𝑗sin(𝜃)
+𝑒 𝑗 𝜋 =
+𝑒 𝑗2𝜋 =
+𝑒 𝑗 𝜋/2 =
+𝑒 𝑗3𝜋/2 =
+−1+𝑗
+𝑟=
+𝜃=
+Review CompEng 4TL4 - Fall 2024 4 / 5
+--- p7 ---
+Complex Numbers McMasterLogo-eps-converted-to.pdf
+𝑥+𝑗𝑦=𝑟𝑒 𝑗 𝜃
+𝑟=
+√︁
+𝑥2+𝑦 2
+𝜃=tan −1(𝑦/𝑥)
+𝑟𝑒 𝑗 𝜃 =𝑥+𝑗𝑦
+𝑥=𝑟cos(𝜃)
+𝑦=𝑟sin(𝜃)
+𝑟𝑒 𝑗 𝜃 =𝑟cos(𝜃)+𝑗𝑟sin(𝜃)
+R{𝑟𝑒 𝑗 𝜃}=𝑟cos(𝜃)
+I{𝑟𝑒 𝑗 𝜃}=𝑟sin(𝜃)
+|𝑟𝑒 𝑗 𝜃|=𝑟
+∠𝑟𝑒 𝑗 𝜃 =𝜃
+𝑒 𝑗 𝜃 =cos(𝜃)+𝑗sin(𝜃)
+𝑒 𝑗 𝜋 =−1
+𝑒 𝑗2𝜋 =1
+𝑒 𝑗 𝜋/2 =𝑗1
+𝑒 𝑗3𝜋/2 =−𝑗
+−1+𝑗
+𝑟=
+√
+2
+𝜃=3𝜋/4
+Review CompEng 4TL4 - Fall 2024 4 / 5
+--- p8 ---
+Complex Numbers McMasterLogo-eps-converted-to.pdf
+𝐴cos(𝜔𝑡+𝜙)=R{𝐴𝑒 𝑗(𝜔𝑡+𝜙) }=R{𝑋𝑒 𝑗 𝜔𝑡 }
+𝑋=
+0.3 cos(30𝜋𝑡+0.2𝜋)=R{𝑋𝑒 𝑗30𝜋𝑡 }
+𝑋=
+𝑧=𝑥+𝑗𝑦
+𝑧∗ =
+𝑧=𝑟𝑒 𝑗 𝜃
+𝑧∗ =
+cos(𝜃)= 𝑒 𝑗 𝜃+𝑒−𝑗 𝜃
+2
+sin(𝜃)= 𝑒 𝑗 𝜃−𝑒−𝑗 𝜃
+2𝑗
+∫ 𝑏
+𝑎 𝑒 𝑗 𝜃𝑑𝜃=
+Review CompEng 4TL4 - Fall 2024 5 / 5
+--- p9 ---
+Complex Numbers McMasterLogo-eps-converted-to.pdf
+𝐴cos(𝜔𝑡+𝜙)=R{𝐴𝑒 𝑗(𝜔𝑡+𝜙) }=R{𝑋𝑒 𝑗 𝜔𝑡 }
+𝑋=𝐴𝑒 𝑗 𝜙
+0.3 cos(30𝜋𝑡+0.2𝜋)=R{𝑋𝑒 𝑗30𝜋𝑡 }
+𝑋=0.3𝑒 𝑗0.2𝜋
+𝑧=𝑥+𝑗𝑦
+𝑧∗ =𝑥−𝑗𝑦
+𝑧=𝑟𝑒 𝑗 𝜃
+𝑧∗ =𝑟𝑒 −𝑗 𝜃
+cos(𝜃)= 𝑒 𝑗 𝜃+𝑒−𝑗 𝜃
+2
+sin(𝜃)= 𝑒 𝑗 𝜃−𝑒−𝑗 𝜃
+2𝑗
+∫ 𝑏
+𝑎 𝑒 𝑗 𝜃𝑑𝜃= 𝑒 𝑗 𝜃
+𝑗
+
+𝑏
+𝑎
+= 𝑒 𝑗𝑏−𝑒 𝑗 𝑎
+𝑗
+Review CompEng 4TL4 - Fall 2024 5 / 5

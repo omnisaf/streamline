@@ -1,0 +1,258 @@
+--- p1 ---
+Fundamentals of Machine Learning
+COMPENG 4SL4 — Fall 2026
+Course Information
+Jun Chen
+Electrical and Computer Engineering
+McMaster University
+©Jun Chen
+September 7, 2026
+Jun Chen (McMaster University) Machine Learning September 7, 2026 1 / 24
+--- p2 ---
+What is Machine Learning?
+Machine Learning (ML) is the science of enabling computers to
+“learn”how to perform taskswithout being “explicitly”
+programmed
+figuring out how to solve a problem based on many examples seen in
+the past, i.e., based on theavailable data.
+ML is asubset of artificial intelligence(AI)
+Useful to automate tasks that are easy for humans to accomplish, but
+we are not aware of how we do them
+recognizing a place in a photo
+recognizing handwritten characters
+understanding speech
+generating images and text
+Jun Chen (McMaster University) Machine Learning September 7, 2026 2 / 24
+--- p3 ---
+What is Machine Learning?
+The idea in machine learning is to“learn from past experience”
+based on many examplesfor which the solution is known — the
+training data
+or based ontrial and error
+Appropriate for tasks for which
+we have dataor we can collect data.
+there arepatterns in the data
+The main assumption is thatexamples to be seen in the futureare
+not much different from those that were seen in the past.
+Jun Chen (McMaster University) Machine Learning September 7, 2026 3 / 24
+--- p4 ---
+Applications of Machine Learning
+Healthcare: disease prediction
+Finance: fraud detection
+Autonomous driving
+Recommendation systems
+NLP (translation, chatbots)
+Jun Chen (McMaster University) Machine Learning September 7, 2026 4 / 24
+--- p5 ---
+Main Categories of Machine Learning Problems
+Supervised learning
+Unsupervised learning
+Reinforcement learning
+Jun Chen (McMaster University) Machine Learning September 7, 2026 5 / 24
+--- p6 ---
+Supervised Learning
+Supervised learningis learning from labeled data.
+Task: Given aninput, predict/estimate theoutput
+spam detection
+input: email message
+output: spam or not spam
+estimate the price of a used car
+input: brand, year, engine capacity, mileage
+output: price
+recognize handwritten digits
+input: image of a handwritten digit
+output: 1, 2, 3, 4, 5, 6, 7, 8, or 9
+Training data: A collection of data samples, where each sample is a
+pair ofinputandcorrect output
+Two categories of problems:
+Classification: the output is a category or a number from a finite set
+Regression: the output takes continuous values in some range
+Jun Chen (McMaster University) Machine Learning September 7, 2026 6 / 24
+--- p7 ---
+Unsupervised Learning
+Unsupervised learningis learning from unlabeled data.
+Training data: A collection of data samples, each sample represents
+aninput without a correct output.
+Task: Identify somepatterns/structure/regularitiesin the data —
+for instance, find clusters
+document clustering— grouping similar documents
+social network analysis
+analysis of DNA expression microarrays
+generating images and text
+Jun Chen (McMaster University) Machine Learning September 7, 2026 7 / 24
+--- p8 ---
+Reinforcement Learning
+Reinforcement learningis learning bytrial and errorwith rewards.
+Finding appropriate actionsto take in a given situation such that
+to maximize a reward.
+There areno given exampleswith correct/optimal outputs
+They must be discovered bytrial and error
+Applications:
+a robot thathas to learn the environmentin order to perform its
+task;
+computer programs to play games (e.g.,AlphaGo).
+Jun Chen (McMaster University) Machine Learning September 7, 2026 8 / 24
+--- p9 ---
+Course Objectives
+Understand the fundamental principlesof machine learning.
+Become familiar with some of themost popular machine learning
+techniques.
+Implementsome machine learning algorithms.
+Understand the societal and ethical implicationsof machine
+learning.
+Jun Chen (McMaster University) Machine Learning September 7, 2026 9 / 24
+--- p10 ---
+Course Outline (tentative)
+Week 1: Supervised Learning — General Framework
+Week 2: Linear Regression. Gradient Descent
+Week 3: Decision Theory. Classification
+Week 4: Nearest Neighbors. Cross-validation
+Week 5: Logistic Regression
+Week 6: Bias-variance Trade-off. The k-Means Algorithm
+Weeks 7, 8: Neural Networks (Deep Learning)
+Week 9: Finite Markov Decision Model for Reinforcement Learning
+Week 10: Temporal Difference Learning
+Week 11: Ensemble Methods. Boosting. Bagging
+Week 12: Principal Component Analysis. Generative Classifiers
+Week 13: Ethical Implications of Machine Learning
+Jun Chen (McMaster University) Machine Learning September 7, 2026 10 / 24
+--- p11 ---
+Textbook
+Recommended Texts
+ML: A. Lindholm et al., Machine Learning: A First Course for
+Engineers and Scientists, https://smlbook.org/
+Bishop: Deep Learning. Foundations and Concepts,
+https://www.bishopbook.com/
+ESL: T. Hastie, R. Tibshirani, and J. Friedman, The Elements of
+Statistical Learning,
+https://web.stanford.edu/ hastie/ElemStatLearn/
+DL: I. Goodfellow, Y. Bengio, and A. Courville, Deep Learning,
+https://www.deeplearningbook.org/
+RL: R. S. Sutton and A. G. Barto, Reinforcement Learning: An
+Introduction, http://incompleteideas.net/book/the-book-2nd.html
+Jun Chen (McMaster University) Machine Learning September 7, 2026 11 / 24
+--- p12 ---
+Required Background
+Programming in Python
+Linear Algebra: basic vector/matrix operations
+Calculus: computation of partial derivatives/gradient
+Probability and Statistics: strong understanding of
+probability-related concepts, conditional probability, mean,
+expectation, correlation, variance, covariance.
+Review of probability theory: sections 2.1, 2.2 in Bishop, pp. 23–34.
+Jun Chen (McMaster University) Machine Learning September 7, 2026 12 / 24
+--- p13 ---
+Programming Tools
+Language: Python 3
+Python packages: Numpy, Matplotlib
+Numpy fundamentals: https://numpy.org/doc/stable/user/basics.html
+Install Anaconda: https://docs.anaconda.com/anaconda/install/
+Limiteduse ofscikit-learnwill be allowed:
+https://scikit-learn.org/stable/
+Jun Chen (McMaster University) Machine Learning September 7, 2026 13 / 24
+--- p14 ---
+Instructor and TAs
+Instructor
+Dr. Jun Chen
+Email: chenjun@mcmaster.ca
+Web: http://www.ece.mcmaster.ca/∼junchen/
+Office hours: after class (in person) or by appointment (online or in
+person)
+Teaching Assistants
+Jiayi Cheng — Email: chenj806@mcmaster.ca
+Ruibin Li — Email: lir144@mcmaster.ca
+Ahmad Emam — Email: emama4@mcmaster.ca
+Sara Abdelhak — Email: abdels38@mcmaster.ca
+TAs’ Office hours: to be posted on the website
+Jun Chen (McMaster University) Machine Learning September 7, 2026 14 / 24
+--- p15 ---
+Email Instructions
+DO NOTsend emails to the instructor or TAs via Avenue. Use
+official McMaster email accounts for all email correspondence.
+E-mail subject line has to include:COE 4SL4.
+Include in your emailyour full name and student ID number.
+You may message the TAs and the instructor using the private chat in
+Microsoft Teams.
+Jun Chen (McMaster University) Machine Learning September 7, 2026 15 / 24
+--- p16 ---
+Course Website
+Course Website
+http://avenue.mcmaster.ca
+The course material will be posted on the website
+Check the website frequently for announcements!
+Jun Chen (McMaster University) Machine Learning September 7, 2026 16 / 24
+--- p17 ---
+Course Schedule
+Lectures
+Tuesday 11:30AM – 12:20PM in PGCLL M16
+Thursday 11:30AM – 12:20PM in TSH B128
+Friday 11:30AM – 12:20PM in BSB 106
+Tutorial
+Thursday 1:30PM – 2:20PM in HH 302
+Lab Sessions
+Lab sessions start the week of Sep. 14
+Jun Chen (McMaster University) Machine Learning September 7, 2026 17 / 24
+--- p18 ---
+Lab Operation
+Lab sessions start the second week (Sep. 14).
+Lab sessions are for receiving assistance for the assignments.
+Bring your own laptop to the lab room. There are no computers in
+the room.
+Check frequently the announcements on Avenue for more details.
+Jun Chen (McMaster University) Machine Learning September 7, 2026 18 / 24
+--- p19 ---
+Lab Assignments
+Lab assignments are take-home programming assignments, five in all.
+They have to be submitted on Avenue.
+No collaboration is allowed unless specified otherwise.
+Assignments’ release times and deadlines (tentative) :
+1 — R: Sep. 13, D: Oct. 3
+2 — R: Sep. 27, D: Oct. 24
+3 — R: Oct. 18, D: Nov. 7
+4 — R: Nov. 1, D: Nov. 21
+5 — R: Nov. 22, D: Dec. 12
+Lab assignment deadlines are strict, and no extensions will be granted.
+Jun Chen (McMaster University) Machine Learning September 7, 2026 19 / 24
+--- p20 ---
+MSAF Policy
+No need to MSAF for the missed lab assignments and midterm
+tests.The weight will automatically be transferred to the final exam.
+Jun Chen (McMaster University) Machine Learning September 7, 2026 20 / 24
+--- p21 ---
+Assessment
+Assignments (5): 5×5% =25%
+2 Midterm Tests: 2×15%=30%
+Final Exam: 45%
+Passing grade on the Final Exam is required in order to pass
+the course
+Jun Chen (McMaster University) Machine Learning September 7, 2026 21 / 24
+--- p22 ---
+Academic Dishonesty
+Academic dishonesty will be taken very seriously.
+Any case of academic dishonesty will be reported to the Office of
+Academic Integrity.
+On the first offense, the standard penalty is a zero on the work
+in question.
+Subsequent offenses are much more serious: the student is typically
+assigned an F in the course, with a transcript notation indicating the
+F is for academic dishonesty.
+For more information, please visit:
+http://www.mcmaster.ca/policy/ac ethics.htm
+http://www.mcmaster.ca/academicintegrity/students.cfm
+Jun Chen (McMaster University) Machine Learning September 7, 2026 22 / 24
+--- p23 ---
+Academic Dishonesty Involving Copying in Assignments or
+Tests
+A student who submits an assignment containing portions which are
+not his/her own work will receive a mark of 0 for the whole
+assignment.
+A student who provides a portion of his/her assignment/test solution
+to another student to copy, commits an act of academic dishonesty,
+and will receive a mark of 0 for the whole assignment.
+Additionally, the incident will be reported to the Office of Academic
+Integrity.
+Jun Chen (McMaster University) Machine Learning September 7, 2026 23 / 24
+--- p24 ---
+Next Topic
+Topic 1: General Framework for Supervised Learning
+Jun Chen (McMaster University) Machine Learning September 7, 2026 24 / 24

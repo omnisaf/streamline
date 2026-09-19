@@ -1,0 +1,114 @@
+--- p1 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4 - Term I (Fall) 2026
+Assignment 1 - Trade-off between Overfitting and
+Underfitting
+Due Date: October 3, 2026, 11:59 pm
+Assessment:5% of the total course mark.
+Description:
+In this assignment you are required to perform an experiment similar to the experiment
+in Section 1.2 of Bishop[1].It is strongly recommended that you read carefully
+Section 1.2 of [1].
+You will have to train and compare several regression models to illustrate the trade-off
+between overfitting and underfitting. You will use data generated synthetically. The
+prediction is to be performed based on only one feature, denoted byx. The targettis
+a noisy measurement of the functionf true(x) =sin(2πx). Thus,tsatisfies the following
+relation
+t=sin(2πx) +ϵ(1)
+whereϵis random noise with a Gaussian distribution with 0 mean and variance 0.04.
+Note that for this scenario, we know the probability distribution of the unseen data
+(x,t). Therefore, we can compute the optimal predictorf opt(x) (i.e., the predictor that
+achieves thesmallest expected squared error). Namely,
+fopt(x) =sin(2πx).(2)
+In this experiment, you will only have a small training data set and you will design several
+predictors by training several models on this training data. Then you will compare the
+predictors obtained with the optimal predictorf opt(x).
+Construct a training set consisting of onlyN= 9 data samples{(x (1),t (1)),···,(x (N),t (N))},
+wherex (1),···,x (N) are uniformly spaced in the interval [0,1], withx (1) = 0,x (N) = 1,
+andt (1),···,t (N) are generated using relation (1). Construct a validation set consisting
+of 100 data samples with the featurexuniformly spaced in the interval [0,1] and targets
+generated randomly according to relation (1). Similarly, construct a test set with 100
+data samples . You may use the code provided on the next page.When generating
+the random data use a four-digit number containing the last4digits of your
+student ID (in any order), as the seed for the pseudo number generator.
+First you have to trainN−1 regression models of increasing capacity, namely
+fM(x) =w 0 +w 1x+w 2x2 +···+w MxM,(3)
+where 1≤M≤N−1. For eachM, you have to train the model by minimizing the
+average squared error on the training set and record the training and validationroot
+mean squared errors(RMSE). To train the model given by equation (3), you can
+think of it as a linear regression model, where the feature vectorxhas dimensionMand
+1 of 3
+--- p2 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4 - Term I (Fall) 2026
+is equal to (x,x 2,x 3,···,x M)T . Then just apply the formula given in class to obtain
+the vector of parameterswthat minimizes the training error.
+For eachM, plot the predictor functionf M(x) and the curvef opt(x) forx∈[0,1]. Ad-
+ditionally, include in the figure all the points in the training set and in the validation
+set with their true target values. Use different colours for the training examples, the
+validation examples, the trained prediction function and the optimal predictor. Have
+separate figures for different values ofM. In a separate figure, plot the training and
+validation RMSEs versusM, for allN−1 predictor functions that you obtained. Also
+include in this plot the RMSE on the validation set corresponding to the optimal predic-
+torf opt (what do you notice about it?). In your report, identify the regions (i.e., values
+ofM) where overfitting and underfitting occur, respectively and explain your choice.
+Also identify the optimal capacity region.
+Additionally, forM=N−1 you have to train the model withL 2 regularization in order
+to mitigate overfitting. Here you have to consider more values for the hyperparameterλ,
+namelyλ= 10 i, for all integeersibetween−14 and 2 inclusive. Then plot the training
+and validation RMSEs versus log 10λ. In your report, specify the regions (i.e., values of
+λ) where overfitting and underfitting occur, respectively and explain your choice. Also
+identify the optimal capacity region. Next, pick three values ofλ, namely,λ 1,λ 2,λ 3,
+such thatλ 1 is in the overfitting region,λ 2 is in the optimal capacity region, andλ 3
+is in the underfitting region. For each of these three values ofλ, plot the prediction
+function obtained by training with regularization and the curvef true(x) forx∈[0,1].
+Also include all the points in the training set and in the validation set with their true
+targets. Have separate figures for different values ofλ.
+Among all models that you have trained select the best model and explain your choice.
+Then measure its performance (i.e., the RMSE) on the test set and specify it in the
+report.
+You have to write a report to present your results and their discussion. The report should
+contain all the plots and explanations mentioned above. Also report the parameter
+vectors forλ 1,λ 2 andλ 3 Do they fulfill your expectations? Are the observations made
+from the plots of the errors (for all the trained models) consistent with the observations
+made from the plots of the curves of the prediction functions? How close are the trained
+predictors to the optimal predictorf opt? The report should be clear and concise.
+Beside the report, you have to submit your numpy code used for the experiment. The
+code has to be modular. Write a function for each of the main tasks. Also, write a func-
+tion for each task that is executed multiple times (e.g, to compute the average error).
+Use vectorization, where possible!.The code should include instructive com-
+ments. Y ou have to write the code for training your models yourself. Y ou
+are allowed to use from sklearn only functions to standardize the features.
+Code for data generation:
+You may use the following code for generating the training and the validation sets:
+import numpy as np
+X train = np.linspace(0.,1.,N) # training set
+X valid = np.linspace(0.,1.,100) # validation set
+2 of 3
+--- p3 ---
+McMaster University
+Dept. of Electrical and Computer Engineering COE 4SL4 - Term I (Fall) 2026
+np.random.seed(...)
+t valid = np.sin(2*np.pi*X valid) + 0.2 * np.random.randn(100)
+t train = np.sin(2*np.pi*X train) + 0.2 * np.random.randn(10)
+Code for feature standardization:
+When training a linear model with regularization, the features have to be standardized
+first. You may use the code given below for feature standardization.
+from sklearn.preprocessing import StandardScaler
+sc = StandardScaler()
+XX train = sc.fit transform(XX train)
+XX valid = sc.transform(XX valid)
+Note that the standardization is performed based on the training data. Then the same
+transformations are applied to the validation data in order to be able to use the trained
+predictor on the validation data. In other words, the value that is subtracted from each
+feature and the value used for scaling in the validation data are the same ones that were
+used for the training data.
+Submission Instructions:
+•Please submit your report (in PDF format), your Python script (.py file), and
+a short video explaining your work. Upload all submission files directly to the
+Assignment Box on Avenue.
+References
+[1] C. M. Bishop, Deep Learning: Foundations and Concepts, Springer,
+2024 (ISBN 9783031454684), a free-to-use online version is available at
+https://www.bishopbook.com/
+3 of 3

@@ -1,0 +1,117 @@
+--- p1 ---
+ME 4SS3 
+Course Schedule 
+Monday 
+(12:30PM-1:20PM, ABB 162) 
+Tuesday  
+(1:30PM-2:20PM, ETB 227) 
+Thursday 
+(12:30PM-1:20PM, Online) Deliverables 
+- - L01: Intro. to Course 
+L02: Intro. to Project 
+09/08 - 09/10 - 
+L03: Introduction to 
+Smart Systems 
+09/14 L04: System 
+Modeling I 
+09/15 L05: System 
+Modeling Practice 
+09/17 - 
+L06: Project 
+Lagrangian 
+Mechanics 
+09/21 L07: System 
+Modeling II 
+09/23 L08: System Model 
+Programming I 
+ 
+09/24 - 
+L09: Project  
+System Model 
+Implementation 
+09/28 L10: System Model 
+Programming II 
+09/29 L11: Control Theory  10/01 Assignment #1 
+(10/01) 
+L12: Project 
+Assembly / 
+Hardware Check 
+10/05 L13: Controller 
+Implementation 
+10/06 L14: PID Tuning and 
+Examples 
+10/09 - 
+No Class 
+(Thanksgiving 
+Monday) 
+10/12 No Class 
+(Break) 
+10/13 No Class 
+(Break) 
+10/15 - 
+L15: Midterm 
+Review 
+10/19 L16: Midterm #1  
+(L01 – L15 Content) 
+10/20 L17: Signal 
+Conditioning 
+10/22 Midterm #1 
+(10/20) 
+L18: Introduction to 
+Estimation Theory 
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters I 
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters II 
+10/29 Assignment #2 
+(10/29) 
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Kalman Filter 
+Programming 
+11/05 - 
+L24: Project 
+Software Check  
+11/09 L25: Introduction to 
+ML + NNs as 
+Universal 
+Approximators 
+11/10 L26: Supervised 
+Learning and 
+Residual Modelling 
+11/12 - 
+L27: Project – TA 
+Consultations 
+11/16 L28: Midterm 
+Review  
+11/17 L29: Reinforcement 
+Learning  
+11/19 Assignments  
+#3 and #4  
+(11/19) 
+L30: Project – TA 
+Consultations 
+11/23 L31: Midterm #2 
+(L17 – L29 Content) 
+11/24 Virtual Office Hours 
+on MS Teams 
+11/26 Midterm #2 
+(11/26) 
+L32: Project – TA 
+Consultations 
+11/30 L33: Resume and  
+CL Workshop  
+12/01 Virtual Office Hours 
+on MS Teams 
+12/03 - 
+L34: Project – TA 
+Consultations 
+12/07 L35: Project - 
+Demonstration Day 
+12/08 No Class 
+(Project Report and 
+Resume Asg. Due) 
+12/10 Project Report, 
+Demo, Resume 
+(12/10) 
+Updated: 2026-09-10 

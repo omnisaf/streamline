@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs -0 du -ch)",
+      "Bash(awk '{print \"Free: \"$4}')",
+      "Bash(rm -rf ~/esp/v5.3.3 ~/esp/v5.4.2)",
+      "Bash(rm -rf ~/vscode_espidf)",
+      "Bash(rm -rf ~/door_sensor_2)",
+      "ALL COMMANDS ARE ALLOWED BY DEFAULT EXCEPT DELETING FILES AND SENDING MESSAGES OR POSTING ANYTHING ONLINE. EVERYTHING ELSE IS ALLOWED, ALL COMMANDS, EVERYTHING",
+      "Bash(python3 /private/tmp/claude-501/-Users-sathvikchandrasekaran/e5b6faf0-30ec-445a-9187-28c2fed63396/scratchpad/rename_spine.py)",
+      "Bash(python3 /private/tmp/claude-501/-Users-sathvikchandrasekaran/e5b6faf0-30ec-445a-9187-28c2fed63396/scratchpad/rename_spine.py --apply)",
+      "Bash(python3 _system/check_links.py)",
+      "Bash(python3 -)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(mv \"§ Open Loops.md\" \"_archive/§ Open Loops.md\")",
+      "Bash(python3 _system/check_links.py --quiet)",
+      "Bash(mv \"_archive/§ Open Loops.md\" \"§ Open Loops.md\")",
+      "Bash(python3 _system/check_links.py --update-lock)",
+      "Bash(python3 -c \"import json;d=json.load\\(open\\('_system/vault-lock.json'\\)\\);print\\(len\\(d['required']\\),'deps'\\);[print\\(' ',x\\) for x in d['required'][:8]]\")",
+      "Bash(python3 _system/dashboard/generate.py)",
+      "Bash(awk '{print $5, $9}')",
+      "Bash(echo \"exit=$?\")",
+      "Read(//Users/sathvikchandrasekaran/.claude/skills/**)",
+      "Read(//Users/sathvikchandrasekaran/.claude/**)",
+      "Bash(ln -s /Users/sathvikchandrasekaran/Documents/obsidian/streamline/_system/skills/healthcheck/ /Users/sathvikchandrasekaran/Documents/obsidian/streamline/.claude/skills/healthcheck)"
+    ]
+  }
+}

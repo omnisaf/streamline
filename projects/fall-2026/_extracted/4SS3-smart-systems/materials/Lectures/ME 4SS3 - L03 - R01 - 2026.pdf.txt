@@ -1,0 +1,550 @@
+--- p1 ---
+Smart Systems
+ME 4SS3
+Yuandi Wu
+Department of Mechanical Engineering, McMaster University
+• L03.1 Introduction to Smart Systems
+• L03.2 Components and the PAC
+• L03.3 Examples
+★☆☆☆☆
+--- p2 ---
+• Where are we?
+L02 - Smart Systems
+2
+Monday
+(12:30PM-1:20PM, ABB 162)
+Tuesday 
+(1:30PM-2:20PM, ETB 227)
+Thursday
+(12:30PM-1:20PM, Online)
+Deliverables
+- - L01: Intro. to Course
+L02: Intro. to Project
+09/08 - 09/10 -
+L03: Introduction to 
+Smart Systems
+09/14 L04: System Modeling 
+I
+09/15 L05: System Modeling 
+Practice
+09/17 -
+L06: Project Lagrangian 
+Mechanics
+09/21 L07: System Modeling 
+II
+09/23 L08: System Model 
+Programming I
+09/24 -
+L09: Project System 
+Model Implementation
+09/28 L10: System Model 
+Programming II
+09/29 L11: Control Theory 10/01 Assignment #1
+(10/01)
+L12: Project Assembly / 
+Hardware Check
+10/05 L13: Controller 
+Implementation
+10/06 L14: PID Tuning and 
+Examples
+10/09 -
+No Class
+(Thanksgiving 
+Monday)
+10/12 No Class
+(Break)
+10/13 No Class
+(Break)
+10/15 -
+L15: Midterm Review 10/19 L16: Midterm #1 
+(L01 – L15 Content)
+10/20 L17: Signal 
+Conditioning
+10/22 Midterm #1
+(10/20)
+L18: Introduction to 
+Estimation Theory
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters I
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters II
+10/29 Assignment #2
+(10/29)
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Kalman Filter 
+Programming
+11/05 -
+L24: Project Software 
+Check 
+11/09 L25: Introduction to 
+ML + NNs as Universal 
+Approximators
+11/10 L26: Supervised 
+Learning and Residual 
+Modelling
+11/12 -
+L27: Project – TA 
+Consultations
+11/16 L28: Midterm Review 11/17 L29: Reinforcement 
+Learning 
+11/19 Assignments 
+#3 and #4 
+(11/19)
+L30: Project – TA 
+Consultations
+11/23 L31: Midterm #2
+(L17 – L29 Content)
+11/24 Virtual Office Hours on 
+MS Teams
+11/26 Midterm #2 
+(11/26)
+L32: Project – TA 
+Consultations
+11/30 L33: Resume and 
+CL Workshop 
+12/01 Virtual Office Hours on 
+MS Teams
+12/03 -
+L34: Project – TA 
+Consultations
+12/07 L35: Project - 
+Demonstration Day
+12/08 No Class
+(Project Report and 
+Resume Asg. Due)
+12/10 Project Report, 
+Demo, Resume
+(12/10)
+--- p3 ---
+3.1 Introduction to Smart Systems
+SMRT
+• Some questions to consider:
+1. What makes a system smart?
+2. What are components of a smart system?
+3. Where and when can we expect an impact?
+L03 - Smart Systems
+3
+--- p4 ---
+3.1 Introduction to Smart Systems
+Applications
+• Smart system applications have grown
+significantly in the last two decades
+• A number of different fields:
+ Infrastructure (e.g., smart cities/grids)
+ Health (e.g., lab-on-a-chip)
+ Environmental (e.g., monitoring)
+ Manufacturing (e.g., industry 4.0)
+L03 - Smart Systems
+4
+--- p5 ---
+3.1 Introduction to Smart Systems
+Definition
+• Smart systems typically incorporate perception and control in 
+order to interact with the environment, and make decisions based 
+on available data in a predictive or adaptive manner
+ ‘Smartness’ is usually associated with the level of autonomous 
+operations
+• Often, it is dependent on the field or area of application
+• E.g., smart manufacturing or industry 4.0
+L03 - Smart Systems
+5
+1. Connected 
+Data
+2. Predictive 
+Analysis
+3. 
+Prescriptive 
+Analytics
+4. AI-Driven 
+Automation
+--- p6 ---
+3.1 Introduction to Smart Systems
+Definition
+• ‘smartness’ is associated with the level of autonomous operation, I.e. to what extent the human 
+intervenes
+• This ladder is SAE J3016, written for vehicles
+• NIST ALFUS argues one ladder is too coarse and scores autonomy on three axes instead: 
+mission complexity, environmental difficulty, human robot interaction
+• Most deployed ‘smart’ systems sit at 2–3, moving up a level costs far more in handling failure 
+than in nominal performance
+L03 - Smart Systems
+6
+Level Perception Decision Action Human role
+0  Manual Human Human Human Does everything
+1  Assisted System Human Human System only displays
+2  Partial System System Human Approves each action
+3  Conditional System System System Supervises; intervenes on request
+4  High System System System Intervenes rarely
+5  Full System System System None
+--- p7 ---
+L03 - Smart Systems
+7
+3.2 Components
+Smart Systems
+--- p8 ---
+3.2 Components
+Smart Systems
+• The five main components of a smart system:
+1. Perception
+2. Control
+3. Knowledge
+4. Communication
+5. Security
+• The first three components are covered in this course
+L03 - Smart Systems
+8
+--- p9 ---
+3.2 Components
+1. Perception
+• Perception is our ability to obtain information from the 
+environment about the system
+• We utilize sensors, such as:
+ GPS
+ IMU
+ Potentiometer
+ Accelerometer
+• These sensors typically contain noise which corrupts the true state 
+values of a system
+• We use estimation theory to extract more accurate information
+L03 - Smart Systems
+9
+--- p10 ---
+3.2 Components
+2. Control (Actuation)
+• Control refers to our ability to modify or change the behaviour of a 
+system to interact differently with the environment
+• We can utilize actuators or devices, such as:
+ Pneumatic cylinders
+ Linear hydraulic actuators
+ Stepper motors
+• The devices typically require a control signal to perform a desired 
+motion (it can be pre-programmed or based on sensor data)
+• We use control theory to move the system (accuracy vs robustness)
+L03 - Smart Systems
+10
+--- p11 ---
+3.2 Components
+3. Knowledge
+• Knowledge is a way to represent all of the information obtained 
+from the perception and control components of a smart system
+• Systems can autonomously and continuously learn from their 
+environment, therein adapting and updating existing knowledge 
+representations
+• In addition, systems will need to utilize constructed knowledge 
+representations to perform decisions and execute control -based 
+interactions with the environment
+• Applied machine learning (ML) and artificial intelligence (AI) 
+techniques can be used to extract useful information from the data
+L03 - Smart Systems
+11
+--- p12 ---
+3.2 Components
+Perception-Action Cycle
+• The perception-action cycle implies that a smart system has two 
+functional parts:
+1. Perceptor: perceives the environment (world) by processing the 
+incoming stimuli, called observables or measurements
+2. Actuator: acts so as to control the perceptor via the environment 
+based on feedback information
+L03 - Smart Systems
+12
+
+--- p13 ---
+3.2 Components
+Perception-Action Cycle
+• In effect, the perceptor ‘guides’ the actuator by virtue of what it has 
+learned about the environment
+• The actuator ‘controls’ the perceptor by acting in the environment
+• The benefit resulting from the perception-action cycle is that of 
+maximizing information gained from the environment
+L03 - Smart Systems
+13
+
+--- p14 ---
+3.2 Components
+Perception-Action Cycle
+L03 - Smart Systems
+14
+• Perception-Action Coupling by Opposite Direction  (~2 mins)
+https://www.youtube.com/watch?v=NiWzJK4Rom8
+--- p15 ---
+3.3 Examples
+In literature
+L03 - Smart Systems
+15
+• DexNet (~1 mins)
+youtube.com/watch?v=r-0PKne9e_w
+
+--- p16 ---
+3.3 Examples
+In Literature
+• Published system example:
+ Perception: overhead depth camera produces a point cloud of a cluttered bin
+ Control: two grippers (parallel-jaw and suction); the policy also chooses which 
+one to use
+ Knowledge a grasp-quality CNN per gripper predicts probability of success; 
+trained on 5 million synthetic depth images from 1,664 objects
+ Communication: deterministic fieldbus to the drives (EtherCAT: 250 µs – 1 ms 
+typical)
+ Security:  out of scope of the paper, but required in any real deployment
+• Result: >95% reliability clearing bins of 25 novel objects, at >300 picks per 
+hour, trained entirely in simulation, the knowledge component never saw a real 
+object
+Mahler et al., Learning ambidextrous robot grasping policies, Science Robotics 4(26), 2019.  Video: youtube.com/ watch?v=r-0PKne9e_w
+L03 - Smart Systems
+16
+--- p17 ---
+3.3 Examples
+In Literature
+Mahler et al., Learning ambidextrous robot grasping policies, Science Robotics 4(26), 2019.  Video: youtube.com/ watch?v=r-0PKne9e_w
+L03 - Smart Systems
+17
+# Step Component Typical rate
+1 Depth image of the bin is captured Perception 10 – 30 Hz
+2 Point cloud filtered; candidate grasps sampled Perception per pick
+3 GQ-CNN ranks the candidates; gripper selected Knowledge per pick
+4 Trajectory generated and tracked to the grasp pose Control 250 µs – 1 ms
+5 Gripper closes, the environment changes Control —
+6 Success or failure observed → next pick, or retrain Feedback per pick / offline
+•  Control loop (~kHz) keep tracking the setpoint
+•  Decision loop (per prescribed action) choose the next setpoint
+• Learning loop (hours – weeks) update the knowledge representation
+--- p18 ---
+3.3 Examples
+In Literature
+• Each component carries a trade-off:
+ Perception: sample rate and resolution vs. power and 
+bandwidth
+ Control: accuracy vs. robustness 
+ Knowledge: model capacity vs. latency and explainability
+ Parismony: the simplest explanation that fully explains / models 
+the system is preferred to a complex explanation that does the same. 
+ Communication: edge decisions (fast, private) vs. cloud (powerful, 
+global view)
+ Security: interoperability and openness vs. attack surface
+• There is no best smart system, only one matched to its 
+application
+L03 - Smart Systems
+18
+--- p19 ---
+3.3 Examples
+In Literature
+• A smart system pairs perception and control with decision-making on data
+ Five components: perception, control, knowledge, communication, security, the first 
+three are our focus
+ The perception–action cycle binds them: the perceptor guides the actuator, the 
+actuator informs the perceptor
+ Its benefit is maximizing information gained
+• Real systems run several loops at different rates; a system adapts no faster than 
+its slowest loop
+• ‘Smart’ is a spectrum of autonomy
+• The techniques we use for the first three components are estimation theory, 
+control theory, machine learning
+L03 - Smart Systems
+19
+--- p20 ---
+3.3 Examples
+McMaster
+• Example: CubeSat built in-house
+ Successfully applied PID and SMC
+ Looked at disturbances (impulse) and 
+how it effects control performance
+ Currently coding MPC for comparison
+L03 - Smart Systems
+20
+
+--- p21 ---
+3.3 Examples
+McMaster
+• Example: 7 DOF Robotic manipulator
+ Built in house
+ Ur5 joints, with custom internal hardware
+ Currently looking at control and simulation
+L03 - Smart Systems
+21
+
+--- p22 ---
+3.3 Examples
+McMaster
+• Example: Autonomous robotic telescope mount for NASA
+• Purpose was to make very 
+accurate lunar spectral 
+irradiance measurements 
+for the improvement of 
+satellite lunar calibration
+• Lunar calibration model is
+for NASA’s earth observing 
+satellites
+L03 - Smart Systems
+22
+
+--- p23 ---
+3.3 Examples
+McMaster
+• Measurements from about 70,000 feet
+ Approximately −55℃, open to atmosphere
+• NIST-designed telescope situated in ER-2
+wing pod, aiming ‘up’ towards Moon
+• Tasked with designing, building, and
+controlling telescope fully autonomously
+with less than 0.1° tracking error
+L03 - Smart Systems
+23
+Image result for er-2
+
+--- p24 ---
+3.3 Examples
+McMaster
+L03 - Smart Systems
+24
+
+--- p25 ---
+3.3 Examples
+McMaster
+L03 - Smart Systems
+25
+
+--- p26 ---
+3.3 Examples
+McMaster
+L03 - Smart Systems
+26
+
+--- p27 ---
+3.3 Examples
+McMaster
+L03 - Smart Systems
+27
+Error: 0.06°
+--- p28 ---
+L03 Summary
+Key Takeaways
+• Introduced the five main components of
+a smart system
+• Defined perception, control, and knowledge
+• Perception-action cycle was also introduced
+• Looked at a number of different examples
+of smart systems
+L03 - Smart Systems
+28
+
+--- p29 ---
+• What’s next?
+L02 - Smart Systems
+29
+Monday
+(12:30PM-1:20PM, ABB 162)
+Tuesday 
+(1:30PM-2:20PM, ETB 227)
+Thursday
+(12:30PM-1:20PM, Online)
+Deliverables
+- - L01: Intro. to Course
+L02: Intro. to Project
+09/08 - 09/10 -
+L03: Introduction to 
+Smart Systems
+09/14 L04: System Modeling 
+I
+09/15 L05: System Modeling 
+Practice
+09/17 -
+L06: Project Lagrangian 
+Mechanics
+09/21 L07: System Modeling 
+II
+09/23 L08: System Model 
+Programming I
+09/24 -
+L09: Project System 
+Model Implementation
+09/28 L10: System Model 
+Programming II
+09/29 L11: Control Theory 10/01 Assignment #1
+(10/01)
+L12: Project Assembly / 
+Hardware Check
+10/05 L13: Controller 
+Implementation
+10/06 L14: PID Tuning and 
+Examples
+10/09 -
+No Class
+(Thanksgiving 
+Monday)
+10/12 No Class
+(Break)
+10/13 No Class
+(Break)
+10/15 -
+L15: Midterm Review 10/19 L16: Midterm #1 
+(L01 – L15 Content)
+10/20 L17: Signal 
+Conditioning
+10/22 Midterm #1
+(10/20)
+L18: Introduction to 
+Estimation Theory
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters I
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters II
+10/29 Assignment #2
+(10/29)
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Kalman Filter 
+Programming
+11/05 -
+L24: Project Software 
+Check 
+11/09 L25: Introduction to 
+ML + NNs as Universal 
+Approximators
+11/10 L26: Supervised 
+Learning and Residual 
+Modelling
+11/12 -
+L27: Project – TA 
+Consultations
+11/16 L28: Midterm Review 11/17 L29: Reinforcement 
+Learning 
+11/19 Assignments 
+#3 and #4 
+(11/19)
+L30: Project – TA 
+Consultations
+11/23 L31: Midterm #2
+(L17 – L29 Content)
+11/24 Virtual Office Hours on 
+MS Teams
+11/26 Midterm #2 
+(11/26)
+L32: Project – TA 
+Consultations
+11/30 L33: Resume and 
+CL Workshop 
+12/01 Virtual Office Hours on 
+MS Teams
+12/03 -
+L34: Project – TA 
+Consultations
+12/07 L35: Project - 
+Demonstration Day
+12/08 No Class
+(Project Report and 
+Resume Asg. Due)
+12/10 Project Report, 
+Demo, Resume
+(12/10)
+--- p30 ---
+Additional Resources
+Smart Systems
+• Slides (PDF) and relevant code will be found on the course page 
+within Avenue to Learn
+• Relevant textbooks and resources are referenced in the syllabus or 
+within the slides
+• Please contact me if you have any difficulties throughout the course
+L03 - Smart Systems
+30

@@ -1,0 +1,325 @@
+--- p1 ---
+MECHENG 4SS3 Project Overview
+McMaster University
+September 2, 2026
+--- p2 ---
+Contents
+1 Background 2
+1.1 Objecive . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+1.2 Project Outline . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2 Theory 3
+2.1 Ball and Beam Equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.2 Servo Motor Equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.3 Finding Servo Motor τ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.4 Kalman Filter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+3 Hardware 4
+3.1 Mechanical Components . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+3.2 Electrical Components . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+4 Assembly Instructions 6
+4.1 Servo Mount Assembly . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4.2 Beam Mount Assembly . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4.3 Beam Assembly . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4.4 Final Assembly . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4.5 Wiring Electrical Components . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+5 Deliverables 7
+6 Report 8
+7 Rubric 9
+1
+--- p3 ---
+1 Background
+The goal of this setup is to balance a ball at a desired set point along the beam. This setup is
+an experiential learning platform for control system-related topics, specifically PID control and the
+Kalman filter. Figure 1, shows the ball and beam setup that will be used for this lab. The setup uses
+a servo motor to control a lever arm, which in turn lowers or raises one end of the beam to cause the
+ball to move. The beam has a soft potentiometer attached at its base that measures the ball’s position
+and acts as the true state of the ball’s position. The input to the ball beam apparatus is the servo
+angle that will need to be controlled to balance the ball based on measured states derived through the
+equations of motion of the system.
+Figure 1: Ball and beam experimental setup.
+1.1 Objecive
+The project is designed to give you experience in system modelling, sensor integration, controller
+design, and low-level MATLAB and Arduino programming. By the end of the project, you should be
+able to:
+• Describe with your own words the position control ball-beam problem.
+• Express the importance of system modelling.
+• Explain what model linearization is and why it is often necessary.
+• Describe in your own words PID control and PID design.
+• Implement PID control in a simulated and real environment.
+• Describe with your own words the Kalman filter and its applications.
+• Implement and tune a Kalman filter in a simulated and real environment.
+• Code high-level C++ scripts to implement in Arduino.
+• Code in MATLAB / Python environment to simulate the performance of real systems.
+1.2 Project Outline
+There are two parts to this project: system modelling/ simulation and system assembly/control design
+and implementation. You will be required to derive the equations of motion of the system to be used
+in MATLAB to simulate the ball-beam system as detailed in the following sections. After having
+successfully simulated the system and applied both PID and Kalman filter to your simulation, you
+will be required to assemble the ball-beam setup using the provided kit. Finally, you will need to
+implement and tune a PID controller and a Kalman filter for the physical setups and compare the
+performances between the simulated and real environments.
+2
+--- p4 ---
+2 Theory
+2.1 Ball and Beam Equations
+The equation describing the dynamics of the setup can be seen below (1). The equation has been
+derived using Lagrangian mechanics and makes a small-angle assumption to linearize the system.
+Using the Lagrange approach on the ball-beam system model, you will show how it is described by the
+following equation of motion:
+Iball
+R2
+ball
++mball
+
+¨r +
+mballgd
+Lbeam
+
+θ +Cf riction ˙r = 0 (1)
+Note that for full marks you will need to show the entire derivation, including all as-
+sumptions and reductions.
+Hint: The state matrix ( Abb) and input matrix ( Bbb) are found by taking the Jacobian of state
+vectorx, linearization using the Jacobian matrix was covered in Lecture 15.
+2.2 Servo Motor Equations
+The state space matrices are discretized and used to represent the ball and beam setup in MATLAB.
+One must also find the state space equations associated with the servo motor as input to Bbb. We
+use a first-order transfer function to approximate the servo dynamics (2), followed by finding the state
+space representation (3,4,5).
+G = Ks
+τs + 1 (2)
+˙x =
+ −1
+τ
+
+x +
+Ks
+τ
+
+u (3)
+As =
+ −1
+τ
+
+(4)
+Bs =
+Ks
+τ
+
+(5)
+2.3 Finding Servo Motor τ
+The state space representation of the ball and beam setup used to control the experimental setup
+must be found by analyzing system dynamics and applying various mathematical techniques. Since
+the setup is dependent on the servo angle for the input matrix Bbb relative to the horizontal axis, the
+servo motor state space equations are needed. The first-order state space equations are derived in the
+previous section, where τ must be found experimentally.
+Hint: To find τ the GY-521 module (3-axis accelerometer + gyroscope) has to be mounted to
+the crank, then the servo has to be set to move 45 ° from the horizontal while data is being collected
+from the GY-521 module through I2C lines. The collected data should be read via serial communi-
+cation and stored in a text file. The data can then be used by a separate MATLAB or any other
+programming language script to plot the servo response and extract the time constant.
+2.4 Kalman Filter
+For this section, you will consider the soft potentiometer data as the “true” state of the system. Using
+the accelerometer data as the measurement of the servo angle, you will implement a Kalman filter in
+conjunction with the servo model you identified in the previous section to estimate the position of the
+ball using the derived ball-beam model. Figure 3 shows a block diagram of the Kalman filter strategy
+applied to the system.
+3
+--- p5 ---
+Figure 2: Ball and beam diagram.
+Figure 3: Block Diagram of the Kalman Filtering Applied to the system.
+3 Hardware
+The hardware used for this setup is summarized in the lists below, split into mechanical and electrical
+components. The mechanical components list includes laser-cut components and fasteners. The elec-
+trical components list includes anything relating to the electronics of the system, including the sensors
+used for feedback control.
+3.1 Mechanical Components
+• x1 - Base
+• x2 - Beam mount
+• x1 - Beam mount bracket
+• x3 - Large mount support
+• x2 - Small mount support
+4
+--- p6 ---
+• x1 - Servo mount
+• x1 - Crank
+• x1 - Connection Rod
+• x1 - Beam
+• x2 - Large panel
+• x1 - Small panel
+• x1 - Small panel with through hole
+• x1 - Steel ball bearing
+• x1 - M10 35mm Socket shoulder bolt
+• x2 - M6 20mm Socket shoulder bolt
+• x2 - M3 Socket screw 16 mm
+• x4 - M3 Socket screw 20mm
+• x2 - M3 Socket screw 12mm
+• x1 - M8 Hex nut 3 mm
+• x2 - M5 Hex nut 2.3 mm
+• x8 - M3 Hex nut 1.3 mm
+• x6 - M6 Plain washer
+• x3 - M10 Plain washer
+• x2 - M3 Nylon washer
+3.2 Electrical Components
+• x1 - Standard servo motor
+• x1 - Spectra Symbol Soft potentiometer 200 mm
+• x1 - GY-521 6 DoF module
+• x1 - Arduino Nano
+• x1 - Micro USB cable
+• x1 - 10 k Ω Resistor
+• x1 - Small breadboard
+• Wires
+5
+--- p7 ---
+4 Assembly Instructions
+4.1 Servo Mount Assembly
+1. Press support components into the servo mount.
+2. Use x4 M3x20 screws and x4 M3 hex nuts to secure the servo motor to the servo mount.
+3. Set the servo to 90 degrees with the microcontroller.
+4. Install servo attachment to the crank using x2 M3x12 screws (should thread on, no nuts required).
+5. Press fit crank onto servo shaft so it is horizontal.
+6. Test 45 deg to 135 deg positions to confirm the crank is attached well and there is no skipping
+in the crank assembly.
+7. Set the servo motor back to 90 degrees.
+8. Press the servo mount assembly into the base.
+9. Try to get a flush press fit with the base to reduce error.
+10. Perform any additional wiring
+4.2 Beam Mount Assembly
+1. Wire x3 soft potentiometer(sp) wires through the small hole in one of the mounts.
+2. Attach side supports to each mount; the side support with an opening should be on the side of
+the wiring channel.
+3. Attach both mounts together with the small middle bracket.
+4. Press the beam mount assembly into the base (easiest to lead with the back, then align the
+supports into holes and press).
+5. Try to get a flush press fit with the base to reduce error.
+4.3 Beam Assembly
+1. Press journals/mount points into respective slots.
+2. Align the sp between the 4 small holes on the beam.
+3. Use the small acrylic posts to lock the sp in place, try to get the sp parallel with the beam.
+4. Press the side panels into the respective slots.
+5. Press small side panels into respective slots, run the end of the sp through the panel with a small
+opening.
+6. Install the mount point lock onto the crank side with x2 M3x12 screws and x2 M3 hex nuts.
+4.4 Final Assembly
+1. Use x1 M6x20 shoulder bolt, x3 M6 washer, and x1 M5 hex nut to secure both connection rods
+to end of crank, do not fully tighten yet.
+2. Set the beam assembly to rest on the top of the beam mount assembly and use x1 M6x20 shoulder
+bolt, x3 M6 washer, and x1 M5 Hex nut to install the other connection rod end to the beam
+assembly. Once connected, tighten both M5 hex nuts.
+3. Use x1 M10x35 shoulder bolt, x3 M10 washers, and x1 M8 hex nut to secure back of beam
+assembly to beam mount assembly.
+6
+--- p8 ---
+4. Once the setup is assembled, perform any wiring required.
+Note: In order to help promote academic integrity, each setup is unique, allowing for novel gain values
+and servo angle bounds.
+Note: Remember to limit the angle going into the motors, as the controller may set high gains
+to take immediate corrective action.
+4.5 Wiring Electrical Components
+Please use the following electrical schematic for wiring the electrical components:
+Figure 4: Electrical schematic.
+5 Deliverables
+The project will be marked according to a set of deliverables for the system modelling/simulation and
+system assembly/control design and implementation listed below:
+System modelling and simulation:
+1. Derivation of state space equations for both the ball and beam system and the servo angle.
+2. Simulation of the system in Matlab or Python, with plots for angle position and ball position.
+3. Implementation of the Kalman filter to the simulation in Matlab, with plots of the new system
+response with noise-based comparisons as well as quantitative comparative measures.
+4. Implementation of the PID controller and tuning, with plots of the system response, input
+response, and ball position as well as quantitative measures.
+5. Implementation of both PID and Kalman filter, with plots comparing the control performance
+as well as quantitative comparative measures.
+6. Validation of the theoretical state-space equations through empirical data collection, including
+quantitative parameter estimation to minimize the discrepancy between the simulation and the
+physical system.
+7. Extension of the simulation to incorporate unmodeled system dynamics, utilizing state residuals
+to estimate and inject a realistic friction model / deep learning residual into the theoretical
+environment
+Ball and beam system assembly, control design, and implementation:
+1. Ball and beam system assembly, including mechanical, electrical, and software components.
+2. Data retrieval using Arduino software.
+7
+--- p9 ---
+3. Implementation of the Kalman filter for more accurate measurement of the ball position on the
+physical system.
+4. Implementation and tuning of the PID controller on the physical system.
+5. Implementation of dynamic trajectory tracking on the physical system
+Bonus objective deliverable (optional): utilize machine learning techniques to either op-
+timize your control strategy or replace it entirely.
+Suggestions: Residual Modelling for unmodelled friction in real system - Standard ball and beam
+math assumes frictionless rolling. You can use residual modelling to isolate and cancel out the physical
+friction of your beam
+Suggestion: Reinforcement learning-based auto-tuning; deep RL is too computationally heavy for
+an Arduino. However, you can implement reward-based auto-tunings of RL (State, Action, Reward,
+Policy Update) to create an algorithm that tunes your PID gains automatically.
+Suggestion: ML-based system identification using experimental data, fit the parameters of the
+system using data collected from your system to better represent your model in the simulation space.
+Note: Generate plots and quantitative measures based on 2 setpoint scenarios: step setpoint and
+sine wave. Output both the raw, noisy sensor data and the smooth KF estimated position via the
+Arduino serial port
+Note: At the end of your project, along with an extensive report, you will have to demonstrate the
+physical system’s ability to effectively balance the ball at the center of the beam using PID control.
+Objective Expected Completion
+Derivation of state space equations for both the ball and beam
+system and the servo angle.
+October 9
+Simulation of the system in Matlab, with plots for angle position
+and ball position.
+October 9
+Ball and beam system assembly, including mechanical, electrical,
+and software components.
+October 9
+Implementation of the Kalman filter in the simulation in Matlab,
+with plots of the new system response with noise-based compar-
+isons as well as quantitative comparative measures.
+November 5
+Data retrieval using Arduino software. November 5
+Implementation of the PID controller and tuning, with plots of
+the system response, input response, and ball position, as well as
+quantitative measures.
+November 23
+Implementation of the Kalman filter for more accurate measure-
+ment of the ball position on the physical system.
+November 30
+Implementation of both PID and Kalman filter, with plots com-
+paring the control performance as well as quantitative compara-
+tive measures.
+November 30
+Implementation and tuning of PID controller on the physical sys-
+tem.
+November 30
+Project Report. December 4
+Table 1: Objectives and their Expected Completion Dates
+6 Report
+The final project report is expected to have the following structure:
+1. Introduction
+2. Theory and Mathematical Modelling
+8
+--- p10 ---
+3. Ball and Beam System Simulation
+4. Simulation Results
+5. Materials and Experimental Setup
+6. Experimental Results
+7. Discussion
+8. Conclusion
+9. References
+10. Appendix A - Simulation Code
+11. Appendix B - Arduino Code
+Note: All code must be heavily commented on within the script and explained thoroughly in the
+report.
+Note: Make sure to document your progress in case of a catastrophic failure towards the end of
+the term.
+7 Rubric
+The project report and results will be graded according to the following rubric for each subsection of
+the project:
+• 15% - System modelling (derivation of equations of motion, servo angle equations, and time
+constant approximation).
+• 20% - Simulation results (Matlab simulation of system response, Kalman filter implementation,
+and PID implementation and tuning).
+• 10% - Experimental system setup and functionality (experimental system assembly, andcoding
+of Arduino code to control the system).
+• 25% - Experimental results (results of control strategy and Kalman filter implementation).
+• 20% - Report quality (organization, grammar, and overall quality).
+IMPORTANT: Please return the kits assigned to you at the end of the term exactly
+as how you have received them. Failure to do so will result in grade deductions to your
+final project.
+9

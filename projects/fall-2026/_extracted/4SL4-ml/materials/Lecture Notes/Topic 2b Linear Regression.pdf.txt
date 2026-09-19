@@ -1,0 +1,170 @@
+--- p1 ---
+Topic 2. Linear Regression. Part 2
+Jun Chen
+Electrical and Computer Engineering
+McMaster University
+©Jun Chen
+September 12, 2026
+Jun Chen (McMaster University) Machine Learning September 12, 2026 1 / 6
+--- p2 ---
+L2 Regularization in Linear Regression
+L2 Regularization can be used to mitigate overfitting.
+Letλ>0. The regularized cost is
+¯C(w) = 1
+N
+N∑︂
+i=1
+[︄ D∑︂
+k=0
+wk x (i)
+k −t (i)
+]︄2
++λ
+D∑︂
+k=1
+w 2
+k.(1)
+Training withL 2 regularization is solving the problem:
+minimizew ¯C(w)
+The last term in (1) has the effect of shrinking the parameters
+w1,···,w D toward 0.
+λis a hyperparameter; it controls the amount of shrinkage.
+In statistics, the approach of penalizing the sum of squared weights is
+referred to asridge regression.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 2 / 6
+--- p3 ---
+Analytical Solution to Regularized Linear Regression
+The solution is obtained by solving∇ ¯C(w) =0, where
+¯C(w) =C(w) +λ
+D∑︂
+k=1
+w 2
+k.
+The gradient of ¯C(w) is
+∇ ¯C(w) =∇C(w) +∇
+(︄
+λ
+D∑︂
+k=1
+w 2
+k
+)︄
+=∇C(w) +Bw
+∇
+(︄
+λ
+D∑︂
+k=1
+w 2
+k
+)︄
+=
+⎛
+⎜⎜⎜⎜⎜⎝
+0
+2λw1
+2λw2
+...
+2λwD
+⎞
+⎟⎟⎟⎟⎟⎠
+=
+⎛
+⎜⎜⎜⎜⎜⎝
+0 0 0···0
+0 2λ0···0
+0 0 2λ···0
+... ... ... ...
+0 0 0···2λ
+⎞
+⎟⎟⎟⎟⎟⎠
+⏞ ⏟⏟ ⏞
+=B
+⎛
+⎜⎜⎜⎜⎜⎝
+w0
+w1
+w2
+...
+wD
+⎞
+⎟⎟⎟⎟⎟⎠
+=Bw
+Jun Chen (McMaster University) Machine Learning September 12, 2026 3 / 6
+--- p4 ---
+Analytical Solution to Regularized Linear Regression
+Recall that
+∇C(w) = 2
+N XT Xw− 2
+N XT t
+Then
+∇ ¯C(w) = 2
+N XT Xw− 2
+N XT t+Bw
+The equation∇ ¯C(w) =0becomes
+2
+N XT Xw− 2
+N XT t+Bw=0
+2
+N XT Xw+Bw= 2
+N XT t
+(︃
+XT X+ N
+2 B
+)︃
+w=X T t(2)
+Solution: w= (X T X+ N
+2 B)−1XT t.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 4 / 6
+--- p5 ---
+Feature Standardization
+Normally, the features arestandardizedbefore solving the problem
+with regularized cost.
+Feature standardization:centering and variance scaling
+the new feature vectors will becentered around the origin and each
+feature will have variance1
+For this, compute for eachj,1≤j≤D
+µj = 1
+N
+N∑︂
+k=1
+x (k)
+j , σ j =
+⌜⃓⃓⎷ 1
+N
+N∑︂
+k=1
+(x (k)
+j −µ j)2
+Compute new features by setting for alli,j, 1≤i≤N,1≤j≤D,
+x (i)(st)
+j =
+x (i)
+j −µ j
+σj
+,
+Next train the modelf(x (st)) =w 0 +w 1x (st)
+1 +···+w Dx (st)
+D with
+L2 regularization.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 5 / 6
+--- p6 ---
+Computing the Prediction for a New Example
+Training the modelf(x (st)) =w 0 +w 1x (st)
+1 +···+w Dx (st)
+D withL 2
+regularization means solving eq. (2),where instead of X, we have
+X(st) - computed using the features x (st) obtained after
+standardization
+Solution:w= ((X (st))T X(st) + N
+2 B)−1(X(st))T t
+The prediction function in terms ofxis
+f′(x) =w 0 +w 1
+x1−µ 1
+σ1
++···+w D
+xD−µ D
+σD
+whereµ 1,σ 1,···,µ D,σ D are computed as on the previous slide,
+based on the training set.
+Jun Chen (McMaster University) Machine Learning September 12, 2026 6 / 6

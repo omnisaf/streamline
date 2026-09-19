@@ -1,0 +1,107 @@
+--- p1 ---
+Team 
+Name 
+A brief 1-2 sentence description of the project 
+S01 Panavista A real-time panoramic video camera mounted on a drone. Real-time video feed 
+is viewed remotely via VR.
+S02 LaserLink System that utilizes free-space lasers to power a remote sensor and retreive 
+data from it in one-fell-swoop.
+S03 MedTech This is a mobile application that can identify medication and provide vital 
+information such as description, instructions, and side effects.
+S04 HANS 2000 Our project simulates three primary strikes used in martial arts (2x hook and 1 
+front jab) so the user can effectively and independently  practice their defense 
+mechanisms and train their head movements to ultimately improve their 
+performance
+S05 GPETECHS Integrating GPT-4 as the core AI language model, this six-legged robot achieves 
+modular interaction with various software and hardware components, 
+enhancing its adaptability and efficiency in diverse environments.
+S06 SolarSense
+ Tech
+Wearable UV sensor with intregreated mobile app providing 
+user-friendly, personalized insights to UV exposure and UV protection best 
+practices.
+S07 Traffic Pro An automated police reporting system which will help users report different 
+road and traffic events. 
+S08
+DynaDrive
+S09 HERA This project is a low-cost prototype of a prosthetic arm with multiple tool 
+attachments, tailored for Extra-Vehicular Activity (EVA) operations in space. 
+Utilizing affordable materials, this prototype serves as a proof-of-concept for 
+future space-hardened iterations beyond the capstone project.
+S10 KeepUp For our cutting-edge capstone project, we've crafted an application that 
+utilizes guided soccer drills to analyze players' performance, providing 
+comprehensive metrics. This user-friendly dynamic platform seamlessly fosters 
+a community, allowing players to share skills and connect for soccer matches, 
+revolutionizing the way enthusiasts engage with the beautiful game.
+S11 StudyAI GroupA tool that allows users to submit lecture content in the form of PDF's, lecture 
+videos, or audios and summarizes them into concise notes.
+S12 RCTsort Requires demo, does not require abnormal amount of space. Just a regular 
+sized table should suffice. 
+S13 instrument.leinstrument.le is an innovative instrument separation system that leverages 
+machine learning algorithms running on a hardware accelerated FPGA. The 
+companion application utilizes the instrument separation in a guessing game, 
+as users try to guess a song name starting with a single instrument, with each 
+subsequent incorrect guess adding an extra instrument.
+--- p2 ---
+S14 ResQDrone design, construct, and test a search-and-rescue autonomous delivery drone 
+system by meticulously selecting components within defined constraints, 
+aiming for an efficient overall system design.  The project will aim to design a 
+drone capable of carrying a weight-specific medical load and ensuring precise 
+delivery to critical destinations, focusing on its control and machine learning 
+algorithms
+S15 A redesigned automotive key fob that uses movement and signal strength data 
+to combat relay car theft.
+S16 Rock-a-Bot CradleWe are improving children’s cradles by introducing a cost-effective automated 
+self-rocking mechanism custom to the child’s crying noises to help parents 
+with taking care of their children.
+S17 FlyFist Our project incorporates innovative technology to introduce a cutting-edge 
+drone controlled effortlessly through hand gestures, offering an intuitive and 
+accessible experience. 
+S18 Strawberry Guard"The ""Strawberry Guard"" project focuses on developing an innovative, cost-
+effective robotic solution for automatically 
+spraying pesticides or water on strawberries, aiming to enhance crop quality 
+while reducing environmental and health impacts. 
+This initiative, set within a $400 CAD budget and a 5-month timeline, involves 
+rigorous phases of research, prototyping, 
+and construction to bring this essential agricultural technology to life."
+S19 Circuit_Cr
+aft
+Circuit-Craft is a video game that teaches younger students the fundamentals 
+of digital logic. You're able to learn as you progress through the levels or even 
+create your own designs!
+S20 Group - 20 Yes a live demonstartion is required, however, we will have enough space at 
+the front of our table to demonstrate.
+S21 BlindZone GuardianThe Modular Safety System is designed to be retrofitted into older vehicles and 
+the system fills the critical need for enhanced safety in older vehicles, reducing 
+the likelihood of car collisions and accidents on the road. Our approach 
+combines technological innovations, such as ultrasonic sensors and a rear-
+view camera, with user-friendly accessibility through a smartphone/web 
+application.  
+S22 LabTech AutomatorsOur team will be presenting videos of the project.
+We may also be presenting some sensors for people to view.
+S23 SmartPot SmartPot is a self-sufficient plant health monitoring system for home 
+gardeners where consumers can interface with the system through a mobile 
+application.
+S24 The 3ngineersIntelliAmp is an embedded system/mobile app pair, working alongside a 
+smartplug, to record electrical characteristics of a device and analyze the 
+current profile to identify any anomolies and, if detected, disconnect power. 
+The idea behind IntelliAmp is fire prevention for everyday homeowners, 
+specifically for malfunctioning electrical devices. 
+S25 BloomBot BloomBot is an autonomous watercraft that detects, monitors, and treats 
+harmful algae blooms.
+--- p3 ---
+S26 Biometric SecurityWith the rising concerns surrounding security, our team is embarking on a 
+project aimed at developing a comprehensive home security system that 
+leverages biometric data for verification. We've aptly named our endeavor the 
+"Biometric Homeland Security System."
+S27 NeuroShield NeuroShield is a 2-tiered concussion detection and diagnostic tool. It is a 
+wearable device designed for high-impact sports.
+S28 SignaSpek SignaSpek is a lightweight and affordable pair of glasses able to recognize 
+speech from various languages and transcribe the speech to text in real time to 
+a transparent display located on the lens. This product can be used by people 
+who are hard of hearing or deaf allowing real time speech to text translation or 
+by people traveling abroad who want to understand what is being said to 
+them. 
+S29 MyInterview An AI-powered application that acts as a virtual assistant for interview prep for 
+engineering students, asking unique questions and providing feedback on the 
+users answers.

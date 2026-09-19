@@ -1,0 +1,224 @@
+--- p1 ---
+Topic 1. General Framework for Supervised Learning.
+Part 1
+Jun Chen
+Electrical and Computer Engineering
+McMaster University
+©Jun Chen
+September 10, 2026
+Jun Chen (McMaster University) Machine Learning September 10, 2026 1 / 14
+--- p2 ---
+Supervised Learning
+Supervised learningis learning from labeled data.
+Task: Given aninput, predict/estimate theoutput
+spam detection
+input: email message
+output: spam or not spam
+estimate the price of a used car
+input: brand, year, engine capacity, mileage
+output: price
+recognize handwritten digits
+input: image of a handwritten digit
+output: 1, 2, 3, 4, 5, 6, 7, 8, or 9
+Training data: A collection of data samples, where each sample is a
+pair ofinputandcorrect output
+Two categories of problems:
+Classification: the output is a category or a number from a finite set
+Regression: the output takes continuous values in some range
+Jun Chen (McMaster University) Machine Learning September 10, 2026 2 / 14
+--- p3 ---
+Supervised Learning Example
+Task: Predict the selling price of a used car based on its mileage
+Design a procedure (f) s.t. input (x) ismileageand output (y) is
+price
+x f→yor (y=f(x))
+We havedata samples- examples of used cars for which the mileage
+and the selling price are known.
+Typical Workflow
+1. Choose a model(a general form for thepredictor/estimatorf).
+Even if the model is fixed, different predictorsfcan be obtained by
+varying the ”parameters” of the model.
+2. Train the model: find the ”best” predictor within the model.
+Find the predictor that fits ”best” thetraining set.
+Thetraining setis a subset of the available data.
+3. Evaluate the performance of the trained model: evaluate the
+performance of the predictor on thetest set.
+Thetest setis a subset of the available datathat was not used in
+training.
+Jun Chen (McMaster University) Machine Learning September 10, 2026 3 / 14
+--- p4 ---
+Supervised Learning Example
+Task: Predict the selling price of a used car based on its mileage
+Workflow
+Choose model:f(x) =w 0 +w 1x(w 0 andw 1 are the parameters of
+the model)
+Train the modelby minimizing the average ”loss/error” on the
+training set. Predictor obtained after training:f(x) = 14854−0.062x.
+Test the trained model(test the predictor obtained)
+Training Set:
+Car 1: 100 000 km, 9 000$
+Car 2: 50 000 km, 14 000$
+Car 3: 80 000 km, 8 000$
+Car 4: 200 000 km, 3 000$
+Car 5: 160 000 km, 6 000$
+Car 6: 120 000 km, 5 000$
+Test set:
+Car 7: 70 000 km, 12 000$
+Car 8: 110 000 km, 5 500$
+Jun Chen (McMaster University) Machine Learning September 10, 2026 4 / 14
+--- p5 ---
+Important Terminology
+Exampleordata sample— each item of data in the learning
+problem:
+in our example, each pair of car mileage and car price
+Features, orattributes, orinput variables, or simplyinputs— the
+inputs to the predictor, based on which the prediction is made
+in our example, one input — mileage; could be more inputs — mileage,
+car make, year, engine power, etc.
+Label, ortarget— what we want to predict/estimate
+in our example — car price
+in email example — ”spam” or ”non-spam”
+Training Set— a set of data samples for which the input features
+and the labels are known; these data samples are used to design the
+predictor - totrain the model
+in our example: the known pairs of car mileage and selling price for
+Cars 1–6.
+Jun Chen (McMaster University) Machine Learning September 10, 2026 5 / 14
+--- p6 ---
+Examples of Models
+Examples of models:
+Linear model (in our example)
+Polynomial model
+Decision tree model
+Logistic regression model
+(Deep) neural network model
+Each model involves someparameters
+in our example, we use alinearmodel:
+y=f(x) =w 0 +w 1x
+w0,w 1 are the parameters
+Jun Chen (McMaster University) Machine Learning September 10, 2026 6 / 14
+--- p7 ---
+How to Do the Training?
+After choosing a model, we have to choose values for the
+parameters.
+Training, orlearning, orfittingis the process of selecting the
+parameters, i.e., choosing the ”best” prediction functionfwithin the
+model.
+Once we choose the parameters, we have the final estimatorf
+We want to choose the parametersso thatfis the estimator with
+the best performance.
+How to assess the performance?
+Using aloss function or error function: a function to measurehow
+close the predicted/estimated value is to the true label.
+The smaller the loss/error,the better the performance.
+Jun Chen (McMaster University) Machine Learning September 10, 2026 7 / 14
+--- p8 ---
+Common Loss Functions
+Theloss functionmeasures how close the predicted value is in
+comparison to the true label.
+Notation for the loss function:ℓ(y,t) —tis true label,yis
+estimated label.
+Has to be appropriately chosen based on the type of the problem
+Common loss function in regression:squared error
+ℓsqr (y,t) = (y−t) 2.
+Common loss function in classification:zero/one loss
+ℓ(y,t) =
+{︄
+1 ify̸=t
+0 ify=t .
+Jun Chen (McMaster University) Machine Learning September 10, 2026 8 / 14
+--- p9 ---
+Training
+Training, orlearning, orfittingis the process of selecting the
+parameters, i.e., deciding the functionfbased on the training data.
+We want the predictor/estimatorfto perform well on the training
+data.
+Typically, we choose the parameters thatminimize the average loss
+over the training data samples.
+Training loss/errorof a predictor is the average loss/error over the
+training data samples using the loss/error function that we chose.
+Training consists in finding the parameters thatminimize the
+training error. This is anoptimization problem.
+Jun Chen (McMaster University) Machine Learning September 10, 2026 9 / 14
+--- p10 ---
+Training Error — Example
+Car 1: 100 000 km, 9 000$
+Car 2: 50 000 km, 14 000$
+Car 3: 80 000 km, 8 000$
+Car 4: 200 000 km, 3 000$
+Car 5: 160 000 km, 6 000$
+Car 6: 120 000 km, 5 000$
+Predictor function:f(x) =w 0 +w 1x.
+Training error in terms ofw 0 andw 1:
+1
+6
+{︁
+(w0 +w 1×100000−9000) 2 + (w0 +w 1×50000−14000) 2 +···
+···+ (w 0 +w 1×120000−5000) 2}︁
+The training error is minimized forw 0 = 14854 ,w 1 =−0.062.
+Predictor obtained after training:f(x) = 14854−0.062x.
+Training error of the trained model:2.668×10 6 $2≈(1,633$) 2
+Jun Chen (McMaster University) Machine Learning September 10, 2026 10 / 14
+--- p11 ---
+Important Notations
+Notations:
+Nis the number of data samples in the training set
+Theith data sample is denoted by (x (i) ,t (i) ):
+t (i) - label (or target) of theith data sample;
+x(i) - feature vector of theith data sample.
+Thetraining erroris the average loss over the training examples:
+1
+N
+N∑︂
+i=1
+ℓ(f(x (i)),t (i)).
+Jun Chen (McMaster University) Machine Learning September 10, 2026 11 / 14
+--- p12 ---
+How to Test if the Predictor is Good?
+We have designed the estimatorfbased onseen data samples
+(examples from the training set).
+Real goal:good performance onnew, unseen data samples
+Want smallgeneralization error, i.e.we want the model to
+generalize well.
+Generalization error— expected error on new examples.
+To estimate the generalization error, use atest set(different from
+the training set).
+Test set— a collection of data samples for which the labels are known
+so to test how close the prediction is to the actual label.
+Test error— the average error on the test set.
+Jun Chen (McMaster University) Machine Learning September 10, 2026 12 / 14
+--- p13 ---
+Test Error — Example
+Test set:
+Car 7: 70 000 km, 12 000$
+Car 8: 110 000 km, 5 500$
+Predictor obtained after
+training:
+f(x) = 14854−0.062x.
+Test error = 1
+2
+{︁
+(14854−0.062×70000−12000) 2+
++(14854−0.062×11000−5500) 2}︁
+=4.289×10 6 $2≈(2 070$) 2
+Training error:≈(1 633$) 2
+Jun Chen (McMaster University) Machine Learning September 10, 2026 13 / 14
+--- p14 ---
+Test Set
+During learning should we (or the learning algorithm) have access to
+the test set?
+Answer:NO
+The test set HAS TO BE SEPARATE from the training set!!
+Where do we get the test set from?
+The collection of labeled examples has to be divided into three
+subsets:
+1)training set— used to select parameters
+2)validation set— to be clarified later
+3)test set
+The split ratio depends, among other things, on the number of data
+points and the model complexity - we want the remaining training set
+to be sufficiently large.
+A split could be: 50%, 25%, 25% (ESL, pp. 222) or 60%, 20%, 20%.
+If not sufficient data:split into two sets (training setandtest
+set) and usecross-validation- to be discussed later.
+Jun Chen (McMaster University) Machine Learning September 10, 2026 14 / 14

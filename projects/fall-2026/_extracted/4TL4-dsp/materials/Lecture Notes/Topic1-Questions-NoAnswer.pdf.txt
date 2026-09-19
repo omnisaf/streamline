@@ -1,0 +1,20 @@
+--- p1 ---
+Discrete-Time Systems and Sampling
+Questions and Answers
+R. Tharmarasa
+Department of Electrical and Computer Engineering
+McMaster University
+September 2026
+--- p2 ---
+Question 1
+The signal /u1D465/u1D450(/u1D461) = sin(2/u1D70B (400)/u1D461) was sampled with sampling period
+/u1D447 = 1/1600 s to obtain the discrete-time signal x[n]. What is the re sulting
+sequence /u1D465[/u1D45B]?
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 2 / 3
+--- p3 ---
+Question 2
+The sequence /u1D465[/u1D45B] = cos((/u1D70B/4)/u1D45B) was obtained by sampling the
+continuous-time signal /u1D465/u1D450(/u1D461) = cos(Ω0/u1D461) at a sampling rate of 1000 samples/s.
+What are two possible values of Ω0 that should have resulted in the sequence
+/u1D465[/u1D45B]?
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 3 / 3

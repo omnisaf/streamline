@@ -1,0 +1,407 @@
+--- p1 ---
+Smart Systems
+ME 4SS3
+Yuandi Wu
+Department of Mechanical Engineering, McMaster University
+• L05.1 Rotational Mechanical Systems Review and Practice
+• L05.2 Systems with Gears Review and Practice
+★★☆☆☆
+
+--- p2 ---
+• Where are we?
+L05 - Smart Systems
+2
+Monday
+(12:30PM-1:20PM, ABB 162)
+Tuesday 
+(1:30PM-2:20PM, ETB 227)
+Thursday
+(12:30PM-1:20PM, Online)
+Deliverables
+- - L01: Intro. to Course
+L02: Intro. to Project
+09/08 - 09/10 -
+L03: Introduction to 
+Smart Systems
+09/14 L04: System Modeling 
+I
+09/15 L05: System Modeling 
+Practice
+09/17 -
+L06: Project Lagrangian 
+Mechanics
+09/21 L07: System Modeling 
+II
+09/23 L08: System Model 
+Programming
+09/24 -
+L09: Project System 
+Model Implementation
+09/28 L10: System Model 
+Programming II
+09/29 L11: Control Theory 10/01 Assignment #1
+(10/01)
+L12: Project Assembly / 
+Hardware Check
+10/05 L13: Controller 
+Implementation
+10/06 L14: PID Tuning and 
+Examples
+10/09 -
+No Class
+(Thanksgiving 
+Monday)
+10/12 No Class
+(Break)
+10/13 No Class
+(Break)
+10/15 -
+L15: Midterm Review 10/19 L16: Midterm #1 
+(L01 – L15 Content)
+10/20 L17: Signal 
+Conditioning
+10/22 Midterm #1
+(10/20)
+L18: Introduction to 
+Estimation Theory
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters I
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters II
+10/29 Assignment #2
+(10/29)
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Kalman Filter 
+Programming
+11/05 -
+L24: Project Software 
+Check 
+11/09 L25: Introduction to 
+ML + NNs as Universal 
+Approximators
+11/10 L26: Supervised 
+Learning and Residual 
+Modelling
+11/12 -
+L27: Project – TA 
+Consultations
+11/16 L28: Midterm Review 11/17 L29: Reinforcement 
+Learning 
+11/19 Assignments 
+#3 and #4 
+(11/19)
+L30: Project – TA 
+Consultations
+11/23 L31: Midterm #2
+(L17 – L29 Content)
+11/24 Virtual Office Hours on 
+MS Teams
+11/26 Midterm #2 
+(11/26)
+L32: Project – TA 
+Consultations
+11/30 L33: Resume and 
+CL Workshop 
+12/01 Virtual Office Hours on 
+MS Teams
+12/03 -
+L34: Project – TA 
+Consultations
+12/07 L35: Project - 
+Demonstration Day
+12/08 No Class
+(Project Report and 
+Resume Asg. Due)
+12/10 Project Report, 
+Demo, Resume
+(12/10)
+
+--- p3 ---
+5.0 L04 Quiz
+Smart Systems
+1. What are the two domains for modeling a system?
+2. What is the definition of a transfer function?
+3. How can you convert between the two domains?
+4. What is an equation of motion?
+5. How can you typically tell how many EOMs may be used to 
+describe a system?
+L05 - Smart Systems
+3
+
+--- p4 ---
+5.1 System Modeling Practice
+Rotational Mechanical Systems
+• We are going to study how to find transfer functions for rotational 
+mechanical systems
+• Similar to translational mechanical systems
+ Force is now torque
+ Translational displacement is now rotational displacement
+ Mass is now in terms of inertia
+L05 - Smart Systems
+4
+
+--- p5 ---
+5.1 System Modeling Practice
+Rotational Mechanical Systems
+L05 - Smart Systems
+5
+No need to 
+memorize!
+(cheat sheet)
+Table 2.5
+Page 70 of Nise
+
+--- p6 ---
+5.1 System Modeling Practice
+Rotational Mechanical Systems - Example
+• Consider the following rotational mechanical system
+• Three equations of motion… what are they?
+ Use the same approach (mesh analysis)
+• Once we know the equations of motion, we can find any relevant 
+transfer function that we are asked to find
+L05 - Smart Systems
+6
+
+--- p7 ---
+5.1 System Modeling Practice
+Rotational Mechanical Systems - Mesh Example
+L05 - Smart Systems
+7
+First equation of motion: 𝐽1𝑠2 + 𝐷1𝑠 + 𝐾 𝜃1 𝑠 − 𝐾𝜃2 𝑠 = 𝑇(𝑠)
+
+--- p8 ---
+5.1 System Modeling Practice
+Rotational Mechanical Systems - Mesh Example
+L05 - Smart Systems
+8
+Second equation of motion: −𝐾𝜃1 𝑠 + 𝐽2𝑠2 + 𝐷2𝑠 + 𝐾 𝜃2 𝑠 − 𝐷2𝑠𝜃3 𝑠 = 0
+
+--- p9 ---
+5.1 System Modeling Practice
+Rotational Mechanical Systems - Mesh Example
+L05 - Smart Systems
+9
+Third equation of motion: −𝐷2𝑠𝜃2 𝑠 + 𝐽3𝑠2 + 𝐷2 + 𝐷3 𝑠 𝜃3 𝑠 = 0
+
+--- p10 ---
+5.1 System Modeling Practice
+Rotational Mechanical Systems - Practice
+• Find the transfer function, 𝐺 𝑠 = 𝜃2(𝑠)/𝑇(𝑠), for the following 
+rotational mechanical system
+L05 - Smart Systems
+10
+
+--- p11 ---
+5.1 System Modeling Practice
+Rotational Mechanical Systems - Practice
+• Equations of motion become:
+• Solve for the second angular displacement:
+• … and find the transfer function: 
+𝜃2 𝑠
+𝑇 𝑠 =
+1
+2𝑠2+𝑠+1
+L05 - Smart Systems
+11
+
+--- p12 ---
+5.2 System Modeling Practice
+Systems with Gears
+• We are going to study how to find transfer functions for mechanical 
+systems with gears
+ Rotational systems commonly use gears
+• What is the relationship between gears?
+L05 - Smart Systems
+12
+Distance traveled along each 
+gear’s circumference is the same
+Assume that rotational energy 
+is lossless
+Torques are proportional to the 
+ratio of the number of teeth
+
+--- p13 ---
+5.2 System Modeling Practice
+Systems with Gears
+• Rotational mechanical impedances can be reflected through gear 
+trains by multiplying the mechanical impedance by the following 
+ratio:
+• Use ‘reflected’ impedances to create one equation of motion and 
+solve the desired transfer function
+L05 - Smart Systems
+13
+
+--- p14 ---
+5.2 System Modeling Practice
+Systems with Gears - Example
+• Find the transfer function, 𝜃2(𝑠)/𝑇1(𝑠), for the 
+following system
+• Start by reflecting torques and impedances to the output shaft
+L05 - Smart Systems
+14
+
+--- p15 ---
+5.2 System Modeling Practice
+Systems with Gears - Example
+• Equation of motion becomes:
+• Transfer function is found to be:
+L05 - Smart Systems
+15
+
+--- p16 ---
+5.2 System Modeling Practice
+Systems with Gears - Practice
+• Find the transfer function, 𝐺 𝑠 = 𝜃2(𝑠)/𝑇(𝑠), for the following 
+rotational mechanical system
+L05 - Smart Systems
+16
+
+--- p17 ---
+5.2 System Modeling Practice
+Systems with Gears - Practice
+L05 - Smart Systems
+17
+
+--- p18 ---
+5.2 System Modeling Practice
+Systems with Gears - Practice
+L05 - Smart Systems
+18
+
+--- p19 ---
+L05 Summary
+Key Takeaways
+• Studied additional types of mechanical systems
+ Rotational systems
+ Systems with Gears
+• You should now have a good idea how to
+mathematically model a linear system in
+the frequency or time domain
+• Next lecture we will look at alternative ways to 
+model a system and look at the responses
+ State space representation (very important!)
+• Project kits to be handed out L06
+L05 - Smart Systems
+19
+
+--- p20 ---
+• What’s next?
+L05 - Smart Systems
+20
+Monday
+(12:30PM-1:20PM, ABB 162)
+Tuesday 
+(1:30PM-2:20PM, ETB 227)
+Thursday
+(12:30PM-1:20PM, Online)
+Deliverables
+- - L01: Intro. to Course
+L02: Intro. to Project
+09/08 - 09/10 -
+L03: Introduction to 
+Smart Systems
+09/14 L04: System Modeling 
+I
+09/15 L05: System Modeling 
+Practice
+09/17 -
+L06: Project Lagrangian 
+Mechanics
+09/21 L07: System Modeling 
+II
+09/23 L08: System Model 
+Programming
+09/24 -
+L09: Project System 
+Model Implementation
+09/28 L10: System Model 
+Programming II
+09/29 L11: Control Theory 10/01 Assignment #1
+(10/01)
+L12: Project Assembly / 
+Hardware Check
+10/05 L13: Controller 
+Implementation
+10/06 L14: PID Tuning and 
+Examples
+10/09 -
+No Class
+(Thanksgiving 
+Monday)
+10/12 No Class
+(Break)
+10/13 No Class
+(Break)
+10/15 -
+L15: Midterm Review 10/19 L16: Midterm #1 
+(L01 – L15 Content)
+10/20 L17: Signal 
+Conditioning
+10/22 Midterm #1
+(10/20)
+L18: Introduction to 
+Estimation Theory
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters I
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters II
+10/29 Assignment #2
+(10/29)
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Kalman Filter 
+Programming
+11/05 -
+L24: Project Software 
+Check 
+11/09 L25: Introduction to 
+ML + NNs as Universal 
+Approximators
+11/10 L26: Supervised 
+Learning and Residual 
+Modelling
+11/12 -
+L27: Project – TA 
+Consultations
+11/16 L28: Midterm Review 11/17 L29: Reinforcement 
+Learning 
+11/19 Assignments 
+#3 and #4 
+(11/19)
+L30: Project – TA 
+Consultations
+11/23 L31: Midterm #2
+(L17 – L29 Content)
+11/24 Virtual Office Hours on 
+MS Teams
+11/26 Midterm #2 
+(11/26)
+L32: Project – TA 
+Consultations
+11/30 L33: Resume and 
+CL Workshop 
+12/01 Virtual Office Hours on 
+MS Teams
+12/03 -
+L34: Project – TA 
+Consultations
+12/07 L35: Project - 
+Demonstration Day
+12/08 No Class
+(Project Report and 
+Resume Asg. Due)
+12/10 Project Report, 
+Demo, Resume
+(12/10)
+
+--- p21 ---
+Additional Resources
+Smart Systems
+• Slides (PDF) and relevant code will be found on the course page 
+within Avenue to Learn
+• Relevant textbooks and resources are referenced in the syllabus or 
+within the slides
+• Please contact me if you have any difficulties throughout the course
+L05 - Smart Systems
+21

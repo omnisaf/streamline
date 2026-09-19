@@ -1,0 +1,333 @@
+--- p1 ---
+Smart Systems
+ME 4SS3
+Yuandi (Eddy) Wu, Alex M. Leroux and Kalle Stewart
+Department of Mechanical Engineering, McMaster University
+• L01.1 Introduction to Course
+--- p2 ---
+1.1 Introduction to Course
+Smart Systems
+• Special thanks to Dr. S. Andrew Gadsden, my 
+advisor and director of the Intelligent and 
+Cognitive Engineering Laboratory here at 
+McMaster (JHE A104A)
+• Introductions:
+ Ph.D. Candidate with Dr. S. Andrew Gadsden
+ Former student of the graduate version of this course
+ Former TA for this course for the past 2 years
+L01 - Smart Systems
+2
+Dr. S. Andrew Gadsden
+--- p3 ---
+1.1 Introduction to Course
+Smart Systems
+• Contact information:
+ Instructors: Yuandi Wu 
+ Tas: Alex McCafferty Leroux and Kalle Stewart
+ Office: JHE A104A (ICE Lab)
+ Emails: wuy187@mcmaster.ca and mccaffea@mcmaster.ca
+ Office Hours: Remotely (by email) or after class
+ Course Website: avenue.mcmaster.ca
+ Lab: Intelligent and Cognitive Engineering (ICE) Lab in JHE A104A
+ Lab Website: ice.mcmaster.ca
+L01 - Smart Systems
+3
+Alex 
+McCafferty 
+Leroux
+Kalle Stewart
+--- p4 ---
+1.1 Introduction to Course
+Smart Systems
+• This course provides an introduction to the fundamentals of 
+smart systems. By the end of it, you should will be able to:
+1. Mathematically model mechanical and/or electrical systems through 
+first-order equations and state-space representation.
+2. Simulate linear and nonlinear dynamic systems in MATLAB or 
+Python.
+3. Explain estimation theory and derive the Kalman filter equations.
+4. Program, simulate, and implement the Kalman filter in MATLAB or 
+Python.
+5. Explain and tune PID controllers in both a simulated 
+environment (MATLAB or Python) and embedded system.
+L01 - Smart Systems
+4
+--- p5 ---
+1.1 Introduction to Course
+Smart Systems
+• …and:
+6. Understand how to properly collect and process data from sensors on 
+an experimental setup.
+7. Understand how to apply machine learning strategies on data collected 
+from an experimental setup for optimization purposes.
+8. Properly format and prepare a resume for a relevant technical job 
+posting found in industry.
+L01 - Smart Systems
+5
+--- p6 ---
+1.1 Introduction to Course
+Smart Systems
+• Texts and resources:
+ Norman Nise, Control Systems Engineering, 8th Edition, Wiley, 2019.
+ Grewals and Andrews, Kalman Filtering: Theory and Practice with 
+MATLAB, 4th Edition, Wiley, 2014.
+ Murphy, Probabilistic Machine Learning: An Introduction, MIT Press, 
+2022.
+ Labbe, Kalman and Bayesian filters in Python, 2014
+ Matlab website: https://www.mathworks.com/
+ Don’t buy any books…
+L01 - Smart Systems
+6
+--- p7 ---
+1.1 Introduction to Course
+Smart Systems
+• Breakdown of course grade:
+ Assignments: 25%
+ Four assignments in total (individual)
+ Resume Workshop: 5%
+ Career services will assist... (individual)
+ Midterms: 30% (individual)
+ Project: 40%
+ More details to follow… (group)
+ Due early December (but it will sneak up on you!)
+L01 - Smart Systems
+7
+
+--- p8 ---
+• Where are we?
+L01 - Smart Systems
+8
+Monday
+(12:30PM-1:20PM, ABB 162)
+Tuesday 
+(1:30PM-2:20PM, ETB 227)
+Thursday
+(12:30PM-1:20PM, TBD)
+Deliverables
+- - L01: Intro. to Course 09/08 L02: Intro. to Project / 
+Project components
+09/10 -
+L03: Introduction to 
+Smart Systems
+09/14 L04: System Modeling 
+I
+09/15 L05: Lagrangian 
+Mechanics
+09/17 -
+L06: System Modeling 
+Practice
+09/21 L07: System Modeling 
+II
+09/23 L08: System Model 
+Implementation
+09/24 -
+L09: System Modeling 
+programming I
+09/28 L10: System Modeling 
+programming II
+09/29 L11: Project Assembly / 
+Hardware Check 
+10/01 Assignment #1
+(10/01)
+L12: Control Theory 10/05 L13: Controller 
+Implementation
+10/06 L14: PID Tuning and 
+Examples
+10/09 -
+No Class
+(Thanksgiving 
+Monday)
+10/12 No Class
+(Break)
+10/13 No Class
+(Break)
+10/15 -
+L15: Midterm Review 10/19 L16: Signal 
+Conditioning
+10/20 L17: Midterm #1 
+(L01 – L15 Content)
+10/22 Midterm #1
+(10/20)
+L18: Introduction to 
+Estimation Theory
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters 
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters
+10/29 Assignment #2
+(10/19)
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Project Software 
+Check
+11/05 -
+L24: Kalman Filter 
+Programming
+11/09 L25: Introduction to 
+ML + NNs as Universal 
+Approximators
+11/10 L26: Project – TA 
+Consultations
+11/12 -
+L27: Supervised 
+Learning and Residual 
+Modelling
+11/16 L28: Reinforcement 
+Learning 
+11/17 L29: Project – TA 
+Consultations
+11/19 Assignments 
+#3 and #4 
+(11/19)
+L30: Midterm Review 11/23 L31: Project – TA 
+Consultations
+11/24 L32: Midterm #2
+(L17 – L29 Content)
+11/26 Midterm #2 
+(11/26)
+Virtual Office Hours on 
+MS Teams
+11/30 L33: Resume and 
+CL Workshop 
+(On MS Teams)
+12/01 L34: Project – TA 
+Consultations
+12/03 -
+Virtual Office Hours on 
+MS Teams
+12/07 L35: Project - 
+Demonstration Day
+12/08 No Class
+(Project Report and 
+Resume Asg. Due)
+12/10 Project Report, 
+Demo, Resume
+(12/10)
+--- p9 ---
+L01 Summary
+Key Takeaways
+• Introduced what to expect in this course
+• Provided an overview of the course structure
+• Please contact me and/or the TAs with any questions or comments
+L01 - Smart Systems
+9
+--- p10 ---
+• Where are we?
+L01 - Smart Systems
+10
+Monday
+(12:30PM-1:20PM, ABB 162)
+Tuesday 
+(1:30PM-2:20PM, ETB 227)
+Thursday
+(12:30PM-1:20PM, TBD)
+Deliverables
+- - L01: Intro. to Course 09/08 L02: Intro. to Project / 
+Project components
+09/10 -
+L03: Introduction to 
+Smart Systems
+09/14 L04: System Modeling 
+I
+09/15 L05: Lagrangian 
+Mechanics
+09/17 -
+L06: System Modeling 
+Practice
+09/21 L07: System Modeling 
+II
+09/23 L08: System Model 
+Implementation
+09/24 -
+L09: System Modeling 
+programming I
+09/28 L10: System Modeling 
+programming II
+09/29 L11: Project Assembly / 
+Hardware Check 
+10/01 Assignment #1
+(10/01)
+L12: Control Theory 10/05 L13: Controller 
+Implementation
+10/06 L14: PID Tuning and 
+Examples
+10/09 -
+No Class
+(Thanksgiving 
+Monday)
+10/12 No Class
+(Break)
+10/13 No Class
+(Break)
+10/15 -
+L15: Midterm Review 10/19 L16: Signal 
+Conditioning
+10/20 L17: Midterm #1 
+(L01 – L15 Content)
+10/22 Midterm #1
+(10/20)
+L18: Introduction to 
+Estimation Theory
+10/26 L19: Review of 
+statistics principles + 
+Bayesian Filters 
+10/27 L20: Review of 
+statistics principles + 
+Bayesian Filters
+10/29 Assignment #2
+(10/19)
+L21: Kalman Filter I 11/02 L22: Kalman Filter II 11/03 L23: Project Software 
+Check
+11/05 -
+L24: Kalman Filter 
+Programming
+11/09 L25: Introduction to 
+ML + NNs as Universal 
+Approximators
+11/10 L26: Project – TA 
+Consultations
+11/12 -
+L27: Supervised 
+Learning and Residual 
+Modelling
+11/16 L28: Reinforcement 
+Learning 
+11/17 L29: Project – TA 
+Consultations
+11/19 Assignments 
+#3 and #4 
+(11/19)
+L30: Midterm Review 11/23 L31: Project – TA 
+Consultations
+11/24 L32: Midterm #2
+(L17 – L29 Content)
+11/26 Midterm #2 
+(11/26)
+Virtual Office Hours on 
+MS Teams
+11/30 L33: Resume and 
+CL Workshop 
+(On MS Teams)
+12/01 L34: Project – TA 
+Consultations
+12/03 -
+Virtual Office Hours on 
+MS Teams
+12/07 L35: Project - 
+Demonstration Day
+12/08 No Class
+(Project Report and 
+Resume Asg. Due)
+12/10 Project Report, 
+Demo, Resume
+(12/10)
+--- p11 ---
+Additional Resources
+Smart Systems
+• Slides (PDF) and relevant code will be found on the course page 
+within Avenue to Learn
+• Relevant textbooks and resources are referenced in the syllabus or 
+within the slides
+• Please contact me if you have any difficulties throughout the course
+L01 - Smart Systems
+11

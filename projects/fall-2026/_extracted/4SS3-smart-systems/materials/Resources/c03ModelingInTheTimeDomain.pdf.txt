@@ -1,0 +1,3001 @@
+--- p1 ---
+E1C03 11/03/2010 11:59:59 Page 117
+Modeling in the Time Domain
+3
+This chapter covers only state-space methods.
+Chapter Learning Outcomes
+After completing this chapter, the student will be able to:
+/C15Find a mathematical model, called a state-space representation, for a linear, time-
+invariant system (Sections 3.1–3.3)
+/C15Model electrical and mechanical systems in state space (Section 3.4)
+/C15Convert a transfer function to state space (Section 3.5)
+/C15Convert a state-space representation to a transfer function (Section 3.6)
+/C15Linearize a state-space representation (Section 3.7)
+Case Study Learning Outcomes
+You will be able to demonstrate your knowledge of the chapter objectives with case
+studies as follows:
+/C15Given the antenna azimuth position control system shown on the front endpapers,
+you will be able to ﬁnd the state-space representation of each subsystem.
+/C15Given a description of the way a pharmaceutical drug ﬂows through a human being, you
+will be able to ﬁnd the state-space representation to determine drug concentrations in
+speciﬁed compartmentalized blocks of the process and of the human body. You will also
+be able to apply the same concepts to an aquifer to ﬁnd water level.
+117
+--- p2 ---
+E1C03 11/03/2010 12:0:0 Page 118
+3.1 Introduction
+T wo approaches are available for the analysis and design of feedback control
+systems. The first, which we began to study in Chapter 2, is known as the classical,
+or frequency-domain, technique. This approach is based on converting a system’s
+differential equation to a transfer function, thus generating a mathematical model of
+the system that algebraically relates a representation of the output to a representa-
+tion of the input. Replacing a differential equation with an algebraic equation not
+only simplifies the representation of individual subsystems but also simplifies
+modeling interconnected subsystems.
+The primary disadvantage of the classical approach is its limited applicability:
+It can be applied only to linear, time-invariant systems or systems that can be
+approximated as such.
+A major advantage of frequency-domain techniques is that they rapidly
+provide stability and transient response information. Thus, we can immediately
+see the effects of varying system parameters until an acceptable design is met.
+With the arrival of space exploration, requirements for control systems
+increased in scope. Modeling systems by using linear, time-invariant differential
+equations and subsequent transfer functions became inadequate. The state-space
+approach (also referred to as the modern,o r time-domain, approach) is a unified
+method for modeling, analyzing, and designing a wide range of systems. For example,
+the state-space approach can be used to represent nonlinear systems that have
+backlash, saturation, and dead zone. Also, it can handle, conveniently, systems with
+nonzero initial conditions. Time-varying systems, (for example, missiles with varying
+fuel levels or lift in an aircraft flying through a wide range of altitudes) can be
+represented in state space. Many systems do not have just a single input and a single
+output. Multiple-input, multiple-output systems (such as a vehicle with input
+direction and input velocity yielding an output direction and an output velocity)
+can be compactly represented in state space with a model similar in form and
+complexity to that used for single-input, single-output systems. The time-domain
+approach can be used to represent systems with a digital computer in the loop or to
+model systems for digital simulation. With a simulated system, system response can
+be obtained for changes in system parameters—an important design tool. The state-
+space approach is also attractive because of the availability of numerous state-space
+software packages for the personal computer.
+The time-domain approach can also be used for the same class of systems
+modeled by the classical approach. This alternate model gives the control systems
+designer another perspective from which to create a design. While the state-space
+approach can be applied to a wide range of systems, it is not as intuitive as the classical
+approach. The designer has to engage in several calculations before the physical
+interpretation of the model is apparent, whereas in classical control a few quick
+calculations or a graphic presentation of data rapidly yields the physical interpretation.
+In this book, the coverage of state-space techniques is to be regarded as an
+introduction to the subject, a springboard to advanced studies, and an alternate
+approach to frequency-domain techniques. We will limit the state-space approach to
+linear, time-invariant systems or systems that can be linearized by the methods of
+Chapter 2. The study of other classes of systems is beyond the scope of this book.
+Since state-space analysis and design rely on matrices and matrix operations, you
+may want to review this topic in Appendix G, located at www.wiley .com/college/nise,
+before continuing.
+118 Chapter 3 Modeling in the Time Domain
+--- p3 ---
+E1C03 11/03/2010 12:0:0 Page 119
+3.2 Some Observations
+We proceed now to establish the state-space approach as an alternate method for
+representing physical systems. This section sets the stage for the formal definition of
+the state-space representation by making some observations about systems and their
+variables. In the discussion that follows, some of the development has been placed in
+footnotes to avoid clouding the main issues with an excess of equations and to ensure
+that the concept is clear. Although we use two electrical networks to illustrate the
+concepts, we could just as easily have used a mechanical or any other physical
+system.
+We now demonstrate that for a system with many variables, such as inductor
+voltage, resistor voltage, and capacitor charge, we need to use differential equations
+only to solve for a selected subset of system variables because all other remaining
+system variables can be evaluated algebraically from the variables in the subset. Our
+examples take the following approach:
+1. We select a particular subset of all possible system variables and call the variables
+in this subset state variables.
+2. For an nth-order system, we write n simultaneous, first-order differential equations
+in terms of the state variables. We call this system of simultaneous differential
+equations state equations.
+3. If we know the initial condition of all of the state variables at t0 as well as the
+system input for t /C21t0, we can solve the simultaneous differential equations for
+the state variables for t /C21t0.
+4. We algebraically combine the state variables with the system’s input and find all of
+the other system variables for t /C21t0. We call this algebraic equation the output
+equation.
+5. We consider the state equations and the output equations a viable representation of
+the system. We call this representation of the system a state-space representation.
+Let us now follow these steps through an example. Consider the RL network shown
+in Figure 3.1 with an initial current of i(0).
+1. We select the current, i(t), for which we will write and solve a differential equation
+using Laplace transforms.
+2. We write the loop equation,
+L di
+dt þ Ri ¼ vðtÞð 3:1Þ
+3. T aking the Laplace transform, using T able 2.2, Item 7, and including the initial
+conditions, yields
+L½sIðsÞ/C0 ið0Þ/C138 þRIðsÞ¼ VðsÞð 3:2Þ
+Assuming the input, v(t), to be a unit step, u(t), whose Laplace transform is
+VðsÞ¼ 1=s, we solve for I(s) and get
+IðsÞ¼ 1
+R
+1
+s /C0 1
+s þ R
+L
+0
+B@
+1
+CA þ ið0Þ
+s þ R
+L
+ð3:3Þ
+Lv(t)
+i(t)
+R
++–
+FIGURE 3.1 RL network
+3.2 Some Observations 119
+--- p4 ---
+E1C03 11/03/2010 12:0:1 Page 120
+from which
+iðtÞ¼ 1
+R
+/C16
+1 /C0 e/C0ð R=LÞt
+/C17
+þ ið0Þe/C0ð R=LÞt ð3:4Þ
+The function i(t) is a subset of all possible network variables that we are able to
+find from Eq. (3.4) if we know its initial condition, i(0), and the input, v(t). Thus,
+i(t) is a state variable, and the differential equation (3.1) is a state equation .
+4. We can now solve for all of the other network variables algebraically in terms of
+i(t) and the applied voltage, v(t). For example, the voltage across the resistor is
+vRðtÞ¼ RiðtÞð 3:5Þ
+The voltage across the inductor is
+vLðtÞ¼ vðtÞ/C0 RiðtÞð 3:6Þ1
+The derivative of the current is
+di
+dt ¼ 1
+L ½vðtÞ/C0 RiðtÞ/C138 ð 3:7Þ2
+Thus, knowing the state variable, i(t), and the input, v(t), we can find the value, or
+state, of any network variable at any time, t /C21t0. Hence, the algebraic equations,
+Eqs. (3.5) through (3.7), are output equations.
+5. Since the variables of interest are completely described by Eq. (3.1) and Eqs. (3.5)
+through (3.7), we say that the combined state equation (3.1) and the output
+equations (3.5 through 3.7) form a viable representation of the network, which we
+call a state-space representation .
+Equation (3.1), which describes the dynamics of the network, is not unique.
+This equation could be written in terms of any other network variable. For example,
+substituting i ¼ vR=R into Eq. (3.1) yields
+L
+R
+dvR
+dt þ vR ¼ vðtÞð 3:8Þ
+which can be solved knowing that the initial condition vRð0Þ¼ Rið0Þ and
+knowing v(t). In this case, the state variable is vR(t). Similarly, all other
+network variables can now be written in terms of the state variable, vR(t),
+and the input, v(t). Let us now extend our observations to a second-order
+system, such as that shown in Figure 3.2.
+1. Since the network is of second order, two simultaneous, first-order differential
+equations are needed to solve for two state variables. We select i(t)a n d q(t), the
+charge on the capacitor, as the two state variables.
+2. Writing the loop equation yields
+L di
+dt þ Ri þ 1
+C
+Z
+id t ¼ vðtÞð 3:9Þ
+C
+LR
+v(t)
+i(t)
++–
+FIGURE 3.2 RLC network
+1 Since vLðtÞ¼ vðtÞ/C0 vRðtÞ¼ vðtÞ/C0 RiðtÞ.
+2 Since di
+dt ¼ 1
+L vLðtÞ¼ 1
+L ½vðtÞ/C0 RiðtÞ/C138.
+120 Chapter 3 Modeling in the Time Domain
+--- p5 ---
+E1C03 11/03/2010 12:0:2 Page 121
+Converting to charge, using iðtÞ¼ dq=dt, we get
+L d2q
+dt2 þ R dq
+dt þ 1
+C q ¼ vðtÞð 3:10Þ
+But an nth-order differential equation can be converted to n simultaneous
+first-order differential equations, with each equation of the form
+dxi
+dt ¼ ai1x1 þ ai2x2 þ/C1/C1/C1þainxn þ bi f ðtÞð 3:11Þ
+where each xi is a state variable, and the aij’s andbi are constants for linear, time-
+invariant systems. We say that the right-hand side of Eq. (3.11) is a linear
+combination of the state variables and the input, f(t).
+We can convert Eq. (3.10) into two simultaneous, first-order differential
+equations in terms of i(t)a n d q(t). The first equation can be dq=dt ¼ i.T h e
+second equation can be formed by substituting
+R
+id t ¼ q into Eq. (3.9) and solving
+for di/dt. Summarizing the two resulting equations, we get
+dq
+dt ¼ i ð3:12aÞ
+di
+dt ¼/C0 1
+LC q /C0 R
+L i þ 1
+L vðtÞð 3:12bÞ
+3. These equations are the state equations and can be solved simultaneously for the
+state variables, q(t) and i(t), using the Laplace transform and the methods of
+Chapter 2, if we know the initial conditions for q(t) and i(t) and if we know v(t),
+the input.
+4. From these two state variables, we can solve for all other network variables. For
+example, the voltage across the inductor can be written in terms of the solved state
+variables and the input as
+vLðtÞ¼/C0 1
+C qðtÞ/C0 RiðtÞþ vðtÞð 3:13Þ3
+Equation (3.13) is an output equation; we say that vL(t)i sa linear combination of
+the state variables, q(t)a n d i(t), and the input, v(t).
+5. The combined state equations (3.12) and the output equation (3.13) form a viable
+representation of the network, which we call a state-space representation .
+Another choice of two state variables can be made, for example, vR(t)a n d
+vC(t), the resistor and capacitor voltage, respectively. The resulting set of simul-
+taneous, first-order differential equations follows:
+dvR
+dt ¼/C0 R
+L vR /C0 R
+L vC þ R
+L vðtÞð 3:14aÞ4
+dvC
+dt ¼ 1
+RC vR ð3:14bÞ
+3 Since vLðtÞ¼ Lðdi=dtÞ¼/C0 ð 1=CÞq /C0 Ri þ vðtÞ, where di/dt can be found from Eq. (3.9), and R id t ¼ q.
+4 Since vRðtÞ¼ iðtÞR, and vC ðtÞ¼ð 1=CÞ R id t, differentiating vR(t) yields dvR=dt ¼ Rðdi=dtÞ¼ð R=LÞvL ¼
+ðR=LÞ½vðtÞ/C0 vR /C0 vC /C138, and differentiating vC (t) yields dvC =dt ¼ð 1=CÞi ¼ð 1=RCÞvR.
+3.2 Some Observations 121
+--- p6 ---
+E1C03 11/03/2010 12:0:2 Page 122
+Again, these differential equations can be solved for the state variables if we know
+the initial conditions along with v(t). Further, all other network variables can be
+found as a linear combination of these state variables.
+Is there a restriction on the choice of state variables? Yes! T ypically, the
+minimum number of state variables re quired to describe a system equals the
+order of the differential equation. Thus, a second-order system requires a
+minimum of two state variables to describe it. We can define more state variables
+than the minimal set; however, within thi s minimal set the state variables must be
+linearly independent. For example, if vR(t)i sc h o s e na sas t a t ev a r i a b l e ,t h e ni(t)
+cannot be chosen, because vR(t) can be written as a linear combination of i(t),
+namely vRðtÞ¼ RiðtÞ. Under these circumstances we say that the state variables
+are linearly dependent . State variables must be linearly independent ;t h a ti s ,n o
+state variable can be written as a linear combination of the other state variables,
+or else we would not have enough information to solve for all other system
+variables, and we could even have trouble writing the simultaneous equations
+themselves.
+The state and output equations can be written in vector-matrix form if the
+system is linear. Thus, Eq. (3.12), the state equations, can be written as
+_x ¼ Ax þ Bu ð3:15Þ
+where
+_x ¼ dq=dt
+di=dt
+/C20/C21
+; A ¼ 01
+/C0 1=LC /C0 R=L
+/C20/C21
+x ¼ q
+i
+/C20/C21
+; B ¼ 0
+1=L
+/C20/C21
+; u ¼ vðtÞ
+Equation (3.13), the output equation, can be written as
+y ¼ Cx þ Du ð3:16Þ
+where
+y ¼ vLðtÞ; C ¼½ /C0 1=C /C0 R /C138; x ¼ q
+i
+/C20/C21
+; D ¼ 1; u ¼ vðtÞ
+We call the combination of Eqs. (3.15) and (3.16) a state-space representation of the
+network of Figure 3.2. A state-space representation, therefore, consists of (1) the
+simultaneous, first-order differential equations from which the state variables can be
+solved and (2) the algebraic output equation from which all other system variables
+can be found. A state-space representation is not unique, since a different choice of
+state variables leads to a different representation of the same system.
+In this section, we used two electrical networks to demonstrate some principles
+that are the foundation of the state-space representation. The representations
+developed in this section were for single-input, single-output systems, where y,D,
+and u in Eqs. (3.15) and (3.16) are scalar quantities. In general, systems have multiple
+inputs and multiple outputs. For these cases,y and u become vector quantities, and D
+becomes a matrix. In Section 3.3 we will generalize the representation for multiple-
+input, multiple-output systems and summarize the concept of the state-space
+representation.
+122 Chapter 3 Modeling in the Time Domain
+--- p7 ---
+E1C03 11/03/2010 12:0:3 Page 123
+3.3 The General State-Space
+Representation
+Now that we have represented a physical network in state space and have a good
+idea of the terminology and the concept, let us summarize and generalize the
+representation for linear differential equations. First, we formalize some of the
+definitions that we came across in the last section.
+Linear combination . A linear combination of n variables, xi, for i ¼ 1t o n,i s
+given by the following sum, S:
+S ¼ Knxn þ Kn/C0 1xn/C0 1 þ/C1/C1/C1þK1x1 ð3:17Þ
+where each Ki is a constant.
+Linear independence . A set of variables is said to be linearly independent if
+none of the variables can be written as a linear combination of the others. For
+example, given x1, x2, and x3,i f x2 ¼ 5x1 þ 6x3, then the variables are not linearly
+independent, since one of them can be written as a linear combination of the other
+two. Now, what must be true so that one variable cannot be written as a linear
+combination of the other variables? Consider the example K2x2 ¼ K1x1 þ K3x3.I f
+no xi ¼ 0, then any xi can be written as a linear combination of other variables, unless
+all Ki ¼ 0. Formally, then, variables xi, for i ¼ 1t o n, are said to be linearly
+independent if their linear combination, S, equals zero only if every Ki ¼ 0a n d
+no x i ¼ 0 for all t /C210.
+System variable. Any variable that responds to an input or initial conditions in a
+system.
+State variables. The smallest set of linearly independent system variables such
+that the values of the members of the set at time t0 along with known forcing
+functions completely determine the value of all system variables for all t /C21t0.
+State vector . A vector whose elements are the state variables.
+State space .T h e n-dimensional space whose axes are the state
+variables. This is a new term and is illustrated in Figure 3.3, where the
+state variables are assumed to be a resistor voltage, vR,a n dac a p a c i t o r
+voltage, vC. These variables form the axes of the state space .A
+trajectory can be thought of as being mapped out by the state vector,
+x(t), for a range of t. Also shown is the state vector at the particular
+time t ¼ 4.
+State equations . A set of n simultaneous, first-order differential
+equations with n variables, where the n variables to be solved are the
+state variables.
+Output equation . The algebraic equation that expresses the out-
+put variables of a system as linear combinations of the state variables
+and the inputs.
+Now that the definitions have been formally stated, we define the
+state-space representation of a system. A system is represented in state
+space by the following equations:
+_x ¼ Ax þ Bu ð3:18Þ
+y ¼ Cx þ Du ð3:19Þ
+vC
+vR
+State space
+State vector, x(t)
+State vector trajectory
+State vector, x(4)
+FIGURE 3.3 Graphic representation of state
+space and a state vector
+3.3 The General State-Space Representation 123
+--- p8 ---
+E1C03 11/03/2010 12:0:4 Page 124
+for t /C21t0 and initial conditions, x(t0), where
+x ¼ state vector
+x_ ¼ derivative of the state vector with respect to time
+y ¼ output vector
+u ¼ input or control vector
+A ¼ system matrix
+B ¼ input matrix
+C ¼ output matrix
+D ¼ feedforward matrix
+Equation (3.18) is called the state equation, and the vector x, the state vector, contains
+the state variables. Equation (3.18) can be solved for the state variables, which we
+demonstrate in Chapter 4. Equation (3.19) is called the output equation . This
+equation is used to calculate any other system variables. This representation of a
+system provides complete knowledge of all variables of the system at any t /C21t0.
+As an example, for a linear, time-invariant, second-order system with a single
+input v(t), the state equations could take on the following form:
+dx1
+dt ¼ a11x1 þ a12x2 þ b1vðtÞð 3:20aÞ
+dx2
+dt ¼ a21x1 þ a22x2 þ b2vðtÞð 3:20bÞ
+where x1 and x2 are the state variables. If there is a single output, the output equation
+could take on the following form:
+y ¼ c1x1 þ c2x2 þ d1vðtÞð 3:21Þ
+The choice of state variables for a given system is not unique. The requirement in
+choosing the state variables is that they be linearly independent and that a minimum
+number of them be chosen.
+3.4 Applying the State-Space Representation
+In this section, we apply the state-space formulation to the representation of more
+complicated physical systems. The first step in representing a system is to select the
+state vector, which must be chosen according to the following considerations:
+1. A minimum number of state variables must be selected as components of the state
+vector. This minimum number of state variables is sufficient to describe com-
+pletely the state of the system.
+2. The components of the state vector (that is, this minimum number of state
+variables) must be linearly independent.
+Let us review and clarify these statements.
+Linearly Independent State Variables
+The components of the state vector must be linearly independent. For example,
+following the definition of linear independence in Section 3.3, if x1, x2,a n d x3 are
+chosen as state variables, but x3 ¼ 5x1 þ 4x2, then x3 is not linearly independent of x1
+124 Chapter 3 Modeling in the Time Domain
+--- p9 ---
+E1C03 11/03/2010 12:0:4 Page 125
+and x2, since knowledge of the values of x1 and x2 will yield the value of x3. V ariables
+and their successive derivatives are linearly independent. For example, the voltage
+across an inductor, vL, is linearly independent of the current through the inductor, iL,
+since vL ¼ LdiL=dt. Thus, vL cannot be evaluated as a linear combination of the
+current, iL.
+Minimum Number of State Variables
+How do we know the minimum number of state variables to select? T ypically, the
+minimum number required equals the order of the differential equation describing
+the system. For example, if a third-order differential equation describes the system,
+then three simultaneous, first-order differential equations are required along with
+three state variables. From the perspective of the transfer function, the order of the
+differential equation is the order of the denominator of the transfer function after
+canceling common factors in the numerator and denominator.
+In most cases, another way to determine the number of state variables is to
+count the number of independent energy-storage elements in the system. 5 The
+number of these energy-storage elements equals the order of the differential
+equation and the number of state variables. In Figure 3.2 there are two energy-
+storage elements, the capacitor and the inductor. Hence, two state variables and two
+state equations are required for the system.
+If too few state variables are selected, it may be impossible to write particular
+output equations, since some system variables cannot be written as a linear
+combination of the reduced number of state variables. In many cases, it may be
+impossible even to complete the writing of the state equations, since the derivatives
+of the state variables cannot be expressed as linear combinations of the reduced
+number of state variables.
+If you select the minimum number of state variables but they are not linearly
+independent, at best you may not be able to solve for all other system variables. At
+worst you may not be able to complete the writing of the state equations.
+Often the state vector includes more than the minimum number of state
+variables required. T wo possible cases exist. Often state variables are chosen to be
+physical variables of a system, such as position and velocity in a mechanical system.
+Cases arise where these variables, although linearly independent, are alsodecoupled.
+That is, some linearly independent variables are not required in order to solve for
+any of the other linearly independent variables or any other dependent system
+variable. Consider the case of a mass and viscous damper whose differential
+equation is Md v=dt þ Dv ¼ f ðtÞ, where v is the velocity of the mass. Since this is
+a first-order equation, one state equation is all that is required to define this system
+in state space with velocity as the state variable. Also, since there is only one
+energy-storage element, mass, only one state variable is required to repre-
+sent this system in state space. However, the mass also has an associated
+position, which is linearly independent of velocity. If we want to include
+position in the state vector along with velocity, then we add position as a state
+variable that is linearly independent of the other state variable, velocity .
+Figure 3.4 illustrates what is happening. The first block is the transfer
+F(s) V(s) X(s)1
+M
+D
+M
+s +
+1
+s
+FIGURE 3.4 Block diagram of a mass
+and damper
+5 Sometimes it is not apparent in a schematic how many independent energy-storage elements there are. It
+is possible that more than the minimum number of energy-storage elements could be selected, leading to a
+state vector whose components number more than the minimum required and are not linearly indepen-
+dent. Selecting additional dependent energy-storage elements results in a system matrix of higher order
+and more complexity than required for the solution of the state equations.
+3.4 Applying the State-Space Representation 125
+--- p10 ---
+E1C03 11/03/2010 12:0:5 Page 126
+function equivalent to Md vðtÞ=dt þ DvðtÞ¼ f ðtÞ. The second block shows that we
+integrate the output velocity to yield output displacement (see T able 2.2, Item 10).
+Thus, if we want displacement as an output, the denominator, or characteristic
+equation, has increased in order to 2, the product of the two transfer functions. Many
+times, the writing of the state equations is simplified by including additional state
+variables.
+Another case that increases the size of the state vector arises when the added
+variable is not linearly independent of the other members of the state vector. This
+usually occurs when a variable is selected as a state variable but its dependence on
+the other state variables is not immediately apparent. For example, energy-storage
+elements may be used to select the state variables, and the dependence of the
+variable associated with one energy-storage element on the variables of other
+energy-storage elements may not be recognized. Thus, the dimension of the system
+matrix is increased unnecessarily, and the solution for the state vector, which we
+cover in Chapter 4, is more difficult. Also, adding dependent state variables affects
+the designer’s ability to use state-space methods for design. 6
+We saw in Section 3.2 that the state-space representation is not unique. The
+following example demonstrates one technique for selecting state variables and
+representing a system in state space. Our approach is to write the simple derivative
+equation for each energy-storage element and solve for each derivative term as a
+linear combination of any of the system variables and the input that are present in
+the equation. Next we select each differentiated variable as a state variable. Then we
+express all other system variables in the equations in terms of the state variables and
+the input. Finally, we write the output variables as linear combinations of the state
+variables and the input.
+Example 3.1
+Representing an Electrical Network
+PROBLEM: Given the electrical network of Figure 3.5, find a state-space repre-
+sentation if the output is the current through the resistor.
+SOLUTION: The following steps will yield a viable representation of the network in
+state space.
+Step 1 Label all of the branch currents in the network. These includeiL,i R, and iC,
+as shown in Figure 3.5.
+FIGURE 3.5 Electrical
+network for representation in
+state space
+Node 1
+C
+L
+R
+iC(t)iR(t)
+iL
+v(t)
+(t)
++–
+6 See Chapter 12 for state-space design techniques.
+126 Chapter 3 Modeling in the Time Domain
+--- p11 ---
+E1C03 11/03/2010 12:0:6 Page 127
+Step 2 Select the state variables by writing the derivative equation for all energy-
+storage elements, that is, the inductor and the capacitor. Thus,
+C dvC
+dt ¼ iC ð3:22Þ
+L diL
+dt ¼ vL ð3:23Þ
+From Eqs. (3.22) and (3.23), choose the state variables as the quantities that
+are differentiated, namely vC and iL. Using Eq. (3.20) as a guide, we see that the
+state-space representation is complete if the right-hand sides of Eqs. (3.22) and
+(3.23) can be written as linear combinations of the state variables and the input.
+Since iC and vL are not state variables, our next step is to express iC and vL as
+linear combinations of the state variables, vC and iL, and the input, v(t).
+Step 3 Apply network theory, such as Kirchhoff’s voltage and current laws, to
+obtain iC and vL in terms of the state variables, vC and iL. At Node 1,
+iC ¼/C0 iR þ iL
+¼/C0 1
+R vC þ iL
+ð3:24Þ
+which yields iC in terms of the state variables, vC and iL.
+Around the outer loop,
+vL ¼/C0 vC þ vðtÞð 3:25Þ
+which yields vL in terms of the state variable, vC, and the source, v(t).
+Step 4 Substitute the results of Eqs. (3.24) and (3.25) into Eqs. (3.22) and (3.23) to
+obtain the following state equations:
+C dvC
+dt ¼/C0 1
+R vC þ iL ð3:26aÞ
+L diL
+dt ¼/C0 vC þ vðtÞ ð3:26bÞ
+or
+dvC
+dt ¼/C0 1
+RC vC þ 1
+C iL ð3:27aÞ
+diL
+dt ¼/C0 1
+L vC þ 1
+L vðtÞ ð3:27bÞ
+Step 5 Find the output equation. Since the output is iR(t),
+iR ¼ 1
+R vC ð3:28Þ
+The final result for the state-space representation is found by representing
+Eqs. (3.27) and (3.28) in vector-matrix form as follows:
+_vC
+_iL
+"#
+¼ /C0 1=ðRCÞ 1=C
+/C0 1=L 0
+"#
+vC
+iL
+"#
+þ 0
+1=L
+"#
+vðtÞð 3:29aÞ
+iR ¼½ 1=R 0 /C138
+vC
+iL
+"#
+ð3:29bÞ
+where the dot indicates differentiation with respect to time.
+3.4 Applying the State-Space Representation 127
+--- p12 ---
+E1C03 11/03/2010 12:0:6 Page 128
+In order to clarify the representation of physical systems in state space, we will
+look at two more examples. The first is an electrical network with a dependent
+source. Although we will follow the same procedure as in the previous problem, this
+problem will yield increased complexity in applying network analysis to find the
+state equations. For the second example, we find the state-space representation of a
+mechanical system.
+Example 3.2
+Representing an Electrical Network with a Dependent Source
+PROBLEM: Find the state and output equations for the electrical network shown in
+Figure 3.6 if the output vector is y ¼½ vR2 iR2 /C138T, where T means transpose. 7
+SOLUTION: Immediately notice that this network has a voltage-dependent current
+source.
+Step 1 Label all of the branch currents on the network, as shown in Figure 3.6.
+Step 2 Select the state variables by listing the voltage-current relationships for all
+of the energy-storage elements:
+L diL
+dt ¼ vL ð3:30aÞ
+C dvC
+dt ¼ iC ð3:30bÞ
+From Eqs. (3.30) select the state variables to be the differentiated variables. Thus,
+the state variables, x1 and x2, are
+x1 ¼ iL; x2 ¼ vC ð3:31Þ
+Step 3 Remembering that the form of the state equation is
+_x ¼ Ax þ Bu ð3:32Þ
+we see that the remaining task is to transform the right-hand side of Eq. (3.30)
+into linear combinations of the state variables and input source current. Using
+Kirchhoff’s voltage and current laws, we find vL and iC in terms of the state
+variables and the input current source.
+FIGURE 3.6 Electrical
+network for Example 3.2
+C
+R1
+iR1
+(t)
+L
+Node 1 Node 2+–
+i(t)
+iL(t)
+iC(t)
+iR2
+(t)
+R2 4vL(t)
+7 See Appendix G for a discussion of the transpose. Appendix G is located at www.wiley .com/college/nise.
+128 Chapter 3 Modeling in the Time Domain
+--- p13 ---
+E1C03 11/03/2010 12:0:6 Page 129
+Around the mesh containing L and C,
+vL ¼ vC þ vR2 ¼ vC þ iR2 R2 ð3:33Þ
+B u ta tN o d e2 ,iR2 ¼ iC þ 4vL. Substituting this relationship foriR2 into Eq. (3.33) yields
+vL ¼ vC þð iC þ 4vLÞR2 ð3:34Þ
+Solving for vL, we get
+vL ¼ 1
+1 /C0 4R2
+ðvC þ iCR2Þð 3:35Þ
+Notice that since vC is a state variable, we only need to find iC in terms of the state
+variables. We will then have obtained vL in terms of the state variables.
+Thus, at Node 1 we can write the sum of the currents as
+iC ¼ iðtÞ/C0 iR1 /C0 iL
+¼ iðtÞ/C0 vR1
+R1
+/C0 iL
+¼ iðtÞ/C0 vL
+R1
+/C0 iL ð3:36Þ
+where vR1 ¼ vL. Equations (3.35) and (3.36) are two equations relating vL and iC in
+terms of the state variables iL and vC. Rewriting Eqs. (3.35) and (3.36), we obtain
+two simultaneous equations yielding vL and iC as linear combinations of the state
+variables iL and vC:
+ð1 /C0 4R2ÞvL /C0 R2iC ¼ vC ð3:37aÞ
+/C0 1
+R1
+vL /C0 iC ¼ iL /C0 iðtÞð 3:37bÞ
+Solving Eq. (3.37) simultaneously for vL and iC yields
+vL ¼ 1
+D ½R2iL /C0 vC /C0 R2iðtÞ/C138 ð 3:38Þ
+and
+iC ¼ 1
+D ð1 /C0 4R2ÞiL þ 1
+R1
+vC /C0ð 1 /C0 4R2ÞiðtÞ
+/C20/C21
+ð3:39Þ
+where
+D ¼/C0 ð 1 /C0 4R2Þþ R2
+R1
+/C20/C21
+ð3:40Þ
+Substituting Eqs. (3.38) and (3.39) into (3.30), simplifying, and writing the result in
+vector-matrix form renders the following state equation:
+_iL
+_vC
+/C20/C21
+¼ R2=ðLDÞ/C0 1=ðLDÞ
+ð1 /C0 4R2Þ=ðCDÞ 1=ðR1CDÞ
+/C20/C21 iL
+vC
+/C20/C21
+þ /C0 R2=ðLDÞ
+/C0ð 1 /C0 4R2Þ=ðCDÞ
+/C20/C21
+iðtÞ ð3:41Þ
+3.4 Applying the State-Space Representation 129
+--- p14 ---
+E1C03 11/03/2010 12:0:7 Page 130
+Step 4 Derive the output equation. Since the specified output variables are vR2
+and iR2 , we note that around the mesh containing C, L,a n d R2,
+vR2 ¼/C0 vC þ vL ð3:42aÞ
+iR2 ¼ iC þ 4vL ð3:42bÞ
+Substituting Eqs. (3.38) and (3.39) into Eq. (3.42), vR2 and iR2 are obtained as linear
+combinations of the state variables, iL and vC. In vector-matrix form, the output
+equation is
+vR2
+iR2
+/C20/C21
+¼ R2=D /C0ð 1 þ 1=DÞ
+1=D ð1 /C0 4R1Þ=ðDR1Þ
+/C20/C21 iL
+vC
+/C20/C21
+þ /C0 R2=D
+/C0 1=D
+/C20/C21
+iðtÞð 3:43Þ
+In the next example, we find the state-space representation for a mechanical
+system. It is more convenient when working with mechanical systems to obtain the
+state equations directly from the equations of motion rather than from the energy-
+storage elements. For example, consider an energy-storage element such as a spring,
+where F ¼ Kx. This relationship does not contain the derivative of a physical
+variable as in the case of electrical networks, where i ¼ Cd v=dt for capacitors,
+and v ¼ Ld i=dt for inductors. Thus, in mechanical systems we change our selection
+of state variables to be the position and velocity of each point of linearly indepen-
+dent motion. In the example, we will see that although there are three energy-
+storage elements, there will be four state variables; an additional linearly indepen-
+dent state variable is included for the convenience of writing the state equations. It is
+left to the student to show that this system yields a fourth-order transfer function if
+we relate the displacement of either mass to the applied force, and a third-order
+transfer function if we relate the velocity of either mass to the applied force.
+Example 3.3
+Representing a Translational Mechanical System
+PROBLEM: Find the state equations for the translational mechanical system shown
+in Figure 3.7.
+SOLUTION: First write the differential equations for the network in Figure 3.7,
+using the methods of Chapter 2 to find the Laplace-transformed equations of
+motion. Next take the inverse Laplace transform of these equations, assuming zero
+FIGURE 3.7 T ranslational
+mechanical system
+D K
+f(t)
+Frictionless
+M1 M2
+x1 x2
+130 Chapter 3 Modeling in the Time Domain
+--- p15 ---
+E1C03 11/03/2010 12:0:7 Page 131
+initial conditions, and obtain
+M1
+d2x1
+dt2 þ D dx1
+dt þ Kx1 /C0 Kx2 ¼ 0 ð3:44Þ
+/C0 Kx1 þ M2
+d2x2
+dt2 þ Kx2 ¼ f ðtÞð 3:45Þ
+Now let d2x1=dt2 ¼ dv1=dt, and d2x2=dt2 ¼ dv2=dt, and then select x1, v1, x2, and
+v2 as state variables. Next form two of the state equations by solving Eq. (3.44) for
+dv1/dt and Eq. (3.45) for dv2 /dt. Finally, add dx1=dt ¼ v1 and dx2=dt ¼ v2 to
+complete the set of state equations. Hence,
+dx1
+dt ¼þ v1 ð3:46aÞ
+dv1
+dt ¼/C0 K
+M1
+x1 /C0 D
+M1
+v1 þ K
+M1
+x2 ð3:46bÞ
+dx2
+dt ¼þ v2 ð3:46cÞ
+dv2
+dt ¼þ K
+M2
+x1 /C0 K
+M2
+x2 þ 1
+M2
+f ðtÞ ð3:46dÞ
+In vector-matrix form,
+_x1
+_v1
+_x2
+_v2
+2
+66664
+3
+77775
+¼
+010 0
+/C0 K=M1 /C0 D=M1 K=M1 0
+000 1
+K=M2 0 /C0 K=M2 0
+2
+66664
+3
+77775
+x1
+v1
+x2
+v2
+2
+66664
+3
+77775
+þ
+0
+0
+0
+1=M2
+2
+66664
+3
+77775
+f ðtÞð 3:47Þ
+where the dot indicates differentiation with respect to time. What is the output
+equation if the output is x(t)?
+Skill-Assessment Exercise 3.1
+PROBLEM: Find the state-space representation of the electrical network shown in
+Figure 3.8. The output is vo(t).
+vi(t) vo(t)+
++
+– –
+L C2
+C1 R
+FIGURE 3.8 Electric circuit
+for Skill-Assessment
+Exercise 3.1
+3.4 Applying the State-Space Representation 131
+--- p16 ---
+E1C03 11/03/2010 12:0:8 Page 132
+ANSWER:
+_x ¼
+1=C1 1=C1 /C0 1=C1
+/C0 1=L 00
+1=C2 0 /C0 1=C2
+2
+664
+3
+775x þ
+0
+1
+0
+2
+664
+3
+775viðtÞ
+y ¼½ 001 /C138x
+The complete solution is at www.wiley .com/college/nise.
+Skill-Assessment Exercise 3.2
+PROBLEM: Represent the translational mechanical system shown in Figure 3.9 in
+state space, where x3(t) is the output.
+ANSWER:
+_z ¼
+010000
+/C0 1 /C0 10100
+000100
+01 /C0 1 /C0 110
+000001
+0010 /C0 1 /C0 1
+2
+6666666664
+3
+7777777775
+z þ
+0
+1
+0
+0
+0
+0
+2
+6666666664
+3
+7777777775
+f ðtÞ
+y ¼½ 000 0 1 0 /C138z
+where
+z ¼½ x1 _x1 x2 _x2 x3 _x3 /C138T
+The complete solution is at www.wiley .com/college/nise.
+3.5 Converting a Transfer Function to State Space
+In the last section, we applied the state-space representation to electrical and
+mechanical systems. We learn how to convert a transfer function representation to
+a state-space representation in this section. One advantage of the state-space
+f(t)
+1 kg
+1 N/m 1 N-s/m 1 N/m 1 N-s/m
+1 kg 1 kg
+x1(t) x2(t) x3(t)
+FIGURE 3.9 T ranslational mechanical system for Skill-Assessment Exercise 3.2
+132 Chapter 3 Modeling in the Time Domain
+--- p17 ---
+E1C03 11/03/2010 12:0:8 Page 133
+representation is that it can be used for the simulation of physical systems on the digital
+computer. Thus, if we want to simulate a system that is represented by a transfer
+function, we must first convert the transfer function representation to state space.
+At first we select a set of state variables, called phase variables , where each
+subsequent state variable is defined to be the derivative of the previous state
+variable. In Chapter 5 we show how to make other choices for the state variables.
+Let us begin by showing how to represent a general, nth-order, linear differ-
+ential equation with constant coefficients in state space in the phase-variable form.
+We will then show how to apply this representation to transfer functions.
+Consider the differential equation
+dny
+dtn þ an/C0 1
+dn/C0 1y
+dtn/C0 1 þ/C1/C1/C1þa1
+dy
+dt þ a0y ¼ b0u ð3:48Þ
+A convenient way to choose state variables is to choose the output, y(t), and its
+(n /C0 1) derivatives as the state variables. This choice is called the phase-variable
+choice. Choosing the state variables, xi, we get
+x1 ¼ y ð3:49aÞ
+x2 ¼ dy
+dt ð3:49bÞ
+x3 ¼ d2y
+dt2 ð3:49cÞ
+...
+xn ¼ dn/C0 1y
+dtn/C0 1
+ð3:49dÞ
+and differentiating both sides yields
+_x1 ¼ dy
+dt ð3:50aÞ
+_x2 ¼ d2y
+dt2 ð3:50bÞ
+_x3 ¼ d3y
+dt3 ð3:50cÞ
+..
+.
+_xn ¼ dny
+dtn
+ð3:50dÞ
+where the dot above the x signifies differentiation with respect to time.
+Substituting the definitions of Eq. (3.49) into Eq. (3.50), the state equations are
+evaluated as
+_x1 ¼ x2 ð3:51aÞ
+_x2 ¼ x3 ð3:51bÞ
+..
+.
+_xn/C0 1 ¼ xn
+ð3:51cÞ
+_xn ¼/C0 a0x1 /C0 a1x2 /C1/C1/C1/C0an/C0 1xn þ b0u ð3:51dÞ
+3.5 Converting a T ransfer Function to State Space 133
+--- p18 ---
+E1C03 11/03/2010 12:0:8 Page 134
+where Eq. (3.51d) was obtained from Eq. (3.48) by solving for dny/dtn and using
+Eq. (3.49). In vector-matrix form, Eq. (3.51) become
+_x1
+_x2
+_x3
+..
+.
+_xn/C0 1
+_xn
+2
+666666664
+3
+777777775
+¼
+010000 /C1/C1/C1 0
+001000 /C1/C1/C1 0
+000100 /C1/C1/C1 0
+..
+.
+000000 /C1/C1/C1 1
+/C0 a0 /C0 a1 /C0 a2 /C0 a3 /C0 a4 /C0 a5 /C1/C1/C1 /C0an/C0 1
+2
+666666664
+3
+777777775
+x1
+x2
+x3
+..
+.
+xn/C0 1
+xn
+2
+666666664
+3
+777777775
+þ
+0
+0
+0
+..
+.
+0
+b0
+2
+666666664
+3
+777777775
+u
+ð3:52Þ
+Equation (3.52) is the phase-variable form of the state equations. This form is easily
+recognized by the unique pattern of 1’s and 0’s and the negative of the coefficients
+of the differential equation written in reverse order in the last row of the system
+matrix.
+Finally, since the solution to the differential equation is y(t), or x1, the output
+equation is
+y ¼ 100 /C1/C1/C10½/C138
+x1
+x2
+x3
+...
+xn/C0 1
+xn
+2
+66666664
+3
+77777775
+ð3:53Þ
+In summary, then, to convert a transfer function into state equations in phase-
+variable form, we first convert the transfer function to a differential equation by
+cross-multiplying and taking the inverse Laplace transform, assuming zero initial
+conditions. Then we represent the differential equation in state space in phase-
+variable form. An example illustrates the process.
+Example 3.4
+Converting a Transfer Function with Constant Term in Numerator
+PROBLEM: Find the state-space representation in phase-variable form for the
+transfer function shown in Figure 3.10( a).
+SOLUTION:
+Step 1 Find the associated differential equation. Since
+CðsÞ
+RðsÞ ¼ 24
+ðs3 þ 9s2 þ 26s þ 24Þ ð3:54Þ
+cross-multiplying yields
+ðs3 þ 9s2 þ 26s þ 24ÞCðsÞ¼ 24RðsÞð 3:55Þ
+The corresponding differential equation is found by taking the inverse Laplace
+transform, assuming zero initial conditions:
+€c_þ 9 €c þ 26_c þ 24c ¼ 24r ð3:56Þ
+134 Chapter 3 Modeling in the Time Domain
+--- p19 ---
+E1C03 11/03/2010 12:0:9 Page 135
+Step 2 Select the state variables.
+Choosing the state variables as successive derivatives, we get
+x1 ¼ c ð3:57aÞ
+x2 ¼ _c ð3:57bÞ
+x3 ¼ €c ð3:57cÞ
+Differentiating both sides and making use of Eq. (3.57) to find _x1 and _x2, and Eq.
+(3.56) to find ~c ¼ _x3, we obtain the state equations. Since the output is c ¼ x1, the
+combined state and output equations are
+_x1 ¼ x2 ð3:58aÞ
+_x2 ¼ x3 ð3:58bÞ
+_x3 ¼/C0 24x1 /C0 26x2 /C0 9x3 þ 24r ð3:58cÞ
+y ¼ c ¼ x1 ð3:58dÞ
+In vector-matrix form,
+_x1
+_x2
+_x3
+2
+4
+3
+5 ¼
+01 0
+00 1
+/C0 24 /C0 26 /C0 9
+2
+4
+3
+5
+x1
+x2
+x3
+2
+4
+3
+5 þ
+0
+0
+24
+2
+4
+3
+5r ð3:59aÞ
+y ¼½ 100 /C138
+x1
+x2
+x3
+2
+4
+3
+5 ð3:59bÞ
+Notice that the third row of the system matrix has the same coefficients as the
+denominator of the transfer function but negative and in reverse order.
+At this point, we can create an equivalent block diagram of the system of Figure
+3.10(a) to help visualize the state variables. We draw three integral blocks as shown in
+Figure 3.10(b) and label each output as one of the state variables,xi(t), as shown. Since
+the input to each integrator isxi(t) ,u s eE q s .( 3 . 5 8 a ) ,( 3 . 5 8 b ) ,a n d( 3 . 5 8 c )t od e t e r m i n e
+R(s) C(s)24
+s3 + 9s2 + 26s + 24
+(a)
+24
++r(t) x3(t) x3(t) x2(t) x1(t) y(t)
+(b)
+9
+26
+24
+–––
+FIGURE 3.10 a. T ransfer function;b. equivalent block diagram showing phase variables.
+Note: yðtÞ¼ cðtÞ.
+3.5 Converting a T ransfer Function to State Space 135
+--- p20 ---
+E1C03 11/03/2010 12:0:9 Page 136
+the combination of input signals to each integrator. Form and label each input. Finally,
+use Eq. (3.58d) to form and label the output,yðtÞ¼ cðtÞ. The final result of Figure 3.10
+(b) is a system equivalent to Figure 3.10(a) that explicitly shows the state variables and
+gives a vivid picture of the state-space representation.
+Students who are using MATLAB should now run ch3p1 through ch3p4
+in Appendix B. You will learn how to represent the system matrix
+A, the input matrix B, and the output matrix C using MATLAB. You
+will learn how to convert a transfer function to the state-space
+representation in phase-variable form. Finally, Example 3.4
+will be solved using MATLAB.
+The transfer function of Example 3.4 has a constant term in the numerator. If a
+transfer function has a polynomial in s in the numerator that is of order less than the
+polynomial in the denominator, as shown in Figure 3.11( a), the numerator and
+denominator can be handled separately . First separate the transfer function into two
+cascaded transfer functions, as shown in Figure 3.11( b); the first is the denominator,
+and the second is just the numerator. The first transfer function with just the
+denominator is converted to the phase-variable representation in state space as
+demonstrated in the last example. Hence, phase variable x1 is the output, and the
+rest of the phase variables are the internal variables of the first block, as shown in
+Figure 3.11( b). The second transfer function with just the numerator yields
+YðsÞ¼ CðsÞ¼ð b2s2 þ b1s þ b0ÞX1ðsÞð 3:60Þ
+where, after taking the inverse Laplace transform with zero initial conditions,
+yðtÞ¼ b2
+d2x1
+dt2 þ b1
+dx1
+dt þ b0x1 ð3:61Þ
+But the derivative terms are the definitions of the phase variables obtained in the
+first block. Thus, writing the terms in reverse order to conform to an output equation,
+yðtÞ¼ b0x1 þ b1x2 þ b2x3 ð3:62Þ
+Hence, the second block simply forms a specified linear combination of the state
+variables developed in the first block.
+From another perspective, the denominator of the transfer function yields the
+state equations, while the numerator yields the output equation. The next example
+demonstrates the process.
+FIGURE 3.11 Decomposing a
+transfer function
+R(s) X1(s)1
+a3s3 + a2s2 + a1s + a0
+b2s2 + b1s + b0
+b2s2 + b1s + b0
+a3s3 + a2s2 + a1s + a0 
+(a)
+(b)
+Internal variables:
+X2(s), X3(s)
+C(s)
+R(s) C(s)
+136 Chapter 3 Modeling in the Time Domain
+--- p21 ---
+E1C03 11/03/2010 12:0:9 Page 137
+Example 3.5
+Converting a Transfer Function with Polynomial in Numerator
+PROBLEM: Find the state-space representation of the transfer function shown in
+Figure 3.12( a).
+SOLUTION: This problem differs from Example 3.4 since the numerator has a
+polynomial in s instead of just a constant term.
+Step 1 Separate the system into two cascaded blocks, as shown in Figure 3.12(b). The
+first block contains the denominator and the second block contains the
+numerator.
+Step 2 Find the state equations for the block containing the denominator. We
+notice that the first block’s numerator is 1/24 that of Example 3.4. Thus,
+the state equations are the same except that this system’s input matrix is
+1/24 that of Example 3.4. Hence, the state equation is
+_x1
+_x2
+_x3
+2
+4
+3
+5 ¼
+01 0
+00 1
+/C0 24 /C0 26 /C0 9
+2
+4
+3
+5
+x1
+x2
+x3
+2
+4
+3
+5 þ
+0
+0
+1
+2
+4
+3
+5r ð3:63Þ
+R(s) X1(s)
+s2 + 7s + 21
+s3 + 9s2 + 26s + 24
+(b)
+Internal variables:
+X2(s),  X3(s)
+C(s)
+s2 + 7s + 2
+s3 + 9s2 + 26s + 24
+(a)
+R(s) C(s)
+1
+9
+26
+24
++r(t)
+(c)
+x3(t)  x3(t) x2(t) x1(t)
+y(t)
+1
+7
+2
++
++
++
+–––
+FIGURE 3.12 a. T ransfer
+function; b. decomposed trans-
+fer function; c. equivalent block
+diagram Note: yðtÞ¼ cðtÞ.
+3.5 Converting a T ransfer Function to State Space 137
+--- p22 ---
+E1C03 11/03/2010 12:0:9 Page 138
+Step 3 Introduce the effect of the block with the numerator. The second block of
+Figure 3.12( b), where b2 ¼ 1; b1 ¼ 7, and b0 ¼ 2, states that
+CðsÞ¼ð b2s2 þ b1s þ b0ÞX1ðsÞ¼ð s2 þ 7s þ 2ÞX1ðsÞð 3:64Þ
+T aking the inverse Laplace transform with zero initial conditions, we get
+c ¼ €x1 þ 7 _x1 þ 2x1 ð3:65Þ
+But
+x1 ¼ x1
+_x1 ¼ x2
+€x1 ¼ x3
+Hence,
+y ¼ cðtÞ¼ b2x3 þ b1x2 þ b0x1 ¼ x3 þ x2 þ 2x1 ð3:66Þ
+Thus, the last box of Figure 3.11( b) ‘‘collects’’ the states and generates the output
+equation. From Eq. (3.66),
+y ¼ b0 b1 b2½/C138
+x1
+x2
+x3
+2
+4
+3
+5 ¼ 271½/C138
+x1
+x2
+x3
+2
+4
+3
+5 ð3:67Þ
+Although the second block of Figure 3.12( b) shows differentiation, this block was
+implemented without differentiation because of the partitioning that was applied
+to the transfer function. The last block simply collected derivatives that were
+already formed by the first block.
+Once again we can produce an equivalent block diagram that vividly repre-
+sents our state-space model. The first block of Figure 3.12( b) is the same as Figure
+3.10(a) except for the different constant in the numerator. Thus, in Figure 3.12( c)
+we reproduce Figure 3.10( b) except for the change in the numerator constant,
+which appears as a change in the input multiplying factor. The second block of
+Figure 3.12(b) is represented using Eq. (3.66), which forms the output from a linear
+combination of the state variables, as shown in Figure 3.12( c).
+Skill-Assessment Exercise 3.3
+PROBLEM: Find the state equations and output equation for the phase-variable
+representation of the transfer function GðsÞ¼ 2s þ 1
+s2 þ 7s þ 9.
+ANSWER:
+_x ¼
+01
+/C0 9 /C0 7
+"#
+x þ
+0
+1
+"#
+rðtÞ
+y ¼½ 12 /C138x
+The complete solution is at www.wiley .com/college.nise.
+TryIt 3.1
+Use the following MATLAB
+statements to form an LTI
+state-space representation
+from the transfer function
+shown in Figure 3.12(a). The
+A matrix and B vector are
+shown in Eq. (3.63). The C
+vector is shown in Eq. (3.67).
+num=[172 ] ;
+den=[192 62 4 ] ;
+[A, B, C, D]=tf2ss...
+(num,den) ;
+P=[001 ; 010 ; 100 ] ;
+A=inv(P)/C3 A/C3 P
+B=inv(P)/C3 B
+C=C/C3 P
+138 Chapter 3 Modeling in the Time Domain
+--- p23 ---
+E1C03 11/03/2010 12:0:10 Page 139
+3.6 Converting from State Space to a
+Transfer Function
+In Chapters 2 and 3, we have explored two methods of representing systems: the
+transfer function representation and the state-space representation. In the last
+section, we united the two representations by converting transfer functions into
+state-space representations. Now we move in the opposite direction and convert the
+state-space representation into a transfer function.
+Given the state and output equations
+_x ¼ Ax þ Bu ð3:68aÞ
+y ¼ Cx þ Du ð3:68bÞ
+take the Laplace transform assuming zero initial conditions: 8
+sXðsÞ¼ AXðsÞþ BUðsÞð 3:69aÞ
+YðsÞ¼ CXðsÞþ DUðsÞð 3:69bÞ
+Solving for X(s) in Eq. (3.69a),
+ðsI /C0 AÞXðsÞ¼ BUðsÞð 3:70Þ
+or
+XðsÞ¼ð sI /C0 AÞ/C0 1BUðsÞð 3:71Þ
+where I is the identity matrix.
+Substituting Eq. (3.71) into Eq. (3.69b) yields
+YðsÞ¼ CðsI /C0 AÞ/C0 1BUðsÞþ DUðsÞ¼½ CðsI /C0 AÞ/C0 1B þ D/C138UðsÞð 3:72Þ
+We call the matrix ½CðsI /C0 AÞ/C0 1B þ D/C138the transfer function matrix, since it relates
+the output vector, Y(s), to the input vector, U(s). However, if UðsÞ¼ UðsÞ and
+YðsÞ¼ YðsÞ are scalars, we can find the transfer function,
+TðsÞ¼ YðsÞ
+UðsÞ ¼ CðsI /C0 AÞ/C0 1 B þ D ð3:73Þ
+Let us look at an example.
+8 The Laplace transform of a vector is found by taking the Laplace transform of each component. Since _x
+consists of the derivatives of the state variables, the Laplace transform of _x with zero initial conditions
+yields each component with the form sXi(s), where Xi(s) is the Laplace transform of the state variable.
+Factoring out the complex variable,s, in each component yields the Laplace transform of _x as s X(s), where
+X(s) is a column vector with components Xi(s).
+3.6 Converting from State Space to a T ransfer Function 139
+--- p24 ---
+E1C03 11/03/2010 12:0:11 Page 140
+Example 3.6
+State-Space Representation to Transfer Function
+PROBLEM: Given the system defined by Eq. (3.74), find the transfer function,
+TðsÞ¼ YðsÞ=UðsÞ, where U(s) is the input and Y(s) is the output.
+_x ¼
+010
+001
+/C0 1 /C0 2 /C0 3
+2
+4
+3
+5x þ
+10
+0
+0
+2
+4
+3
+5u ð3:74aÞ
+y ¼ 100½/C138 x ð3:74bÞ
+SOLUTION: The solution revolves around finding the term ðsI /C0 AÞ/C0 1 in
+Eq. (3.73). 9 All other terms are already defined. Hence, first find ðsI /C0 AÞ:
+ðsI /C0 AÞ¼
+s 00
+0 s 0
+00 s
+2
+4
+3
+5 /C0
+010
+001
+/C0 1 /C0 2 /C0 3
+2
+4
+3
+5 ¼
+s /C0 10
+0 s /C0 1
+12 s þ 3
+2
+4
+3
+5 ð3:75Þ
+Now form ðsI /C0 AÞ/C0 1:
+ðsI /C0 AÞ/C0 1 ¼ adjðsI /C0 AÞ
+detðsI /C0 AÞ ¼
+ðs2 þ 3s þ 2Þ s þ 31
+/C0 1 sðs þ 3Þ s
+/C0 s /C0ð 2s þ 1Þ s2
+2
+64
+3
+75
+s3 þ 3s2 þ 2s þ 1 ð3:76Þ
+Substituting ðsI /C0 AÞ/C0 1, B, C, and D into Eq. (3.73), where
+B ¼
+10
+0
+0
+2
+64
+3
+75
+C ¼½ 100 /C138
+D ¼ 0
+we obtain the final result for the transfer function:
+TðsÞ¼ 10ðs2 þ 3s þ 2Þ
+s3 þ 3s2 þ 2s þ 1 ð3:77Þ
+Students who are using MATLAB should now run ch3p5 in Appendix B.
+You will learn how to convert a state-space representation to a
+transfer function using MATLAB. You can practice by writing a
+MATLAB program to solve Example 3.6.
+Students who are performing the MATLAB exercises and want to explore
+the added capability of MATLAB’s Symbolic Math Toolbox should now
+run ch3sp1 in Appendix F located at www.wiley.com/college/nise.
+You will learn how to use the Symbolic Math Toolbox to write matrices
+and vectors. You will see that the Symbolic Math Toolbox yields
+an alternative way to use MATLAB to solve Example 3.6.
+9 See Appendix G. It is located at www.wiley .com/college/nise and discusses the evaluation of the matrix
+inverse.
+140 Chapter 3 Modeling in the Time Domain
+--- p25 ---
+E1C03 11/03/2010 12:0:11 Page 141
+Skill-Assessment Exercise 3.4
+PROBLEM: Convert the state and output equations shown in Eq. (3.78) to a
+transfer function.
+x ¼
+/C0 4 /C0 1:5
+40
+"#
+x þ
+2
+0
+"#
+uðtÞð 3:78aÞ
+y ¼½ 1:50 :625 /C138x ð3:78bÞ
+ANSWER:
+GðsÞ¼ 3s þ 5
+s2 þ 4s þ 6
+The complete solution is located at www.wiley.com/college/nise.
+In Example 3.6, the state equations in phase-variable form were converted to
+transfer functions. In Chapter 5, we will see that other forms besides the phase-
+variable form can be used to represent a system in state space. The method of finding
+the transfer function representation for these other forms is the same as that
+presented in this section.
+3.7 Linearization
+A prime advantage of the state-space representation over the transfer function
+representation is the ability to represent systems with nonlinearities, such as the
+one shown in Figure 3.13. The ability to represent nonlinear systems does not imply the
+ability to solve their state equations for the state variables and the output. T echniques
+do exist for the solution of some nonlinear state equations, but this study is beyond the
+scope of this course. However, in Appendix H, located at www.wiley .com/college/nise,
+TryIt 3.2
+Use the following MATLAB
+and the Control System
+T oolbox statements to obtain
+the transfer function shown in
+Skill-Assessment Exercise 3.4
+from the state-space repre-
+sentation of Eq. (3.78).
+A=[/C0 4 /C0 1.5;4 0] ;
+B=[20 ] ’;
+C=[1. 5 0.625];
+D=0 ;
+T=ss(A,B,C,D);
+T=tf(T)
+FIGURE 3.13 Walking robots, such as Hannibal shown here, can be used to explore hostile
+environments and rough terrain, such as that found on other planets or inside volcanoes.
+3.7 Linearization 141
+--- p26 ---
+E1C03 11/03/2010 12:0:12 Page 142
+you can see how to use the digital computer to solve state equations. This method also
+can be used for nonlinear state equations.
+If we are interested in small perturbations about an equilibrium point, as we
+were when we studied linearization in Chapter 2, we can also linearize the state
+equations about the equilibrium point. The key to linearization about an equilibrium
+point is, once again, the T aylor series. In the following example, we write the state
+equations for a simple pendulum, showing that we can represent a nonlinear system
+in state space; then we linearize the pendulum about its equilibrium point, the
+vertical position with zero velocity.
+Example 3.7
+Representing a Nonlinear System
+PROBLEM: First represent the simple pendulum shown in Figure 3.14( a) (which
+could be a simple model for the leg of the robot shown in Figure 3.13) in state space:
+Mg is the weight, T is an applied torque in the u direction, and L is the length of the
+pendulum. Assume the mass is evenly distributed, with the center of mass at L/2.
+Then linearize the state equations about the pendulum’s equilibrium point—the
+vertical position with zero angular velocity .
+SOLUTION: First draw a free-body diagram as shown in Figure 3.14( c). Summing
+the torques, we get
+J d2u
+dt2 þ MgL
+2 sin u ¼ T ð3:79Þ
+where J is the moment of inertia of the pendulum around the point of rotation.
+Select the state variables x1 and x2 as phase variables. Letting x1 ¼ u and
+x2 ¼ du=dt, we write the state equations as
+_x1 ¼ x2 ð3:80aÞ
+_x2 ¼/C0 MgL
+2J sin x1 þ T
+J ð3:80bÞ
+where _x2 ¼ d2u=dt2 is evaluated from Eq. (3.79).
+(  ) (   )(   )
+Mg
+T
+θ
+L2
+Mg sin θ
+T
+MgL
+2
+d2θ
+dt2J
+ab c
+L2
+θ θ
+Mg cos θ
+sin θ
+Mg
+FIGURE 3.14 a. Simple pendulum; b. force components of Mg; c. free-body diagram
+Virtual Experiment 3.1
+Rotary Inverted
+Pendulum
+P u tt h e o r yi n t op r a c t i c eb y
+simulating the linear and
+non-linear model of the
+Quanser Rotary Inverted
+Pendulum in LabVIEW . The
+behavior of an inverted pen-
+dulum is similar to a variety of
+systems, such as Segway trans-
+porters and human
+posture.
+Virtual experiments are found
+on WileyPLUS.
+142 Chapter 3 Modeling in the Time Domain
+--- p27 ---
+E1C03 11/03/2010 12:0:12 Page 143
+Thus, we have represented a nonlinear system in state space. It is interesting
+to note that the nonlinear Eq. (3.80) represent a valid and complete model of the
+pendulum in state space even under nonzero initial conditions and even if
+parameters are time varying. However, if we want to apply classical techniques
+and convert these state equations to a transfer function, we must linearize them.
+Let us proceed now to linearize the equation about the equilibrium point,
+x1 ¼ 0; x2 ¼ 0, that is, u ¼ 0 and du=dt ¼ 0. Let x1 and x2 be perturbed about the
+equilibrium point, or
+x1 ¼ 0 þ dx1 ð3:81aÞ
+x2 ¼ 0 þ dx2 ð3:81bÞ
+Using Eq. (2.182), we obtain
+sin x1 /C0 sin 0 ¼ dðsin x1Þ
+dx1
+/C12/C12/C12/C12
+x1 ¼0
+dx1 ¼ dx1 ð3:82Þ
+from which
+sin x1 ¼ dx1 ð3:83Þ
+Substituting Eqs. (3.81) and (3.83) into Eq. (3.80) yields the following state
+equations:
+_dx1 ¼ dx2 ð3:84aÞ
+_dx2 ¼/C0 MgL
+2J dx1 þ T
+J ð3:84bÞ
+which are linear and a good approximation to Eq. (3.80) for small excursions away
+from the equilibrium point. What is the output equation?
+Skill-Assessment Exercise 3.5
+PROBLEM: Represent the translational mechanical system shown in Figure 3.15 in
+state space about the equilibrium displacement. The spring is nonlinear, where the
+relationship between the spring force, fs(t), and the spring displacement, xs(t), is
+f sðtÞ¼ 2x2
+s ðtÞ. The applied force is f ðtÞ¼ 10 þ df ðtÞ, where df(t) is a small force
+about the 10 N constant value.
+Assume the output to be the displacement of the mass, x(t).
+ANSWER:
+x ¼
+01
+/C0 4
+ﬃﬃ ﬃ
+5
+p
+0
+"#
+x þ
+0
+1
+"#
+df ðtÞ
+y ¼½ 10 /C138x
+The complete solution is located at www.wiley.com/college/nise.
+x(t)
+f(t)
+Nonlinear
+spring
+1 kg
+FIGURE 3.15 Nonlinear translational
+mechanical system for Skill-
+Assessment Exercise 3.5
+3.7 Linearization 143
+--- p28 ---
+E1C03 11/03/2010 12:0:13 Page 144
+Case Studies
+Antenna Control: State-Space Representation
+We have covered the state-space representation of individual physical subsystems
+in this chapter. In Chapter 5, we will assemble individual subsystems into feedback
+control systems and represent the entire feedback system in state space. Chapter 5
+also shows how the state-space representation, via signal-flow diagrams, can be
+used to interconnect these subsystems and permit the state-space representation of
+the whole closed-loop system. In the following case study, we look at the antenna
+azimuth position control system and demonstrate the concepts of this chapter by
+representing each subsystem in state space.
+PROBLEM: Find the state-space representation in phase-variable form for each
+dynamic subsystem in the antenna azimuth position control system shown on the
+front endpapers, Configuration 1 .B y dynamic, we mean that the system does not
+reach the steady state instantaneously. For example, a system described by a
+differential equation of first order or higher is a dynamic system. A pure gain, on
+the other hand, is an example of a nondynamic system, since the steady state is
+reached instantaneously.
+SOLUTION: In the case study problem of Chapter 2, each subsystem of the antenna
+azimuth position control system was identified. We found that the power amplifier
+and the motor and load were dynamic systems. The preamplifier and the potenti-
+ometers are pure gains and so respond instantaneously. Hence, we will find the
+state-space representations only of the power amplifier and of the motor and load.
+Power ampliﬁer:
+The transfer function of the power amplifier is given on the front endpapers as
+GðsÞ¼ 100=ðs þ 100Þ. We will convert this transfer function to its state-space
+representation. Letting vp(t) represent the power amplifier input and ea(t) repre-
+sent the power amplifier output,
+GðsÞ¼ EaðsÞ
+VpðsÞ ¼ 100
+ðs þ 100Þ ð3:85Þ
+Cross-multiplying, ðs þ 100ÞEaðsÞ¼ 100VpðsÞ, from which the differential equation
+can be written as
+dea
+dt þ 100ea ¼ 100vpðtÞð 3:86Þ
+Rearranging Eq. (3.86) leads to the state equation with ea as the state variable:
+dea
+dt ¼/C0 100ea þ 100vpðtÞð 3:87Þ
+Since the output of the power amplifier is ea(t), the output equation is
+y ¼ ea ð3:88Þ
+Motor and load:
+We now find the state-space representation for the motor and load. We could of course
+use the motor and load block shown in the block diagram on the front endpapers
+to obtain the result. However, it is more in formative to derive the state-space
+144 Chapter 3 Modeling in the Time Domain
+--- p29 ---
+E1C03 11/03/2010 12:0:14 Page 145
+representation directly from the physics ofthe motor without first deriving the transfer
+function. The elements of the derivation were covered in Section 2.8 but are repeated
+here for continuity. Starting with Kirchhoff’s voltage equation around the armature
+circuit, we find
+eaðtÞ¼ iaðtÞRa þ Kb
+dum
+dt ð3:89Þ
+where ea(t) is the armature input voltage, ia(t) is the armature current, Ra is the
+armature resistance, Kb is the armature constant, and um is the angular displace-
+ment of the armature.
+The torque, Tm(t), delivered by the motor is related separately to the armature
+current and the load seen by the armature. From Section 2.8,
+TmðtÞ¼ KtiaðtÞ¼ Jm
+d2um
+dt2 þ Dm
+dum
+dt ð3:90Þ
+where Jm is the equivalent inertia as seen by the armature, and Dm is the equivalent
+viscous damping as seen by the armature.
+Solving Eq. (3.90) for ia(t) and substituting the result into Eq. (3.89) yields
+eaðtÞ¼ RaJm
+Kt
+/C18/C19 d2um
+dt2 þ DmRa
+Kt
+þ Kb
+/C18/C19 dum
+dt ð3:91Þ
+Defining the state variables x1 and x2 as
+x1 ¼ um ð3:92aÞ
+x2 ¼ dum
+dt ð3:92bÞ
+and substituting into Eq. (3.91), we get
+eaðtÞ¼ RaJm
+Kt
+/C18/C19 dx2
+dt þ DmRa
+Kt
+þ Kb
+/C18/C19
+x2 ð3:93Þ
+Solving for dx2=dt yields
+dx2
+dt ¼/C0 1
+Jm
+Dm þ KtKb
+Ra
+/C18/C19
+x2 þ Kt
+RaJm
+/C18/C19
+eaðtÞð 3:94Þ
+Using Eqs. (3.92) and (3.94), the state equations are written as
+dx1
+dt ¼ x2 ð3:95aÞ
+dx2
+dt ¼/C0 1
+Jm
+Dm þ KtKb
+Ra
+/C18/C19
+x2 þ Kt
+RaJm
+/C18/C19
+eaðtÞð 3:95bÞ
+The output, uo(t), is 1/10 the displacement of the armature, which is x1. Hence, the
+output equation is
+y ¼ 0:1x1 ð3:96Þ
+In vector-matrix form,
+_x ¼
+01
+0 /C0 1
+Jm
+Dm þ KtKb
+Ra
+/C18/C19
+2
+4
+3
+5x þ
+0
+Kt
+RaJm
+2
+4
+3
+5eaðtÞð 3:97aÞ
+y ¼½ 0:10 /C138x ð3:97bÞ
+Case Studies 145
+--- p30 ---
+E1C03 11/03/2010 12:0:14 Page 146
+But from the case study problem in Chapter 2, Jm ¼ 0:03 and Dm ¼ 0:02. Also,
+Kt=Ra ¼ 0:0625 and Kb ¼ 0:5. Substituting the values into Eq. (3.97a), we obtain
+the final state-space representation:
+_x ¼
+01
+0 /C0 1:71
+"#
+x þ
+0
+2:083
+"#
+eaðtÞð 3:98aÞ
+y ¼½ 0:10 /C138x ð3:98bÞ
+CHALLENGE: You are now given a problem to test your knowledge of this chapter’s
+objectives. Referring to the antenna azimuth position control system shown on the
+front endpapers, find the state-space representation of each dynamic subsystem.
+Use Configuration 2.
+Pharmaceutical Drug Absorption
+An advantage of state-space representation over the transfer function representa-
+tion is the ability to focus on component parts of a system and write n simultaneous,
+first-order differential equations rather than attempt to represent the system as a
+single, nth-order differential equation, as we have done with the transfer function.
+Also, multiple-input, multiple-output systems can be conveniently represented in
+state space. This case study demonstrates both of these concepts.
+PROBLEM: In the pharmaceutical industry we want to de-
+scribe the distribution of a drug in the body. A simple model
+divides the process into compartments: the dosage, the absorp-
+tion site, the blood, the peripheral compartment, and the urine.
+The rate of change of the amount of a drug in a compartment is
+equal to the input flow rate diminished by the output flow rate.
+Figure 3.16 summarizes the system. Here each xi is the amount
+of drug in that particular compartment ( Lordi, 1972). Repre-
+sent the system in state space, where the outputs are the
+amounts of drug in each compartment.
+SOLUTION: The flow rate of the drug into any given compart-
+ment is proportional to the concentration of the drug in the
+previous compartment, and the flow rate out of a given compartment is propor-
+tional to the concentration of the drug in its own compartment.
+We now write the flow rate for each compartment. The dosage is released to the
+absorption site at a rate proportional to the dosage concentration, or
+dx1
+dt ¼/C0 K1x1 ð3:99Þ
+The flow into the absorption site is proportional to the concentration of the drug
+at the dosage site. The flow from the absorption site into the blood is proportional
+to the concentration of the drug at the absorption site. Hence,
+dx2
+dt ¼ K1x1 /C0 K2x2 ð3:100Þ
+Similarly, the net flow rate into the blood and peripheral compartment is
+dx3
+dt ¼ K2x2 /C0 K3x3 þ K4x4 /C0 K5x3 ð3:101Þ
+dx4
+dt ¼ K5x3 /C0 K4x4 ð3:102Þ
+x1
+Dosage
+Absorption
+site Blood Urine
+x2 x3 x5
+x4
+Peripheral
+compartment
+FIGURE 3.16 Pharmaceutical drug-level
+concentrations in a human
+146 Chapter 3 Modeling in the Time Domain
+--- p31 ---
+E1C03 11/03/2010 12:0:15 Page 147
+where ðK4x4 /C0 K5x3Þ is the net flow rate into the blood from the peripheral
+compartment. Finally, the amount of the drug in the urine is increased as the
+blood releases the drug to the urine at a rate proportional to the concentration of
+the drug in the blood. Thus,
+dx5
+dt ¼ K3x3 ð3:103Þ
+Equations (3.99) through (3.103) are the state equations. The output equation is
+a vector that contains each of the amounts, xi. Thus, in vector-matrix form,
+_x ¼
+/C0 K1 000 0
+K1 /C0 K2 00 0
+0 K2 /C0ð K3 þ K5Þ K4 0
+00 K5 /C0 K4 0
+00 K3 00
+2
+666664
+3
+777775
+x ð3:104aÞ
+y ¼
+10000
+01000
+00100
+00010
+00001
+2
+666664
+3
+777775
+x ð3:104bÞ
+You may wonder how there can be a solution to these equations if there is no
+input. In Chapter 4, when we study how to solve the state equations, we will see that
+initial conditions will yield solutions without forcing functions. For this problem, an
+initial condition on the amount of dosage, x1, will generate drug quantities in all
+other compartments.
+CHALLENGE: We now give you a problem to test your knowledge of this chapter’s
+objectives. The problem concerns the storage of water in aquifers. The principles
+are similar to those used to model pharmaceutical drug absorption.
+Underground water supplies, called aquifers, are used in many areas for
+agricultural, industrial, and residential purposes. An aquifer system consists of a
+number of interconnected natural storage tanks. Natural water flows through the
+sand and sandstone of the aquifer system, changing the water levels in the tanks on
+its way to the sea. A water conservation policy can be established whereby water is
+pumped between tanks to prevent its loss to the sea.
+A model for the aquifer system is shown in Figure 3.17. In this model, the aquifer
+is represented by three tanks, with water level hi called the head. Each qn is the
+q21 = G21(H1–h1)
+q2 = G2(h2–h1) q3 = G3(h3–h2)
+q1 = G1h1
+qi1 qi2qo2 qi3qo3
+h3h2h1
+FIGURE 3.17 Aquifer system
+model
+Case Studies 147
+--- p32 ---
+E1C03 11/03/2010 12:0:15 Page 148
+natural water flow to the sea and is proportional to the difference in head between
+two adjoining tanks, or qn ¼ Gnðhn /C0 hn/C0 1Þ, where Gn is a constant of proportion-
+ality and the units of qn are m 3/yr.
+The engineered flow consists of three components, also measured in m3/yr: (1) flow
+from the tanks for irrigation, industry , and homes,qon; (2) replenishing of the tanks
+from wells, qin;a n d( 3 )f l o w ,q21, created by the water conservation policy to prevent
+loss to the sea. In this model, water for irrigation and industry will be taken only from
+T ank 2 and T ank 3. Water conservation will take place only between T ank 1 and T ank 2,
+as follows. LetH1 be a reference head for T ank 1. If the water level in T ank 1 falls below
+H1, water will be pumped from T ank 2 to T ank 1 to replenish the head. Ifh1 is higher
+than H1, water will be pumped back to T ank 2 to prevent loss to the sea. Calling this
+flow for conservation q21, we can say this flow is proportional to the difference between
+the head of T ank 1, h1, and the reference head, H1,o r q21 ¼ G21ðH1 /C0 h1Þ.
+The net flow into a tank is proportional to the rate of change of head in each
+tank. Thus,
+Cndhn=dt ¼ qin /C0 qon þ qnþ1 /C0 qn þ qðnþ1Þn /C0 qnðn/C0 1Þ
+(Kandel, 1973).
+Represent the aquifer system in state space, where the state variables and the
+outputs are the heads of each tank.
+Summary
+This chapter has dealt with the state-space representation of physical systems, which
+took the form of a state equation,
+_x ¼ Ax þ Bu ð3:105Þ
+and an output equation,
+y ¼ Cx þ Du ð3:106Þ
+for t /C21t0, and initial conditions x(t0). Vector x is called the state vector and contains
+variables, called state variables . The state variables can be combined algebraically
+with the input to form the output equation, Eq. (3.106), from which any other system
+variables can be found. State variables, which can represent physical quantities such
+as current or voltage, are chosen to be linearly independent. The choice of state
+variables is not unique and affects how the matrices A, B, C , and D look. We will
+solve the state and output equations for x and y in Chapter 4.
+In this chapter, transfer functions were represented in state space. The form
+selected was the phase-variable form, which consists of state variables that are
+successive derivatives of each other. In three-dimensional state space, the resulting
+system matrix, A, for the phase-variable representation is of the form
+010
+001
+/C0 a0 /C0 a1 /C0 a2
+2
+664
+3
+775 ð3:107Þ
+148 Chapter 3 Modeling in the Time Domain
+--- p33 ---
+E1C03 11/03/2010 12:0:15 Page 149
+where the ai’s are the coefficients of the characteristic polynomial or denominator of
+the system transfer function. We also discussed how to convert from a state-space
+representation to a transfer function.
+In conclusion, then, for linear, time-invariant systems, the state-space repre-
+sentation is simply another way of mathematically modeling them. One major
+advantage of applying the state-space representation to such linear systems is
+that it allows computer simulation. Programming the system on the digital computer
+and watching the system’s response is an invaluable analysis and design tool.
+Simulation is covered in Appendix H located at www.wiley .com/college/nise.
+Review Questions
+1. Give two reasons for modeling systems in state space.
+2. State an advantage of the transfer function approach over the state-space
+approach.
+3. Define state variables.
+4. Define state.
+5. Define state vector .
+6. Define state space .
+7. What is required to represent a system in state space?
+8. An eighth-order system would be represented in state space with how many
+state equations?
+9. If the state equations are a system of first-order differential equations whose
+solution yields the state variables, then the output equation performs what
+function?
+10. What is meant by linear independence ?
+11. What factors influence the choice of state variables in any system?
+12. What is a convenient choice of state variables for electrical networks?
+13. If an electrical network has three energy-storage elements, is it possible to have a
+state-space representation with more than three state variables? Explain.
+14. What is meant by the phase-variable form of the state-equation?
+Problems
+1. Represent the electrical network shown in Figure P3.1
+in state space, where vo(t) is the output. [Section: 3.4]
+1 Ω
++
+vi(t) 1 F vo(t)
+–
++–
+1 Ω 1 Ω
+1 H 1 H
+FIGURE P3.1
+2. Represent the electrical network shown in Figure P3.2
+in state space, where iR(t) is the output. [Section: 3.4]
+3 Ω3 F
+v1(t)
+4v1(t)
+3 Ω
+vi(t)
+2 H
+iR(t)+–
+FIGURE P3.2
+Problems 149
+--- p34 ---
+E1C03 11/03/2010 12:0:16 Page 150
+3. Find the state-space representation of
+the network shown in Figure P3.3 if the
+output is vo(t). [Section: 3.4]
+vo(t)
++
+vi(t) 1 F
+1 H
+1 Ω
+1 Ω
+–
+i3(t)
+i2(t)i1(t)
++–
+1 F
+FIGURE P3.3
+4. Represent the system shown in Figure P3.4 in state
+space where the output is x3(t). [Section: 3.4]
+fv2 = 1 N-s/m
+fv3 = 1 N-s/m
+fv1 = 1 N-s/m
+fv4 = 1 N-s/m fv5 = 1 N-s/m
+K = 2 N/m
+M3 = 1 kg
+M2 = 1 kgM1 = 2 kg
+x1(t) x2(t)
+f (t)
+x3(t)
+Frictionless
+FIGURE P3.4
+5. Represent the translational mechanical system
+shown in Figure P3.5 in state space, where x1(t)i s
+the output. [Section: 3.4]
+f (t)
+x2(t) x3(t)
+x1(t)
+fv1
+=1  N - s / m
+fv2
+= 1 N-s/m
+M1 =2  k g
+M2 = 1 kg
+M3 =1  k g
+K1 = 1 N/m
+K2 = 1 N/m
+fv3
+=1  N - s / m
+FIGURE P3.5
+6. Represent the rotational mechanical system shown
+in Figure P3.6 in state space, where u1(t) is the
+output. [Section: 3.4]
+N2 = 100
+100 N-m/rad 100 N-m-s/rad
+100 kg-m2
+N1 = 30
+T(t)θ1(t)
+50 kg-m2
+FIGURE P3.6
+7. Represent the system shown in Figure P3.7 in state
+space where the output is uL(t). [Section: 3.4]
+2 N-m/rad 3 N-m-s/rad
+ N-m/rad
+200 N-m-s/rad
+T(t)
+θL(t)N4 = 100
+N2 = 300
+N1 =3 0
+N3 =1 01
+10
+FIGURE P3.7
+8. Show that the system of Figure 3.7 in the text yields
+a fourth-order transfer function if we relate the
+displacement of either mass to the applied force,
+and a third-order one if we relate the velocity of
+either mass to the applied force. [Section: 3.4]
+9. Find the state-space representation
+in phase-variable form for each of the
+systems shown in Figure P3.8.
+[Section: 3.5]
+R(s) 30
+s5 + 8s4 + 9s3 + 6s2 + s + 30 
+C(s)
+(b)
+100
+s4 +2 0s3 +1 0s2 +7 s + 100
+C(s)R(s)
+(a)
+FIGURE P3.8
+10. Repeat Problem 9 using MATLAB.
+[Section: 3.5]
+150 Chapter 3 Modeling in the Time Domain
+--- p35 ---
+E1C03 11/03/2010 12:0:16 Page 151
+11. For each system shown in Figure P3.9, write the
+state equations and the output equation for the
+phase-variable representation. [Section: 3.5]
+s5 +9 s4 +1 3s3 +8 s2
+s4 +2 s3 +1 2s2 +7 s +6 C(s)R(s)
+(b)
+R(s) 8s + 10
+s4 + 5s3 + s2 + 5s + 13  
+C(s)
+(a)
+FIGURE P3.9
+12. Repeat Problem 11 using MATLAB.
+[Section: 3.5]
+13. Represent the following transfer function in state
+space. Give your answer in vector-matrix form.
+[Section: 3.5]
+TðsÞ¼ ðs2 þ 3s þ 8Þ
+ðs þ 1Þðs2 þ 5s þ 5Þ
+14. Find the transfer functionGðsÞ¼ YðsÞ=RðsÞ
+for each of the following systems
+represented in state space: [Section: 3.6]
+a. _x ¼
+010
+001
+/C0 3 /C0 2 /C0 5
+2
+64
+3
+75x þ
+0
+0
+10
+2
+64
+3
+75 r
+y ¼ 100½/C138 x
+b. _x ¼
+2 /C0 3 /C0 8
+053
+/C0 3 /C0 5 /C0 4
+2
+64
+3
+75x þ
+1
+4
+6
+2
+64
+3
+75 r
+y ¼ 136½/C138 x
+c. _x ¼
+3 /C0 52
+1 /C0 87
+/C0 3 /C0 62
+2
+64
+3
+75x þ
+5
+/C0 3
+2
+2
+64
+3
+75 r
+y ¼ 1 /C0 43½/C138 x
+15. Use MATLAB to ﬁnd the transfer
+function,GðsÞ¼ YðsÞ=RðsÞ, for
+each of the following systems
+represented in state space: [Section: 3.6]
+a. _x ¼
+0150
+0010
+0001
+/C0 7 /C0 9 /C0 2 /C0 3
+2
+6664
+3
+7775x þ
+0
+5
+8
+2
+2
+6664
+3
+7775 r
+y ¼ 1366½/C138 x
+b. _x ¼
+31 0 4 /C0 2
+/C0 35 /C0 52 /C0 1
+01 /C0 128
+/C0 76 /C0 3 /C0 40
+/C0 60 4 /C0 31
+2
+666664
+3
+777775
+x þ
+2
+7
+8
+5
+4
+2
+66664
+3
+77775
+r
+y ¼ 1 /C0 2 /C0 976½/C138 x
+16. Repeat Problem 15 using MATLAB,
+the Symbolic Math Toolbox,
+and Eq. (3.73) . [Section: 3.6]
+17. Gyros are used on space vehicles,
+aircraft, and ships for inertial nav-
+igation. The gyro shown in Fig-
+ure P3.10 is a rate gyro restrained by springs connected
+between the inner gimbal and the outer gimbal (frame)
+as shown. A rotational rate about thez-axis causes the
+rotating disk to precess about the x-axis. Hence, the
+input is a rotational rate about thez-axis, and the output
+is an angular displacement about thex-axis. Since the
+outer gimbal is secured to the vehicle, the displacement
+about the x-axis is a measure of the vehicle’s angular
+rate about the z-axis. The equation of motion is
+Jx
+d2ux
+dt2 þ Dx
+dux
+dt þ Kxux ¼ Jv duz
+dt
+Spring
+Bearing
+y
+Bearing
+Frame
+x
+θx
+Bearing
+Spring
+Inner gimbal
+J
+ω
+θ
+z
+z
+FIGURE P3.10 Gyro system
+Represent the gyro in state space. [Section: 3.4]
+Problems 151
+--- p36 ---
+E1C03 11/03/2010 12:0:17 Page 152
+18. A missile in flight, as shown in Figure P3.11, is subject
+to several forces: thrust, lift, drag, and gravity .
+The missile flies at an angle of attack, a,f r o mi t s
+longitudinal axis, creating lift. For steering, the body
+angle from vertical, f, is controlled by rotating the
+engine at the tail. The transfer function relating
+t h eb o d ya n g l e ,f, to the angular displacement, d,o f
+t h ee n g i n ei so ft h ef o r m
+FðsÞ
+dðsÞ ¼ Kas þ Kb
+K3s3 þ K2s2 þ K1s þ K0
+δ
+Thrust
+Lift
+Drag
+Vertical
+α
+Velocity
+φ
+c. g.
+FIGURE P3.11 Missile
+Represent the missile steering control in state space.
+[Section: 3.5]
+19. Given the dc servomotor and load shown in Figure
+P3.12, represent the system in state space, where the
+state variables are the armature current, ia, load
+displacement, uL, and load angular velocity, vL.
+Assume that the output is the angular displacement
+of the armature. Do not neglect armature induc-
+tance. [Section: 3.4]
+N2
+DL
+Armature
+Fixed
+field
+θ
+θ
+JL
+L(t)
+N1
+m(t)
+LaRa
+ea(t)
+ia(t)
++
+–
+FIGURE P3.12 Motor and load
+20. Consider the mechanical system of Figure P3.13. If
+the spring is nonlinear, and the force, Fs, required to
+stretch the spring is Fs ¼ 2x2
+1, represent the system
+in state space linearized about x1 ¼ 1 if the output is
+x2. [Section: 3.7]
+1 N-s/m
+f(t)1 kg 1 kg
+Fs = 2x12 N
+x2(t)x1(t)
+FIGURE P3.13 Nonlinear mechanical system
+21. Image-based homing for robots can be
+implemented by generating heading
+command inputs to a steering system
+based on the following guidance algorithm. Suppose
+the robot shown in Figure P3.14(a)i st og of r o mp o i n t
+R to a target, point T, as shown in Figure P3.14(b). If
+Rx, Ry,a n d Rz are vectors from the robot to each
+landmark, X, Y, Z, respectively , andTx, Ty,a n dTz are
+vectors from the target to each landmark, respectively ,
+then heading commands would drive the robot to
+minimize Rx /C0 Tx; Ry /C0 Ty; and Rz /C0 Tz simulta-
+neously, since the differences will be zero when the
+robot arrives at the target ( Hong, 1992). If Figure
+P3.14(c) represents the control system that steers the
+robot, represent each block—the controller, wheels,
+and vehicle—in state space. [Section: 3.5]
+X
+Z
+Y
+Heading
+command
+Heading
+error
+Steering
+command
+Wheel
+angle
+Actual
+headingController
++
+–
+K1(s + a)
+(s + b)
+Wheels
+c
+s + c
+Vehicle
+(c)
+(b)
+R
+T
+Rx
+Rz
+Ry Tz
+Tx
+Ty
+Robot
+Camera
+Sphericalmirror
+(a)
+1
+s
+FIGURE P3.14 a. Robot with television imaging system;
+b. vector diagram showing concept behind image-based
+homing; c. heading control system ( # 1992 IEEE)
+22. Given the F4-E military aircraft shown in Figure
+P3.15(a), where normal acceleration, an, and pitch
+152 Chapter 3 Modeling in the Time Domain
+--- p37 ---
+E1C03 11/03/2010 12:0:17 Page 153
+rate, q, are controlled by elevator deflection, de,o n
+the horizontal stabilizers and by canard deflection,
+de. A commanded deflection, dcom, as shown in
+Figure P3.15( b), is used to effect a change in both
+de and dc. The relationships are
+deðsÞ
+dcomðsÞ ¼ 1=t
+s þ 1=t
+dcðsÞ
+dcomðsÞ ¼ Kc=t
+s þ 1=t
+Kc
+Aircraft
+longitudinal
+dynamics
+1/ττ
+s+1/ 
+q
+ane(s)δ
+c(s)δ
+δcom(s)δ
+Horizontal
+canards (  c)
+Elevator (  e)
+(a)
+δ 
+δ
+τ
+(b)
+FIGURE P3.15 a. F4-E with canards b. open-loop flight
+control system
+These deflections yield, via the aircraft longitudinal
+dynamics,an and q. The state equations describing the
+effect of dcom on an and q is given by (Cavallo, 1992)
+_an
+_q
+_de
+2
+4
+3
+5 ¼
+/C0 1:702 50 :72 263 :38
+0:22 /C0 1:418 /C0 31:99
+00 /C0 14
+2
+4
+3
+5
+an
+q
+de
+2
+4
+3
+5
+þ
+/C0 272:06
+0
+14
+2
+4
+3
+5dcom
+Find the following transfer functions: [Section: 3.5]
+G1ðsÞ¼ AnðsÞ
+dcomðsÞ
+G2ðsÞ¼ QðsÞ
+dcomðsÞ
+23. Modern robotic manipulators that act directly upon
+their target environments must be controlled so that
+impact forces as well as steady-state forces do not
+damage the targets. At the same time, the manipu-
+lator must provide sufficient force to perform the
+task. In order to develop a control system to regu-
+late these forces, the robotic manipulator and target
+environment must be modeled. Assuming the
+model shown in Figure P3.16, represent in state
+space the manipulator and its environment under
+the following conditions ( Chiu, 1997). [Section: 3.5]
+a. The manipulator is not in contact with its target
+environment.
+b. The manipulator is in constant contact with its
+target environment.
+1 N/m
+1 N/m
+1 N/m
+1 N-s/m 1 N-s/m 1 N-s/m1 N-s/m
+1 N/m1 N/m
+u(t) 1 kg 1 kg 1 kg
+Contact
+point
+Manipulator Sensor Internal force
+model
+Environment
+FIGURE P3.16 Robotic manipulator and target
+environment (# 1997 IEEE)
+24. In the past, T ype-1 diabetes patients had to inject
+themselves with insulin three to four times a day . New
+delayed-action insulin analogues such as insulin Glar-
+gine require a single daily dose. A similar procedure
+to the one described in the Pharmaceutical Drug
+Absorption case study of this chapter is used to
+find a model for the concentration-time evolution
+of plasma for insulin Glargine. For a specific patient,
+state-space model matrices are given by (Ta r/C19 ın, 2007)
+A ¼
+/C0 0:435 0 :209 0 :02
+0:268 /C0 0:394 0
+0:227 0 /C0 0:02
+2
+64
+3
+75; B ¼
+1
+0
+0
+2
+64
+3
+75;
+C ¼ 0:0003 0 0½/C138 ; D ¼ 0
+where the state vector is given by
+x ¼
+x1
+x2
+x3
+2
+664
+3
+775:
+Problems 153
+--- p38 ---
+E1C03 11/03/2010 12:0:17 Page 154
+The state variables are
+x1 ¼ insulin amount in plasma compartment
+x2 ¼ insulin amount in liver compartment
+x3 ¼ insulin amount in interstitial ðin body tissue Þ
+compartment
+The system’s input isu ¼ external insulin flow.
+The system’s output is y ¼ plasma insulin
+concentration.
+a. Find the system’s transfer function.
+b. Verify your result using MATLAB.
+25. A linear, time-invariant model of the hypothalamic-
+pituitary-adrenal axis of the endocrine system with
+five state variables has been proposed as follows
+(Kyrylov, 2005):
+dx0
+dt ¼ a00x0 þ a02x2 þ d0
+dx1
+dt ¼ a10x0 þ a11x1 þ a12x2
+dx2
+dt ¼ a20x0 þ a21x1 þ a22x2 þ a23x3 þ a24x4
+dx3
+dt ¼ a32x2 þ a33x3
+dx4
+dt ¼ a42x2 þ a44x4
+where each of the state variables represents circula-
+tory concentrations as follows:
+x0 ¼ corticotropin-releasing hormone
+x1 ¼ corticotropin
+x2 ¼ free cortisol
+x3 ¼ albumin-bound cortisol
+x4 ¼ corticosteroid-binding globulin
+d0 ¼ an external generating factor
+Express the system in the form _x ¼ Ax þ Bu.
+26. In this chapter, we described the state-space repre-
+sentation of single-input, single-output systems. In
+general, systems can have multiple inputs and multiple
+outputs. An autopilot is to be designed for a submarine
+as shown in Figure P3.17 to maintain a constant depth
+under severe wave disturbances. We will see that this
+system has two inputs and two outputs and thus the
+scaler u becomes a vector,u,a n dt h es c a l e ry becomes
+av e c t o r ,y, in the state equations.
+FIGURE P3.17 (# 1995 IEEE)
+It has been shown that the system’s linearized dy-
+namics under neutral buoyancy and at a given
+constant speed are given by ( Liceaga-Castro, 2009):
+_x ¼ Ax þ Bu
+y ¼ Cx
+where
+x ¼
+w
+q
+z
+u
+2
+664
+3
+775; y ¼ z
+u
+/C20/C21
+; u ¼ dB
+dS
+/C20/C21
+A ¼
+/C0 0:038 0 :896 0 0 :0015
+0:0017 /C0 0:092 0 /C0 0:0056
+10 0 /C0 3:086
+01 0 0
+2
+6664
+3
+7775;
+B ¼
+/C0 0:0075 /C0 0:023
+0:0017 /C0 0:0022
+00
+00
+2
+6664
+3
+7775; C ¼ 0010
+0001
+/C20/C21
+and where
+w ¼ the heave velocity
+q ¼ the pitch rate
+z ¼ the submarine depth
+u ¼ the pitch angle
+dB ¼ the bow hydroplane angle
+dS ¼ the stern hydroplane angle
+154 Chapter 3 Modeling in the Time Domain
+--- p39 ---
+E1C03 11/03/2010 12:0:18 Page 155
+Since this system has two inputs and two outputs,
+four transfer functions are possible.
+a. Use MATLAB to calculate the
+system’s matrix transfer
+function.
+b. Using the results from Part a, write the transfer
+function zðsÞ
+dBðsÞ ; zðsÞ
+dSðsÞ ; uðsÞ
+dBðsÞ ; and uðsÞ
+dSðsÞ .
+27. Experiments to identify precision grip dynamics
+between the index finger and thumb have been
+performed using a ball-drop experiment. A subject
+holds a device with a small receptacle into which an
+object is dropped, and the response is measured
+(Fagergren, 2000). Assuming a step input, it has
+been found that the response of the motor sub-
+system together with the sensory system is of the
+form
+GðsÞ¼ YðsÞ
+RðsÞ ¼ s þ c
+ðs2 þ as þ bÞðs þ dÞ
+Convert this transfer function to a state-space
+representation.
+28. State-space representations are, in general, not unique.
+One system can be represented in several possible
+ways. For example, consider the following systems:
+a. _x ¼/C0 5x þ 3u
+y ¼ 7x
+b.
+_x1
+_x2
+"#
+¼
+/C0 50
+0 /C0 1
+"# x1
+x2
+"#
+þ
+3
+1
+"#
+u
+y ¼ 70½/C138
+x1
+x2
+"#
+c.
+_x1
+_x2
+"#
+¼
+/C0 50
+0 /C0 1
+"# x1
+x2
+"#
+þ
+3
+0
+"#
+u
+y ¼ 73½/C138
+x1
+x2
+"#
+Show that these systems will result in the same
+transfer function. We will explore this phenomenon
+in more detail in Chapter 5.
+29. Figure P3.18 shows a schematic description of the
+global carbon cycle ( Li, 2009 ). In the figure, mA(t)
+represents the amount of carbon in gigatons (GtC)
+present in the atmosphere of earth; mV(t) the
+amount in vegetation; ms(t) the amount in soil;
+mSO(t) the amount in surface ocean; and mIDO(t)
+the amount in intermediate and deep-ocean reser-
+voirs. Let uE(t) stand for the human generated CO 2
+emissions (GtC/yr). From the figure, the atmo-
+spheric mass balance in the atmosphere can be
+expressed as:
+dmA
+dt ðtÞ¼ uEðtÞ/C0ð kO1 þ kL1ÞmAðtÞþ kL2mV ðtÞ
+þ kO2mSOðtÞþ kL4mSðtÞ
+where the k’s are exchange coefficients (yr /C0 1).
+a. Write the remaining reservoir mass balances.
+Namely , write equations for dmSOðtÞ
+dt ; dmIDO ðtÞ
+dt ;
+dmV ðtÞ
+dt ; and dmSðtÞ
+dt
+b. Express the system in state space form.
+Atmosphere
+Surface ocean
+Intermediate and deep ocean
+Ocean sink
+Vegetation
+Soil
+Land sink
+mV
+mS
+mA
+mSO
+mIDO
+kL2
+kL1
+kL4kO1 kO2
+kO3 kO4
+kL3
+uE (t )
+FIGURE P3.18 Global carbon cycle
+PROGRESSIVE ANALYSIS AND DESIGN PROBLEMS
+30. High-speed rail pantograph. A translational me-
+chanical system model for a high-speed rail panto-
+graph, used to supply electricity to a train from an
+overhead catenary , is s hown in Figure P2.39( b)
+(O’Connor, 1979). Represent the pantograph in
+Problems 155
+--- p40 ---
+E1C03 11/03/2010 12:0:19 Page 156
+state space, where the output is the displacement
+of the top of the pantograph, yhðtÞ/C0 ycat ðtÞ.
+31. Control of HIV/AIDS.Problem 68 in Chapter 2 intro-
+duced a model for HIV infection. If retroviral drugs,
+RTIs and PIs as discussed in Problem 22 in Chapter 1,
+are used, the model is modified as follows (Craig, 2004):
+dT
+dt ¼ s /C0 dT /C0ð 1 /C0 u1ÞbTv
+dT/C3
+dt ¼ð 1 /C0 u1ÞbTv /C0 mT/C3
+dv
+dt ¼ð 1 /C0 u2ÞkT/C3 /C0 cv
+where 0 /C20 u1 /C20 1, 0 /C20 u2 /C20 1 represent the effective-
+ness of the RTI and PI medication, respectively.
+a. Obtain a state-space representation of the HIV/
+AIDS model by linearizing the equations about the
+ðT0; T/C3
+0; v0Þ¼ cm
+bk ; s
+m /C0 cd
+bk ; sk
+cm /C0 d
+b
+/C18/C19
+equilibrium with u10 ¼ u20 ¼ 0. This equilibrium
+represents the asymptomatic HIV-infected pa-
+tient. Note that each one of the above equations
+is of the form _xi ¼ f iðxi; u1; u2Þi ¼ 1; 2; 3.
+b. If Matrices A and B are given by
+A ¼
+@f 1
+@x1
+@f 1
+@x2
+@f 1
+@x3
+@f 2
+@x1
+@f 2
+@x2
+@f 2
+@x3
+@f 3
+@x1
+@f 3
+@x2
+@f 3
+@x3
+2
+666666664
+3
+777777775
+T0;T/C3
+0 ;v0
+; B ¼
+@f 1
+@u1
+@f 1
+@u2
+@f 2
+@u1
+@f 2
+@u2
+@f 3
+@u1
+@f 3
+@u2
+2
+6666664
+3
+7777775
+T0 ;T/C3
+0 ;v0
+and we are interested in the number of free HIV
+viruses as the system’s output,
+C ¼½ 001 /C138
+show that
+A ¼
+/C0ð d þ bv0Þ 0 /C0 bT0
+bv0 /C0 mb T0
+0 k /C0 c
+2
+4
+3
+5; B ¼
+bT0v0 0
+/C0 bT0v0 0
+0 /C0 kT/C3
+0
+2
+4
+3
+5
+c. T ypical parameter values and descriptions for the
+HIV/AIDS model are shown in the following table.
+Substitute the values from the table into your model
+and write as
+_x ¼ Ax þ Bu
+y ¼ Cx
+32. Hybrid vehicle. For Problem 23 in Chapter 1 we
+developed the functional block diagrams for the
+cruise control of serial, parallel, and split-power
+hybrid electric vehicles (HEV). Those diagrams
+showed that the engine or electric motor or both
+may propel the vehicle. When electric motors are
+the sole providers of the motive force, the forward
+paths of all HEV topologies are similar. In general,
+such a forward path can be represented ( Preitl,
+2007) by a block diagram similar to the one of
+Figure P3.19.
+Assume the motor to be an armature-
+controlled dc motor. In this diagram, KA is the
+power amplifier gain; Ge(s) is the transfer func-
+tion of the motor electric circuit and consists of a
+series inductor and resistor, La and Ra,r e s p e c -
+tively; Kt is the motor torque constant; Jtot ,i st h e
+sum of the motor inertia, Jm, the inertias of the
+vehicle, Jveh , and the two driven wheels, Jw,b o t h
+of which are reflected to the motor shaft; kf is the
+coefficient of viscous friction; and kb is the back
+emf constant.
+The input variables are uc(t), the command volt-
+age from the electronic control unit and Tc(t), the
+load torque. The output variables in this block
+diagram are the motor angular speed, v(t), and its
+armature current, Ia(t).
+a. Write the basic time-domain equations that char-
+acterize the relationships between the state, in-
+put, and output variables for the block diagram
+of Figure P3.19, given that the state variables are
+the motor armature current, Ia(t), and angular
+speed, v(t).
+t Time days
+d Death of uninfected T cells 0.02/day
+k Rate of free viruses produced
+per infected T cell
+100 counts/cell
+s Source term for
+uninfected T cells
+10/mm3/day
+b Infectivity rate of
+free virus particles
+2:4 /C2 10/C0 5/mm3/day
+c Death rate of viruses 2.4/day
+m Death rate of infected
+T cells
+0.24/day
+(# 2004 IEEE)
+156 Chapter 3 Modeling in the Time Domain
+--- p41 ---
+E1C03 11/03/2010 12:0:19 Page 157
+b. Write the resulting state-space equations and
+then represent them in matrix form. Regard the
+load torque Tc(t) as an extra input to the system.
+Thus, in your resulting state-space representa-
+tion, the system will have two inputs and two
+outputs.
+Angular 
+speed,
+ω (t)
+Motive 
+torque,
+T(t)
+sJtot
+1+ _
+_
+Vehicle
+dynamics
+kf
+Load
+torque,
+Tc (t)
+kb
+Friction
+torque,
+Tf (t)
+Δu (t)
+Ge(s)KA
+Control 
+command, 
+uc(t)
+Kt
+Armature 
+current,
+Ia(t)
+Ia(t)
+Amplifier 
+output 
+voltage, 
+ua(t)
+Back emf, 
+eb (t)
+_
++
+FIGURE P3.19 Block diagram representation of an HEV forward path (# 2007 IEEE)
+Cyber Exploration Laboratory
+Experiment 3.1
+Objectives T o learn to use MATLAB to (1) generate an L TI state-space
+representation of a system and (2) convert an LTI state-space representation of a
+system to an L TI transfer function.
+Minimum Required Software Packages MATLAB and the Control System
+T oolbox
+Prelab
+1. Derive the state-space representation of the translational mechanical system
+shown in Skill-Assessment Exercise 3.2 if you have not already done so. Consider
+the output to be x3(t).
+2. Derive the transfer function, X3 ðsÞ
+FðsÞ , from the equations of motion for the transla-
+tional mechanical system shown in Skill-Assessment Exercise 3.2.
+Lab
+1. Use MATLAB to generate the L TI state-space representation derived in Prelab 1.
+2. Use MATLAB to convert the LTI state-space representation found in Lab 1 to
+the LTI transfer function found in Prelab 2.
+Postlab
+1. Compare your transfer functions as found from Prelab 2 and Lab 2.
+2. Discuss the use of MATLAB to create LTI state-space representations and the
+use of MATLAB to convert these representations to transfer functions.
+Cyber Exploration Laboratory 157
+--- p42 ---
+E1C03 11/03/2010 12:0:19 Page 158
+Experiment 3.2
+Objectives T o learn to use MATLAB and the Symbolic Math T oolbox to (1) find
+a symbolic transfer function from the state-space representation and (2) find a state-
+space representation from the equations of motion.
+Minimum Required Software Packages MATLAB, the Symbolic Math
+T oolbox, and the Control System T oolbox
+Prelab
+1. Perform Prelab 1 and Prelab 2 of Experiment 3.1 if you have not already
+done so.
+2. Using the equation TðsÞ¼ CðsI /C0 AÞ/C0 1B to find a transfer function from a state-
+space representation, write a MATLAB program using the Symbolic Math
+T oolbox to find the symbolic transfer function from the state-space representa-
+tion of the translational mechanical system shown in Skill-Assessment Exercise
+3.2 and found as a step in Prelab 1.
+3. Using the equations of motion of the translational mechanical system shown in
+Skill-Assessment Exercise 3.2 and found in Prelab 1, write a symbolic MATLAB
+program to find the transfer function, X3 ðsÞ
+FðsÞ , for this system.
+Lab
+1. Run the programs composed in Prelabs 2 and Prelab 3 and obtain the symbolic
+transfer functions by the two methods.
+Postlab
+1. Compare the symbolic transfer function obtained from TðsÞ¼ CðsI /C0 AÞ/C0 1B
+with the symbolic transfer function obtained from the equations of motion.
+2. Discuss the advantages and disadvantages between the two methods.
+3. Describe how you would obtain an LTI state-space representation and an LTI
+transfer function from your symbolic transfer function.
+Experiment 3.3
+Objectives T o learn to use LabVIEW to (1) generate state-space representa-
+tions of transfer functions, (2) generat e transfer functions from state-space
+representations, and (3) verify that there are multiple state-space representations
+for a transfer function.
+Minimum Required Software Packages LabVIEW , the LabVIEW Control
+Design and Simulation Module, and the MathScript RT Module.
+Prelab
+1. Study Appendix D, Sections D.1 through Section D.4, Example D.1.
+2. Solve Skill-Assessment Exercise 3.3 in Chapter 3.
+3. Use your solution to Prelab 2 and convert back to the transfer function.
+158 Chapter 3 Modeling in the Time Domain
+--- p43 ---
+E1C03 11/03/2010 12:0:19 Page 159
+Lab
+1. Use LabVIEW to convert the transfer function, GðsÞ¼ 2s þ 1
+s2 þ 7s þ 9, into a state-
+space representation using both the graphical and MathScript approaches. The
+front panel will contain controls for the entry of the transfer function and
+indicators of the transfer function and the two state-space results. Functions
+for this experiment can be found in the following palettes: (1) Control Design
+and Simulation/Control Design/Model Construction, (2) Control Design and
+Simulation/Control Design/Model Conversion, and (3) Programming/Structures
+Hint: Coefficients are entered in reverse order when using MathScript with
+MATLAB.
+2. Use LabVIEW to convert all state-space representations found in Lab 1 to a
+transfer function. All state-space conversions should yield the transfer function
+given in Lab 1. The front panel will contain controls for entering state-space
+representations and indicators of the transfer function results as well as the state
+equations used.
+Postlab
+1. Describe any correlation found between the results of Lab 1 and calculations
+made in the Prelab.
+2. Describe and account for any differences between the results of Lab 1 and
+calculations made in the Prelab.
+3. Explain the results of Lab 2 and draw conclusions from the results.
+Bibliography
+Carlson, L. E., and Griggs, G. E. Aluminum Catenary System Quarterly Report. T echnical
+Report Contract Number DOT-FR-9154, U .S. Department of T ransportation, 1980.
+Cavallo, A., De Maria, G., and V erde, L. Robust Flight Control Systems: A Parameter Space
+Design. Journal of Guidance, Control, and Dynamics , vol. 15, no. 5, September–October
+1992, pp. 1207–1215.
+Cereijo, M. R. State V ariable Formulations.Instruments and Control Systems, December 1969,
+pp. 87–88.
+Chiu, D. K., and Lee, S. Design and Experimentation of a Jump Impact Controller. IEEE
+Control Systems, June 1997, pp. 99–106.
+Cochin, I. Analysis and Design of Dynamic Systems . Harper & Row, New York, 1980.
+Craig, I. K., Xia, X., and Venter, J. W . Introducing HIV/AIDS Education into the Electrical
+Engineering Curriculum at the University of Pretoria. IEEE Transactions on Education ,
+vol. 47, no. 1, February 2004, pp. 65–73.
+Elkins, J. A. A Method for Predicting the Dynamic Response of a Pantograph Running at
+Constant Speed under a Finite Length of Overhead Equipment. T echnical Report TN DA36,
+British Railways, 1976.
+Fagergren, A., Ekeberg, €O., and Forssberg, H. Precision Grip Force Dynamics: A System
+Identification Approach. IEEE Transactions on Biomedical Engineering , vol. 47, no. 10,
+2000, pp. 1366–1375.
+Franklin, G. F ., Powell, J. D., and Emami-Naeini, A. Feedback Control of Dynamic Systems .
+Addison-Wesley, Reading, MA, 1986.
+Bibliography 159
+--- p44 ---
+E1C03 11/03/2010 12:0:19 Page 160
+Hong, J., T an, X., Pinette, B., Weiss, R., and Riseman, E. M. Image-Based Homing. IEEE
+Control Systems, February 1992, pp. 38–45.
+Inigo, R. M. Observer and Controller Design for D.C. Positional Control Systems Using State
+V ariables.Transactions, Analog/Hybrid Computer Educational Society , December 1974,
+pp. 177–189.
+Kailath, T. Linear Systems. Prentice Hall, Upper Saddle River, NJ , 1980.
+Kandel, A. Analog Simulation of Groundwater Mining in Coastal Aquifers. Transactions,
+Analog/Hybrid Computer Educational Society , November 1973, pp. 175–183.
+Kyrylov, V ., Severyanova, L. A., and Vieira, A. Modeling Robust Oscillatory Behavior of the
+Hypothalamic-Pituitary-Adrenal Axis. IEEE Transactions on Biomedical Engineering, vol.
+52, no. 12, 2005, pp. 1977–1983.
+Li, S., Jarvis, A.J., and Leedal, D.T., Are Response Function Representations of the Global
+Carbon Cycle Ever Interpretable? T ellus, vol. 61B, 2009, pp. 361–371.
+Liceaga-Castro, E., van der Molen, G. M. Submarine H 1 Depth Control Under Wave
+Disturbances. IEEE Transactions on Control Systems Technology , vol. 3, no. 3, 1995,
+pp. 338–346.
+Lordi, N. G. Analog Computer Generated Lecture Demonstrations in Pharmacokinetics.
+Transactions, Analog/Hybrid Computer Educational Society, November 1972, pp. 217–222.
+O’Connor, D. N., Eppinger, S. D., Seering, W . P ., and Wormly , D. N. Active Control of a High-
+Speed Pantograph. Journal of Dynamic Systems, Measurements, and Control , vol. 119,
+March 1997, pp. 1–4.
+Philco T echnological Center.Servomechanism Fundamentals and Experiments. Prentice Hall,
+Upper Saddle River, NJ , 1980.
+Preitl, Z., Bauer, P ., and Bokor, J. A Simple Control Solution for T raction Motor Used in
+Hybrid V ehicles. Fourth International Symposium on Applied Computational Intelligence
+and Informatics. IEEE. 2007.
+Riegelman, S. et al. Shortcomings in Pharmacokinetic Analysis by Conceiving the Body to
+Exhibit Properties of a Single Compartment. Journal of Pharmaceutical Sciences , vol. 57,
+no. 1, 1968, pp. 117–123.
+T arin, C., T eufel, E., Pic/C19o, J., Bondia, J., and Pfleiderer, H. J. Comprehensive Pharmacokinetic
+Model of Insulin Glargine and Other Insulin Formulations. IEEE Transactions on
+Biomedical Engineering , vol. 52, no. 12, 2005, pp. 1994–2005.
+Timothy, L. K., and Bona, B. E. State Space Analysis: An Introduction . McGraw-Hill, New
+York, 1968.
+160 Chapter 3 Modeling in the Time Domain

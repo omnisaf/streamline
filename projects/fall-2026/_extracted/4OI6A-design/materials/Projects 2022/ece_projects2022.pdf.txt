@@ -1,0 +1,287 @@
+--- p1 ---
+Title of project Short description of project
+Smart Cart Our group proposes a computer integrated 
+shopping cart, aimed at improving the in-person 
+customer experience. Inspired by the wave of 
+pandemic, and post-pandemic trend of 
+contactless shopping, we propose a means of 
+moving the entire process into the shopping 
+cart. Our Smart Cart improves customer 
+shopping experience by giving them feedback Insol Smart shoe insole designed to track key metrics 
+such as foot pressure, spatial alignment, and 
+gait metrics, and give 
+feedback/recommendations to a user or 
+podiatrist.
+MovieMatch A cross-platform application that allows users to 
+form rooms with their friends, and decide on the 
+media they would like to watch together in the 
+future.
+Magneto Aa basic workout equipment model using 
+electromagnetic force as the resistance reduces 
+per piece required area to <50% compared to a 
+regular smith machine by the end of the 
+capstone.  (name subject to change)
+Implementation of Autonomous Fire Prevention RobotWith the development of multi-usage robots, 
+more and more functions could be integrated on 
+one single machine to serve various scenarios in 
+real life. This proposal focuses on building a kind 
+of robot which is used for autonomous patrol 
+with the assistance of fire alarm systems and 
+able to prevent fire from rapidly spreading.
+Compressed Air Energy Battery A low-cost compressed air energy storage 
+solution made of recycled materials, intended 
+for use with renewable energy sources or for at-
+home energy systems. Converts a DC electrical 
+input into potential energy via air compression 
+and storage. Converts stored potential back into 
+electrical energy via air-driven turbine at the 
+output terminals.
+--- p2 ---
+Smart Electric Bike To modify an existing bike into an electric bike 
+with additional smart features to allow 
+commuters to use more environmentally friendly 
+modes of transportation
+Smart Street Trash Classifier We generated an idea to design a smart street 
+trash classifier that uses computer vision to 
+determine if a piece of trash is recyclable or not. 
+Our trash bins are not designed for those 
+materials that are packed or mixed, therefore 
+the best use case would be for street trash bins. 
+Only those kinds of trash that have been 
+uploaded into our system could be verified as A.R.M The Autonomous Robotic Maid The Autonomous Robotic Maid (A.R.M) cleans up 
+messes for busy students! We have 3 modules: 
+(1) the chassis; (2) the robotic arm; and (3) the 
+CV module. The chassis allows the robot to 
+autonomously move around your house and 
+look for messes to clean up, using 4 BLDC 
+motors and their controllers. The arm picks up 
+objects strewn on the floor and places them into RIPT (Robot Integrated Pad Trainer) A robotic device that adapts to the user as they 
+train their offensive boxing skills.
+TraFix We are designing a smart traffic light camera 
+which would serve as an all-in-one traffic 
+management system. Our device uses a camera 
+and automatic vehicle detection software to 
+measure the number of cars approaching a 
+given intersection. 
+This data would then be analyzed and put 
+through an algorithm, which we create, to HUDARA Heads-Up Display Augmented Reality Assistant, 
+or HUDARA, is a device that projects information 
+such as directions, lane switches, merges, and 
+other important information onto the windshield 
+of a car in real-time allowing the driver to drive 
+without ever looking away from the road. Our 
+aim is to enhance the driving experience of 
+drivers of all types of cars, especially the older Blue Lock Our project consists of an automated door lock 
+controlled through an app and voice command. 
+It is also responsible of swinging the door open 
+and close.
+--- p3 ---
+InfTouch This project is a system of a projector and a 
+device that allows users to control the phone by 
+touching the projected screen. 
+This project can reduce the harm to the eyes 
+and make phone control easier, by making the 
+phone control and display larger on a surface.
+arRAY tracer A ray tracer implemented in a field-
+programmable gate array (FPGA).
+WIRELESS CHARGING FOR ELECTRIC VEHICLESOur aim for this project is to build a small form 
+wireless charger, for which the same technology 
+could be utilized to build a higher power wireless 
+charger for EVs. This technology if implemented 
+would make EVs a much more appealing as a 
+product as compared to fuel based vehicles.
+FIT (Fridge Inventory Tracker) The Fridge Inventory Tracker, or the FIT, is a 
+smart fridge system that dynamically tracks, 
+stores, and updates the contents of a home 
+fridge at all times. This includes items going into 
+and leaving the fridge, while also tracking the 
+amount left of a certain item through weight-
+sensing devices, alerting the user if any 
+particular item runs low. All data is fed to a RASE RASE is a pair of AI-powered smart glasses with 
+an integrated camera for the visually impaired 
+that uses optical character recognition to read, 
+translate, and speak out text via an Android 
+application.
+Rower Generator The rower generator modifies a typical rowing 
+machine with a system that would allow the user 
+to harness the energy produced during their 
+workout, and to track meaningful metrics and 
+statistics in regards to their energy output.
+M.A.T.T. A durable roll-out mat that converts mechanical 
+energy into electrical energy using piezoelectric 
+technology.
+--- p4 ---
+Software Hearing-Aid Design a self-testing and software-based hearing 
+compensation solution to help people with 
+hearing disabilities solve their hearing 
+impairment and reduce the cost and 
+inconvenience of traditional hearing aids.
+Mozart Maker The Mozart Maker is a device that will teach new 
+users how to play the piano, and help 
+experienced musicians practice and hone their 
+skills. It has a learning mode for beginners and 
+a testing mode for advanced players, both easy 
+to navigate within one application. With a 
+projector indicating the keys to be pressed, 
+audio processing to provide feedback on the Lighthouse system to enable blind swimmers to know when 
+to turn - detects when swimmer is approaching 
+wall and alerts them via audible signal
+SmartBand The SmartBand is a faceless watch that is able 
+to take an individual's vitals and communicate 
+the results to our SmartBand application on IOS.
+AquaTrak Smart Coaster Aquatrak is  a smart coaster, which connects to 
+multiple coasters on a network,  and displays 
+users water intake in a clean user interface 
+hosted on a web app.
+AR Cycling Glasses A pair of augmented reality glasses built for 
+cyclers utilizing a companion mobile application, 
+metric tracking and computer vision.
+Parkr Inspired by the gig economy of today, we're 
+introducing a way to modernize parking! Parkr is 
+an intuitive application that lives on your phone 
+giving you access to vacant parking spots near 
+your location with the goal of bringing additional 
+income to homeowners willing to rent out their 
+unused parking spaces on a daily-basis. This 
+gives consumers cheaper options in denser 
+--- p5 ---
+Smart Surveillance System App The objective of this project is to create a multi-
+faceted and secure smart surveillance systems 
+app. The app will serve to deliver real time 
+smart security as well as alerts whenever an 
+intruder enters their property which will aid in 
+the growing problem of delivery theft and 
+intrusion. 2 camera Lens', Raspberry Pi and 
+Python will be used to complete this project.Autonomous Plant Monitor and Caretaker A system that autonomously cares for indoor 
+plants through monitoring and watering at the 
+right intervals depending on plant types
+Pocket Closet An augmented reality dressing room. An 
+application which allows you to scan your real 
+life clothing into the app and see yourself 
+wearing your own clothes virtually on your 
+device like a smart mirror.
+DePhlate - AI Calorie and Diet Tracker A fitness program that uses image recognition 
+and deep learning algorithms to detect food 
+items on a plate and record their nutritional 
+information, allowing users to more effectively 
+track their calories and macros. Suitable for 
+bodybuilders, gym-goers, elderly, and those 
+with a chronic health disease.
+3D Scanner A 3D scanner that is able to produce 3D scans of 
+objects
+Drone Droppers The project is a counter-drone jamming 
+safeguard system. Designed to monitor the 
+aerial region around the device, identify drones 
+that enter the airspace, alert the device 
+operator, and present the operator with the 
+option to trigger a "fly-home" or "safe-landing" 
+response using an RF transmitter, thus disabling 
+the drone.MEDAware A pill medication dispenser that ensures medical 
+adherence and deliver medications to all
+--- p6 ---
+OilLock OilLock is a system that leverages swarm 
+technology to encapsulate oil spills before they 
+can expand. A drone flies overhead and images 
+the spill, followed by a server planning paths for 
+a swarm of autonomous agents to place buoys 
+to surround the spill. For the sake of demo, the 
+swarm agents will be ground vehicles and the 
+water body will be represented by a black bag Hardware Password Manager (HPM Key) The HPM Key is a small USB powered hardware 
+password manager that the user can unlock via 
+biometric methods unique to the user. The 
+device acts as a master key for all of the users 
+login information, and is platform agnostic, i.e. it 
+can interface with any device that accepts 
+keyboard input such as Personal computers and 
+android devices.Gawi Bawi Bot Gawi Bawi Bot is a robotic hand that plays rock 
+paper scissors against an opponent. Using object 
+detection, Gawi Bawi Bot will also be able to 
+determine if it has won or lost against the 
+player.
+Dr. Pill Our project is a fully functional pill dispensing 
+system which will use a camera to read the
+prescription, intake the medication, and 
+dispense the correct dosage throughout the day. 
+The goal of the project is to relieve nursing 
+home staff of one of their many daily 
+responsibilities. Once
+completed we will have a deeper understanding Handsfree TV An accessible UI for TV remote control using 
+facial and body language through ECG and 
+openCV technology meant for individuals with 
+disabilities
+Medication Station A medication sorting and dispensing device that 
+can serve the required medication to a schedule 
+set by the user. The system will allow for 
+individuals to set up a weekly schedule on the 
+integrated web application to sort and dispense 
+the required medication. The application will also 
+send users reminders when they need to take 
+their medication and alerts if any doses were Mind Mobility Mind Mobility seeks to make an interface that 
+feels like magic for people who require the use 
+of a wheelchair. An electric wheelchair is a tool 
+that gives a wheelchair user more freedom in 
+their daily life, however it can be cumbersome 
+to control. The industry standard interface 
+device for electric wheelchairs is a joystick, 
+which limits the user’s freedom to use their 
+--- p7 ---
+Miracle eyes Miracle Eyes is a set of products aims to assist 
+the visually impaired in their daily life in regards 
+of Mapping mainly.
+Aware A phone application that reduces/pauses the 
+volume coming from the device when an 
+important environmental noise is detected.
+Backyard Buddies A social media that targets neighbourhoods to 
+create a feed and community that the 
+neighbourhood can build and bond over.
+Automatic Sorting Garbage Bin A in house using garbage bin that can sort and 
+pack garbage according to the categories.
+Weather mat A floor mat that heats up the surface when 
+surrounding environment shows that it’s a 
+condition for ice build up. Prevent ice build up 
+and ice related injuries.
+Pocket Closet Augmented Reality Virtual Dressing Room 
+application for smartphones. This application will 
+help individuals preview and choose their own 
+outfits without having to try on everything.
+RBC EV Fit for Life As an effort to combat climate change, the team 
+hopes to work with RBC to encourage the 
+purchase of electric vehicles. This would 
+eliminate greenhouse gas emissions released 
+from gas-powered cars. However, several 
+clients are hesitant to make the switch, thinking 
+it would be difficult to adjust to electric vehicles 
+based on their location, financial state and 
+--- p8 ---
+Exoskeleton hand An exoskeleton hand that is driven by EMG 
+signal to help hand rehabilitation
+CaTrak One of a cat owner’s greatest fears is losing 
+their beloved pet. Whether a cat is intentionally 
+let outdoors to play, or if they somehow manage 
+to accidentally escape, it is important to track 
+their location and restrict their movements to cat-
+friendly areas. For our capstone project, we will 
+be making a cat tracking collar that 
+communicates location data in real-time to a WaterWatch A smart water bottle that will keep track of user 
+water consumption and temperature and display 
+that data through the app interface and phone 
+notifications to ensure their daily water goals are 
+met.
+Circuit Infrared Thermal Imager A low-precision and low-cost infrared thermal 
+imager based on MLX90640 and is mainly used 
+for circuit temperature imaging during circuit 
+debugging. Thereby reducing the risk of 
+electronic component damage, reducing fire 
+hazards and improving experimental safety.
+SkyHunt SkyHunt is focused on enabling drones with 
+computer vision technology - optimized for 
+missing person searches. The drones will be 
+able to detect objects, including vehicles, 
+humans etc. and be able to use facial 
+recognition technology to recognize people, it is 
+trained to find.
+Water Surface Debris Cleaning Robot An automatically driven robot which detects, 
+recognizes, tacks and collects the debris on the 
+water surface.
+Scorr An app that uses a camera to track player 
+positions and score in a game of basketball. 

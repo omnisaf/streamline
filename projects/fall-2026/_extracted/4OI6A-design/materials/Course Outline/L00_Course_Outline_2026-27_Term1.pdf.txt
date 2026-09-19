@@ -1,0 +1,80 @@
+--- p1 ---
+ELECENG 4OI6A, C02 -
+Engineering Design
+Prof. Chih-Hung (James) Chen
+2026-2027, Term 1
+Office: ITB-A321, Extension: 27084
+E-mail: chench@mcmaster.ca
+--- p2 ---
+EE4OI6A, C02 – Outline 2
+Milestone
+ Form groups of four (no more than five) and submit the names of 
+project partners via A2L, with a confirmation email (cc all 
+members) to Dr. Chen. 
+ September 16: Students without a group will be assigned to 
+groups and notified. 
+ September 18: Finalize group formation.
+ September 21: Post the presentation and group meeting schedule 
+on A2L.
+ September 27: Submit the proposal via A2L, with a confirmation 
+email (cc all members) to Dr. Chen.
+ September 28 - October: Presentation to the class during 
+the regular lecture and tutorial hours. 
+ November/December: Group meetings
+Include page #
+--- p3 ---
+EE4OI6B – Outline 3
+Technical Modules
+ Each group member should be responsible for one technical module, 
+which involves literature reviews and engineering decisions.
+ The technical module should be balanced in terms of the amount of 
+work required and the technical challenges.
+ Each module should include several technical items involving applying 
+engineering knowledge in design, analysis, and testing. 
+ The group members should also clearly define how the information is 
+passed between modules so that the modules can be integrated later. 
+ It is critical that each group member has a fair work allocation assigned.
+ Every module can be enabled by AI or machine learning technology. 
+ Avoid using tasks, such as Front-end, Back-end, Graphical User 
+Interface (GUI), Hardware, Software, Testing, Communication, or 
+Integration, as technical modules.
+--- p4 ---
+EE4OI6B – Outline 4
+Potential Technical Modules
+ Real-time / Sentiment Analysis
+ Authentication 
+ Autonomous Driving / Flying / Sailing
+ Motor / Torque / Speed Control
+ Cybersecurity
+ Depth / Emotion / Human / Motion / Object / Position Detection
+ Feature Extraction
+ Power Management
+ Brainwave / Real-time Monitoring
+ Latency / Runtime Optimization
+ Data / Image / Multi-task / Natural Language / Signal / Video Processing
+ Colour / Facial / Fingerprint / Gesture / Image / Object / Pattern / Voice 
+Recognition
+ Audio Transcription
+ Human / Line / Motion / Object Tracking
+ Computer Vision
+--- p5 ---
+EE4OI6B – Outline 5
+Course Evaluation
+ Score from Term 1: 45%
+ Project proposal (report & presentation): 20%
+ Progress report and self-reflection: 20%
+ Attending talks, presentations and meetings: 5%
+ For each absence from a meeting, 3% will be deducted.
+ The MSAF transfers the 3% to the 20% of the progress report.
+ Score from Term 2: 55%
+ Progress presentation and meetings with the instructor: 5%
+ Final report and the project: 45%
+ A 4-6 minute video and the capstone day poster: 5%
+--- p6 ---
+EE4OI6B – Outline 6
+Rubrics in Project Reports
+ The rubrics used in the evaluation are as follows:
+1. Science, complexity & diversity of knowledge: 25%
+2. Technical modules: 30%
+3. Schedule for the milestone and workload planning: 25% 
+4. Citation & references: 20%

@@ -1,0 +1,1 @@
+1. get a better understanding of the fixtures there, the data you are capable of sending to them and how u send data / signals via DMX 

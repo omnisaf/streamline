@@ -1,0 +1,302 @@
+--- p1 ---
+Given name: Family name:
+Student number :
+MCMASTER UNIVERSITY
+Department of Electrical and Computer Engineering
+COMP ENG 4TL4 and ECE 6TL4 (Digital Signal Processing)
+Instructor: Dr. Ratnasingham Tharmarasa
+MIDTERM TEST
+October 27, 2022
+Duration: 2 hours
+This is a closed book exam. No reference material of any kind i s permitted.
+This examination paper consists of ?? pages and 4 questions. Please bring any discrepancy
+to the attention of an invigilator. You are responsible for ensuring t hat your copy of the test
+is complete. The number in brackets at the start of each question is the number of points
+the question is worth. Please write your name and student number o n this exam and the
+answer sheet.
+Answer all questions.
+Answer all questions on the Answer Sheet. This paper must be r eturned with
+your answers.
+Page 1 of ??
+--- p2 ---
+page 2
+1. (a) [3] The discrete-time signal x[n] = 2 . 8 cos((π/ 8)n) is quantized with a resolution
+∆ = 0 . 2. What is the minimum number of bits required in the A/D converter to
+avoid peak clipping? Show your work.
+Answer:
+Number of bins/levels required: (2.8*2)/0.2 = 28
+Number of bits required: 5
+(b) [10] In Lab #1 you wrote a MATLAB function to implement a 3-bit un iform
+rounding quantizer. The quantization levels used by a student are g iven in Table
+1. For example, the value 0.1 will be quantized as 0.125. Figure 1 shows the
+histogram of the signal that was quantized. Fill the count values in Table 2 of
+the expected histogram of the error introduced by the quantizat ion of that signal.
+Justify your answer.
+Note that the error is deﬁned as (input value - quantized value) .
+You can answer on the question sheet (Table 2) only for this qu estion.
+-1 -0.8 -0.6 -0.4 -0.2 0 0.2 0.4 0.6 0.8
+Input signal
+0
+10
+20
+30
+40
+50
+60
+70Count
+Figure 1 . Signal histogram
+(c) [5] You are asked to develop a 2-bit nonuniform quantizer for an input signal with
+histogram Figure 2 to minimize the average error. Write down the qua ntization
+levels that you would use for this nonuniform quantizer. You have to provide the
+input ranges and the corresponding quantized levels, similar to the T able 1.
+Answer:
+We can have four bins with 2 bits.
+Since the probability to have signal in the range [-0.6 to -0.4] is higher t han that
+of [0.6 0.8], we would allocate 1 bin for the range [0.6 0.8] and 3 bins for [-0.6 to
+-0.4]. We do not need to have any bins for the other values.
+--- p3 ---
+page 3
+T able 1. Quantized levels
+Input Quantized
+value value
+(-∞ -0.75] -0.875
+(-0.75 -0.50] -0.625
+(-0.50 -0.25] -0.375
+(-0.25 0] -0.125
+(0 0.25] 0.125
+(0.25 0.50] 0.375
+(0.50 0.75] 0.625
+(0.75 ∞) 0.875
+T able 2. Error histogram
+Bin Count
+[-0.125 -0.100] 0
+(-0.100 -0.075] 0
+(-0.075 -0.050] 0
+(-0.050 -0.025] 10
+(-0.025 0.000] 0
+(0.000 0.025] 0
+(0.025 0.050] 0
+(0.050 0.075] 30
+(0.075 0.100] 0
+(0.100 0.125] 60
+-1 -0.8 -0.6 -0.4 -0.2 0 0.2 0.4 0.6 0.8 1
+Input signal
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1000Count
+Figure 2 . Signal histogram of the input to the nonuniform quantizer
+Input Quantized
+value value
+(-0.6 -0.53] -0.575
+(-0.53 -0.46] -0.495
+(-0.46 -0.40] -0.43
+[0.60 0.80] 0.70
+(d) A discrete-time processing system of continuous-time signals is shown in Figure 3.
+We assume that the C/D and D/C converters have the same sampling rate. The
+sequence x[n] = cos( ωn ), −π ≤ ω ≤ π was obtained by sampling the continuous-
+time signal xc(t) = cos(2 πf 0t) at a samping period of T s. Assume the discrete-
+time system is the identity system, i.e., y[n] = x[n]. The D/C converter is an
+ideal reconstruction system and it creates a continuous-time out put signal yr(t) =
+cos(2πf 1t).
+i. [8] What should be the values of ω and f1 for each of the following cases?
+--- p4 ---
+page 4
+A. f0 = 3000 Hz, T = 1/ 8000 s.
+Answer:
+Sampling frequency fs is 8000 Hz, which is corresponds to 2 π in discrete
+time frequency. f0 is less than fs/ 2. So, no aliasing and the original signal
+can be reconstructed. Hence, f1 is 3000 Hz, ω = 2π ∗3000
+8000 = 3π
+4 .
+B. f0 = 4000 Hz, T = 1/ 6000 s.
+Answer:
+Sampling frequency fs is 6000 Hz. f0 is greater than fs/ 2. So, aliasing
+occurs. Hence, f1 is (6000 - 4000) = 2000 Hz. ω = 2π ∗4000
+6000 = 4π
+3 . Aliased
+ω value is 2 π − 4π
+3 = 2π
+3
+ii. [4] What are the periods of discrete signal x[n] obtained for the above two
+cases?
+Answer:
+A) ω = 2π ∗3
+8 . Hence, the period is 8.
+B) ω = 2π
+3 . Hence, the period is 3.
+x[n]xc(t)
+T
+y[n] yr( t)
+C/D 
+T
+D/CDiscrete-time
+system
+ 
+Figure 3 . Discrete-time processing of continuous-time signals.
+--- p5 ---
+page 5
+2. (a) Consider a LTI system with transfer function h[n] = 0 . 5δ[n] −2δ[n−2] + 5δ[n+ 4].
+i. [4] What is the output at n = 1, i.e., y[1], for the following input?
+x[n] = 2 δ[n + 1] + δ[n] + 4δ[n − 1]
+Answer:
+We need to ﬁnd the convolution by ﬂipping the h[n] and shifting to n = 1.
+y[1] = 0 . 5 ∗ x[1] − 2 ∗ x[−1] + 5 ∗ x[5]
+= 0 . 5 ∗ 4 − 2 ∗ 2 + 5 ∗ 0
+= −2
+ii. [4] What is the output at n = 100, i.e., y[100], for the following input?
+x[n] = 2 u[n] + 20u[n − 100] + 10u[n − 200]
+Answer:
+y[100] = 0 . 5 ∗ x[100] − 2 ∗ x[98] + 5 ∗ x[104]
+= 0 . 5 ∗ (2 + 20) − 2 ∗ (2) + 5 ∗ (2 + 20)
+= 11 − 4 + 110 = 117
+(b) Consider a LTI system with the following diﬀerence equation:
+2y[n] − 2y[n − 2] = x[n] + x[n − 2]
+i. [5] Find y[3] for input x[n] = 2 u[n] with y[−1] = 3 and y[0] = 2.
+Answer:
+y[n] = y[n − 2] + 0. 5x[n] + 0. 5x[n − 2]
+Hence,
+y[1] = y[−1] + 0. 5x[1] + 0. 5x[−1] = 3 + 0 . 5 ∗ 2 + 0. 5 ∗ 0 = 4
+y[2] = y[0] + 0. 5x[2] + 0. 5 ∗ x[0] = 2 + 0 . 5 ∗ 2 + 0. 5 ∗ 2 = 4
+y[3] = y[1] + 0. 5x[3] + 0. 5 ∗ x[1] = 4 + 0 . 5 ∗ 2 + 0. 5 ∗ 2 = 6
+ii. [2] Is it possible to ﬁnd y[21] for input x[n] = 2 u[n] if only one initial condition
+y[−1] = 3 is given? Justify your answer.
+Answer:
+In the previous question, we needed only y[−1] and y[1] to ﬁnd y[3], so we
+can ﬁnd y[21] without knowing y[0].
+--- p6 ---
+page 6
+iii. [2] Is it possible to ﬁnd y[40] for input x[n] = 2 u[n] if only one initial condition
+y[−1] = 3 is given? Justify your answer.
+Answer:
+We can ﬁnd y[40] if we know one initial condition at an even n. But, we
+cannot ﬁnd y[40] without knowing y[0] even though we are given y[−1].
+(c) [4] Specify whether or not the following systems are linear and/o r time-invariant.
+You do not need to justify your answer.
+i. y[n] = ( x[n])2
+Answer:
+Not linear, time-invariant
+ii. y[n] = x[2n]
+Answer:
+linear, not time-invariant
+(d) [4] Determine whether or not the LTI system with the following imp ulse response
+is stable and/or causal. Justify your answer.
+h[n] = 2 n
+9∑
+k=− 1
+δ[n − k]
+Answer:
+Stable: sum of h[n] is a ﬁnite number
+Non-causal: k starts from -1, so h[−1] ⁄= 0
+--- p7 ---
+page 7
+3. (a) [7] Given signal x[n] = 3 ej π
+4 n + cos( 7π
+8 n) + ej π
+8 n + 2e− j 2π
+3 n and the system transfer
+function (DTFT of the impulse response)
+H(ω ) =
+{
+3ejω/ 2, |ω | ≤ π/ 2
+0, π/ 2 < |ω | < π , (1)
+ﬁnd the response y[n]. Show your work .
+Answer:
+cos term and the last term will be ﬁltered out.
+y[n] = H(π/ 4) ∗ 3ej π
+4 n + H(π/ 8) ∗ ej π
+8 n
+= 3 ejπ/ 8 ∗ 3ej π
+4 n + 3ejπ/ 16 ∗ ej π
+8 n
+= 9 ej( π
+4 n+ π
+8 ) + 3ej( π
+8 n+ π
+16 )
+(b) [7] Find the DTFT of the following signal.
+Hint: check the DTFT pairs table (Table ??).
+0
+1
+2
+3x[n]
+-5 0 5 10 15
+n
+Figure 4 . Discrete-time signal
+Answer:
+x[n] = 2 ∗ (u[n] − u[n − 11]) − 1 ∗ (u[n − 4] − u[n − 8])
+Using time-shifting property and the DTFT of the rectangular signa l
+X(ω ) = 2 ∗ sin(5. 5ω )
+sin(ω/ 2) e− j5ω − sin(2ω )
+sin(ω/ 2)e− j1. 5ω e− j4ω
+--- p8 ---
+page 8
+(c) [6] DTFT of a continuous time signal sampled at the sampling rate 2 000 Hz, which
+is higher than the Nyquist rate, is
+X(ω ) =
+
+
+
+0 |ω | ≤ π/ 5
+2, π/ 5 < |ω | ≤ 3π/ 5
+0, 3π/ 5 < |ω | < π
+(2)
+Sketch the DTFT obtained when the discrete signal is down sampled b y factor of
+2. Show your work .
+Answer:
+Xdown(ω ) =
+
+
+
+0 |ω | ≤ 2π/ 5
+1, 2π/ 5 < |ω | ≤ 4π/ 5
+2, 4π/ 5 < |ω | < π
+(3)
+--- p9 ---
+page 9
+4. (a) [3] DTFT of a signal x[n] is X(ω ) = 4 e
+π
+2 ω + π
+4 . What is the z-transform of x[n] at
+z = 1ej π
+6 ?
+Answer:
+X(z)|z=1ejπ/ 6 = 4e
+π
+2
+π
+6 + π
+4
+(b) [5] Find the z-transform of a signal x[n] = 4 nu[n] + 3nu[−n − 1].
+Answer:
+ROC is null, so ( X(z) is not deﬁned for any z.
+(c) [5] Find the z-transform of a signal x[n] = (1 / 3)nu[n + 1].
+Answer:
+x[n] = 3(1 / 3)n+1u[n + 1]
+X(z) = 3z
+1 − (1/ 3)z− 1
+ROC: |z| > 1/ 3 excluding ∞
+(d) [7] Find the output y[n] of a LTI system with transfer function H(z) = 1 + z− 2
+for the input x[n]:
+x[n] = 2 δ[n − 1] − δ[n − 4]
+Answer:
+X(z) = 2 z− 1 − z− 4
+Y (z) = H(z)X(z) = (2 z− 1 − z− 4)(1 + z− 2) = 2 z− 1 + 2z− 3 − z− 4 − z− 6
+y[n] = 2 δ[n − 1] + 2δ[n − 3] − δ[n − 4] − δ[n − 6]
+(e) [5] Consider a LTI system with transfer function:
+H(z) = 1
+(1 − 0. 2z− 1)(1 − 3z− 1)
+with ROC 0 . 2 < |z| < 3.
+i. Is this system stable? Justify your answer.
+Answer:
+The system is stable since the ROC include the unit circle.
+ii. Is this system causal? Justify your answer.
+Answer:
+The system is not causal since the ROC does not include ∞.

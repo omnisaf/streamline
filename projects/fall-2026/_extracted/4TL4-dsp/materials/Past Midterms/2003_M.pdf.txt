@@ -1,0 +1,134 @@
+--- p1 ---
+ 
+Computer Engineering 4TL4: Digital Signal Processing 
+Day Class  Instructor: Dr. I. C. BRUCE 
+Duration of Examination: 1.5 Hours 
+McMaster University Midterm Examination  October, 2003 
+This exam ination paper includes seven (7 ) pages and six (6) questions.  You are  
+responsible for ensuring that your copy of the paper is complete.  Bring any discrepancy 
+to the attention of your invigilator. 
+Special Instructions: Use of Casio fx-991 calculator only is allowed. 
+Each question is worth 20 points. 
+All six (6) questions may be answered, but the 
+maximum total mark is capped at 100 points. 
+Some equations and tables that may assist you are 
+provided on pages 4–7. 
+1. Consider a discrete-tim e linear time-invariant system  with im pulse response hn .  Show that if 
+the inpu t x n  is a periodic sequence with period N (i.e., if ]x nx n= N+ ), then the output 
+ is also a periodic sequence with period N. (20 pts) 
+[n
+[ ]
+[ ] [ ] [
+[ ]yn
+2. Consider a system  having the im pulse response [ ]hn  and the input sequence ]x  shown in the 
+figure below. 
+0
+1
+–1
+2
+n
+x[n]
+0
+12
+–1
+1
+2
+n
+h[n]
+ 
+a. Use discrete-time linear convolution to find the system’s response to this input. 
+b. Find the 3-point circular convolution of [ ]x n  (for n = 0, 1, 2) with [ ]hn  (for n = 0, 1, 2). 
+c. To what length N do you need to zero-pad [ ]hn  and [ ]x n  so that time-aliasing is avoided, i.e., 
+the N-point circular convolution is identical to the linear convolution from part a? (20 pts) 
+Continued on page 2 
+--- p2 ---
+Page 2 of 7 
+3. In Lab #1 you wrote a M ATLAB function to im plement a 3-bit uniform rounding quantizer, which 
+did not produce a very high-fidelity output signal.  Three options available to improve the quantizer 
+for the particular speech signal used in Lab #1 are: 
+i. Increase the number of quantization levels; 
+ii. Change to an optimal nonuniform quantizer; or 
+iii. Pass the signal through a µ-law compander before performing the uniform quantization. 
+Explain the advantages and disadvantages of each of these choices, and compare and contrast them 
+with each o ther (i.e., d escribe the advantages a nd disadvantages relative to the other options ). 
+ (20 pts) 
+4. A linear time-invariant system is described by the difference equation: 
+[ ] [ ] [ ] [ ]21y n xn xn xn=+ − + − 2 . 
+a. Determine [ ]hn , the impulse response of the system. 
+b. Is this a stable system?  Justify your answer. 
+c. Determine , the frequency response of the system .  Use trigonom etric identities to 
+obtain a simple expression for . 
+(
+jHe ω
+)
+()
+jHe ω
+d. Sketch the magnitude and phase responses of this system. (20 pts) 
+5. The continuous-time signal: 
+() ( )cos 4000cx tt π= ,  ,∞<<∞− t
+is sampled with sampling period T to obtain the discrete-time signal: 
+[] cos 3x nn π= 
+, . n−∞< <∞
+a. Determine a choice for T that is consistent with this information. 
+b. Is your choice for T unique?  If so, explain why.  If not, specify another choice of  T that is  
+consistent with the information given. (20 pts) 
+Continued on page 3 
+--- p3 ---
+Page 3 of 7 
+6. The z-domain transfer function  of a system has the pole-zero plot shown below. ( )Hz
+–1.5 –1 –0.5 0 0.5 1 1.5
+–1.5
+–1
+–0.5
+0
+0.5
+1
+1.5
+Real Part
+Imaginary Part
+2
+z-plane
+ 
+a. Sketch the transfer function’s region of convergence (ROC) if this system is known to be stable.  
+What can you say about the system’s impulse response  in this case? [ ]hn
+b. Sketch the transfer function’s ROC if this system  is known to be causal.  W hat can you say 
+about the system’s impulse response [ ]hn  in this case? 
+c. Sketch the transfer function’s ROC if this system is known to be both stable and causal.  What 
+can you say about the system’s impulse response [ ]hn  in this case? (20 pts) 
+THE END
+Continued on page 4 
+--- p4 ---
+Page 4 of 7 
+Tables and Other Information 
+Unit step function: 
+ 
+Unit impulse function: 
+ 
+Trigonometric identities: 
+ 
+Linear convolution: 
+ 
+N-point circular convolution: 
+ 
+Autoregressive Moving Average (ARMA) difference equation: 
+ 
+Continued on page 5 
+--- p5 ---
+Page 5 of 7 
+Discrete-Time Fourier Transform (DTFT): 
+ 
+z –Transform: 
+ 
+Discrete Fourier Transform (DFT): 
+ 
+Continued on page 6 
+--- p6 ---
+Page 6 of 7 
+ 
+ 
+Continued on page 7 
+--- p7 ---
+Page 7 of 7 
+ 
+ 
+ 

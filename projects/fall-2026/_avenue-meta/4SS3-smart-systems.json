@@ -1,0 +1,615 @@
+{
+ "toc": {
+  "Modules": [
+   {
+    "IsHidden": false,
+    "SortOrder": 2,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/",
+    "ModuleId": 5743880,
+    "Title": "Course Outline and Schedule",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 5,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4551728",
+      "CompletionType": 2,
+      "TopicId": 5743884,
+      "Identifier": "5743884",
+      "TypeIdentifier": "File",
+      "Title": "Course Outline 2026 ME 4SS3 WU 2026-08-11",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/Course Outline 2026 ME 4SS3 WU 2026-08-11.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-01T14:22:32.340Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 9,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4595438",
+      "CompletionType": 2,
+      "TopicId": 5788731,
+      "Identifier": "5788731",
+      "TypeIdentifier": "File",
+      "Title": "ME 4SS3 - Schedule - R03 - 2026",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/ME 4SS3 - Schedule - R03 - 2026.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-14T14:19:50.537Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-01T14:22:33.420Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 56,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/",
+    "ModuleId": 5743890,
+    "Title": "Lectures",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 57,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4551734",
+      "CompletionType": 2,
+      "TopicId": 5743893,
+      "Identifier": "5743893",
+      "TypeIdentifier": "File",
+      "Title": "ME 4SS3 - L01 - R01 - 2026",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/ME 4SS3 - L01 - R01 - 2026.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-01T14:28:12.380Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 59,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4551735",
+      "CompletionType": 2,
+      "TopicId": 5743894,
+      "Identifier": "5743894",
+      "TypeIdentifier": "File",
+      "Title": "ME 4SS3 - L02 - R01 - 2026",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/ME 4SS3 - L02 - R01 - 2026.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-08T17:51:22.280Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 61,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4595440",
+      "CompletionType": 2,
+      "TopicId": 5788733,
+      "Identifier": "5788733",
+      "TypeIdentifier": "File",
+      "Title": "ME 4SS3 - L03 - R01 - 2026",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/ME 4SS3 - L03 - R01 - 2026.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-14T16:21:10.953Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 63,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4598674",
+      "CompletionType": 2,
+      "TopicId": 5791231,
+      "Identifier": "5791231",
+      "TypeIdentifier": "File",
+      "Title": "ME 4SS3 - L04 - R01 - 2026",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/ME 4SS3 - L04 - R01 - 2026.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-15T15:15:24.713Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 65,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4603828",
+      "CompletionType": 2,
+      "TopicId": 5793993,
+      "Identifier": "5793993",
+      "TypeIdentifier": "File",
+      "Title": "ME 4SS3 - L05 - R02 - 2026",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/ME 4SS3 - L05 - R02 - 2026.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-16T23:33:54.517Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-01T14:28:10.447Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 110,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/",
+    "ModuleId": 5743896,
+    "Title": "Code",
+    "Modules": [],
+    "Topics": [],
+    "LastModifiedDate": "2026-09-01T14:29:08.563Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 112,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/",
+    "ModuleId": 5743898,
+    "Title": "Assignments",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 113,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4598684",
+      "CompletionType": 2,
+      "TopicId": 5791242,
+      "Identifier": "5791242",
+      "TypeIdentifier": "File",
+      "Title": "ME 4SS3  Assignment 1  R02 2026",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/ME 4SS3  Assignment 1  R02 2026.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-15T15:19:19.853Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-01T14:29:35.080Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 166,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/",
+    "ModuleId": 5743900,
+    "Title": "Project",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 167,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4558381",
+      "CompletionType": 2,
+      "TopicId": 5751769,
+      "Identifier": "5751769",
+      "TypeIdentifier": "File",
+      "Title": "ME4SS3 Project Overview",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/MECH_4SS3_Project_Overview (1).pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-02T20:12:27.640Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-01T14:29:49.777Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 220,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/",
+    "ModuleId": 5743996,
+    "Title": "Resources",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 221,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4551992",
+      "CompletionType": 2,
+      "TopicId": 5744112,
+      "Identifier": "5744112",
+      "TypeIdentifier": "File",
+      "Title": "c02ModelingInTheFrequencyDomain",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/c02ModelingInTheFrequencyDomain.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-01T15:15:03.827Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 223,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4551993",
+      "CompletionType": 2,
+      "TopicId": 5744113,
+      "Identifier": "5744113",
+      "TypeIdentifier": "File",
+      "Title": "c02Solutions",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/c02Solutions.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-01T15:15:03.013Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 225,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4551994",
+      "CompletionType": 2,
+      "TopicId": 5744114,
+      "Identifier": "5744114",
+      "TypeIdentifier": "File",
+      "Title": "c03ModelingInTheTimeDomain",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/c03ModelingInTheTimeDomain.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-01T15:15:00.643Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 227,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4551995",
+      "CompletionType": 2,
+      "TopicId": 5744115,
+      "Identifier": "5744115",
+      "TypeIdentifier": "File",
+      "Title": "c03Solutions",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/c03Solutions.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-01T15:14:58.960Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 229,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4551996",
+      "CompletionType": 2,
+      "TopicId": 5744116,
+      "Identifier": "5744116",
+      "TypeIdentifier": "File",
+      "Title": "The Matrix Cookbook - 2012",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/The Matrix Cookbook - 2012.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-01T15:14:57.077Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-01T14:32:13.243Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 274,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/783093-MECHENG_4SS3_wuy187_2269/",
+    "ModuleId": 5773677,
+    "Title": "Course surveys and feedbacks",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 275,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/survey/Mac-4576677",
+      "CompletionType": 2,
+      "TopicId": 5773683,
+      "Identifier": "5773683",
+      "TypeIdentifier": "Link",
+      "Title": "Lecture feedbacks (anonymous)",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/d2l/common/dialogs/quickLink/quickLink.d2l?ou=783093&type=survey&rCode=Mac-4576677",
+      "ToolId": 32000,
+      "ToolItemId": 285089,
+      "ActivityType": 12,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-08T15:06:11.163Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-08T14:56:26.470Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   }
+  ]
+ },
+ "news": [
+  {
+   "PinnedDate": null,
+   "Id": 1083047,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 246638,
+   "CreatedDate": "2026-09-09T22:11:23.223Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-09T22:11:23.223Z",
+   "Title": "Status for room assignment & sep 10th lecture",
+   "Body": {
+    "Text": "Hi all,As previously discussed in L01 on Sep 8th, tomorrow's (Sep 10th) lecture section will be cancelled due to uncertainties regarding room assignment. I am following up with admins to confirm our room for Thursday sessions. We have covered both L01 and L02 material in the prior lecture (for those who were unable to make it to the lecture on Sep 8th), with the slides uploaded for your review. Thanks for your understanding!Yuandi (Eddy) Wu",
+    "Html": "<p>Hi all,<br/><br/>As previously discussed in L01 on Sep 8th, tomorrow&#39;s (Sep 10th) lecture section will be cancelled due to uncertainties regarding room assignment. I am following up with admins to confirm our room for Thursday sessions. We have covered both L01 and L02 material in the prior lecture (for those who were unable to make it to the lecture on Sep 8th), with the slides uploaded for your review.&#160;<br/><br/>Thanks for your understanding!<br/><br/>Yuandi (Eddy) Wu</p>"
+   },
+   "StartDate": "2026-09-09T22:06:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1082092,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 246638,
+   "CreatedDate": "2026-09-08T14:22:45.730Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-08T14:22:45.730Z",
+   "Title": "Welcome to 4SS3",
+   "Body": {
+    "Text": "Hello all!\r\nHope you had a great summer, and welcome to ME 4SS3! Our first session will be in ETB 227 at 1:30PM today. Looking forward to meeting all of you and to a great semester!Yuandi (Eddy) Wu",
+    "Html": "<p>Hello all!</p>\r\n<p>Hope you had a great summer, and welcome to ME 4SS3! Our first session will be in ETB 227 at 1:30PM today. Looking forward to meeting all of you and to a great semester!<br/><br/>Yuandi (Eddy) Wu</p>"
+   },
+   "StartDate": "2026-09-08T14:20:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  }
+ ],
+ "dropbox": [],
+ "quizzes": {
+  "Objects": [],
+  "Next": null
+ },
+ "grades": [],
+ "gradeSchemes": [],
+ "calendar": {
+  "Objects": [],
+  "Next": null
+ },
+ "overview": {
+  "__err": 404
+ },
+ "forums": []
+}

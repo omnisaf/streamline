@@ -1,0 +1,1476 @@
+{
+ "toc": {
+  "Modules": [
+   {
+    "IsHidden": false,
+    "SortOrder": 1,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/",
+    "ModuleId": 5699773,
+    "Title": "Course Outline",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 4,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3837300",
+      "CompletionType": 2,
+      "TopicId": 5699776,
+      "Identifier": "5699776",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 Course Outline",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 Course Outline_2026.07.13_forfall.docx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-08-13T14:04:15.787Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2025-01-06T16:50:30.310Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 55,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/",
+    "ModuleId": 5699774,
+    "Title": "Lecture Slides",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 108,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3839362",
+      "CompletionType": 2,
+      "TopicId": 5699777,
+      "Identifier": "5699777",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L01",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L01.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-01-06T23:55:54.933Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 110,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3850044",
+      "CompletionType": 2,
+      "TopicId": 5699779,
+      "Identifier": "5699779",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L02",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L02.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-01-12T21:55:07.637Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 114,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3862869",
+      "CompletionType": 2,
+      "TopicId": 5699782,
+      "Identifier": "5699782",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L03",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L03.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-01-02T13:54:15.833Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 116,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3866386",
+      "CompletionType": 2,
+      "TopicId": 5699784,
+      "Identifier": "5699784",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L04",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L04.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-01-27T23:57:21.873Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 118,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3873569",
+      "CompletionType": 2,
+      "TopicId": 5699786,
+      "Identifier": "5699786",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L05",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L05.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-06-09T00:56:50.073Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 120,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3880736",
+      "CompletionType": 2,
+      "TopicId": 5699787,
+      "Identifier": "5699787",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L06",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L06.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-10-20T20:33:30.503Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 122,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3889810",
+      "CompletionType": 2,
+      "TopicId": 5699790,
+      "Identifier": "5699790",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L07",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L07.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-03-03T00:53:41.210Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 124,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3896682",
+      "CompletionType": 2,
+      "TopicId": 5699791,
+      "Identifier": "5699791",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L08",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L08.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-08-13T14:05:05.750Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 128,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4370257",
+      "CompletionType": 2,
+      "TopicId": 5699800,
+      "Identifier": "5699800",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L09",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L09 - Copy.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-03-16T20:51:31.897Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 180,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3909337",
+      "CompletionType": 2,
+      "TopicId": 5699794,
+      "Identifier": "5699794",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L10",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L10.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-11-17T20:18:48.943Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 182,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3915946",
+      "CompletionType": 2,
+      "TopicId": 5699796,
+      "Identifier": "5699796",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L11",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L11.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-03-24T22:58:11.157Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 184,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3922651",
+      "CompletionType": 2,
+      "TopicId": 5699798,
+      "Identifier": "5699798",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L12",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L12.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-03-31T22:57:30.163Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2025-01-06T16:51:41.477Z",
+    "Description": {
+     "Text": "Updated Lecture Slides will appear here typically just before each lecture.  I'll notify you if there's an update to an already posted one though",
+     "Html": "<p>Updated Lecture Slides will appear here typically just before each lecture.&#160; I&#39;ll notify you if there&#39;s an update to an already posted one though</p>"
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 785,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/",
+    "ModuleId": 5699775,
+    "Title": "Lecture Slide PDFs",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 786,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3839901",
+      "CompletionType": 2,
+      "TopicId": 5699778,
+      "Identifier": "5699778",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L01",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L01.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-12-09T14:30:33.953Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 788,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3850045",
+      "CompletionType": 2,
+      "TopicId": 5699780,
+      "Identifier": "5699780",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L02",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L02.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-01-12T21:55:31.557Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 792,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3862868",
+      "CompletionType": 2,
+      "TopicId": 5699781,
+      "Identifier": "5699781",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L03",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L03.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-01-02T13:54:03.330Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 794,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3866384",
+      "CompletionType": 2,
+      "TopicId": 5699783,
+      "Identifier": "5699783",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L04",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L04.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-01-27T23:57:06.743Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 796,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3873568",
+      "CompletionType": 2,
+      "TopicId": 5699785,
+      "Identifier": "5699785",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L05",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L05.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-06-09T00:57:37.040Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 798,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3880737",
+      "CompletionType": 2,
+      "TopicId": 5699788,
+      "Identifier": "5699788",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L06",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L06.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-10-20T20:33:48.493Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 800,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3889809",
+      "CompletionType": 2,
+      "TopicId": 5699789,
+      "Identifier": "5699789",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L07",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L07.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-03-03T00:54:06.830Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 802,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3896683",
+      "CompletionType": 2,
+      "TopicId": 5699792,
+      "Identifier": "5699792",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L08",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L08.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-06-29T16:57:53.327Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 804,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3903443",
+      "CompletionType": 2,
+      "TopicId": 5699793,
+      "Identifier": "5699793",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L09",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L09.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-03-16T20:51:54.480Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 806,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3909338",
+      "CompletionType": 2,
+      "TopicId": 5699795,
+      "Identifier": "5699795",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L10",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L10.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-03-17T22:56:47.280Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 808,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3915947",
+      "CompletionType": 2,
+      "TopicId": 5699797,
+      "Identifier": "5699797",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L11",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L11.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-03-24T22:58:18.573Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 810,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3922652",
+      "CompletionType": 2,
+      "TopicId": 5699799,
+      "Identifier": "5699799",
+      "TypeIdentifier": "File",
+      "Title": "E4A3 L12",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/785314-ENGINEER_4A03_minnicmd_2269/E4A3 L12.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2025-03-31T22:57:57.533Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2025-01-07T02:09:24.090Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   }
+  ]
+ },
+ "news": [
+  {
+   "PinnedDate": null,
+   "Id": 1075183,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 1989,
+   "CreatedDate": "2025-01-06T17:07:25.880Z",
+   "LastModifiedBy": 1989,
+   "LastModifiedDate": "2026-08-13T14:07:43.053Z",
+   "Title": "Welcome to 4A03!",
+   "Body": {
+    "Text": "Hello and welcome to ENGINEER 4A03!\r\nThe outline is posted in the content section and you should have also been added to the MS Teams page (which is where we’ll have the live lectures starting Monday September 14th).  Announcements will generally appear here on A2L, but may also appear on Teams from time to time.  There is also a Questions channel on Teams which is the best place to ask non-personal questions.\r\nOnline quizzes for each week will appear after each lecture.   You have a week to do them but can also take longer than that (see the outline for details).\r\nHope to see you September 14th via Teams!",
+    "Html": "<p>Hello and welcome to ENGINEER 4A03!</p>\r\n<p>The outline is posted in the content section and you should have also been added to the MS Teams page (which is where we’ll have the live lectures starting Monday September 14th).&#160; Announcements will generally appear here on A2L, but may also appear on Teams from time to time.&#160; There is also a Questions channel on Teams which is the best place to ask non-personal questions.</p>\r\n<p>Online quizzes for each week will appear after each lecture.&#160;&#160; You have a week to do them but can also take longer than that (see the outline for details).</p>\r\n<p>Hope to see you September 14th via Teams!</p>"
+   },
+   "StartDate": "2026-08-18T16:02:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  }
+ ],
+ "dropbox": [],
+ "quizzes": {
+  "Objects": [
+   {
+    "QuizId": 280881,
+    "Name": "Quiz 1",
+    "AutoExportToGrades": true,
+    "IsActive": true,
+    "GradeItemId": 908890,
+    "IsAutoSetGraded": true,
+    "Instructions": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": false
+    },
+    "Description": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "Header": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "Footer": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "StartDate": null,
+    "EndDate": null,
+    "DueDate": "2026-09-21T03:59:59.000Z",
+    "DisplayInCalendar": false,
+    "SortOrder": 2,
+    "SubmissionTimeLimit": {
+     "IsEnforced": false,
+     "ShowClock": false,
+     "TimeLimitValue": 0
+    },
+    "SubmissionGracePeriod": 0,
+    "LateSubmissionInfo": {
+     "LateSubmissionOption": 0,
+     "LateLimitMinutes": null
+    },
+    "AttemptsAllowed": {
+     "IsUnlimited": true,
+     "NumberOfAttemptsAllowed": null
+    },
+    "Password": null,
+    "AllowHints": false,
+    "DisableRightClick": false,
+    "DisablePagerAndAlerts": false,
+    "RestrictIPAddressRange": [],
+    "NotificationEmail": null,
+    "CalcTypeId": 1,
+    "CategoryId": null,
+    "PreventMovingBackwards": false,
+    "Shuffle": false,
+    "ActivityId": "https://ids.brightspace.com/activities/quiz/Mac-3839045",
+    "AllowOnlyUsersWithSpecialAccess": false,
+    "IsRetakeIncorrectOnly": false,
+    "PagingTypeId": 0,
+    "IsSynchronous": false,
+    "DeductionPercentage": null,
+    "HideQuestionPoints": false,
+    "AnnotationToolsEnabled": true,
+    "IsSingleSession": false
+   }
+  ],
+  "Next": null
+ },
+ "grades": [
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908890,
+   "Name": "Quiz 1",
+   "ShortName": "Q1",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280881
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908891,
+   "Name": "Quiz 2",
+   "ShortName": "Q2",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280882
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908892,
+   "Name": "Quiz 3",
+   "ShortName": "Q3",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280883
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908893,
+   "Name": "Quiz 4",
+   "ShortName": "Q4",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280884
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908894,
+   "Name": "Quiz 5",
+   "ShortName": "Q5",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280885
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908895,
+   "Name": "Quiz 6",
+   "ShortName": "Q6",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280886
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908896,
+   "Name": "Quiz 7",
+   "ShortName": "Q7",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280887
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908897,
+   "Name": "Quiz 8",
+   "ShortName": "Q8",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280888
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908898,
+   "Name": "Quiz 9",
+   "ShortName": "Q9",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280889
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908899,
+   "Name": "Quiz 10",
+   "ShortName": "Q10",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280890
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 6,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908900,
+   "Name": "Quiz 11",
+   "ShortName": "Q11",
+   "GradeType": "Numeric",
+   "CategoryId": 908889,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 4,
+   "AssociatedTool": {
+    "ToolId": 51000,
+    "ToolItemId": 280891
+   },
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 66,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+   "Id": 908902,
+   "Name": "Final Exam",
+   "ShortName": "Exam",
+   "GradeType": "Numeric",
+   "CategoryId": 908901,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 56,
+   "AssociatedTool": null,
+   "IsHidden": false
+  }
+ ],
+ "gradeSchemes": [
+  {
+   "Id": 908889,
+   "Grades": [
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908890,
+     "Name": "Quiz 1",
+     "ShortName": "Q1",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280881
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908891,
+     "Name": "Quiz 2",
+     "ShortName": "Q2",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280882
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908892,
+     "Name": "Quiz 3",
+     "ShortName": "Q3",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280883
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908893,
+     "Name": "Quiz 4",
+     "ShortName": "Q4",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280884
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908894,
+     "Name": "Quiz 5",
+     "ShortName": "Q5",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280885
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908895,
+     "Name": "Quiz 6",
+     "ShortName": "Q6",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280886
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908896,
+     "Name": "Quiz 7",
+     "ShortName": "Q7",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280887
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908897,
+     "Name": "Quiz 8",
+     "ShortName": "Q8",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280888
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908898,
+     "Name": "Quiz 9",
+     "ShortName": "Q9",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280889
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908899,
+     "Name": "Quiz 10",
+     "ShortName": "Q10",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280890
+     },
+     "IsHidden": false
+    },
+    {
+     "MaxPoints": 6,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908900,
+     "Name": "Quiz 11",
+     "ShortName": "Q11",
+     "GradeType": "Numeric",
+     "CategoryId": 908889,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 4,
+     "AssociatedTool": {
+      "ToolId": 51000,
+      "ToolItemId": 280891
+     },
+     "IsHidden": false
+    }
+   ],
+   "Name": "Quizzes",
+   "ShortName": "Quizzes",
+   "CanExceedMax": false,
+   "ExcludeFromFinalGrade": false,
+   "StartDate": null,
+   "EndDate": null,
+   "Weight": 44,
+   "MaxPoints": 10,
+   "AutoPoints": null,
+   "WeightDistributionType": 1,
+   "NumberOfHighestToDrop": 0,
+   "NumberOfLowestToDrop": 0
+  },
+  {
+   "Id": 908901,
+   "Grades": [
+    {
+     "MaxPoints": 66,
+     "CanExceedMaxPoints": false,
+     "IsBonus": false,
+     "ExcludeFromFinalGradeCalculation": false,
+     "GradeSchemeId": null,
+     "GradeSchemeUrl": "/d2l/api/le/1.97/785314/grades/schemes/0",
+     "Id": 908902,
+     "Name": "Final Exam",
+     "ShortName": "Exam",
+     "GradeType": "Numeric",
+     "CategoryId": 908901,
+     "Description": {
+      "Text": "",
+      "Html": ""
+     },
+     "Weight": 56,
+     "AssociatedTool": null,
+     "IsHidden": false
+    }
+   ],
+   "Name": "Final Exam",
+   "ShortName": "Exam",
+   "CanExceedMax": false,
+   "ExcludeFromFinalGrade": false,
+   "StartDate": null,
+   "EndDate": null,
+   "Weight": 56,
+   "MaxPoints": 10,
+   "AutoPoints": null,
+   "WeightDistributionType": 1,
+   "NumberOfHighestToDrop": 0,
+   "NumberOfLowestToDrop": 0
+  }
+ ],
+ "calendar": {
+  "Objects": [
+   {
+    "CalendarEventId": 2124614,
+    "OrgUnitId": 785314,
+    "CreatorUserId": 0,
+    "Title": "Quiz 1",
+    "Description": "",
+    "CalendarEventViewUrl": "https://avenue.cllmcmaster.ca/d2l/le/calendar/785314/event/2357355/detailsview",
+    "IsAllDayEvent": false,
+    "GroupId": null,
+    "StartDateTime": "2026-09-21T03:59:59.000Z",
+    "EndDateTime": "2026-09-21T03:59:59.000Z",
+    "IsRecurring": false,
+    "RecurrenceInfo": null,
+    "StartDay": null,
+    "EndDay": null,
+    "LocationId": null,
+    "LocationName": "",
+    "OrgUnitName": "ENGINEER 4A03:Ethics, Equity and Law in Engineering",
+    "OrgUnitCode": "ENGINEER_4A03_minnicmd_2269",
+    "IsAssociatedWithEntity": true,
+    "AssociatedEntity": {
+     "AssociatedEntityType": "D2L.LE.Quizzing.Quiz",
+     "AssociatedEntityId": 280881,
+     "Link": "https://avenue.cllmcmaster.ca/d2l/lms/quizzing/quizzing.d2l?ou=785314&qi=280881"
+    },
+    "HasVisibilityRestrictions": false,
+    "VisibilityRestrictions": {
+     "Type": 1,
+     "Range": null,
+     "HiddenRangeUnitType": null,
+     "StartDate": null,
+     "EndDate": null
+    },
+    "Presenters": [],
+    "EventType": 6
+   }
+  ],
+  "Next": null
+ },
+ "overview": {
+  "__err": 404
+ },
+ "forums": []
+}

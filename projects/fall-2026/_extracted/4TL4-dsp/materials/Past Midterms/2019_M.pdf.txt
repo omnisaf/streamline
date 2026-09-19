@@ -1,0 +1,137 @@
+--- p1 ---
+Page 1 of 6
+COE4TL4 Digital Signal Processing
+Mid-Term Test, 8 November 2019
+INSTRUCTOR : JIAN -KANG ZHANG
+EXT. 27599
+JKZHANG @MAIL .ECE .MCMASTER .CA
+Instructions
+There are four questions each weighted equally. A correct answer to all questions is required for
+full marks. There are two pages of questions (including this one) and four pages of additional
+formulae and tables at the end of this test. (The tables are from Oppenheim and Schafer, Discrete-
+time Signal Processing , Prentice Hall, 1999.)
+Questions
+Question 1 . Answer the following questions:
+(a) Let x[n] = 2 sin
+(πn
+3
+)
+. Determine whether or not this discrete-time signal is periodic. If
+the signal is periodic, please ﬁnd its period.
+(b) Let T{x[n]} =x2[n]. Determine whether this system is stable or not.
+(c) Let T{x[n]} =x[n− 1]. Determine whether or not the system is time invariant.
+(d) Let T{x[n]} =x[n + (−1)n]. Check whether or not the system is causal.
+Question 2 . Answer the following questions:
+(a) Suppose that an LTI system has a DTFT equal to H(ejω ) = 1 − cos 2ω + 2 cos(4ω).
+Determine the output sequence y[n] when input is x[n] = δ[n− 2] + cos
+(πn
+4 + π
+4
+)
+.
+(b) Determine the DTFT of a sequence x[n] = δ[n] +δ[n− 1] +δ[n− 2] +δ[n− 3].
+(c) If xc(t) is band-limited to 0.5kHz, what is the maximum value of sampling period T that
+will avoid aliasing in the C/D converter?
+Continued on Page 2
+--- p2 ---
+Page 2 of 6
+(d) The continuous-time signal
+xc(t) = cos(10πt)
+is sampled with a sampling period T to obtain the discrete-time signal
+x[n] = cos
+(πn
+5
+)
+Determine a choice for T consistent with this information. Is your choice for T unique? If so,,
+explain why. If not, specify another choice of T consistent with the information given.
+Question 3 . Answer the following questions:
+(a) Consider a linear time-invariant system with impulse response
+h[n] = u[n− 1]−u[n− 3]
+and the input is x[n] = anu[n]. Determine the output y[n] by directly evaluating the discrete
+convolution of x[n] and h[n];
+(b) Consider an LTI system with impulse response h[n] = αnu[−n]. When the input is
+x[n] = βn, ﬁnd the output if |β/α|< 1.
+(c) Suppose we have two four-point sequences x[n] and h[n] as follows:
+x[n] = ( −1)n n = 0, 1, 2, 3
+h[n] = cos
+(πn
+2
+)
++ sin
+(πn
+2
+)
+, n = 0, 1, 2, 3.
+Calculate y[n] = x[n] 4©h[n] by doing the circular convolution directly;
+(d) Calculate y[n] in (c) using the DFT approach.
+Question 4 Answer the following questions.
+(a) Suppose that H(ejω ) = 1
+1−3ejω . Determine the corresponding discrete-time signal h[n].
+(b) Suppose that H(ejω ) = 1(
+4−ejω
+)2 . Determine the corresponding discrete-time signal h[n].
+(c ) State the fundamental steps for the FFT algorithm of a discrete-time signal x[n] with
+length N = 3r without zero-padding.
+(d) Let ROCx denote a region of convergence for the z-transform X(z) of a discrete-time
+signal x[n]. If 0,∞ ∈ ROCx, please draw the region of convergence and infer as much
+information about x[n] as you could. You need to justify your answer.
+Continued on Page 3
+--- p3 ---
+Page 3 of 6
+The following relationships may be of use:
+(a) Sine and cosine:
+cosθ = ejθ +e−jθ
+2 , sinθ = ejθ−e−jθ
+2j .
+sin 2θ = 2 sinθ cosθ cos 2θ = 2 cos2θ− 1 = 1− 2 sin2θ
+(b) The linear convolution:
+x[n]∗y[n] =
+∞∑
+k=−∞
+x[k]y[n−k]
+(c) The Discrete-Time Fourier Transform:
+X(ejω ) =
+∞∑
+n=−∞
+x[n]e−jnω, x [n] = 1
+2π
+∫ π
+−π
+X(ejω )ejnωdω
+(d) The Discrete Fourier Transform (DFT):
+X[k] =
+N−1∑
+n=0
+x[n]e−2jknπ/N, for k = 0, 1, 2,··· ,N− 1,
+x[n] = 1
+N
+N−1∑
+k=0
+X[k]e2jknπ/N for n = 0, 1, 2,··· ,N− 1
+(e) The circular convolution:
+x[n] N©y[n] =
+N−1∑
+k=0
+x[k]y[(n−k) mod N ]
+(f) The geometrical Series:
+N∑
+n=M
+an = aM (1−aN−M +1)
+1−a for a⁄= 1
+∞∑
+n=0
+an = 1
+1−a for|a|< 1
+(g) Some properties of the transforms and some transform pairs are provided in the tables
+on the following pages. (The tables are from Oppenheim and Schafer , Discrete-Time Signal
+processing, Prentice-Hall, 1999)
+Continued on Page 4
+--- p4 ---
+Page 4 of 6
+Continued on Page 5
+--- p5 ---
+Page 5 of 6
+Continued on Page 6
+--- p6 ---
+Page 6 of 6
+THE END

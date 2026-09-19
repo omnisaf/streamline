@@ -1,0 +1,809 @@
+{
+ "toc": {
+  "Modules": [
+   {
+    "IsHidden": false,
+    "SortOrder": 1,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5722154,
+    "Title": "Course Outline",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 22,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4532822",
+      "CompletionType": 2,
+      "TopicId": 5722673,
+      "Identifier": "5722673",
+      "TypeIdentifier": "File",
+      "Title": "ElecEng_4OI6_outline_2026-27",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/ElecEng_4OI6_outline_2026-27.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-08-25T15:02:15.423Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     },
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 24,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4581617",
+      "CompletionType": 2,
+      "TopicId": 5779639,
+      "Identifier": "5779639",
+      "TypeIdentifier": "File",
+      "Title": "L00_Course_Outline_2026-27_Term1",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/L00_Course_Outline_2026-27_Term1.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-09T16:01:03.353Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2019-08-31T11:51:48.427Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 115,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5779537,
+    "Title": "Library Session",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 116,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4581447",
+      "CompletionType": 2,
+      "TopicId": 5779544,
+      "Identifier": "5779544",
+      "TypeIdentifier": "File",
+      "Title": "ELECENG4OI6_Consolidated_20260909",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/ELECENG4OI6_Consolidated_20260909.pptx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-09T15:40:57.370Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-09T15:39:43.330Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 169,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5779547,
+    "Title": "Report Templates",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 170,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4581544",
+      "CompletionType": 2,
+      "TopicId": 5779556,
+      "Identifier": "5779556",
+      "TypeIdentifier": "File",
+      "Title": "EE4OI6 Final Report Template_2026-27",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/EE4OI6 Final Report Template_2026-27.docx",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-09T15:47:32.917Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-09T15:43:20.117Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 957,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5722155,
+    "Title": "Projects 2018",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 962,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-1442620",
+      "CompletionType": 2,
+      "TopicId": 5722182,
+      "Identifier": "5722182",
+      "TypeIdentifier": "File",
+      "Title": "Projects Summary 2018",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/Projects Summary 2018.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2019-08-31T11:59:00.673Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2019-08-31T11:58:33.130Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 967,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5722156,
+    "Title": "Projects 2019",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 968,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-1442676",
+      "CompletionType": 2,
+      "TopicId": 5722183,
+      "Identifier": "5722183",
+      "TypeIdentifier": "File",
+      "Title": "project summary 2019",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/project summary 2019.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2019-08-31T14:27:12.817Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2019-08-31T12:37:20.227Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 971,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5722163,
+    "Title": "Projects 2020",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 972,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-1780708",
+      "CompletionType": 2,
+      "TopicId": 5722185,
+      "Identifier": "5722185",
+      "TypeIdentifier": "File",
+      "Title": "Projects 2020",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/Projects 2020.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2020-09-05T11:30:38.857Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2020-09-05T11:30:00.970Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 975,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5722173,
+    "Title": "Projects 2021",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 978,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-2872174",
+      "CompletionType": 2,
+      "TopicId": 5722193,
+      "Identifier": "5722193",
+      "TypeIdentifier": "File",
+      "Title": "Group Data Summary 2021",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/Group Data Summary 2021.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2022-08-30T20:51:15.120Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2022-08-30T20:44:43.423Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 1133,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5722175,
+    "Title": "Projects 2022",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 1134,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3289748",
+      "CompletionType": 2,
+      "TopicId": 5722196,
+      "Identifier": "5722196",
+      "TypeIdentifier": "File",
+      "Title": "ece_projects2022",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/ece_projects2022.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2023-09-01T21:37:10.243Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2023-09-01T21:36:58.357Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 1187,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5722179,
+    "Title": "Projects 2023",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 1188,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-3625608",
+      "CompletionType": 2,
+      "TopicId": 5722200,
+      "Identifier": "5722200",
+      "TypeIdentifier": "File",
+      "Title": "EE4OI6 C01 Projects 23-24",
+      "Bookmarked": false,
+      "Unread": false,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/EE4OI6 C01 Projects 23-24.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2024-07-26T17:12:26.730Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2024-07-26T17:11:37.037Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   },
+   {
+    "IsHidden": false,
+    "SortOrder": 1241,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsLocked": false,
+    "PacingStartDate": null,
+    "PacingEndDate": null,
+    "DefaultPath": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/",
+    "ModuleId": 5792427,
+    "Title": "Project 2024",
+    "Modules": [],
+    "Topics": [
+     {
+      "IsExempt": false,
+      "IsHidden": false,
+      "SortOrder": 1242,
+      "StartDateTime": null,
+      "EndDateTime": null,
+      "IsLocked": false,
+      "IsBroken": false,
+      "ActivityId": "https://ids.brightspace.com/activities/contenttopic/Mac-4600485",
+      "CompletionType": 2,
+      "TopicId": 5792428,
+      "Identifier": "5792428",
+      "TypeIdentifier": "File",
+      "Title": "Capstone 2025-Student List for Judges",
+      "Bookmarked": false,
+      "Unread": true,
+      "Url": "/content/enforced/786633-ELECENG_4OI6A_chench_2269/Capstone 2025-Student List for Judges.pdf",
+      "ToolId": null,
+      "ToolItemId": null,
+      "ActivityType": 1,
+      "GradeItemId": null,
+      "LastModifiedDate": "2026-09-16T01:36:49.517Z",
+      "Description": {
+       "Text": "",
+       "Html": ""
+      }
+     }
+    ],
+    "LastModifiedDate": "2026-09-16T01:36:35.653Z",
+    "Description": {
+     "Text": "",
+     "Html": ""
+    }
+   }
+  ]
+ },
+ "news": [
+  {
+   "PinnedDate": null,
+   "Id": 1085596,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45371,
+   "CreatedDate": "2026-09-17T01:29:04.347Z",
+   "LastModifiedBy": 45371,
+   "LastModifiedDate": "2026-09-17T01:31:17.773Z",
+   "Title": "ELECENG 4OI6 - Safety Quiz",
+   "Body": {
+    "Text": "Dear ELECENG 4OI6A-C02 Students:\r\nPlease review the ECE safety web page:\r\nhttps://www.eng.mcmaster.ca/ece/resources/health-safety-labs/\r\nand then take the safety quiz under Assessments/Quiz. Please take as many times as needed to get a perfect score.\r\nAlso please read the following material on Ergonomics:\r\nhttps://hr.mcmaster.ca/app/uploads/2019/05/Ergonomics-Training-2012.pdf\r\nBest regards,\r\nChih-Hung (James) Chen, Ph.D., P.Eng.",
+    "Html": "<p>Dear ELECENG 4OI6A-C02 Students:</p>\r\n<p>Please review the ECE safety web page:</p>\r\n<p><a rel=\"noopener\" href=\"https://www.eng.mcmaster.ca/ece/resources/health-safety-labs/\">https://www.eng.mcmaster.ca/ece/resources/health-safety-labs/</a></p>\r\n<p>and then take the safety quiz under Assessments/Quiz. Please take as many times as needed to get a perfect score.</p>\r\n<p>Also please read the following material on Ergonomics:</p>\r\n<p><a rel=\"noopener\" href=\"https://hr.mcmaster.ca/app/uploads/2019/05/Ergonomics-Training-2012.pdf\">https://hr.mcmaster.ca/app/uploads/2019/05/Ergonomics-Training-2012.pdf</a></p>\r\n<p>Best regards,</p>\r\n<p>Chih-Hung (James) Chen, Ph.D., P.Eng.</p>"
+   },
+   "StartDate": "2026-09-17T01:27:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1085321,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45371,
+   "CreatedDate": "2026-09-16T15:09:54.107Z",
+   "LastModifiedBy": 45371,
+   "LastModifiedDate": "2026-09-16T15:11:48.040Z",
+   "Title": "ELECENG 4OI6A - Explore Graduate Engineering Opportunities Across Canada!",
+   "Body": {
+    "Text": "Dear ELECENG 4OI6A-C02 Students:\r\nCurious about where a graduate degree in engineering can take you? Join us for the 2026 Canadian Engineering Graduate Studies (CGEC) Fair on Wednesday, September 23, 2026, from 1 p.m. – 4 p.m. in the John Hodgins Engineering (JHE) Lobby at McMaster University.\r\nThis event is a great opportunity to explore graduate studies and connect directly with representatives from McMaster Engineering and participating universities from across Canada. During the fair, you will be able to:\r\n\r\nExplore graduate programs across a variety of engineering disciplines and institutions\r\nConnect with faculty, graduate students, and program representatives to learn about research opportunities and graduate education \r\nDiscover research opportunities and connect with potential supervisors and areas of research that align with your interests\r\n\r\n Whether you are just beginning to consider graduate school or already have a specific program or research area in mind, the CGEC Fair is an excellent opportunity to explore your options, compare programs, and connect with the people who can help you take the next step.\r\nRegister for the 2026 Canadian Graduate Studies Fair here\r\nWe hope to see you there!\r\nFor questions, please contact enggrad@mcmaster.ca.",
+    "Html": "<p>Dear ELECENG 4OI6A-C02 Students:</p>\r\n<p>Curious about where a graduate degree in engineering can take you? Join us for the&#160;<b>2026 Canadian Engineering Graduate Studies (CGEC) Fair</b> <b>on Wednesday, September 23, 2026, from 1 p.m. – 4 p.m. in the John Hodgins Engineering (JHE) Lobby at McMaster University.</b></p>\r\n<p>This event is a great opportunity to explore graduate studies and connect directly with representatives from McMaster Engineering and participating universities from across Canada. During the fair, you will be able to:</p>\r\n<ul type=\"disc\">\r\n<li>Explore graduate programs across a variety of engineering disciplines and institutions</li>\r\n<li>Connect with faculty, graduate students, and program representatives to learn about research opportunities and graduate education&#160;</li>\r\n<li>Discover research opportunities and connect with potential supervisors and areas of research that align with your interests</li>\r\n</ul>\r\n<p>&#160;Whether you are just beginning to consider graduate school or already have a specific program or research area in mind, the CGEC Fair is an excellent opportunity to explore your options, compare programs, and connect with the people who can help you take the next step.</p>\r\n<p><a rel=\"noopener\" href=\"https://www.eng.mcmaster.ca/events/canadian-graduate-engineering-studies-fair/\">Register for the 2026 Canadian Graduate Studies Fair here</a></p>\r\n<p>We hope to see you there!</p>\r\n<p>For questions, please contact <a rel=\"noopener\" href=\"mailto:enggrad@mcmaster.ca\">enggrad@mcmaster.ca</a>.</p>"
+   },
+   "StartDate": "2026-09-16T15:06:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1083863,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45371,
+   "CreatedDate": "2026-09-11T19:56:24.217Z",
+   "LastModifiedBy": 45371,
+   "LastModifiedDate": "2026-09-11T19:59:11.930Z",
+   "Title": "ELECENG 4OI6A - Lectures and Tutorials",
+   "Body": {
+    "Text": "Dear ELECENG 4OI6A-C02 Students:\r\nExcept for the first lecture, this course has no other formal lectures or tutorials before the first group presentation. The lecture and tutorial times are intentionally reserved for you to find partners, have group discussions, propose project topics, explore technical modules, and define milestones. You do not need to come to lectures/tutorials until the first group presentation day.\r\nBest regards,\r\nChih-Hung (James) Chen, Ph.D., P.Eng.",
+    "Html": "<p>Dear ELECENG 4OI6A-C02 Students:</p>\r\n<p>Except for the first lecture, this course has no other formal lectures or tutorials before the first group presentation. The lecture and tutorial times are intentionally reserved for you to find partners, have group discussions, propose project topics, explore technical modules, and define milestones. You do not need to come to lectures/tutorials until the first group presentation day.</p>\r\n<p>Best regards,</p>\r\n<p>Chih-Hung (James) Chen, Ph.D., P.Eng.</p>"
+   },
+   "StartDate": "2026-09-11T19:55:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1083686,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45371,
+   "CreatedDate": "2026-09-11T16:41:28.737Z",
+   "LastModifiedBy": 45371,
+   "LastModifiedDate": "2026-09-11T19:56:50.647Z",
+   "Title": "ELECENG 4OI6A - Supervision under C01 Instructor",
+   "Body": {
+    "Text": "Dear ELECENG 4OI6A - C02 Students:\r\nFor those of you who want to work with the C01 students and under Prof. Shirani's supervision, please email both Prof. Shirani at shirani@mcmaster.ca and me at chench@mcmaster.ca and make sure that you are added in the correct course section on Avenue to Learn to access the course information. You do NOT need to change your formal registration on Mosaic. I will get your score from Prof. Shirani. The same procedure will apply to the C01 students who want to be under my supervision.\r\nBest regards,\r\nChih-Hung (James) Chen, Ph.D., P.Eng.",
+    "Html": "<p>Dear ELECENG 4OI6A - C02 Students:</p>\r\n<p>For those of you who want to work with the C01 students and under&#160;<span>Prof. Shirani&#39;s supervision, please email both Prof. </span>Shirani at <a rel=\"noopener\" href=\"mailto:shirani@mcmaster.ca\">shirani@mcmaster.ca</a> and me at <a rel=\"noopener\" href=\"mailto:chench@mcmaster.ca\">chench@mcmaster.ca</a> and make sure that you are added in the correct course section on Avenue to Learn to access the course information. <span style=\"color: #d40067;\">You do NOT need to change your formal registration on Mosaic.</span> I will get your score from <span>Prof. Shirani</span>.&#160;The same procedure will apply to the C01 students who want to be under my supervision.</p>\r\n<p>Best regards,</p>\r\n<p>Chih-Hung (James) Chen, Ph.D., P.Eng.</p>"
+   },
+   "StartDate": "2026-09-11T16:23:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  },
+  {
+   "PinnedDate": null,
+   "Id": 1079180,
+   "IsHidden": false,
+   "Attachments": [],
+   "CreatedBy": 45371,
+   "CreatedDate": "2026-09-01T12:31:20.300Z",
+   "LastModifiedBy": null,
+   "LastModifiedDate": "2026-09-01T12:31:20.300Z",
+   "Title": "ELECENG 4OI6A - Capstone Group Members",
+   "Body": {
+    "Text": "Dear ELECENG 4OI6A Students:\r\nSince 2026-2027 will be a capture year (leading to the CEAB accreditation visit next year), the department decided not to allow ECE students to join capstone groups in other departments/programs. Similarly, ECE will not take students from other programs/departments in its capstone groups. ECE students can form groups between the two sections (C01 and C02).\r\nBest regards,\r\nChih-Hung (James) Chen, Ph.D., P.Eng.",
+    "Html": "<p>Dear ELECENG 4OI6A Students:</p>\r\n<p>Since 2026-2027 will be a capture year (leading to the CEAB accreditation visit next year), the department decided not to allow ECE students to join capstone groups in other departments/programs. Similarly, ECE will not take students from other programs/departments in its capstone groups. ECE students can form groups between the two sections (C01 and C02).</p>\r\n<p>Best regards,</p>\r\n<p>Chih-Hung (James) Chen, Ph.D., P.Eng.</p>"
+   },
+   "StartDate": "2026-09-01T12:27:00.000Z",
+   "EndDate": null,
+   "IsGlobal": false,
+   "IsPublished": true,
+   "ShowOnlyInCourseOfferings": false,
+   "IsAuthorInfoShown": true,
+   "IsPinned": false,
+   "IsStartDateShown": true,
+   "SortOrder": 0
+  }
+ ],
+ "dropbox": [],
+ "quizzes": {
+  "Objects": [
+   {
+    "QuizId": 282178,
+    "Name": "Safety",
+    "AutoExportToGrades": false,
+    "IsActive": true,
+    "GradeItemId": null,
+    "IsAutoSetGraded": true,
+    "Instructions": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": false
+    },
+    "Description": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "Header": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "Footer": {
+     "Text": {
+      "Text": "",
+      "Html": ""
+     },
+     "IsDisplayed": true
+    },
+    "StartDate": null,
+    "EndDate": null,
+    "DueDate": null,
+    "DisplayInCalendar": false,
+    "SortOrder": 2,
+    "SubmissionTimeLimit": {
+     "IsEnforced": false,
+     "ShowClock": false,
+     "TimeLimitValue": 0
+    },
+    "SubmissionGracePeriod": 5,
+    "LateSubmissionInfo": {
+     "LateSubmissionOption": 0,
+     "LateLimitMinutes": null
+    },
+    "AttemptsAllowed": {
+     "IsUnlimited": true,
+     "NumberOfAttemptsAllowed": null
+    },
+    "Password": null,
+    "AllowHints": false,
+    "DisableRightClick": false,
+    "DisablePagerAndAlerts": false,
+    "RestrictIPAddressRange": [],
+    "NotificationEmail": null,
+    "CalcTypeId": 1,
+    "CategoryId": null,
+    "PreventMovingBackwards": false,
+    "Shuffle": false,
+    "ActivityId": "https://ids.brightspace.com/activities/quiz/Mac-2928994",
+    "AllowOnlyUsersWithSpecialAccess": false,
+    "IsRetakeIncorrectOnly": false,
+    "PagingTypeId": 0,
+    "IsSynchronous": false,
+    "DeductionPercentage": null,
+    "HideQuestionPoints": false,
+    "AnnotationToolsEnabled": true,
+    "IsSingleSession": false
+   }
+  ],
+  "Next": null
+ },
+ "grades": [
+  {
+   "MaxPoints": 15,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/786633/grades/schemes/0",
+   "Id": 913095,
+   "Name": "Proposal report",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 0,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 15,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 20,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/786633/grades/schemes/0",
+   "Id": 913096,
+   "Name": "Progress report and self-evaluation",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 0,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 20,
+   "AssociatedTool": null,
+   "IsHidden": false
+  },
+  {
+   "MaxPoints": 5,
+   "CanExceedMaxPoints": false,
+   "IsBonus": false,
+   "ExcludeFromFinalGradeCalculation": false,
+   "GradeSchemeId": null,
+   "GradeSchemeUrl": "/d2l/api/le/1.97/786633/grades/schemes/0",
+   "Id": 913097,
+   "Name": "Proposal Presentation",
+   "ShortName": "",
+   "GradeType": "Numeric",
+   "CategoryId": 0,
+   "Description": {
+    "Text": "",
+    "Html": ""
+   },
+   "Weight": 5,
+   "AssociatedTool": null,
+   "IsHidden": false
+  }
+ ],
+ "gradeSchemes": [],
+ "calendar": {
+  "Objects": [
+   {
+    "CalendarEventId": 2135604,
+    "OrgUnitId": 786633,
+    "CreatorUserId": 49382,
+    "Title": "Presentation by Forge",
+    "Description": "",
+    "CalendarEventViewUrl": "https://avenue.cllmcmaster.ca/d2l/le/calendar/786633/event/2368726/detailsview",
+    "IsAllDayEvent": true,
+    "GroupId": null,
+    "StartDateTime": null,
+    "EndDateTime": null,
+    "IsRecurring": false,
+    "RecurrenceInfo": null,
+    "StartDay": "2026-09-17T00:00:00.000",
+    "EndDay": "2026-09-18T00:00:00.000",
+    "LocationId": null,
+    "LocationName": "",
+    "OrgUnitName": "ELECENG 4OI6A:Engineering Design",
+    "OrgUnitCode": "ELECENG_4OI6A_chench_2269",
+    "IsAssociatedWithEntity": false,
+    "AssociatedEntity": null,
+    "HasVisibilityRestrictions": false,
+    "VisibilityRestrictions": {
+     "Type": 1,
+     "Range": null,
+     "HiddenRangeUnitType": null,
+     "StartDate": null,
+     "EndDate": null
+    },
+    "Presenters": [],
+    "EventType": 1
+   }
+  ],
+  "Next": null
+ },
+ "overview": {
+  "__err": 404
+ },
+ "forums": []
+}

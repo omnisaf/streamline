@@ -1,0 +1,217 @@
+--- p1 ---
+Group # Name  of Project Brief Description of Project
+B03 eyeRC
+eyeRC  brings entertainment and mental 
+stimulation to children with severe physical 
+disabilities through eye-tracking technology.
+B04 Blood Vision
+Blood Vision provides assistance to 
+pathologists in the diagnosis of blood disease 
+by highlighting anomolies and makes 
+recommendations to the user.
+B01 F-ARM Fruit Harvesting Robot
+B02 CellOscope
+CellOscope is an inexpensive automated blood 
+disease diagnostic tool.  It  analyzes blood 
+samples for potential diseases.
+B07 DentAssist
+Dental care screening system which detects 
+difficult to find oral health issues such as 
+placque. Designed to help school nurses.
+B08 RoboGuide
+Device provides companionship and GPS 
+guidance for the visually impaired.  It includes 
+functions such as obstacle & crosswalk 
+detection, to help independence.
+B05 Oxii Inhaler Brings an inhaler online to measure, manage 
+and understand the user's asthma and COPD.
+B06 interpretAR
+interpretAR is an Augmented Reality app that 
+translates multi-language speech input real-
+time into American Sign Language.
+--- p2 ---
+B08 RoboGuide
+Device provides companionship and GPS 
+guidance for the visually impaired.  It includes 
+functions such as obstacle & crosswalk 
+detection, to help independence.
+B11 Mello
+A non-invasive, portable, discreet bladder 
+sensing device that addresses issues of 
+incontinence,  notifiing the user of a full 
+bladder and avoiding risk of renal disease 
+B12 EyeBraille EyeBraille is a braille reader to help visually 
+impaired individuals read digital text.
+B09 Shock-Walk
+Advanced device targeting motion limiting 
+diseases such as cerebral palsy, spional cord 
+injuries & amputations.  Corrects gait using 
+functional electrical stimulation.
+B10 The sCan
+Cannabis profile characterization device.  
+Users scan a sample of cannabis, then the 
+system classifies it according to the Ontario 
+Cannabis Store's standardized set of profiles 
+S02 T.O.T. (The 
+Obedient Table)
+The T.O.T.  calls a  table to the user's location 
+using a "tag" and remote "anchors".
+S03 LasAir
+Wireless charging and position tracking of a 
+smartphone using lasers, photodiodes, and IR 
+LEDs.
+B13 LevelG
+An inexpensive, non-invasive glucose 
+monitoring system to track blood glucose 
+trends.  The device measures glucose then 
+transmits data to an app.
+S01 BOSS System
+The BOSS (Badminton Open Source Software) 
+System is a badminton birdie launch system 
+that reduces training obstacles.  
+Customizable. Controlled by an android app.
+S04 Dino Trem Tremolo effect pedal for guitar players, which 
+adapts to the user's playing.
+S05 CaseClosed
+A smart luggage that allows you to monitor 
+the real-time weight using an Android 
+application to avoid the need to repack.
+--- p3 ---
+S06 The Oris
+An electronic stethoscope that has bluetooth 
+communication to a PC user interface, for 
+recording and analyzing heart sounds.
+S07 DeltaEffects
+Device to embed multiple audio effects into 
+one unit, removing the need for musicians to 
+have multiple pieces of equipment.
+S05 CaseClosed
+A smart luggage that allows you to monitor 
+the real-time weight using an Android 
+application to avoid the need to repack.
+S10 Smart Cross
+Autonomous vehicle avoidance and traffic 
+control system.  Potential indicator of what 
+the future of traffic control and autonomous 
+vehicles may hold.
+S11 OpticalLock USBA USB hard-drive with fingerprint scanner to 
+keep personal data secure.
+S08 iDepth
+Remote-controlled rover designed to safely 
+measure the thickness of an ice surface over 
+freshwater, and sends the data to an Android 
+Smartphone.
+S09 Home Keyless 
+Entry System
+An affordable and convenient door lock 
+system designed for homes.  This 
+customizable device will unlock the door when 
+the intelligent key is in range. 
+S14 20/20 A walking stick that detects distance.
+S12 Don't Forget
+A device to help people who have a habit of 
+leaving things behind.  A real-time location 
+tracking and monitoring device that connects 
+an Android app with a reader.
+S13 Recycle Rover
+A self-driving rover that travels in public 
+spaces to identify garbage and dispose of it in 
+respective trenches.
+--- p4 ---
+S14 20/20 A walking stick that detects distance.
+S15 Alva Self Driving 
+Solutions
+RC Car using computer vision software, a 
+Raspberry Pi, and other peripherals to drive 
+on a constructed track.
+L03 SleepEasy 
+A smart bed that improves sleep by providing 
+user control.  It monitors the user's sleep 
+cycle, and modifies the mattress temperature 
+& firmness.
+L04 Drum Auto-Tuner
+This system takes the tuning requirements 
+(target fundamental pitch, size of drum, 
+amount of resonance)  from the user and 
+tunes the drum accordingly.
+L01 MoniBand
+MoniBand is a medical monitoring device to 
+provide fast assistance to patients and people 
+with known health concerns, mainly heart 
+conditions.
+L02 PeriVision
+Using sound and light reflections, this 
+wearable device can aid the visually impaired 
+navigate the world by alerting users of 
+incoming obstacles.
+L07 Connect 4 Bot
+Connect 4 Bot is a robot that can 
+autonomously play a game of Connect 4 
+against a human player.
+L08 Robotic Lawn 
+Mower A vision based autonomous lawn mower.
+L05 EZ Walker
+An innovative walker that provides safety 
+features that will protect and prevent tragedy 
+(incoming vehicles, uneven pavement, close 
+objects…).
+L06 The Follow Me 
+Fan
+A stationary desk fan that tracks and follows 
+you to ensure that cool air is always on you.
+L09 Smart-Sort
+An automated recycling machine that can 
+identify waste objects based on the material 
+they are made of, then sort them accordingly.
+--- p5 ---
+L11 Braking Bad
+A system that provides a range of signals to 
+drivers to brake (including vibration in the 
+steering wheel to alert the driver of vehicles 
+approaching quickly).
+L12 Aquesys
+Ground water monitoring IOT system and HMI 
+that detects embankment failure at tailing 
+pond sites through data analysis.
+L09 Smart-Sort
+An automated recycling machine that can 
+identify waste objects based on the material 
+they are made of, then sort them accordingly.
+L10 iBraille
+A Braille printer which translates a digital text 
+document (pdf, Word) and prints the Braille 
+text onto paper (punching dots on the paper).
+L15 AI Iron
+Artifical Intelligence iron that uses digital 
+recognition technology to scan for and iron 
+out wrinkles on a cloth held down by clips.
+L16 Magic Mirror
+A user-friendly smart mirror that brings the 
+worlds information to you in a simplistic and 
+tailored way.  Allows you to control smart 
+devices and more, from one place.
+L13 Drowsy Driver 
+Detector
+A device that uses facial recognition software 
+to detect drowsing, then gives auditory & 
+sensory warnings to alert the driver.
+L14 SmartPark
+A gate-free parking lot which allows efficient 
+entry & exit through image processing and 
+online payment.
+L17
+Visual Aid & 
+Augmented 
+Guidance 
+Goggles
+A wearable smart goggle for visually impaired 
+people to get around independently.
+L18 Mario Run
+A game controller in the form of a treadmill.  
+The games controlled are in the genre of 2-
+dimensional side-scolling platformers.
+--- p6 ---
+L19 RoboServe
+Mobile bartender bot that is able to accept 
+orders from a website, locate customers, then 
+travel to them to mix and serve their drinks.

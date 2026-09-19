@@ -1,0 +1,24 @@
+
+Title of the Project
+Student Name, Student ID, E-mail Address
+{Add other student’s info here using the same format above}
+Introduction
+This final report template is used in Term 2. In this section, describe (1) the big picture/background, objective, and motivation of this project, (2) the potential areas (or applications) that this project can be applied to, and (3) the impact/benefit in our future life from the outcome of this project.
+Technical Breakdown
+In this section, describe (1) an overview or block diagram, (2) the four (or five) technical modules which involve literature reviews, algorithm studies, and component/structure investigations, (3) how these modules work with each other, and (4) the weight (e.g., 25% or 30%) of each module in the project. Each student should then describe their module and contribution as follows. 
+Module #1 (Weight of the Module, Leader’s Name, and Members’ Names):
+In this sub-section, every leader should describe (1) what are the items and their details defined under this module, (2) the weight of each item in this module, (3) the responsible person for each item, and (4) the total amount of time that each student spent on the item since September last year.
+Module #2 (Weight of the Module, Leader’s Name, and Member’s Names):
+Use the same format in Module #1 above for other technical modules.
+Progress and Results
+This section starts with the module progress of each student, as follows. 
+Progress of Module #1 (Percentage of Completion, Leader and Members’ Names):
+In this sub-section, the module leader and group members should (1) demonstrate their testing results in either summary, tables, figures, and videos (provide the video links if there are), (2) provide the work hours and percentage of completion for each item, (3) describe what you learned from the item/module, (4) provide the problems you encountered and the solutions you applied to solve the problems, and (5) provide the reasons for and the weight of uncompleted items.
+Progress of Module #2 (Percentage of Completion, Leader and Members’ Names):
+Use the same format in Progress of Module #1 above for all other modules.
+Progress of the Final Project:
+Finally, demonstrate the testing results of the overall project. Describe the reasons and the total weight of uncompleted items. You need to provide the video link for the whole project in the report. Video without verbal explanation will not be accepted, and 5% will be deducted.
+Conclusion/Summary
+Describe anything you want to share and help the instructor understand/appreciate your effort in the course. Your report will be evaluated based on the overall performance of the project and the individual accomplishments described in the report. 
+Reference/Appendix
+Include the reference papers, part list, price list, and Gantt chart here, if applicable.

@@ -1,0 +1,1019 @@
+--- p1 ---
+ENG 4A03 – Ethics, Equity, and Law in Engineering
+L05 – Ethical Rules for Engineering: Understanding 72 & 77
+5.1 PM & CoE Deep Dive
+5.2 Preview - Resolving Engineering Ethical Dilemmas
+--- p2 ---
+5.1 PM & CoE Deep Dive
+→Recap of L4:
+• Explored the complaints and discipline process, and saw that discipline (e.g., in a case of professional 
+misconduct) is decided by other engineers
+• Covered the 5 most commonly referenced sections of PM via 72.2:
+• a) negligence (not maintaining the standards of a reasonable & prudent practitioner under the 
+circumstances),
+• b) failing to safeguard those affected by your work
+• d) failing to comply with applicable statutes, codes, rules, etc.
+• h) undertaking work you’re not competent to perform
+• j) conduct relevant to engineering that the practice would regard as disgraceful, dishonourable, or 
+unprofessional 
+• Overviewed PM vs. CoE
+→Today:
+• Covering remaining parts of PM, CoE, and how to use them to resolve ethical dilemmas
+--- p3 ---
+3
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(c) – Failure to Report Believed Dangers
+• 72.2(c) says “failure to act to correct or report a situation that the practitioner believes may endanger 
+the safety or the welfare of the public [is professional misconduct].”
+• “failure to act” – means 
+• you were complacent; you didn’t do anything (when noticing things that needed to be acted on)
+• “to correct or report” – means
+• that you fixed the problem yourself OR told someone about it that you believed would fix it (so 
+that you believed there was no longer a danger to the public)
+• “a situation the practitioner believes may endanger the safety or welfare of the public” – means 
+• something that you think is a problem (whether you’re right or not!)
+• and specifically 
+• “may endanger the safety or welfare of the public” – means 
+• something that could put the public at risk (physically or financially)
+• “the public” here is general – it means anyone (including yourself and your employer, but without 
+regard for these special statuses)
+--- p4 ---
+4
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(c) – Failure to Report Believed Dangers
+• 72.2(c) says “failure to act to correct or report a situation that the practitioner believes may endanger 
+the safety or the welfare of the public [is professional misconduct].”
+→Compare and contrast with 72.2(b):
+• 72.2(b) says “failure to make reasonable provision for the safeguarding of life, health or property of a 
+person who may be affected by the work for which the practitioner is responsible [is PM]”
+• At first these appear similar, but there’s some key differences in when they’d apply and what 
+they’d expect you to do.
+--- p5 ---
+5
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(c) – Failure to Report Believed Dangers
+• 72.2(c) says “failure to act to correct or report a situation that the practitioner believes may endanger 
+the safety or the welfare of the public [is professional misconduct].”
+→Compare and contrast with 72.2(b):
+• 72.2(b) says “failure to make reasonable provision for the safeguarding of life, health or property of a 
+person who may be affected by the work for which the practitioner is responsible [is PM]”
+72.2(b) 72.2(c)
+Situation: 
+Who’s work?
+Only regarding work that you’re 
+responsible for
+Any situation – your work or not
+Situation:
+Reality or belief?
+Did you actually make reasonable 
+provision?
+Do you believe there’s a problem (whether 
+you’re right or not?)
+Action: 
+Do or report?
+You must make the provision. Reporting it is sufficient (but you can also just 
+fix it)
+Possible 4th:
+Degree of danger?
+You must make provision to safeguard 
+(whether there’s any danger or not)
+Only obligated if you believe it may endanger 
+safety or welfare of the public
+--- p6 ---
+6
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(c) – Failure to Report Believed Dangers
+• 72.2(c) says “failure to act to correct or report a situation that the practitioner believes may endanger 
+the safety or the welfare of the public [is professional misconduct].”
+→Interpreting 72.2(c)
+• 72.2(c) requires you to act on anything you believe may endanger the safety or welfare of the public.
+• Question: How can this be?  If I have to report every crack I see on the highway I’ll never be able to 
+drive anywhere!
+• Note: “Believe” here doesn’t mean “suspect” or “guess” – it means something you have justified 
+professional belief for 
+• In other words, as an engineer, you’re not allowed to have beliefs in a professional context 
+without evidence to back those up.
+• Although it’s an important and persistent ethical obligation, it’s very unusual for anyone to be charged 
+for PM under 72.2(c)  (Why?)
+--- p7 ---
+7
+Example Quiz Question
+→ Steve is an electrical engineer working on a control system for a mass transit system.  During testing, Steve realizes the 
+control system isn’t behaving like it should.  The system passed the test, but Steve can only think of one way these 
+results could’ve happened – there must have been some mistake in the design of the system.  Not knowing exactly what 
+the mistake is, Steve has to admit to himself that although it passed the tests, there’s a real possibility it could fail 
+catastrophically in some feasible operating conditions that the tests didn’t address.  Despite this, Steve is worried it’ll 
+delay the contract if he takes time now to track down the mistake, so doesn’t tell anyone about this and instead just 
+marks the tests as “successful” .  Steve has likely committed professional misconduct by:
+• a) Both items b and c
+• b) Item b but not item c
+• c) Item c but not item b
+• d) Neither item b nor item c.
+--- p8 ---
+8
+Example Quiz Question
+→ Steve is an electrical engineer working on a control system for a mass transit system.  During testing, Steve realizes the 
+control system isn’t behaving like it should.  The system passed the test, but Steve can only think of one way these 
+results could’ve happened – there must have been some mistake in the design of the system.  Not knowing exactly what 
+the mistake is, Steve has to admit to himself that although it passed the tests, there’s a real possibility it could fail 
+catastrophically in some feasible operating conditions that the tests didn’t address.  Despite this, Steve is worried it’ll 
+delay the contract if he takes time now to take to track down the mistake, so doesn’t tell anyone about this and instead 
+just marks the tests as “successful” .  Steve has likely committed professional misconduct by:
+• a) Both items b and c
+Answer: True – Steve has put at risk the safety & welfare of those affected by work he’s responsible for (checking the mass 
+transit system), and has failed to correct or report something he believes may endanger the safety or welfare of the public.
+• b) Item b but not item c
+Answer: False – Steve has put at risk the safety & welfare of those affected by work he’s responsible for (checking the 
+mass transit system), and has failed to correct or report something he believes may endanger the safety or welfare of the 
+public.
+• c) Item c but not item b
+Answer: False – Steve has put at risk the safety & welfare of those affected by work he’s responsible for (checking the 
+mass transit system), and has failed to correct or report something he believes may endanger the safety or welfare of the 
+public.
+• d) Neither item b nor item c.
+Answer: False - Steve has put at risk the safety & welfare of those affected by work he’s responsible for (checking the mass 
+transit system), and has failed to correct or report something he believes may endanger the safety or welfare of the public.
+--- p9 ---
+9
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(e) – Improper Use of the Seal
+• 72.2(e) says “signing, dating or sealing an engineering document, or failing to do one or more of 
+them, in contravention of section 53 [is professional misconduct]”
+• “failing to do one or more of them” here means 
+• “failing to sign an engineering document”,
+• “failing to date an engineering document”, or
+• “failing to seal an engineering document”. 
+• “in contravention of section 53” means
+• in a way that breaks section 53 of Ontario Regulation 941 (the General Regulations to the 
+Professional Engineers Act in Ontario)
+→In other words
+• either signing, sealing, or dating OR not signing, sealing, or dating an engineering document in a way 
+that breaks the rules for how you’re supposed to authenticate engineering documents laid out in 
+section 53 of the regulations.  But what does section 53 say, and what is a seal???
+--- p10 ---
+10
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→What’s an engineer’s seal?
+• A “engineer’s seal” is a symbol (historically made in ink by a 
+rubber stamp, but now often applied digitally) that identifies the 
+engineer who is taking responsibility for an engineering 
+document
+→What’s it for?
+• In a nutshell, after you do any engineering work for the public, 
+you’re required to sign, date, and affix your seal to the work to 
+let people know that it was prepared or checked by an engineer 
+(and who that engineer is, including their licence number so 
+anyone looking at the document can check if that person is a 
+real engineer and potentially contact them to verify the 
+document is authentic)
+Ontario Engineer’s Seal Sample Image 
+retrieved from this video from PEO on 
+“How to use your professional engineer’s 
+seal” https://youtu.be/5ZTXPaeruIY  
+
+--- p11 ---
+11
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→When is work “for the public”?
+• “for the public” here means anything that’s going to be used by 
+someone other than yourself or your employer; e.g., 
+• work done for a client
+• work that will go to a regulatory authority (like engineering 
+work as part of a building permit application or record 
+document in construction)
+→Can you seal engineering documents that are just for internal 
+use, e.g. as part of quality assurance for a large employer?
+• Yes, that’s allowed (just not required)
+→Can some external authority say you must seal a document?
+• No – they can say that a seal is required (meaning that an 
+engineer needs to do it), but you must determine whether 
+something meets the requirements for you to seal it.
+Ontario Engineer’s Seal Sample Image 
+retrieved from this video from PEO on 
+“How to use your professional engineer’s 
+seal” https://youtu.be/5ZTXPaeruIY  
+
+--- p12 ---
+12
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→What if work is done by multiple engineers?
+• Anyone taking responsibility for a part of it should sign, date, 
+seal, and also clarify what specifically they’re taking 
+responsibility for.
+• e.g., “taking responsibility for the electrical work on pages 
+3-7”
+• There can be more than one engineer taking responsibility for a 
+part, but every part that’s engineering needs at least one 
+engineer taking responsibility for it
+• Additionally, in multidisciplinary documents, often there’s a 
+“coordinating engineer” who would seal too and indicate that 
+they coordinated the work of the various disciplines.
+→Where can I learn more?
+• Check out PEO’s Guideline on the Use of the Professional 
+Engineer’s Seal.
+Ontario Engineer’s Seal Sample Image 
+retrieved from this video from PEO on 
+“How to use your professional engineer’s 
+seal” https://youtu.be/5ZTXPaeruIY  
+
+--- p13 ---
+13
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+• OK then, what are the official rules for sealing laid out in R53?
+→R53: Sealing, signing, and dating of engineering documents
+• R53(1) first clarifies some definitions:
+• “document” includes:
+• “a drawing, specification, plan, report, design or model, whether it is in paper or electronic 
+format or in any other form or medium”
+• “engineering content” means:
+• “any content in a document, whether express or implied, the preparation of which involves the 
+practice of professional engineering;”
+• and “engineering document” means:
+• “a document that contains engineering content and is intended to be used for a purpose that 
+involves the practice of professional engineering.”
+--- p14 ---
+14
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→R53: Sealing, signing, and dating of engineering documents – What must you seal?
+• R53(2) states that you should sign, date, and seal engineering documents if either:
+• R53(2)(a) you prepared or checked its engineering content, or
+• R53(2)(b) you assume responsibility for any part of its content.
+--- p15 ---
+15
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→R53: Sealing, signing, and dating of engineering documents – How should you seal?
+• R53(3) states that
+• R53(3)(a) you can use an electronic signature, and
+• R53(3)(b) you can use an electronic image of the seal, as long as 
+• it’s a reasonable size (relative to the rest of the document’s content) so it’s visible in the 
+document, and
+• still has your licence number.
+• R53(4) states that you should ensure you apply your signature and date
+• R53(4)(a) at the same time or immediately after you apply your seal, and
+• R53(4)(b) so that it’s next to (or even within) the seal in a way that doesn’t create confusion about 
+what any of the 3 are supposed to say (e.g., don’t print the date so that it changes your name)
+--- p16 ---
+16
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→R53: Sealing, signing, and dating of engineering documents – What extra info must you include?
+• R53(5) states that you must ensure the engineering document clearly states the purpose of its 
+engineering content
+• R53(6) states that if you’re assuming responsibility for part of the document, you need to make sure 
+it’s clear which part(s) by applying text that clarifies this next to the seal
+--- p17 ---
+17
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→R53: Sealing, signing, and dating of engineering documents – When is sealing only optional?
+• R53(7) states that it’s only optional (rather than mandatory) that you sign, date, and seal engineering 
+documents that:
+• Are only for your employer’s own use, or your own use (if you’re self-employed), or
+• Only contains the type of engineering work that doesn’t require a licence under section 12 of the 
+Act.
+--- p18 ---
+18
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→R53: Sealing, signing, and dating of engineering documents – When is sealing forbidden?
+• R53(8) states that you should never seal engineering documents that are in draft form.
+• R53(9) states that you should never 
+• seal documents that are not engineering documents, or
+• seal documents in a way that doesn’t follow these rules in R53.
+--- p19 ---
+19
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→R53: Sealing, signing, and dating of engineering documents – How should you handle your seal?
+• R53(10) states that you must take reasonable steps to prevent people from putting your seal on 
+documents without your consent
+• (11 & 12 on next slide)
+• R53(13) says that you’re not allowed to keep using electronic seals in a situation where you were 
+required to return your seal to the registrar (e.g., if you’ve resigned or your licence was revoked or 
+suspended)
+--- p20 ---
+20
+5.1 Aside for 72.2(e) – The Engineer’s Seal
+→R53: Sealing, signing, and dating of engineering documents – When are you responsible?
+• R53(11) states that if your seal is on a document, the discipline committee will interpret it to mean you 
+took responsibility for the document (or part of the document, if more than one engineer sealed it and 
+you wrote text that sufficiently clarified this)
+• R53(12) states that, in any situation where you’re required to seal a document, whether you seal or 
+not has no bearing on whether you’ll be considered responsible for the work
+• e.g., if you were the one to prepare or check this before it goes to the client, then you’re still 
+equally responsible for it even if you don’t seal it!
+--- p21 ---
+21
+Example Quiz Question
+→Which of the following behaviours would make an engineer guilty of PM by item e?
+• a) An engineer lets a subordinate (who is not an engineer) do all of the design work and write up an engineering 
+document for them.  Then that engineer simply checks the work and signs, seals, and dates it prior to sending it to 
+the client.
+• b) An engineer seals engineering work they did which isn’t going to the government, but instead is going to another 
+private individual who’s contracted this engineer to do the work.
+• c) Both of the above
+• d) None of the above
+--- p22 ---
+22
+Example Quiz Question
+→Which of the following behaviours would make an engineer guilty of PM by item e?
+• a) An engineer lets a subordinate (who is not an engineer) do all of the design work and write up an engineering 
+document for them.  Then that engineer simply checks the work and signs, seals, and dates it prior to sending it to 
+the client.
+Answer: False – this is not PM – you can seal work you didn’t do yourself, as long as you checked it.
+• b) An engineer seals engineering work they did which isn’t going to the government, but instead is going to another 
+private individual who’s contracted this engineer to do the work.
+Answer: False – this is not PM – “the public” in the context of sealing means the seal needs to be on engineering 
+work submitted to anyone other than the engineer or their employer.
+• c) Both of the above
+Answer: False – at least one of the above wouldn’t
+• d) None of the above
+Answer: True – neither are PM
+--- p23 ---
+23
+5.1 PM & CoE Deep Dive (continued)
+→The Definition of Professional Misconduct (R72.2): 72.2(f) – Not Explaining Consequences
+• 72.2(f) says “failure of a practitioner to present clearly to the practitioner’s employer the 
+consequences to be expected from a deviation proposed in work, if the professional engineering 
+judgment of the practitioner is overruled by non-technical authority in cases where the practitioner is 
+responsible for the technical adequacy of professional engineering work, [is professional misconduct]”
+→That is:
+• In any situation where both: 
+• you’re in charge of the “technical adequacy of professional engineering work”, and 
+• your engineering judgement is overruled by some authority who isn’t technical (i.e., doesn’t have 
+the training & skill to understand engineering stuff, in particular the stuff you’re in charge of here)
+• then you must:
+• clearly explain to them what will happen if we do it their way.
+--- p24 ---
+24
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(f) – Not Explaining Consequences
+• 72.2(f) says “failure of a practitioner to present clearly to the practitioner’s employer the 
+consequences to be expected from a deviation proposed in work, if the professional engineering 
+judgment of the practitioner is overruled by non-technical authority in cases where the practitioner is 
+responsible for the technical adequacy of professional engineering work, [is professional misconduct]”
+→Only Employers?
+• Because it specifically mentions you should explain these consequences to your employer, this is 
+most obviously applicable when your engineering judgement is overruled by an “employer” rather than 
+a “client”, but in the context it’s more reasonable to interpret this to mean anyone who you’re doing 
+engineering work for (and likely to the person who’s judgement you’ve overruled, whether directly or 
+via a point of contact back to that person).
+→Only Explain?
+• Note also that 72.2(f) doesn’t obligate you to refuse this overruling of your work (but you might have 
+other obligations to under 72.2(b), (c), (d), etc. depending on the consequences of it).
+--- p25 ---
+25
+Example Quiz Question
+→ Which of the following behaviours would make an engineer guilty of PM by item f?
+• a) Johnson, a Civil engineer, is responsible for the structural engineering work on a new school.  The senior project 
+manager (who isn’t an engineer) at Johnson’s firm listens to Johnson’s design but orders Johnson to change it prior to 
+delivery to the client.  Johnson realizes the design would be compromised if these changes were instituted, but also knows 
+that once the project manager makes up his mind he never changes it, so rather than waste time trying to convince the 
+project manager, Johnson simply refuses to make the changes.
+• b) Jerry is a junior electrical engineer who completes a design for a project.  After reviewing it, Lucy (a senior electrical 
+engineer and Jerry’s boss) overrules Jerry’s design and insists on a number of changes.  Jerry is disappointed and feels this 
+will compromise the design, but makes the changes anyway without complaining.
+• c) Both of the above
+• d) None of the above
+--- p26 ---
+26
+Example Quiz Question
+→ Which of the following behaviours would make an engineer guilty of PM by item f?
+• a) Johnson, a Civil engineer, is responsible for the structural engineering work on a new school.  The senior project 
+manager (who isn’t an engineer) at Johnson’s firm listens to Johnson’s design but orders Johnson to change it prior to 
+delivery to the client.  Johnson realizes the design would be compromised if these changes were instituted, but also knows 
+that once the project manager makes up his mind he never changes it, so rather than waste time trying to convince the 
+project manager, Johnson simply refuses to make the changes.
+Answer: True – this is PM – item f requires Johnson to explain the consequences of being overruled by non-technical 
+authority, and Johnson has failed to do that in this situation.
+• b) Jerry is a junior electrical engineer who completes a design for a project.  After reviewing it, Lucy (a senior electrical 
+engineer and Jerry’s boss) overrules Jerry’s design and insists on a number of changes.  Jerry is disappointed and feels this 
+will compromise the design, but makes the changes anyway without complaining.
+Answer: False – this is not PM by section f – section f only applies when your work is overruled by non-technical authority; 
+it doesn’t apply when overruled by technical authority like Lucy.
+• c) Both of the above
+Answer: False – At least one of the above wouldn’t
+• d) None of the above
+Answer: False – At least one of the above would
+--- p27 ---
+27
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(g) – Breach of the Act or Regulations
+• 72.2(g) says “breach of the Act or regulations, other than an action that is solely a breach of the code 
+of ethics [is PM]”
+• “Breach of the Act or Regulations” – means 
+• Action or inaction that breaks the rules set out in the Professional Engineers Act or its regulations
+• “Other than an action that is solely a breach of the code of ethics” – means 
+• unlike any other section of the Act or the regulations, breaching R77 (the Code of Ethics, which 
+we’ll look at shortly) isn’t enough to be misconduct in and of itself
+→True or false:
+• “72.2(g) says that breaching the code of ethics is not PM.”
+--- p28 ---
+28
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(g) – Breach of the Act or Regulations
+• 72.2(g) says “breach of the Act or regulations, other than an action that is solely a breach of the code 
+of ethics [is PM]”
+→True or false:
+• “72.2(g) says that breaching the code of ethics is not PM.”
+• False: that’s denying the antecedent of 72.2(g)
+• 72.2(g) says 
+• “breaching any part of the act & regs other than R77 is misconduct”, 
+• but that doesn’t mean 
+• “breaching the part of the act & regs that is R77 isn’t misconduct”.
+• Additionally, remember that any one PM section is sufficient for the action to be PM, and breaking the 
+code of ethics (overall, not necessarily line-by-line) will often result in actions being PM by item j.
+--- p29 ---
+29
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(g) – Breach of the Act or Regulations
+• 72.2(g) says “breach of the Act or regulations, other than an action that is solely a breach of the code 
+of ethics [is PM]”
+→So, what is misconduct by 72.2(g)?
+• Breaking rules from any other section of the Act or Regulations.  e.g.:
+• A12 (in connection with A40): requires that 
+• you not practice engineering or hold yourself out as such without the right licence
+• you not offer engineering service to the public (or say you do) without under and in 
+accordance with a CofA
+• A40 further clarifies that you not call yourself an “engineer”, “EIT”, “LEL”, “LET”, etc.  without the 
+appropriate status to do so
+• R53 gives rules that require you to use your seal appropriately
+• R59 restricts the use of “consulting engineer” to those with that designation
+• R74 lays out insurance requirements for CofA holders
+• R75 lays out advertising standards for engineering
+--- p30 ---
+30
+5.1 Aside for 72.2(g) – Breaking the Act or Regulations
+→R75: Advertising Restrictions
+• R75 states that “a Member or holder of a temporary licence, a provisional licence, a limited licence or 
+a certificate of authorization may advertise only,
+• (a)  in a professional and dignified manner;
+• (b)  in a factual manner without exaggeration;
+• (c)  in a manner that does not directly or indirectly criticize a Member or holder or an employer of 
+a Member or holder; and
+• (d)  without reference to or use of the seal of the Member or holder or 
+the seal of the Association.” 
+
+--- p31 ---
+31
+Example Quiz Question
+→ Which of the following behaviours would make the practitioner guilty of PM by item g?
+• a) Alpha is a newcomer to Canada but has many years of experience as an engineer back in Greece.  On arriving in Canada, 
+Alpha has trouble finding a job in his field without an engineering licence, so gets an engineering license from PEO.  Seeing 
+that a CofA on top of this would be far more expensive, Alpha starts taking engineering clients directly out of his garage 
+without an employer.
+• b) Lando has an LEL and accompanying CofA that together allow him to do engineering consulting work related to 
+generators.  An electric vehicle manufacturer who’s worked with Lando in the past asks for his opinion on a new electric 
+motor they’re considering, figuring that motors and generators are pretty similar.  In fact, Lando is entirely competent at 
+dealing with motors as well, so takes on and completes the assessment just as well as any reasonably prudent engineer 
+who would normally do that work.
+• c) Both of the above
+• d) None of the above
+--- p32 ---
+32
+Example Quiz Question
+→ Which of the following behaviours would make the practitioner guilty of PM by item g?
+• a) Alpha is a newcomer to Canada but has many years of experience as an engineer back in Greece.  On arriving in Canada, Alpha has 
+trouble finding a job in his field without an engineering licence, so gets an engineering license from PEO.  Seeing that a CofA on top of this 
+would be far more expensive, Alpha starts taking engineering clients directly out of his garage without an employer.
+Answer: False – this is PM by item g because it breaches section 12 of The Act, requiring only CofA holders to offer engineering service to 
+the public.  However, it isn’t the only right answer.
+• b) Lando has an LEL and accompanying CofA that together allow him to do engineering consulting work related to generators.  An electric 
+vehicle manufacturer who’s worked with Lando in the past asks for his opinion on a new electric motor they’re considering, figuring that 
+motors and generators are pretty similar.  In fact, Lando is entirely competent at dealing with motors as well, so takes on and completes the 
+assessment just as well as any reasonably prudent engineer who would normally do that work.
+Answer: False – Although Lando has the expertise to do this work, he isn’t doing it in accordance with his LEL & CofA since it’s outside the 
+scope of the work allowed by them, and therefore this is breaking section 12 of The Act and is PM by item g.  However, it isn’t the only right 
+answer.
+• c) Both of the above
+Answer: True – Both of the above would
+• d) None of the above
+Answer: False – At least one of the above would
+--- p33 ---
+33
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(i) – Failure to Disclose Conflicts of Interest
+→Background info: What’s a “Conflict of Interest”?
+• An “interest” in this context means a motivation, desire, or duty to do something
+• i.e., to obtain some benefit or avoid some penalty
+• e.g., I have an interest in eating some ice cream
+• You always have some interest in helping yourself, and are certainly duty bound to help your 
+employer, help your client, serve the public interest, etc.
+• Interests “conflict” with each other when serving one is to the detriment of the other
+• e.g., My boss wants me to work late on this project but I want to go home early today.
+--- p34 ---
+34
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(i) – Failure to Disclose Conflicts of Interest
+→Background info: What’s a “Conflict of Interest”?
+• Usually when people say something is a “conflict of interest” they mean that it’s an inappropriate 
+conflict of interest – one that’s either:
+• kept secret from people relying on your advice, or 
+• e.g., the client doesn’t realize you get a commission if they use the supplier you’re 
+recommending 
+• disclosed, but you’re making the decision on behalf of other people.
+• e.g., you’re on the city council and vote to select a bid from your own engineering firm.
+--- p35 ---
+35
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(i) – Failure to Disclose Conflicts of Interest
+• 72.2(i) says “failure to make prompt, voluntary and complete disclosure of an interest, direct or 
+indirect, that might in any way be, or be construed as, prejudicial to the professional judgment of the 
+practitioner in rendering service to the public, to an employer or to a client."
+→Notice:
+• “prompt, voluntary and complete disclosure” means the disclosure must:
+• be done quickly (don’t wait until it’s too late for them to respond)
+• be proactive (don’t wait for someone to ask you about it; disclose of your own volition)
+• give all the details (provide enough info that they understand the issue)
+• “direct or indirect” means this applies to interests that
+• are both ones you have (e.g., you also work for big coal)
+• are ones that your interests have (e.g., you also have a brother who works for big coal)
+--- p36 ---
+36
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(i) – Failure to Disclose Conflicts of Interest
+• 72.2(i) says “failure to make prompt, voluntary and complete disclosure of an interest, direct or 
+indirect, that might in any way be, or be construed as, prejudicial to the professional judgment of the 
+practitioner in rendering service to the public, to an employer or to a client."
+• “that might in any way be, or be construed as” means it applies to interests that:
+• actually do prejudice your judgement, or
+• a reasonable person might think they would prejudice your judgement.
+• “be prejudicial to the professional judgement” means:
+• the interest would bias your engineering opinions or decisions in some way against the 
+interests of people relying on them
+• “in rendering service to the public, to an employer, or to a client” means
+• while doing engineering work for any of them.
+--- p37 ---
+37
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(i) – Failure to Disclose Conflicts of Interest
+→Unlike the other PM sections in 72.2, section i continues with 5 examples:
+• “... and in particular, without limiting the generality of the foregoing, carrying out any of the following 
+acts without making such a prior disclosure:
+• 1.  Accepting compensation in any form for a particular service from more than one party.
+• 2.  Submitting a tender or acting as a contractor in respect of work upon which the practitioner 
+may be performing as a professional engineer.
+• 3.  Participating in the supply of material or equipment to be used by the employer or client of the 
+practitioner.
+• 4.  Contracting in the practitioner’s own right to perform professional engineering services for 
+other than the practitioner’s employer.
+• 5.  Expressing opinions or making statements concerning matters within the practice of 
+professional engineering of public interest where the opinions or statements are inspired or paid 
+for by other interests,”
+--- p38 ---
+38
+Example Quiz Question
+→Which of the following behaviours would make the practitioner guilty of PM by item i?
+• a) While working for a client, an engineer is put in a situation where they need to recommend battery products, and 
+their brother in law owns a local battery company.  Although the engineer doesn’t let this influence their judgement, 
+the engineer happens to select their brother in law’s battery company for the recommendation because it’s really 
+the best product for the client under the circumstances.
+• b) While working for a client, an engineer is put in a situation where they need to recommend battery products, and 
+their brother in law owns a local battery company.  The engineer selects their brother in law’s battery company for 
+the recommendation because the brother in law has been on hard financial times lately and they could really use 
+this client.
+• c) Both of the above
+• d) None of the above
+--- p39 ---
+39
+Example Quiz Question
+→ Which of the following behaviours would make the practitioner guilty of PM by item i?
+• a) While working for a client, an engineer is put in a situation where they need to recommend battery products, and their 
+brother in law owns a local battery company.  Although the engineer doesn’t let this influence their judgement, the 
+engineer happens to select their brother in law’s battery company for the recommendation because it’s really the best 
+product for the client under the circumstances.
+Answer: False – this is PM by item i because the CoI wasn’t disclosed, regardless of whether it actually influenced the 
+engineer.  However, there is a better answer.
+• b) While working for a client, an engineer is put in a situation where they need to recommend battery products, and their 
+brother in law owns a local battery company.  The engineer selects their brother in law’s battery company for the 
+recommendation because the brother in law has been on hard financial times lately and they could really use this client.
+Answer: False – this is PM by item i because the CoI wasn’t disclosed, regardless of whether it actually influenced the 
+engineer.  However, there is a better answer.
+• c) Both of the above
+Answer: True – both of the above would
+• d) None of the above
+Answer: False – at least one of the above would
+--- p40 ---
+40
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(k) – Failure to Abide by Licence Terms
+• 72.2(k) says “Failure by a practitioner to abide by the terms, conditions or limitations of the 
+practitioner’s licence, provisional licence, limited licence, temporary licence or certificate ."
+→What this means:
+• Engineers must strictly adhere to the specific terms and limitations associated with their licence or 
+CofA; (and if you don’t, it’s PM)
+→Examples of misconduct under 72.2(k):
+• Performing engineering work outside the scope defined by a limited licence.
+• Ignoring restrictions or conditions imposed on a licence or certificate (e.g., by the DC)
+--- p41 ---
+41
+Example Quiz Question
+→ Which of the following behaviours would make the practitioner guilty of PM by item k?
+• a) Lando has an LEL and accompanying CofA that together allow him to do engineering consulting work related to 
+generators.  An electric vehicle manufacturer who’s worked with Lando in the past asks for his opinion on a new electric 
+motor they’re considering, figuring that motors and generators are pretty similar.  In fact, Lando is entirely competent at 
+dealing with motors as well, so takes on and completes the assessment just as well as any reasonably prudent engineer 
+who would normally do that work.
+• b) George is a workaholic and somehow manages to do 96 hours of engineering work each week, across 4 different 
+employers, with the help of a CofA in his own name in case anyone considers this “consulting” .  George is very upfront 
+about this with each employer, and they’re all aware of George’s work with the others.  However, George has recently 
+started to feel tired and made a number of engineering mistakes that if not caught could put the public at serious risk.  
+George’s employers have noticed this too, and started to have other engineers look over George’s work before it goes out.
+• c) Both of the above
+• d) None of the above
+--- p42 ---
+42
+Example Quiz Question
+→ Which of the following behaviours would make the practitioner guilty of PM by item k?
+• a) Lando has an LEL and accompanying CofA that together allow him to do engineering consulting work related to generators.  An electric 
+vehicle manufacturer who’s worked with Lando in the past asks for his opinion on a new electric motor they’re considering, figuring that 
+motors and generators are pretty similar.  In fact, Lando is entirely competent at dealing with motors as well, so takes on and completes the 
+assessment just as well as any reasonably prudent engineer who would normally do that work.
+Answer: True – Because a term on Lando’s LEL is that he’s only allowed to offer engineering services related to generators, offering this 
+service on motors would be PM by section 72.2(k). 
+• b) George is a workaholic and somehow manages to do 96 hours of engineering work each week, across 4 different employers, with the help 
+of a CofA in his own name in case anyone considers this “consulting” .  George is very upfront about this with each employer, and they’re all 
+aware of George’s work with the others.  However, George has recently started to feel tired and made a number of engineering mistakes that 
+if not caught could put the public at serious risk.  George’s employers have noticed this too, and started to have other engineers look over 
+George’s work before it goes out.
+Answer: False – As having multiple employers doesn’t violate the terms of George’s engineering licence, it’s not PM by item k (though he 
+may have committed PM by some other sections, like section a).
+• c) Both of the above
+Answer: False – At least one of the above wouldn’t
+• d) None of the above
+Answer: False – At least one of the above would
+--- p43 ---
+43
+5.1 PM & CoE Deep Dive
+→PM (R72.2): section 72.2(l (‘L’)) – Not Cooperating with a PEO Investigation or Inquiry
+• Prior to summer 2026: 
+• 72.2(l (‘L’)) says “failure to supply documents or information requested by an investigator acting 
+under section 33 of the Act [is PM]”
+• As of summer 2026:
+• 72.2.L says “failure to co-operate in an investigation conducted under the Act, including failure to 
+supply documents or information requested as part of such an investigation [is PM]”
+• 72.2.L.1 says “failure to reply promptly and completely to any communication from the Association 
+in which a response is requested [is PM],”
+→In other words,
+• The section used to say not cooperating with a “Registrar’s Investigation” (see next slide) was PM,
+• ...but now says not cooperating with any PEO investigation (including a CC investigation) is PM,
+• AND so is not “promptly and completely” responding to any request for a response from PEO!
+--- p44 ---
+44
+5.1 PM & CoE Deep Dive
+→PM (R72.2): section 72.2(l (‘L’)) – Not Cooperating with a PEO Investigation or Inquiry
+• Prior to summer 2026: 
+• 72.2(l (‘L’)) says “failure to supply documents or information requested by an investigator acting 
+under section 33 of the Act"
+→A33: Registrar’s investigation
+• “Where the Registrar believes on reasonable and probable grounds that [an engineer, LEL, or CofA 
+holder] has committed an act of professional misconduct or incompetence or that there is cause to 
+refuse to issue or to suspend or revoke a certificate of authorization, the Registrar by order may 
+appoint one or more persons to investigate whether such act has occurred or there is such cause, 
+and the person or persons appointed shall report the result of the investigation to the Registrar.”
+• This is not a regular complaints investigation – it’s a special one where the investigators have 
+more power (specifically, that every licence or CofA holder has to cooperate or it’s PM by 72.2(l))
+• The registrar would usually do this in the event of a major public disaster where it seems likely an 
+engineer messed up somewhere, like a bridge collapse
+--- p45 ---
+45
+Example Quiz Question
+→Which of the following behaviours would make the practitioner guilty of PM by item l (lower case ‘L’)?
+• a) In doing engineering work for a project for the city, Diva, P .Eng., has his work questioned by city’s inspector who 
+asks that Diva turn over the underlying calculation work that led to this design so the inspector can verify it.  Diva 
+views this as a personal attack, and refuses to turn over the calculation work to the city.  Additionally, Diva is worried 
+that the investigator might find a mistake after all, so figures it’s safer to refuse to supply these documents.
+• b) After George makes a mistake in engineering work and is charged by PEO for professional misconduct, another of 
+George’s former clients who had similar problems with his engineering work decides to launch a complaint about 
+him with PEO as well.  PEO assigns a complaint investigator who asks George’s employer MegaEngineering to turn 
+over documents relating to George’s work on the project, but MegaEngineering refuses this request.  Had they not 
+refused, it would have been clear to the reviewer that George was similarly guilty of negligence on this project as 
+well.
+• c) Both of the above
+• d) None of the above
+--- p46 ---
+46
+Example Quiz Question
+→ Which of the following behaviours would make the practitioner guilty of PM by item l (lower case ‘L’)?
+• a) In doing engineering work for a project for the city, Diva, P .Eng., has his work questioned by city’s inspector who asks that Diva turn over 
+the underlying calculation work that led to this design so the inspector can verify it.  Diva views this as a personal attack, and refuses to turn 
+over the calculation work to the city.  Additionally, Diva is worried that the investigator might find a mistake after all, so figures it’s safer to 
+refuse to supply these documents.
+Answer: False – Though definitely problematic and likely misconduct by other sections, section L is specifically about a PEO Investigation, 
+not just any “investigator” . 
+• b) After George makes a mistake in engineering work and is charged by PEO for professional misconduct, another of George’s former clients 
+who had similar problems with his engineering work decides to launch a complaint about him with PEO as well.  PEO assigns a complaint 
+investigator who asks George’s employer MegaEngineering to turn over documents relating to George’s work on the project, but 
+MegaEngineering refuses this request.  Had they not refused, it would have been clear to the reviewer that George was similarly guilty of 
+negligence on this project as well.
+Answer: True – Section L is no longer specifically about a Registrar’s Investigation by PEO, and includes not cooperating with any 
+complaints investigation.  Note that with a name like “MegaEngineering”, George’s employer is also a CofA holder and therefore a 
+“practitioner” , who can be guilty of PM.
+• c) Both of the above
+Answer: False – At least one of the above wouldn’t
+• d) None of the above
+Answer: False – At least one of the above would
+--- p47 ---
+47
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(m) – Permitting Unauthorized Practice
+• 72.2(m) says “Permitting, counselling, or assisting a person who is not a practitioner to engage in the 
+practice of professional engineering except as provided for in the Act or the regulations.”
+→Note:
+• “practitioner” means an engineer, LEL, or CofA holder
+→When is it permitted for unlicensed people to practice?
+• In situations described by the exceptions in A12.3, e.g., 
+• 12.3a (the industrial exception), 
+• 12.3b (when someone with a license is supervising your work), 
+• etc.
+--- p48 ---
+48
+Example Quiz Question
+→Which of the following behaviours would make the practitioner guilty of PM by item m?
+• a) Juan is an engineer with a number of engineering and non-engineering employees.  Often, Juan has non-engineers 
+do engineering work for him, and just checks this work before signing, sealing, and dating the work and handing it off 
+to clients, so effectively (besides the check and sealing), that non-engineer did all of the work.
+• b) Megan specializes in computer science but has no formal engineering training or licencing.  Despite this, Megan’s 
+boss Julie, an engineer at the automotive assembly plant in Windsor Ontario where they both work, asks Megan to 
+do some software engineering work to try to improve the efficiency of their assembly line.  Julie lets Megan complete 
+and implement this work by herself, since Julie doesn’t know anything about software engineering and wouldn’t 
+know where to start with checking this work (the previous system was designed by an outside engineering 
+consulting firm).
+• c) Both of the above
+• d) None of the above
+--- p49 ---
+49
+Example Quiz Question
+→ Which of the following behaviours would make the practitioner guilty of PM by item m?
+• a) Juan is an engineer with a number of engineering and non-engineering employees.  Often, Juan has non-engineers do engineering work 
+for him, and just checks this work before signing, sealing, and dating the work and handing it off to clients, so effectively (besides the check 
+and sealing), that non-engineer did all of the work.
+Answer: False – This falls under exception b in A12.3 – you’re allowed to practice without a licence if someone who has one takes 
+responsibility for the work.
+• b) Megan specializes in computer science but has no formal engineering training or licencing.  Despite this, Megan’s boss Julie, an engineer 
+at the automotive assembly plant in Windsor Ontario where they both work, asks Megan to do some software engineering work to try to 
+improve the efficiency of their assembly line.  Julie lets Megan complete and implement this work by herself, since Julie doesn’t know 
+anything about software engineering and wouldn’t know where to start with checking this work (the previous system was designed by an 
+outside engineering consulting firm).
+Answer: False – This falls under exception a in A12.3 – because the work is done to help her employer produce products, Megan is 
+practicing engineering in a way that’s permitted by the Act, and so Julie is not guilty of misconduct by item m.
+• c) Both of the above
+Answer: False  – at least one of the above would.
+• d) None of the above
+Answer: True – Neither of the above would; these both fall under exceptions in A12.3 so are lawful practice of engineering by non-
+practitioners.
+--- p50 ---
+50
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(n) – Harassment
+• 72.2(n) says “Harassment [is professional misconduct]”
+→72.1 definition
+• Like “negligence”, “harassment” is defined in R72.1 (just above the definition of PM, R72.2):
+• R72.1 says ““harassment” means engaging in a course of vexatious comment or conduct that is 
+known or ought reasonably to be known as unwelcome and that might reasonably be regarded as 
+interfering in a professional engineering relationship;”
+• “Vexatious” means: 
+• it’s annoying & unnecessary
+• “known to be unwelcome” means: 
+• you know they won’t appreciate this behaviour
+• “ought reasonably to be known” means: 
+• any reasonable person in your situation would realize it’s unwelcome.
+• “interfering in a professional engineering relationship” means:
+• makes it difficult to work together
+--- p51 ---
+51
+5.1 PM & CoE Deep Dive
+→The Definition of Professional Misconduct (R72.2): 72.2(n) – Harassment
+• 72.2(n) says “Harassment [is professional misconduct]”
+→72.1 definition
+• R72.1 says ““harassment” means engaging in a course of vexatious comment or conduct that is 
+known or ought reasonably to be known as unwelcome and that might reasonably be regarded as 
+interfering in a professional engineering relationship;”
+• Examples of misconduct under 72.2(n):
+• Engaging in verbal, physical, or written actions that create a hostile or intimidating environment.
+• Making unwelcome comments or advances towards colleagues or clients.
+• Discriminatory behavior or actions based on race, gender, religion, or other protected 
+characteristics (which we’ll explore in the discussion of equity & equality)
+--- p52 ---
+52
+Example Quiz Question
+→Katie is a software engineer who’s obsessed with Warhammer 40k, and frequently traps coworkers in 
+conversations about it while they’re trying to get work done.  Eventually fellow engineer Pablo can’t take it 
+anymore and asks Katie to please refrain from talking to them about Warhammer at work, but Katie can’t help it 
+and keeps doing it.
+In this situation, who, if anyone, is guilty of professional misconduct by item n?
+• a) Katie is
+• b) Pablo is
+• c) Both of the above
+• d) None of the above
+--- p53 ---
+53
+Example Quiz Question
+→ Katie is a software engineer who’s obsessed with Warhammer 40k, and frequently traps coworkers in conversations 
+about it while they’re trying to get work done.  Eventually fellow engineer Pablo can’t take it anymore and asks Katie to 
+please refrain from talking to them about Warhammer at work, but Katie can’t help it and keeps doing it.
+In this situation, who, if anyone, is guilty of professional misconduct by item n?
+• a) Katie is
+Answer: True – Katie’s conduct is annoying & unnecessary (i.e., vexatious) and she should reasonably expect it’s 
+unwelcome since her coworkers have complained about it.
+• b) Pablo is
+Answer: False – as the Warhammer talk isn’t work related and Pablo is attempting to salvage the environment, his 
+mentioning of this request is necessary, rather than vexatious.
+• c) Both of the above
+Answer: False  – at least one of the above isn’t
+• d) None of the above
+Answer: False – at least one of the above is
+--- p54 ---
+54
+Recap from: 4.1 – PM vs. CoE
+→Why are there two documents?  PM vs. CoE in Ontario
+• The Definition of Professional Misconduct (R72.2):
+• Lists prohibited actions – you must not do any of the things listed
+• Is directly enforceable – if you commit PM, then you’ll get a penalty under the C&D process
+• Gives line-by-line enforceable – if you do any action listed then you’ve committed PM, regardless 
+of the circumstances or whether you acted in accordance with other lines.
+• The Code of Ethics (R77)
+• Lists desirable actions – you should do the things listed
+• Is only indirectly enforceable – if you act unethically by the CoE, then it only leads to a penalty if 
+the action also qualifies as PM
+• Is not line-by-line enforceable – if you break an action listed in the CoE it doesn’t mean you acted 
+unethically: to determine this, we need to assess your action in light of the entire CoE (and 
+definition of PM).
+--- p55 ---
+55
+5.1 PM & CoE Deep Dive
+→Code of Ethics (R77): 1 – Duties to All!
+• “1.  It is the duty of a practitioner to the public, to the practitioner’s employer, to the practitioner’s 
+clients, to other members of the practitioner’s profession, and to the practitioner to act at all times 
+with,” (You have a duty to everyone to always act with)
+• “i.  fairness and loyalty to the practitioner’s associates, employer, clients, subordinates and 
+employees,”
+• “ii.  fidelity to public needs,” (clear awareness of what’s in society’s interest)
+• “iii.  devotion to high ideals of personal honour and professional integrity,” (honesty)
+• “iv.  knowledge of developments in the area of professional engineering relevant to any services 
+that are undertaken, and” (up to date technical info)
+• “v.  competence in the performance of any professional engineering services that are 
+undertaken.” (capability to do any job you take on).
+--- p56 ---
+56
+5.1 PM & CoE Deep Dive
+→Code of Ethics (R77): 2 – Duties to the Public
+• “2. A practitioner shall,
+• i.  regard the practitioner’s duty to public welfare as paramount, 
+• (i.e., consider your duty to public welfare as your most important duty)
+• ii.  endeavour at all times to enhance the public regard for the practitioner’s profession by 
+extending the public knowledge thereof and discouraging untrue, unfair or exaggerated 
+statements with respect to professional engineering,
+• (i.e., act in a way that makes the public view engineering favourably and accurately)
+• iii.  not express publicly, or while the practitioner is serving as a witness before a court, 
+commission or other tribunal, opinions on professional engineering matters that are not founded 
+on adequate knowledge and honest conviction, 
+• (i.e., don’t express unfounded opinions)
+• iv.  endeavour to keep the practitioner’s licence, temporary licence, provisional licence, limited 
+licence or certificate of authorization, as the case may be, permanently displayed in the 
+practitioner’s place of business.”  
+• (i.e., try to display your licence where you work)
+--- p57 ---
+57
+5.1 PM & CoE Deep Dive
+→Code of Ethics (R77): 3 – Duties to your Employer
+• “3. A practitioner shall act in professional engineering matters for the practitioner’s employer as a 
+faithful agent or trustee and shall regard as confidential information obtained by the practitioner as to 
+the business affairs, technical methods or processes of an employer and avoid or disclose a conflict of 
+interest that might influence the practitioner’s actions or judgment.”
+→Part 3 contains 3 separate duties
+• a) be a faithful agent or trustee
+• (i.e., when you’re acting on your employer’s behalf, do so in a way that’s faithful to their interests)
+• b) consider your employer’s business affairs, technical methods, or processes as confidential, and
+• (i.e., keep their non-public information secret by default; no NDA required)
+• c) avoid or disclose conflicts of interest that could influence your actions or judgement
+• (i.e., disclose CoIs to your employer)
+--- p58 ---
+58
+5.1 PM & CoE Deep Dive
+→Code of Ethics (R77): 4 & 5 – Further CoI Rules regarding Clients & Moonlighting
+• “4.  A practitioner must disclose immediately to the practitioner’s client any interest, direct or indirect, 
+that might be construed as prejudicial in any way to the professional judgment of the practitioner in 
+rendering service to the client.
+• (i.e., disclose CoIs to your clients)
+• 5.  A practitioner who is an employee-engineer and is contracting in the practitioner’s own name to 
+perform professional engineering work for other than the practitioner’s employer, must provide the 
+practitioner’s client with a written statement of the nature of the practitioner’s status as an employee 
+and the attendant limitations on the practitioner’s services to the client, must satisfy the practitioner 
+that the work will not conflict with the practitioner’s duty to the practitioner’s employer, and must inform 
+the practitioner’s employer of the work.
+• (i.e., when you have an engineering employer but take your own engineering clients on the side, 
+you need to:
+• Tell your clients about it in writing,
+• Convince yourself this won’t conflict with your duties to your employer, and
+• Tell your employer about this work too.)
+--- p59 ---
+59
+5.1 PM & CoE Deep Dive
+→Code of Ethics (R77): 6 – Co-operate with other professionals (engineers or not)
+• “6.  A practitioner must co-operate in working with other professionals engaged on a project.”
+• (i.e., co-operate with other professionals (engineers or not))
+--- p60 ---
+60
+5.1 PM & CoE Deep Dive
+→Code of Ethics (R77): 7 – Duties to other Engineers
+• “7.  A practitioner shall,
+• i.  act towards other practitioners with courtesy and good faith, (courtesy & honesty)
+• ii.  not accept an engagement to review the work of another practitioner for the same employer 
+except with the knowledge of the other practitioner or except where the connection of the other 
+practitioner with the work has been terminated, (don’t secretly review their current work)
+• iii.  not maliciously injure the reputation or business of another practitioner, (don’t intentionally 
+harm their reputation or business)
+• iv.  not attempt to gain an advantage over other practitioners by paying or accepting a commission 
+in securing professional engineering work, and (don’t offer or accept bribes to secure engineering 
+work)
+• v.  give proper credit for engineering work (don’t plagiarize – give credit for it), uphold the principle 
+of adequate compensation for engineering work (insist on proper engineering pay), provide 
+opportunity for professional development and advancement of the practitioner’s associates and 
+subordinates (help people improve), and extend the effectiveness of the profession through the 
+interchange of engineering information and experience (share advice & technical info).”
+--- p61 ---
+61
+5.1 PM & CoE Deep Dive
+→Code of Ethics (R77): 8 – Duty to Report PM
+• “8. A practitioner shall maintain the honour and integrity of the practitioner’s profession and without 
+fear or favour expose before the proper tribunals unprofessional, dishonest or unethical conduct by 
+any other practitioner.”
+• (i.e., if another practitioner commits PM, report them to PEO in order to maintain engineering 
+honour & integrity)
+--- p62 ---
+62
+5.2 Resolving Ethical Dilemmas - Preview
+→What is an engineering ethical dilemma?
+• An “engineering ethical dilemma” is a situation in the course of engineering work where a practitioner 
+has conflicting ethical obligations under the CoE.
+• To resolve an engineering ethical dilemma, take the following steps:
+• 1. Understand your duties to relevant stakeholders (under the CoE and PM), and assess how well 
+each possible course of action fulfills each of these duties
+• (i.e., How well does option A fulfill your duties under 72.2(a)? 72.2(b)? ... CoE 77.1.i? etc.)
+• 2. The most ethical course of action is the one that both:
+• Doesn’t commit PM, AND
+• Is most in line with the CoE (considering relative priorities of CoE entries, e.g., that your 
+duties to public welfare are paramount).
+--- p63 ---
+63
+5.1 PM & CoE Deep Dive
+→On item 77.2.i: [You shall regard your duty to the public welfare as paramount]
+• 2.i of the CoE is often misunderstood – it doesn’t give you new duties to the public welfare itself, 
+rather, it tells you to prioritize fulfilling your duties to the public welfare above your other duties when 
+you can’t fulfill all of them (i.e., it strengthens your duties towards the public welfare).
+• So, what are your duties to the public welfare?  
+• To fulfill 77.1 towards the public,
+• To not commit PM under 72.2(a), (b), (c), etc.
+• and, at least indirectly, every other section (since enhancing and protecting the public welfare is 
+the core reason PEO does anything).
+--- p64 ---
+64
+Example Quiz Question
+→You work for a steel mill in an Ontario community.  Environmental regulations require the mill to implement 
+protective measures that limit the mill’s emissions.  However, the mill has not been very profitable lately, so when 
+one of the necessary measures breaks down, you decide to agree with your boss to not report the mill 
+immediately and instead let the mill operate without it for a while without telling the government, and plan to fix it 
+only prior to the next government inspection to save costs.
+Which of the following is true regarding this engineering situation?
+• a) You have duties under 77.1 that encourage you to act in this way
+• b) You have duties under 77.1 that oppose you acting in this way
+• c) Both of the above
+• d) None of the above
+--- p65 ---
+65
+Example Quiz Question
+→ You work for a steel mill in an Ontario community.  Environmental regulations require the mill to implement protective 
+measures that limit the mill’s emissions.  However, the mill has not been very profitable lately, so when one of the 
+necessary measures breaks down, you decide to agree with your boss to not report the mill immediately and instead let 
+the mill operate without it for a while without telling the government, and plan to fix it only prior to the next government 
+inspection to save costs.
+Which of the following is true regarding this engineering situation?
+• a) You have duties under 77.1 that encourage you to act in this way
+Answer: False – It’s true that your duty to be loyal to your employer would support following them in this regard, but it’s not 
+the only answer.
+• b) You have duties under 77.1 that oppose you acting in this way
+Answer: False – It’s true that your duty to honour & integrity and to fidelity to public needs would oppose this, but this isn’t 
+the only answer.
+• c) Both of the above
+Answer: True – It’s true that your duty to be loyal to your employer would support following them in this regard but also true 
+that your duty to honour & integrity and to fidelity to public needs would oppose this.
+• d) None of the above
+Answer: False – at least one of the above is
+--- p66 ---
+66
+Example Quiz Question
+→A C of A holder doing engineering work for free for a charity would be
+• a) A violation of CoE item 2.ii
+• b) A violation of CoE item 7.v
+• c) Both of the above
+• d) None of the above
+--- p67 ---
+67
+Example Quiz Question
+→A C of A holder doing engineering work for free for a charity would be
+• a) A violation of CoE item 2.ii
+Answer: False – if anything, this would likely enhance the public regard for engineering
+• b) A violation of CoE item 7.v
+Answer: True – doing engineering work for free doesn’t uphold the principle of adequate compensation for 
+engineering services
+• c) Both of the above
+Answer: False – at least one of the above is false.
+• d) None of the above
+Answer: False  – at least one of the above is true

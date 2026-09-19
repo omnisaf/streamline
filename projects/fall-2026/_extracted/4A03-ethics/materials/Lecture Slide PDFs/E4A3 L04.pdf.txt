@@ -1,0 +1,692 @@
+--- p1 ---
+ENG 4A03 – Ethics, Equity, and Law in Engineering
+L04 – Professional Misconduct and the Complaints & 
+Discipline Process
+4.1 Intro: Reasoning Ethically in Engineering Context
+4.2 The Definition of Professional Misconduct
+4.3 The Complaints & Discipline Process
+4.4 Case Studies – Assessing Professional Misconduct
+--- p2 ---
+2
+4.1 – Reasoning Ethically in Professional Engineering Contexts
+→Recap:
+• There are different ethical theories suggesting how we should behave
+• Some of the greatest thinkers in history have devoted their career to this problem, but 
+• they disagree with each other on what’s morally right, and 
+• there isn’t an absolute consensus on morality →
+• Society does follow contractarianism, but that’s by definition so isn’t helpful at determining 
+whether society is right to do this.
+• Society’s laws don’t strictly follow duty ethics or utilitarianism – we care about the intent and 
+the outcome, the consequences and the action, and do give weight to the situation
+• So what should you do???
+--- p3 ---
+3
+4.1 – Reasoning Ethically in Professional Engineering Contexts
+→Moral Development
+• Kohlberg’s stages of moral development – how do children understand morality differently as they 
+grow into adults?
+• Stage 1: Something’s only right if it avoids punishment – if you won’t get caught, it’s OK!
+• Stage 2: Something’s wrong if it breaks the law (even if you won’t get caught), so obey the law!
+• Stage 3: Something’s wrong if it violates universal ethical principles (even if it obeys the law)
+→Kohlberg’s Stage 2 vs. Stage 3:
+• Kohlberg’s Stage 3 is what we’d like people to get to ideally, but it’s a lot of work; a key advantage of 
+Stage 2 thinking (e.g., working in a framework like divine command theory) is it’s pretty easy to know 
+what to do – just follow these rules and you’re being good!
+• Realizing this, societies create rules for behaviour by synthesizing right & wrong from Stage 3 thinking
+• This lets you do Stage 2 behaviour (“follow the rules”) but achieve outcomes that are similar to 
+Stage 3 (synthesis of universal ethical principles)
+--- p4 ---
+4
+4.1 – Reasoning Ethically in Professional Engineering Contexts
+→Kohlberg’s stages of moral development
+• Stage 1: Something’s only right if it avoids punishment – if you won’t get caught, it’s OK!
+• Stage 2: Something’s wrong if it breaks the law (even if you won’t get caught), so obey the law!
+• Stage 3: Something’s wrong if it violates universal ethical principles (even if it obeys the law)
+→Resolving Ethical Dilemmas in Engineering
+• Specifically, engineers in Ontario are bound to follow two ethical documents:
+• Don’t commit “professional misconduct”, as defined in R72.2, AND
+• Act in a way that’s consistent with the Code of Ethics, R77.
+• These are formed on the basis of the universal ethical principles we’ve been discussing (Stage 3 
+thinking), but distill them into less ambiguous rules for ethical behaviour in typical engineering 
+contexts, so that you can achieve ethical outcomes with Stage 2 “follow-the-rules” thinking
+• We’ll begin our exploration explore these documents next week
+--- p5 ---
+5
+4.1 – Reasoning Ethically in Professional Engineering Contexts
+→Why are there two documents?  PM vs. CoE in Ontario
+• The Definition of Professional Misconduct (R72.2):
+• Lists prohibited actions – you must not do any of the things listed
+• Is directly enforceable – if you commit PM, then you’ll get a penalty under the C&D process
+• Gives line-by-line enforceable – if you do any action listed then you’ve committed PM, regardless 
+of the circumstances or whether you acted in accordance with other lines.
+• The Code of Ethics (R77)
+• Lists desirable actions – you should do the things listed
+• Is only indirectly enforceable – if you act unethically by the CoE, then it only leads to a penalty if 
+the action also qualifies as PM
+• Is not line-by-line enforceable – if you break an action listed in the CoE it doesn’t mean you acted 
+unethically: to determine this, we need to assess your action in light of the entire CoE (and 
+definition of PM).
+--- p6 ---
+6
+4.1 – Reasoning Ethically in Professional Engineering Contexts
+→Examples for Contrast: https://www.ontario.ca/laws/regulation/900941
+• The Definition of Professional Misconduct (R72.2):
+• R72.2 (b) failure to make reasonable provision for the safeguarding of life, health or property of a 
+person who may be affected by the work for which the practitioner is responsible [is professional 
+misconduct],
+• R72.2 (h)  undertaking work the practitioner is not competent to perform by virtue of the 
+practitioner’s training and experience [is professional misconduct],
+• The Code of Ethics (R77)
+• R77.1.i It is the duty of a practitioner to [the public, their employer, their clients, other engineers, 
+and to themselves] to act at all times with fairness and loyalty to their associates, employer, 
+clients, subordinates and employees,
+• R77.2.iv. A practitioner shall endeavour to keep [their licence] permanently displayed in their place 
+of business
+--- p7 ---
+7
+Example Quiz Question
+→When faced with a moral dilemma in engineering practice, engineers in Ontario are expected to:
+• a) Act in the best interest of their clients, as long as this stays within the bounds of the law
+• b) Exercise their virtues, or at least rely on a moral exemplar to resolve the dilemma
+• c) Consider the problem from the perspective of duty ethics, utilitarianism, and contractarianism and act in a way 
+that is as consistent as possible with all frameworks
+• d) None of the above are the expected behaviour for engineers in Ontario to resolve moral dilemmas
+--- p8 ---
+8
+Example Quiz Question
+→When faced with a moral dilemma in engineering practice, engineers in Ontario are expected to:
+• a) Act in the best interest of their clients, as long as this stays within the bounds of the law
+Answer: False – This is not the expected way to resolve moral dilemmas – there is more to it than acting in your 
+client’s best interest and obeying the law.
+• b) Exercise their virtues, or at least rely on a moral exemplar to resolve the dilemma
+Answer: False – This is not the expected behaviour for resolving moral dilemmas; we have a code of ethics to make 
+the process easier!
+• c) Consider the problem from the perspective of duty ethics, utilitarianism, and contractarianism and act in a way 
+that is as consistent as possible with all frameworks
+Answer: False – This is not the expected behaviour for resolving moral dilemmas; we have a code of ethics to make 
+the process easier!
+• d) None of the above are the expected behaviour for engineers in Ontario to resolve moral dilemmas
+Answer: True – Engineers in Ontario are expected to act in engineering matters in a way that aligns with the 
+professional engineers’ Code of Ethics and does not commit professional misconduct
+--- p9 ---
+9
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2):
+• Is part 2 of section 72 in Ontario Regulation 941, the General Regulations to the Professional 
+Engineers Act
+• This lists 14 (‘a’ through ‘m’) actions (or inactions) which constitute professional misconduct (PM) 
+for engineering practitioners who hold a licence, temporary licence, provisional licence, limited licence
+or certificate of authorization
+• Committing PM by any entry in 72.2 means you’ll potentially get a discipline penalty (including having 
+your licence revoked or suspended) after a hearing by the discipline committee (which we’ll discuss 
+later)
+• We’ll look at all items in 72.2 eventually, but we’ll start with the most common ones people receive 
+discipline penalties for: a, b, d, h, and j.
+--- p10 ---
+10
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(a) - Negligence
+• 72.2(a) says “negligence [is professional misconduct]”
+• “Negligence” is defined just above this, in 72.1:
+• “negligence” means an act or an omission in the carrying out of the work of a practitioner that 
+constitutes a failure to maintain the standards that a reasonable and prudent practitioner would 
+maintain in the circumstances.
+• Key points to notice:
+• “an act or omission”: negligence could come from doing (act) or not doing (omission)
+• “in carrying out the work of a practitioner”: the negligence we’re talking about here can only arise 
+while doing engineering work
+• “failure to maintain the standards that a reasonable and prudent practitioner would maintain in the 
+circumstances”: you didn’t do engineering at or above the level of a “reasonable and prudent”
+engineer – someone acting with the care, skill, and experience to do this task.
+--- p11 ---
+11
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(a) - Negligence
+• In other words, the “standard a reasonable and prudent practitioner would maintain in the 
+circumstances” isn’t the same as how the average engineer does this job, it’s closer to what we’d say 
+is reasonable when we’re describing in court how the standard an engineer ought to maintain in that 
+circumstance.
+• For example – how does a “reasonable and prudent” person drive a car?  Think back to your 
+driving test:
+• No speeding, even a little?
+• Mirror checks before driving every time?
+• Walk all the way around the car and look under it before getting in?
+• Check brake lights and turn signals before driving?
+--- p12 ---
+12
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(a) - Negligence
+• OK, but how do we determine whether someone lived up to this standard in practice?
+• Usually by getting an expert witness
+• Types of witness in a trial (e.g., a court case or discipline hearing)
+• Material witness: only allowed to state facts
+• Expert witness: can also state opinions (typically professional opinions)
+• That is, to assess whether you were negligent in your engineering work, typically they’ll ask someone 
+who’s an expert at that type of work to review your work and present their opinion about whether the 
+work you did was adequate or not under the circumstances
+• i.e., did it live up to the standards that a reasonable and prudent practitioner would maintain in the 
+circumstances?
+--- p13 ---
+13
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(b) – Failing to Safeguard
+• 72.2(b) says “failure to make reasonable provision for the safeguarding of life, health or property of a 
+person who may be affected by the work for which the practitioner is responsible [is professional 
+misconduct]”
+• “make reasonable provision for the safeguarding” means 
+• do enough work to protect, 
+• allocate enough resources to protect, 
+• put in enough effort to protect, 
+• etc.
+• “safeguarding of life, health, or property” means 
+• protecting people from being killed, harmed physically, or harmed financially
+• “a person who may be affected by work for which the practitioner is responsible” means 
+• anyone who could be affected by engineering work that you’re responsible for
+--- p14 ---
+14
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(b) – Failing to Safeguard
+• 72.2(b) says “failure to make reasonable provision for the safeguarding of life, health or property of a 
+person who may be affected by the work for which the practitioner is responsible [is professional 
+misconduct]”
+→Note that:
+• The people you need to safeguard here to avoid PM by 72.2(b) are not only your clients – it’s anyone 
+who may be affected by the work.
+• This is also something to consider in 72.2(a) – a reasonable and prudent practitioner would work 
+in a way that safeguards anyone who could be affected by their work, not just their client.
+→Note Also That:
+• If your design actually killed or harmed someone (physically or financially) it’s usually pretty strong 
+evidence that you failed to safeguard them from that harm, but…
+• It’s still possible we could determine your design “failed to safeguard” people even if no one was 
+harmed (it just isn’t as obvious as if there was harm).
+--- p15 ---
+15
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(b) – Failing to Safeguard
+• 72.2(b) says “failure to make reasonable provision for the safeguarding of life, health or property of a 
+person who may be affected by the work for which the practitioner is responsible [is professional 
+misconduct]”
+→That said…
+• Technically, “Make reasonable provision for safeguarding” is not the same as “safeguard” – it could 
+also be that you lived up to your duty under the circumstances (i.e., you weren’t negligent) but 
+nevertheless your design turned out to be inadequate and people were harmed
+• e.g., a once-in-a-millennia coincidence happened that the design couldn’t deal with
+• Conversely, PM by 72.2(b) in most (if not all) cases implies PM by 72.2(a):
+• In failing to:
+• “make reasonable provision to safeguard people that could be affected by your work”
+• you likely also failed to:
+• “maintain the standards that a reasonable and prudent practitioner would maintain in the 
+circumstances”. 
+--- p16 ---
+16
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(d) – Breaking Applicable Standards
+• 72.2(d) says “failure to make responsible provision for complying with applicable statutes, regulations, 
+standards, codes, by-laws and rules in connection with work being undertaken by or under the 
+responsibility of the practitioner [is professional misconduct]”
+• “make reasonable provision for complying with” means 
+• do enough work to obey, 
+• allocate enough resources to obey, 
+• put in enough effort to obey, 
+• etc.
+• “applicable statutes, regulations, standards, codes, by-laws and rules” means 
+• any relevant standards or rules your work should follow
+• “in connection with work being undertaken by or under the responsibility of the practitioner” means 
+• work that you’re doing or responsible for
+--- p17 ---
+17
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(d) – Breaking Applicable Standards
+• 72.2(d) says “failure to make responsible provision for complying with applicable statutes, regulations, 
+standards, codes, by-laws and rules in connection with work being undertaken by or under the 
+responsibility of the practitioner [is professional misconduct]”
+→In other words
+• You need to follow standards we’d expect for the engineering work you’re doing
+• Standards you need to follow could be specified by 
+• the contract (e.g., “this work must comply with the following …”), 
+• the government (e.g., the Ontario Building Code, Employment Standards Act, etc.),
+• regulatory bodies (e.g., PEO’s guidelines for professional practice, etc.), or
+• technical societies (if considered commonly accepted best practice for engineering under the 
+circumstances) (e.g., IEEE, ASHRAE, etc.)
+--- p18 ---
+18
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(d) – Breaking Applicable Standards
+• 72.2(d) says “failure to make responsible provision for complying with applicable statutes, regulations, 
+standards, codes, by-laws and rules in connection with work being undertaken by or under the 
+responsibility of the practitioner [is professional misconduct]”
+→Note that:
+• PM by 72.2(d) is often the easiest to make the case for, because whether you broke the required 
+standards associated with the project doesn’t require as much of a judgement call as a lot of the other 
+sections in PM.
+• In fact, PM by 72.2(d) is often the basis for PM by other sections, in particular:
+• 72.2(a) (since a reasonably prudent practitioner would have followed the standards), and
+• 72.2(b) (since following the standards is necessary to safeguard people from harm).
+--- p19 ---
+19
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(h) – Work You’re Not Competent to Do
+• 72.2(h) says “undertaking work the practitioner is not competent to perform by virtue of the 
+practitioner’s training and experience [is professional misconduct]”
+• “undertaking work” means 
+• accepting an engineering project, contract, job, etc. – committing to do engineering work
+• “work you’re not competent to perform by virtue of your training and experience” means 
+• work that you can’t do at the level it needs to be done, considering 
+• the support you’ll have from other people (including help doing the work and checking 
+whether it was done correctly), 
+• the time you’ll have to do it, 
+• the seriousness of the consequences if it’s not done correctly, and 
+• the training (including education) and experience you have.
+--- p20 ---
+20
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(h) – Work You’re Not Competent to Do
+• 72.2(h) says “undertaking work the practitioner is not competent to perform by virtue of the 
+practitioner’s training and experience [is professional misconduct]”
+→So, 
+• Can a mechanical engineer take on tasks that would normally be completed by a civil engineer?
+--- p21 ---
+21
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(h) – Work You’re Not Competent to Do
+• 72.2(h) says “undertaking work the practitioner is not competent to perform by virtue of the 
+practitioner’s training and experience [is professional misconduct]”
+→So, 
+• Can a mechanical engineer take on tasks that would normally be completed by a civil engineer?
+• It depends!  
+• If that mechanical engineer is (by virtue of their training and experience, which is not just 
+school) competent to do it as well as a civil engineer who normally would, then yes!
+• If however, they’re not competent to do it by this standard, then it would be professional 
+misconduct for them to take it on.
+Even though a task is not normally done by your engineering discipline, 
+it doesn’t necessarily mean you’re not competent to do it!
+--- p22 ---
+22
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(h) – Work You’re Not Competent to Do
+• 72.2(h) says “undertaking work the practitioner is not competent to perform by virtue of the 
+practitioner’s training and experience [is professional misconduct]”
+→Well then,
+• Can a civil engineer take on tasks that would normally be completed by a civil engineer?
+--- p23 ---
+23
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(h) – Work You’re Not Competent to Do
+• 72.2(h) says “undertaking work the practitioner is not competent to perform by virtue of the 
+practitioner’s training and experience [is professional misconduct]”
+→Well then,
+• Can a civil engineer take on tasks that would normally be completed by a civil engineer?
+• It depends!  
+• If that particular civil engineer is (by virtue of their training and experience, which is not just 
+school) competent to do it as well as a civil engineer who normally would, then yes!
+• If however, they’re not competent to do it by this standard, then it would be professional 
+misconduct for them to take it on.
+Even though a task is normally done by your engineering discipline, 
+it doesn’t necessarily mean you’re competent to do it!
+--- p24 ---
+24
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(h) – Work You’re Not Competent to Do
+• 72.2(h) says “undertaking work the practitioner is not competent to perform by virtue of the 
+practitioner’s training and experience [is professional misconduct]”
+→Recall that:
+• “work you’re not competent to perform by virtue of your training and experience” means 
+• work that you can’t do at the level it needs to be done, considering 
+• the support you’ll have from other people (including help doing the work and checking 
+whether it was done correctly), 
+• the time you’ll have to do it, 
+• the seriousness of the consequences if it’s not done correctly, and 
+• the training (including education) and experience you have.
+--- p25 ---
+25
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(j) – Disgraceful Conduct
+• 72.2(j) says “conduct or an act relevant to the practice of professional engineering that, having regard 
+to all the circumstances, would reasonably be regarded by the engineering profession as disgraceful, 
+dishonourable or unprofessional [is professional misconduct]”
+→This is very broad!
+• “relevant to the practice of engineering” means 
+• any engineering work, but 
+• could also include anything that questions whether you meet the “good character” requirement to 
+be an engineer.
+• “having regard to all the circumstances” means
+• they’ll fully consider the situation in which you acted this way, (which could justify it or possibly 
+make it worse)
+• “would reasonably be regarded by the engineering profession as” means
+• it’s likely Ontario engineers would judge the act as disgraceful, dishonourable, or unprofessional
+--- p26 ---
+26
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(j) – Disgraceful Conduct
+• 72.2(j) says “conduct or an act relevant to the practice of professional engineering that, having regard 
+to all the circumstances, would reasonably be regarded by the engineering profession as disgraceful, 
+dishonourable or unprofessional [is professional misconduct]”
+• “disgraceful” means 
+• it’s conduct that’s shameful; embarrassing to you or the profession, and not how you ought to be 
+acting morally
+• “dishonourable” means
+• not living up to expected standards of duty & honour; e.g., lying, cheating, stealing, etc.
+• “unprofessional” means
+• not living up to the standards expected of a professional, 
+• e.g., being negligent in engineering work, 
+• not living up to the professional engineering Code of Ethics,
+• etc.
+--- p27 ---
+27
+4.2 – The Definition of Professional Misconduct
+→The Definition of Professional Misconduct (R72.2): 72.2(j) – Disgraceful Conduct
+• 72.2(j) says “conduct or an act relevant to the practice of professional engineering that, having regard 
+to all the circumstances, would reasonably be regarded by the engineering profession as disgraceful, 
+dishonourable or unprofessional [is professional misconduct]”
+→OK, this is broad, but isn’t it also very subjective?
+• i.e., how could they prove how your actions “would reasonably be regarded by the engineering 
+profession”?
+• Answer: through the complaints and discipline process, which we’ll look at next.
+--- p28 ---
+28
+Example Quiz Question
+→An engineer who designed a control system for an elevator in a way that didn’t live up to the standards of the type 
+of engineer who typically does this design and made the elevator likely to fail, but only because they got sick while 
+working on it and handed in work they didn’t test properly, and not because they didn’t know how to do this type of 
+design, would likely have committed professional misconduct on the grounds of items:
+• a) (a), but not (b), (h), or (j)
+• b) (a) and (b), but not (h) or (j)
+• c) (a), (b), and (j) but not (h)
+• d) (a), (b), (h) and (j)
+--- p29 ---
+29
+Example Quiz Question
+→ An engineer who designed a control system for an elevator in a way that didn’t live up to the standards of the type of 
+engineer who typically does this design and made the elevator likely to fail, but only because they got sick while working 
+on it and handed in work they didn’t test properly, and not because they didn’t know how to do this type of design, would 
+likely have committed professional misconduct on the grounds of items:
+• a) (a), but not (b), (h), or (j)
+Answer: False – while it’s true they committed negligence, this is not the only instance of professional misconduct
+• b) (a) and (b), but not (h) or (j)
+Answer: False – while it’s true they committed negligence and didn’t make reasonable provision for safeguarding people 
+from harm, these is not the only instance of professional misconduct
+• c) (a), (b), and (j) but not (h)
+Answer: True – they committed negligence, didn’t make reasonable provision for safeguarding people from harm, and 
+acted unprofessionally, but it doesn’t appear that they weren’t competent to undertake this design by virtue of their 
+training & experience
+• d) (a), (b), (h) and (j)
+Answer: False – they committed negligence, didn’t make reasonable provision for safeguarding people from harm, and 
+acted unprofessionally, but it doesn’t appear that they weren’t competent to undertake this design by virtue of their 
+training & experience
+--- p30 ---
+30
+4.3 – The Complaints and Discipline Process
+→Overview of the Complaints & Discipline Process
+• Suppose you’re an engineer and someone makes a complaint against you to PEO.  To determine 
+whether you’re guilty of professional misconduct (and if so, what penalty you should get), PEO goes 
+through the complaints & discipline process
+• As-outlined in PEO’s Making a Complaint: Public Information Guide, the process has 4 stages:
+• Stage 1: Investigation & Gathering Evidence
+• Stage 2: Formal Consideration by the Complaints Committee
+• Stage 3: Prosecution
+• Stage 4: Discipline Hearing
+• The process is run by two committees of engineers:
+• The Complaints Committee (CC)
+• Runs stages 1 & 2; investigates, then decides whether to proceed with prosecution
+• The Discipline Committee (DC)
+• Oversees stages 3 & 4; conducting the hearing and rendering the final judgement.
+--- p31 ---
+31
+4.3 – The Complaints and Discipline Process
+→Stage 1: Investigation & Gathering Evidence
+• Stage 1 starts when PEO receives a formal written complaint about you (or any other holder of an 
+engineering licence, limited licence, temporary licence, provisional licence, or CofA)
+• PEO acknowledges the complaint and assigns a staff investigator, who runs this stage
+• The staff investigator like all PEO staff members, is not a volunteer and not necessarily an engineer 
+(though many PEO staff members do happen to be engineers)
+• However, the staff investigator works under the direction of the complaints committee
+• Steps taken by the staff investigator during stage 1 (in order):
+• Gives you a copy of the complaint form and 2 weeks to explain your side of it
+• Investigates the complaint, and assesses it in the context of the Act and Regulations (e.g., R72.2)
+• Possibly conducting interviews with the complainant, practitioner, or others.
+• Possibly asking them to provide relevant documents
+• Possibly hiring an independent engineer to review and give an opinion on the work
+• Gives you additional opportunity to respond to info as the investigation uncovers it.
+--- p32 ---
+32
+4.3 – The Complaints and Discipline Process
+→Stage 2: Formal Consideration by the Complaints Committee (CC)
+• After the staff investigator completes the investigation, the complaint proceeds to Stage 2 (the staff 
+investigator doesn’t have the power to terminate the process, so it always goes forward to this stage)
+• The Complaints Committee is made up of volunteer engineers*
+• (*it may also include volunteer lieutenant governor council appointees who are not engineers, but 
+these are a minority of the committee)
+• In this stage, the complaints committee looks at the evidence and has the power to:
+• Direct the investigator to get more information
+• Not refer the matter to the DC (i.e., decide not to proceed any further with the complaints & 
+discipline process and drop the complaint)
+• Possibly while also providing you with a letter of advice (LOA)
+• Possibly only on the condition that you undertake a voluntary undertaking (VU)
+• Refer the full complaint, or only specific allegations, to the DC
+--- p33 ---
+33
+4.3 – The Complaints and Discipline Process
+→Stage 3: Prosecution by PEO
+• If the CC refers the complaint to the DC, PEO hires a lawyer (i.e., “legal counsel”) to prosecute the 
+complaint.
+• You’ll receive a “Statement of Allegations” that explains all the details of the case PEO will make that 
+you committed PM
+• The DC chair selects a DC panel to handle the hearing and books a hearing date, giving you notice
+• Pre-Hearing Meeting:
+• Prior to the hearing, typically PEO (i.e., the prosecutor) and you (and/or your defense lawyer) 
+have a meeting chaired by a senior member of the DC to discuss the case, and try to arrive at an 
+“agreed statement of facts” so that the hearing can be faster and less contentious (and cheaper, 
+which is good if you’re guilty because you often need to pay the hearing costs!)
+• Agreed statements of facts include a summary of facts of the case that you and PEO agree on, 
+including a suggested penalty you’ll take.
+• Whether you agree or not once it gets to stage 3 it inevitably proceeds to stage 4.
+--- p34 ---
+34
+4.3 – The Complaints and Discipline Process
+→Stage 4: Discipline Hearing
+• The “discipline hearing” is a trial to determine whether you’re guilty of PM with a panel from the DC 
+are the judges
+• The DC and CC have no members in common, in order to help ensure the process is impartial.
+• During the hearing, it’s possible the original complainant (and people with material facts or expert 
+opinions) will be called as witnesses
+• This process is similar to a court hearing; it’s generally open to the public and held at PEO’s offices.
+• At the end, if the DC decides you’re guilty, they can lay out any combination of the penalties in section 
+28.4 of the Act (which we’ll explore next).
+• If you disagree with the DC’s decision, you have the right to appeal to the Divisional Court of Ontario.
+--- p35 ---
+35
+4.3 – The Complaints and Discipline Process
+→Section A28 – Duties & Powers of the Discipline Committee – A28(2) – PM 
+• A28(2) clarifies how the DC can find you guilty of PM: “A member of the Association or a holder of a 
+certificate of authorization, a temporary licence, a provisional licence or a limited licence may be found 
+guilty of professional misconduct by the Committee if,
+• (a)  the member or holder has been found guilty of an offence relevant to suitability to practise, 
+upon proof of such conviction; or
+• (b)  the member or holder has been guilty in the opinion of the Discipline Committee of 
+professional misconduct as defined in the regulations.”
+• Notice here that 28(2)(b) is referring to the definition of PM from section 72.2 we were looking at 
+earlier, but it’s not the only way you can be guilty of PM!
+• Another way is if the DC has proof that you’ve been “found guilty of an offence relevant to suitability to 
+practise” – i.e., if you’re convicted of a crime that suggests you shouldn’t be allowed to practice 
+engineering at all (perhaps criminal fraud or criminal negligence) then they can use that basis to 
+charge you with PM rather than 72.2.
+--- p36 ---
+36
+4.3 – The Complaints and Discipline Process
+→Section A28 – Duties & Powers of the Discipline Committee – A28(3) – Incompetence 
+• A28(3) states the requirements for the other thing the DC could find you guilty of: incompetence: “The 
+Discipline Committee may find a member of the Association or a holder of a temporary licence, a 
+provisional licence or a limited licence to be incompetent if in its opinion,
+• (a)  the member or holder has displayed in his or her professional responsibilities a lack of 
+knowledge, skill or judgment or disregard for the welfare of the public of a nature or to an extent 
+that demonstrates the member or holder is unfit to carry out the responsibilities of a professional 
+engineer; or
+• (b)  the member or holder is suffering from a physical or mental condition or disorder of a nature 
+and extent making it desirable in the interests of the public or the member or holder that the 
+member or holder no longer be permitted to engage in the practice of professional engineering or 
+that his or her practice of professional engineering be restricted.”
+--- p37 ---
+37
+4.3 – The Complaints and Discipline Process
+→Section A28 – Duties & Powers of the Discipline Committee – A28(4) – Penalties
+• A28(4) lays out the penalties the DC could impose on you if they find you guilty of PM or incompetence: “Where the 
+Discipline Committee finds a member of the Association or a holder of a certificate of authorization, a temporary licence, a 
+provisional licence or a limited licence guilty of professional misconduct or to be incompetent it may, by order,
+• (a)  revoke your licence, certificate of authorization, etc.;
+• (b)  suspend your licence, CofA, etc. for a stated period, not exceeding 24 months;
+• (c)  accept the undertaking of the member or holder to limit the professional work of the member or holder in the 
+practice of professional engineering to the extent specified in the undertaking;
+• (d)  impose terms, conditions or limitations on the licence or certificate of authorization, including but not limited 
+to the successful completion of a particular course or courses of study, as are specified by the Discipline Committee;
+• (e)  impose specific restrictions on the licence or certificate of authorization, including but not limited to,
+• (i)  requiring the member or the holder to engage in the practice of professional engineering only under the 
+personal supervision and direction of a member,
+• (ii)  requiring the member to not alone engage in the practice of professional engineering,
+• (iii)  requiring the member or the holder to accept periodic inspections by the Committee or its delegate of 
+documents and records in the possession or under the control of the member or the holder in connection with the 
+practice of professional engineering,
+• (iv)  requiring the member or the holder to report to the Registrar or to such committee of the Council as the 
+Discipline Committee may specify on such matters in respect of the member’s or holder’s practice for such 
+period of time;
+--- p38 ---
+38
+4.3 – The Complaints and Discipline Process
+→Section A28 – Duties & Powers of the Discipline Committee – A28(4) – Penalties
+• ...(continued)
+• (f)  require that the member or the holder be reprimanded, admonished or counselled and, if considered 
+warranted, direct that the fact be recorded on the register for a stated or unlimited period of time;
+• (g)  revoke or suspend for a stated period of time the designation of the member or holder by the 
+Association as a specialist, consulting engineer or otherwise;
+• (h)  impose such fine as the Discipline Committee considers appropriate, to a maximum of $5,000, to be 
+paid by the member of the Association or the holder to the Minister of Finance for payment into the 
+Consolidated Revenue Fund (this is where fines collected by Ontario statutes go);
+• (i) direct that the finding and the order of the Discipline Committee be published in detail or in summary 
+and either with or without including the name of the member or holder in the official publication of the 
+Association and in such other manner or medium as the Discipline Committee considers appropriate in 
+the particular case;
+• (j)  fix and impose costs to be paid by the member or the holder to the Association;
+• (k)  direct that the imposition of a penalty be suspended or postponed for such period and upon such 
+terms or for such purpose as the Discipline Committee may specify, including but not limited to,
+• (i)  the successful completion by the member or the holder of the temporary licence, provisional licence
+or limited licence of a particular course or courses of study,
+• (ii)  the production to the Discipline Committee of evidence satisfactory to it that any physical or mental 
+incapacity in respect of which the penalty was imposed has been overcome,
+--- p39 ---
+39
+4.3 – The Complaints and Discipline Process
+→Who (or what) can be given penalties by the DC?
+• Notice that it’s not only engineers (i.e., “members” or “holders of temporary licenses”) that can be 
+charged with and given penalties for professional misconduct or incompetence by the DC:
+• From 28(2): “A member of the Association or a holder of a certificate of authorization, a temporary 
+licence, a provisional licence or a limited licence may be found guilty of professional 
+misconduct...”
+• i.e., it’s any of the 4 types of licence, OR CofA holders that can be receive penalties for PM.
+• From 28(3): “The Discipline Committee may find a member of the Association or a holder of a 
+temporary licence, a provisional licence or a limited licence to be incompetent if ...”
+• i.e., same as for PM, except not CofA holders – why?
+• Questions:
+• Can EITs be charged with PM or incompetence?
+• Can people with no license be charged with PM or incompetence?
+--- p40 ---
+40
+Example Quiz Question
+→Which of the following are grounds for the discipline committee to impose a discipline penalty on a practitioner?
+• a) The discipline committee has received proof that an engineer has been convicted of criminal fraud to a degree 
+that suggests they shouldn’t have been given a license in the first place, but it has not formed any opinion on 
+whether this instance constitutes PM as defined in R72.2.
+• b) An EIT makes up a fake seal and offers engineering service directly to the public via their own client.
+• c) Both of the above
+• d) None of the above
+--- p41 ---
+41
+Example Quiz Question
+→Which of the following are grounds for the discipline committee to impose a discipline penalty on a practitioner?
+• a) The discipline committee has received proof that an engineer has been convicted of criminal fraud to a degree 
+that suggests they shouldn’t have been given a license in the first place, but it has not formed any opinion on 
+whether this instance constitutes PM as defined in R72.2.
+Answer: True  – This is PM under the first instance of PM under 28.2 in the act (“been found guilty of an offence 
+relevant to suitability to practise”), however, it’s not the only penalty circumstance here.
+• b) An EIT makes up a fake seal and offers engineering service directly to the public via their own client.
+Answer: False – EITs cannot be charged with PM in Ontario.  Note that this action is still illegal under section 12 of 
+the act, so they’ll get a penalty under section 40, but it’s not a discipline penalty - it’s an offense.  Further, it will 
+likely be grounds for them not being considered “of good character” , so they may now be unable to get an 
+engineering license in the future.
+• c) Both of the above
+Answer: False – Only one option is correct
+• d) None of the above
+Answer: False – Only one option is correct
+--- p42 ---
+42
+4.4 – Case Studies – Assessing Professional Misconduct
+→Examples
+• Published discipline results (either as a result of a DC penalty or a CC-ordered VU accepted to avoid 
+a hearing) appear in the Gazette, either directly through the Gazette section on PEO’s website directly 
+or as part of the Engineering Dimensions publications (“the blue pages”).
+• For each example we’ll explore, see if you can determine:
+• Was this a VU or decided by a DC hearing?  
+• If by DC hearing, was it based on an agreed statement of facts?
+• What did they do that amounted to professional misconduct or incompetence?
+• Under which section were they specifically charged? 
+• If PM, which sections of 72.2 did they commit, (or did it fall under suitability to practice)?
+• What was the penalty, and why?
+--- p43 ---
+43
+4.4 – Case Studies – Assessing Professional Misconduct
+→Example 1: Lucy Shaw 2023
+• Was this a VU or decided by a DC hearing?
+• If by DC hearing, was it based on an agreed statement of facts?
+• What did they do that amounted to professional misconduct or incompetence?
+• Under which section were they specifically charged? 
+• If PM, which sections of 72.2 did they commit, (or did it fall under suitability to practice)?
+• What was the penalty, and why?
+--- p44 ---
+44
+4.4 – Case Studies – Assessing Professional Misconduct
+→Example 2: Zhi Qiang Cao (AKA Johnson Cao) 2021
+• Was this a VU or decided by a DC hearing?  
+• If by DC hearing, was it based on an agreed statement of facts?
+• What did they do that amounted to professional misconduct or incompetence?
+• Under which section were they specifically charged? 
+• If PM, which sections of 72.2 did they commit, (or did it fall under suitability to practice)?
+• What was the penalty, and why?
+--- p45 ---
+45
+4.4 – Case Studies – Assessing Professional Misconduct
+→Example 3: Kazi A. Marouf 2023
+• Was this a VU or decided by a DC hearing?  
+• If by DC hearing, was it based on an agreed statement of facts?
+• What did they do that amounted to professional misconduct or incompetence?
+• Under which section were they specifically charged? 
+• If PM, which sections of 72.2 did they commit, (or did it fall under suitability to practice)?
+• What was the penalty, and why?
+--- p46 ---
+46
+Example Quiz Question
+→Which of the following can lead to an engineer being guilty of professional misconduct by section 72.2.d in 
+connection with work they do on a project in Ontario?
+• a) Designing something that doesn’t comply with government standards from the Ontario Building Code, in a case 
+where the project didn’t mention this would be necessary.
+• b) Designing something that doesn’t apply relevant technical society standards from the American Society of 
+Heating, Refrigeration, and Air Conditioning Engineers (ASHRAE), in a case where the project didn’t mention this 
+would be necessary.
+• c) Both of the above
+• d) None of the above
+--- p47 ---
+47
+Example Quiz Question
+→ Which of the following can lead to an engineer being guilty of professional misconduct by section 72.2.d in connection 
+with work they do on a project in Ontario?
+• a) Designing something that doesn’t comply with government standards from the Ontario Building Code, in a case where 
+the project didn’t mention this would be necessary.
+Answer: False – It’s true that engineers are implicitly expected to comply with government-imposed codes and rules, but 
+this isn’t the only source of codes and rules.
+• b) Designing something that doesn’t apply relevant technical society standards from the American Society of Heating, 
+Refrigeration, and Air Conditioning Engineers (ASHRAE), in a case where the project didn’t mention this would be 
+necessary.
+Answer: False – It’s true that engineers can be implicitly expected to comply with technical society standards where those 
+standards are widely adopted as best practices in Ontario, but this is not the only right answer.
+• c) Both of the above 
+Answer: True – Engineers can be implicitly expected to comply with not only government-imposed but also technical 
+society standards where those standards are widely adopted as best practices in Ontario.
+• d) None of the above
+Answer: False 

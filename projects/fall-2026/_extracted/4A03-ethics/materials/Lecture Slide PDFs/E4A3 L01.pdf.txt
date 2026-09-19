@@ -1,0 +1,406 @@
+--- p1 ---
+ENG 4A03 – Ethics, Equity, and Law in Engineering
+L01 - Course intro, and 
+intro to Engineering as a Self-Regulated Profession:
+1.1. Scope of Engineering
+1.2. Engineering as a Self-Regulating Profession 
+1.3. Enforcement
+--- p2 ---
+2
+Intro
+→Outline Review
+• Course ILOs
+• Assessment: 
+• 44% (A2L) Quizzes – when due?
+• 56% (In-Person) Final Exam – What to put on the 2-sided crib sheet?
+• Resources:
+• Ontario Professional Engineers Act & Regulation 941
+• Course week-by-week topics
+--- p3 ---
+3
+1.1 – What is Engineering?
+→Ontario Professional Engineers Act & Regulation 941
+→From A1 (shorthand for “The Ontario Professional Engineers Act, section 1”):
+• “practice of professional engineering” means 
+• any act of 
+• planning, designing, composing, evaluating, advising, reporting, directing or supervising 
+• that requires the application of 
+• engineering principles 
+• and concerns the safeguarding of 
+• life, health, property, economic interests, the public welfare or the environment, 
+• or the managing of any such act;
+--- p4 ---
+4
+Example Quiz Question
+→In Ontario, an action isn’t in the scope of “professional engineering” if:
+a) it doesn't involve designing anything. 
+b) it doesn't involve safeguarding anything.
+c) it doesn't involve using the professional engineering code of ethics 
+d) it is done negligently 
+--- p5 ---
+5
+Example Quiz Question
+→In Ontario, an action isn’t in the scope of “professional engineering” if:
+a) it doesn't involve designing anything. 
+Answer: False (this can still be engineering) - “engineering” must include any act of designing, composing, evaluating, 
+advising, directing, or supervising
+b) it doesn't involve safeguarding anything.
+Answer: True (this means it isn’t engineering) - acts aren’t engineering if they don’t involve safeguarding of life, health, 
+property, economic interests, the public welfare or the environment
+c) it doesn't involve using the professional engineering code of ethics 
+Answer: False (this can still be engineering) – though applying the professional engineering code of ethics is expected 
+behaviour for engineers to resolve ethical dilemmas, it doesn’t determine whether an action counts as engineering.
+d) it is done negligently 
+Answer: False (this can still be engineering) – Though the action doesn’t live up to the standards expected of a 
+reasonably prudent engineer doesn’t mean the act wasn’t engineering (i.e., didn’t require a license to do)
+--- p6 ---
+6
+1.2 – Engineering as a Self-Regulating Profession
+→1.2.1 What is a Profession?
+→1.2.2 What is a Self-Regulating Profession?
+→1.2.3 What is PEO and what Does it Do?  (and why?)
+--- p7 ---
+7
+1.2.1 – What is a Profession?
+→A profession (in the context of a self-regulating profession) is a calling that has the following characteristics:
+• Specialized knowledge & skill 
+• (at the level imparted by a specialized university degree for that profession)
+• Long and intensive preparation 
+• (e.g., an apprenticeship period; required experience to get a license)
+• Renders a public service
+• (can do work directly for clients, and works in the public interest)
+• Binds members to a distinct code of ethics
+• (specific ethical rules for performing services within the profession)
+Note:
+→Society is supposed to trust “professional opinions” as if they were facts 
+• e.g., “expert witnesses can state opinions in court, unlike “material witnesses”
+→Professionals have a duty to practice with the care and skill of a reasonably prudent practitioner 
+• Preview of Week 7: Failing to live up to this duty of care is “negligence”, and usually makes you legally responsible for any 
+damage you cause, even without you signing anything or being paid
+--- p8 ---
+8
+1.2.1 – What is a self-regulating Profession?
+→A profession (in the context of a self-regulating profession) is a calling that has the following characteristics:
+• Specialized knowledge & skill 
+• (at the level imparted by a specialized university degree for that profession)
+• Long and intensive preparation 
+• (e.g., an apprenticeship period; required experience to get a license)
+• Renders a public service
+• (can do work directly for clients, and works in the public interest)
+• Binds members to a distinct code of ethics
+• (specific ethical rules for performing services within the profession)
+→In a self-regulating profession, the profession is “regulated” by members of that profession 
+--- p9 ---
+9
+1.2.1 – What is PEO? https://www.peo.on.ca/
+→In a self-regulating profession, the profession is “regulated” by members of that profession
+→Professional Engineers Ontario (PEO) is the self-regulatory body for Engineering in Ontario  
+→PEO regulates engineering by
+• Deciding what the requirements are for an engineering license, and determining who meets them
+• Making sure people (and businesses) practicing engineering are doing so up to expected standards (and disciplining 
+practitioners who aren’t)
+• Making sure people who aren’t licensed aren’t able to practice engineering
+→PEO is an example of professional self-regulation because:
+• PEO council makes the big-picture decisions for engineering (and directly or indirectly selects the employees who will 
+make the day-to-day decisions),
+• PEO council writes the Regulations for engineering and works with the provincial government on changes to The Act, and
+• the majority of PEO council is selected from and by all engineers in Ontario.
+
+--- p10 ---
+10
+1.2.1 – The Act vs. The Regulations
+→Ontario Professional Engineers Act & Regulation 941
+→The Act is the law (written by the government)
+→The Regulations are more like the appendix to the law – they only have power in places where The Act refers to them
+→e.g., consider part 14 of The Act and part 33 of The Regulations
+• A14 lists the requirements to get an engineering license, but mostly says that they’re whatever the 
+regulations say.
+• R33 lists what most people think of as the actual requirements to get a license, but this only has 
+power as part of the law because the Act gives PEO this power (with how A14 is written).
+--- p11 ---
+11
+1.2.1 – PEO’s Objects
+→A2.3 - Principal Object of PEO
+• The principal object of the Association is 
+• to regulate 
+• the practice of professional engineering
+• and to govern its 
+• members, holders of certificates of authorization, holders of temporary licences, holders of provisional 
+licences and holders of limited licences
+• in accordance with 
+• this Act, the regulations and the by-laws 
+• in order that 
+• the public interest may be served and protected.
+→A2.4 - Additional Objects of PEO
+--- p12 ---
+12
+1.2.1 – PEO’s Objects
+→A2.3 - Principal Object of PEO
+• The principal object of [PEO] is 
+• to regulate the practice of professional engineering
+• and to govern [its practitioners]
+• in accordance with [the laws about it]
+• in order to [serve and protect the public interest].
+→A2.4 - Additional Objects of PEO
+--- p13 ---
+13
+1.2.1 – PEO’s Objects
+→A2.3 - Principal Object of PEO
+• The principal object of [PEO] is 
+• to regulate the practice of professional engineering
+• and to govern [its practitioners]
+• in accordance with [the laws about it]
+• in order to [serve and protect the public interest].
+→A2.4 - Additional Objects of PEO
+• For the purpose of carrying out its principal object, the Association has the following additional 
+objects:
+1.  To establish, maintain and develop standards of knowledge and skill among its members.
+2.  To establish, maintain and develop standards of qualification and standards of practice for the 
+practice of professional engineering.
+3.  To establish, maintain and develop standards of professional ethics among its members.
+4.  To promote public awareness of the role of the Association.
+5.  To perform such other duties and exercise such other powers as are imposed or conferred on 
+the Association by or under any Act.  R.S.O. 1990, c. P.28, s. 2 (4).
+--- p14 ---
+14
+1.2.1 – PEO’s Objects
+→A2.3 - Principal Object of PEO
+• The principal object of [PEO] is 
+• to regulate the practice of professional engineering
+• and to govern [its practitioners]
+• in accordance with [the laws about it]
+• in order to [serve and protect the public interest].
+→A2.4 - Additional Objects of PEO
+1-3.  To establish, maintain and develop standards of 
+1. knowledge and skill,
+2. qualification and practice, and
+3. professional ethics.
+4.  To promote public awareness of [its role].
+5.  To [also do anything else that other laws require it to].
+--- p15 ---
+15
+Example Quiz Question
+→Which of the following best describe PEO’s fundamental purpose (i.e., the reason PEO exists):
+a) Establishing, Maintaining and Developing standards for engineering Knowledge and Skill, Qualification and Practice, 
+and Professional Ethics, promoting public awareness of its role, and complying with other government requirements
+b) Being the regulatory body that oversees the practice of professional engineering in Ontario.
+c) Serving and protecting the public interest
+d) Regulating engineering and governing the holders of any type of engineering license or CofA in accordance with The 
+Act, Regulations, and By-Laws
+--- p16 ---
+16
+Example Quiz Question
+→Which of the following best describe PEO’s fundamental purpose (i.e., the reason PEO exists):
+a) Establishing, Maintaining and Developing standards for engineering Knowledge and Skill, Qualification and Practice, 
+and Professional Ethics, promoting public awareness of its role, and complying with other government requirements
+Answer: False – these are PEO’s additional objects that it does for the purpose of achieving its principal object
+b) Being the regulatory body that oversees the practice of professional engineering in Ontario.
+Answer: False – This is not why it does what it does
+c) Serving and protecting the public interest
+Answer: True – This is the reason PEO does what it does in its principal object
+d) Regulating engineering and governing the holders of any type of engineering license or CofA in accordance with The 
+Act, Regulations, and By-Laws
+Answer: False – This is how PEO does what it does in its principal object but not why it does it
+--- p17 ---
+17
+1.3 – Enforcement
+→1.3.1 Title & Practice Offenses
+→1.3.2 When do you need a license?
+→1.3.3 What’s a CofA and when do you need it?
+--- p18 ---
+18
+1.3.1 – Title & Practice Offenses
+→A lot can go wrong when people practice engineering negligently
+→One way society (i.e., the government and PEO) protects the public from this is by making engineering illegal (banning 
+it), then creating an exception to this ban for individuals with the right kind of license
+• See A12
+→Breaking A12 can happen in two ways:
+• Practice offence – practicing engineering without the right license (or certificate)
+• Title offence – Making people think you’re a practitioner of engineering without the right license (or certificate)
+--- p19 ---
+19
+1.3.1 – Title & Practice Offenses
+→A lot can go wrong when people practice engineering negligently
+→One way society (i.e., the government and PEO) protects the public from this is by making engineering illegal (banning 
+it), then creating an exception to this ban for individuals with the right kind of license
+• See A12:
+Licensing requirement
+12 (1) No person shall engage in the practice of professional engineering or hold himself, herself or itself out as engaging in the
+practice of professional engineering unless the person is the holder of a licence, a temporary licence, a provisional licence or a
+limited licence. R.S.O. 1990, c. P.28, s. 12 (1); 2001, c. 9, Sched. B, s. 11 (16).
+→Breaking A12 can happen in two ways:
+• Practice offense – practicing engineering without the right license (or certificate)
+• Title offense – Making people think you’re a practitioner of engineering without the right license (or certificate)
+→Penalties for these are laid out separately in A40
+--- p20 ---
+20
+1.3.1 – Title & Practice Offenses
+→Breaking A12 can happen in two ways:
+• Practice offense – practicing engineering without the right license (or certificate)
+• Title offense – Making people think you’re a practitioner of engineering without the right license (or certificate)
+→Penalties for Title and Practice Offenses are laid out separately in A40
+Offence, practice of professional engineering
+40 (1) Every person who contravenes section 12 is guilty of an offence and on conviction is liable for the first offence to a fine of
+not more than $25,000 and for each subsequent offence to a fine of not more than $50,000. R.S.O. 1990, c. P.28, s. 40 (1).
+Offence, use of term “professional engineer”, etc.
+(2) Every person who is not a holder of a licence or a temporary licence and who,
+(a) uses the title “professional engineer” or “ingénieur” or an abbreviation or variation thereof as an occupational or
+business designation;
+(a.1) uses the title “engineer” or an abbreviation of that title in a manner that will lead to the belief that the person may
+engage in the practice of professional engineering;
+(b) uses a term, title or description that will lead to the belief that the person may engage in the practice of professional
+engineering; or
+(c) uses a seal that will lead to the belief that the person is a professional engineer,
+is guilty of an offence and on conviction is liable for the first offence to a fine of not more than $10,000 and for each
+subsequent offence to a fine of not more than $25,000. R.S.O. 1990, c. P.28, s. 40 (2); 2001, c. 9, Sched. B, s. 11 (59).
+--- p21 ---
+21
+1.3.2 – When do you need a license?
+→A12.3 lays out exceptions to when you need a license
+→A40.2 clarifies equivalent statements that would commit title offenses
+--- p22 ---
+22
+1.3.2 – When do you need a license?
+→A12.3 lays out exceptions to when you need a license:
+Exceptions
+(3) Subsections (1) and (2) do not apply to prevent a person,
+(a) from doing an act that is within the practice of professional engineering in relation to machinery or equipment, other
+than equipment of a structural nature, for use in the facilities of the person’s employer in the production of products by
+the person’s employer;
+(b) from doing an act that is within the practice of professional engineering where a professional engineer or limited
+licence holder assumes responsibility for the services within the practice of professional engineering to which the act is
+related;
+(c) from designing or providing tools and dies;
+(d) from doing an act that is within the practice of professional engineering but that is exempt from the application of this
+Act when performed or provided by a member of a class of persons prescribed by the regulations for the purpose of the
+exemption, if the person is a member of the class;
+(e) from doing an act that is exempt by the regulations from the application of this Act;
+(f) from using the title “engineer” or an abbreviation of that title in a manner that is authorized or required by an Act or
+regulation. R.S.O. 1990, c. P.28, s. 12 (3); 2001, c. 9, Sched. B, s. 11 (17); 2010, c. 16, Sched. 2, s. 5 (18).
+→A40.2 clarifies equivalent statements that would commit title offenses
+--- p23 ---
+23
+1.3.2 – When do you need a license?
+→A12.3 lays out exceptions to when you need a license
+→A40.2 clarifies equivalent statements that would commit title offenses:
+...uses the title “professional engineer” or “ingénieur” or an abbreviation or variation thereof as an occupational or
+business designation;
+(a.1) uses the title “engineer” or an abbreviation of that title in a manner that will lead to the belief that the person may
+engage in the practice of professional engineering;
+(b) uses a term, title or description that will lead to the belief that the person may engage in the practice of professional
+engineering; or
+(c) uses a seal that will lead to the belief that the person is a professional engineer,...
+--- p24 ---
+24
+1.3.2 – When do you need a license?
+→A12.3 lays out exceptions to when you need a license
+→A40.2 clarifies equivalent statements that would commit title offenses:
+...uses the title “professional engineer” or “ingénieur” or an abbreviation or variation thereof as an occupational or
+business designation;
+(a.1) uses the title “engineer” or an abbreviation of that title in a manner that will lead to the belief that the person may
+engage in the practice of professional engineering;
+(b) uses a term, title or description that will lead to the belief that the person may engage in the practice of professional
+engineering; or
+(c) uses a seal that will lead to the belief that the person is a professional engineer,...
+→P.S., though the penalties and Acts are different from province to province, other provinces all have the same 
+restrictions to title as Ontario, with one recent exception: As of 2023, Alberta no longer has any restrictions on the use 
+of the title “Software Engineer” – anyone there can now say they’re a software engineer without any qualifications 
+whatsoever.
+• APEGA’s take on it, for anyone interested: https://www.apega.ca/news/regulating-software-engineers
+--- p25 ---
+25
+1.3.3 – What’s a CofA and when do you need one?
+→A12.2 explains that you need a CofA to offer engineering service to “the public”:
+Certificate of authorization
+(2) No person shall offer to the public or engage in the business of providing to the public services that are within the practice
+of professional engineering except under and in accordance with a certificate of authorization. R.S.O. 1990, c. P.28, s. 12 (2).
+• “the public” here means anyone other than yourself or your full-time employer
+→Employers vs. clients
+• an employer is an entity you work for under an employment contract (i.e., you’re the employee)
+• on an ongoing basis,
+• for more than one particular project, and
+• at a rate that they set.
+• while a client is an entity you work for under a service contract (i.e., you’re the contractor),
+• for a specific project and/or amount of time, with no expectation or guarantee it will continue beyond that, and
+• at a rate that you set.
+→Note that operating without a CofA can also be a source of practice & title offenses
+--- p26 ---
+26
+1.3.3 – What’s a CofA and when do you need one?
+→A12.2 explains that you need a CofA to offer engineering service to “the public”
+• This means to do engineering for anyone other than yourself or your full-time employer
+→A business doesn’t need a CofA unless it offers engineering services for sale
+• This doesn’t include the result of engineering services, just the services themselves.
+• Sometimes this gets tricky – e.g., if you offer a custom-designed or original product on-request from clients (that you’ll 
+never sell to another client) which required specific engineering work to create, then you most likely require a CofA even 
+though you’re giving them a product rather than the design work itself.
+--- p27 ---
+27
+1.3.3 – What’s a CofA and when do you need one?
+Note that operating without a CofA can also be a source of practice & title offenses:
+→A40.1 includes contravening A12.2 by operating without a CofA where one is required:
+Offence, practice of professional engineering
+40 (1) Every person who contravenes section 12 is guilty of an offence and on conviction is liable for the first offence to a fine of 
+not more than $25,000 and for each subsequent offence to a fine of not more than $50,000. R.S.O. 1990, c. P.28, s. 40 (1).
+→A40.3 specifically lists the title offense penalties for making people think you have a CofA when you don’t:
+Offence, services of professional engineer
+(3) Every person who is not acting under and in accordance with a certificate of authorization and who,
+(a) uses a term, title or description that will lead to the belief that the person may provide to the public services that are
+within the practice of professional engineering; or
+(b) uses a seal that will lead to the belief that the person may provide to the public services that are within the practice of
+professional engineering,
+is guilty of an offence and on conviction is liable for the first offence to a fine of not more than $10,000 and for each
+subsequent offence to a fine of not more than $25,000. R.S.O. 1990, c. P.28, s. 40 (3).
+--- p28 ---
+28
+1.3.3 – What’s a CofA and when do you need one?
+OK, but is this for real?
+Yes!
+→often PEO starts with a warning for those calling themselves engineers without a licence (but could 
+issue a fine of up to $5000 for a first offense).
+→People faking an engineer’s seal often get the maximum fine without just a warning.
+→Repeat offenders can even end up paying $70k in legal fees and in jail for being in contempt of 
+court: https://www.peo.on.ca/latest-news/benabdallah-chouchaoui-sentenced-to-jail
+--- p29 ---
+29
+Example Quiz Question
+→When is a Certificate of Authorization (CofA) required in Ontario?
+• a) When an individual wants to practice engineering for their employer.
+• b) When a company or entity wants to offer engineering services to the public.
+• c) When a professional engineer is performing work under the industrial exception.
+• d) When an engineer is teaching university-level engineering courses.
+--- p30 ---
+30
+Example Quiz Question
+→When is a Certificate of Authorization (CofA) required in Ontario?
+• a) When an individual wants to practice engineering for their employer.
+Answer: False – Individuals require a P .Eng. license to do engineering work for their employer, not a CofA.
+• b) When a company or entity wants to offer engineering services to the public.
+Answer: True – A CofA is mandatory for companies providing engineering services in Ontario.
+• c) When a professional engineer is performing work under the industrial exception.
+Answer: False – The industrial exception does not require a CofA.
+• d) When an engineer is teaching university-level engineering courses.
+Answer: False – Teaching engineering does not require a CofA.
+--- p31 ---
+31
+Example Quiz Question
+→Which of the following requires you to have an engineering license in Ontario?
+a) Doing engineering work that helps your employer produce products
+b) Doing all of the actual design work for a bridge after which a P .Eng. stamps your final design and submits it to the 
+government for approval
+c) Calling yourself a software engineer on LinkedIn  (but not saying you are a P .Eng. or Professional Engineer)
+d) All of the above
+--- p32 ---
+32
+Example Quiz Question
+→Which of the following requires you to have an engineering license in Ontario?
+a) doing engineering work that helps your employer produce products
+Answer: False – this is exempt by the industrial exception, section 12.3.a of The Act.
+b) doing all of the actual design work for a bridge after which a P .Eng. stamps your final design and submits it to the 
+government for approval
+Answer: False – exempt by exception 12.3.b of The Act; someone else who has a P .Eng. taking responsibility for your 
+work removes the need for you to have any license to do that work.
+c) Calling yourself a software engineer on LinkedIn (but not saying you are a P .Eng. or Professional Engineer)
+Answer: True – “engineer” and any variant of it is a restricted title in Ontario; See section 40.2 of The Act.
+d) All of the above
+Answer: False – Only one option is correct.

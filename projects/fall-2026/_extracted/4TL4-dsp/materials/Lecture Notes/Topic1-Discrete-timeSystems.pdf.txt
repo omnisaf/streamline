@@ -1,0 +1,657 @@
+--- p1 ---
+Discrete-Time Systems and Sampling
+R. Tharmarasa
+Department of Electrical and Computer Engineering
+McMaster University
+September 2026
+--- p2 ---
+Textbook Readings
+➠ 3rd edition or 2nd edition:
+All of Chapter 1
+Chapter 2: Sections 2.0 – 1
+Chapter 4: Sections 4.1 – 3, 4.8
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 2 / 53
+--- p3 ---
+1.1 Signal and System
+Signal: A pattern of variations of physical quantity that carries in formation
+(time-varying, space-varying, constant, etc.)
+Signal can be manipulated, stored or transmitted.
+Example: Speech signals, audio signals, video or image sign als, radar signals,
+biomedical signals, etc.
+System: Processes that modify signals or extract information from t hem
+(software systems or hardware)
+Example: A DVD player is a system that converts the numerical representation of
+the signal stored on the disc to video and audio signals.
+/u1D461
+/u1D465( /u1D461)
+System
+input
+/u1D465( /u1D461)
+output
+/u1D466( /u1D461)
+/u1D461
+/u1D466( /u1D461)
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 3 / 53
+--- p4 ---
+Signal T ypes
+Analog and digital signals
+Continuous-time and discrete-time signals
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 4 / 53
+--- p5 ---
+Analog and Continuous-Time
+/u1D461
+/u1D465( /u1D461)
+All values are possible
+Continuous-time ( /u1D453( /u1D461)exists for all values of /u1D461)
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 5 / 53
+--- p6 ---
+Digital and Continuous-Time
+/u1D461
+/u1D465( /u1D461)
+Only certain values are possible
+Continuous-time
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 6 / 53
+--- p7 ---
+Analog and Discrete-Time
+/u1D45B
+/u1D465[ /u1D45B]
+/u1D453( /u1D461)is available only at certain times
+Usually obtained by sampling a continuous-time signal at eq ually spaced
+points in time.
+/u1D460[ /u1D45B] = /u1D460( /u1D45B/u1D447/u1D446), where /u1D45B= . . . , − 2, − 1, 0, 1, 2, . . . and /u1D447/u1D460is the sampling period.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 7 / 53
+--- p8 ---
+Digital and Discrete-Time
+/u1D45B
+/u1D465[ /u1D45B]
+Amplitude can take only a ﬁnite number of values.
+Signal speciﬁed only at discrete values of /u1D461.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 8 / 53
+--- p9 ---
+Multi-Dimentional Signals
+Many signals evolve in time
+Some other signals are not time-varying patterns
+For example, an image is a function of two spatial variables ( /u1D465and /u1D466).
+Image could be considered as a two-dimensional continuous- variable signal.
+Digital camera, sampling is used to obtain a discrete variab le two-dimensional
+signal.
+Videos (a set of images) would require a third independent va riable for time:
+/u1D463( /u1D465, /u1D466, /u1D461).
+In analog television, time is discrete (30 frames/s), /u1D465is continuous and /u1D466is
+discrete.
+In digital video, all three variables are discrete.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 9 / 53
+--- p10 ---
+Analogue Signals
+Examples of analogue signals appearing in nature:
+➛ electrical signals: voltages, currents, ﬁelds
+➛ acoustic signals: mechanical vibrations, sound waves
+➛ mechanical signals: displacements, velocities, forces, m oments
+Analogue processing may include the following operations:
+➛ linear: ampliﬁcation, ﬁltering, integration, diﬀerentia tion
+➛ nonlinear: squaring, rectiﬁcation, inversion
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 10 / 53
+--- p11 ---
+Limitations of Practical Analogue Processing
+Restricted accuracy (e.g., component variations with time , temperature, etc.)
+Restricted dynamic range
+Sensitivity to noise
+Inﬂexibility to alter or adjust the processing functions
+Problems in implementing accurate nonlinear and time-sync hronized
+operations
+High cost of data storage and transmission
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 11 / 53
+--- p12 ---
+DSP operations
+Converting analogue signals into a digital (usually binary ) sequence
+Performing all signal processing operations in the digital form
+If necessary, converting the digital information back to an alogue signal
+FILTER
+ANALOGDAC
+DIGITAL- TO -
+ANALOG
+CONVERTER )
+(DSP
+PROCESSOR
+ANALOG
+OUTPUT
+ADC
+( ANALOG-TO-
+DIGITAL
+CONVERTER )
+ANALOG
+INPUT ANALOG
+FILTER
+A  typical  DSP  scheme
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 12 / 53
+--- p13 ---
+Advantages of DSP
+Digital data storage and transmission is much more eﬀective than in the
+analogue form
+Flexibility: processing functions can be altered or adjust ed
+Possibility of implementing much more complicated process ing functions than
+in analogue devices
+Eﬃcient implementation of fast algorithms and matrix-base d processing
+Speed of digital operation tends to grow rapidly with the yea rs of technical
+progress
+A very high accuracy and reliability is possible to achieve
+Dynamic range can be increased
+Signal multiplexing: simultaneous (parallel) processing
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 13 / 53
+--- p14 ---
+Some Application Areas of DSP
+Music: recording, playback, mixing, synthesis, storage (e .g. CD players)
+Speech: recognition, synthesis (e.g. automatic speakers)
+Communications and multimedia: signal generation, transm ission, modulation
+and compression, data protection via error-correcting sig nal coding, (e.g.
+digital modems, TV and telephony, computers, videoconferencing and Internet)
+Radar: ﬁltering, detection, feature extraction, localiza tion, tracking,
+identiﬁcation (e.g. air-traﬃc control)
+Image processing: 2-D ﬁltering, enhancement, compression , pattern
+recognition (e.g. satellite images)
+Biomedicine: diagnosis, patient monitoring, preventive c are
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 14 / 53
+--- p15 ---
+An Example DSP System
+MP3 audio compression and playback system:
+A-to-D
+Converter
+MP3 Audio
+Converter
+D-to-A
+Converter
+MP3 Audio
+Decoder
+/u1D465( /u1D461) /u1D465[ /u1D45B]
+Compressed
+Audio File
+ˆ/u1D465[ /u1D45B]ˆ/u1D465( /u1D461)
+MP3 is a “lossy compression” scheme.
+Output of MP3 decoder is an approximation of the original sig nal.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 15 / 53
+--- p16 ---
+Radar Signal
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 16 / 53
+--- p17 ---
+1.2 Analog-to-Digital Conversion
+Digital systems can only represent sample amplitudes with a ﬁnite set of
+prescribed values
+It is necessary for A/D converters to quantize the values of t he samples /u1D465[ /u1D45B] .
+1 2 3 4
+sampling instants
+50 6 7 8 9 10 11
+values
+sample 2 5 5 4 3 0
+binary
+codes 010 1 0 101 1 0 1 000 011
+errors
+0
+2
+1
+3
+4
+5
+6
+7levelsquantization 
+2 3 4 3 3 2
+0 01 1 100 01 1 01 1 100 010
+Converting  an  analog  signal  into  a  binary  code
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 17 / 53
+--- p18 ---
+3-Bit Rounding Uniform Quantizer
+analog
+000
+00
+0
+011
+1
+10
+100
+101
+110
+111
+digital
+0 1 2 3 4 5 6 7
+Input-output  characteristic  of   3-bit  quantizer
+A typical form of quantization uses uniform quantization st eps, where the input
+voltage is either rounded or truncated.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 18 / 53
+--- p19 ---
+3-Bit Rounding Uniform Quantizer: Range [-1 1]
+Table: Quantized levels - 1
+Input Quantized
+value value
+(-∞ , -0.75] -0.875
+(-0.75, -0.50] -0.625
+(-0.50, -0.25] -0.375
+(-0.25, 0] -0.125
+(0, 0.25] 0.125
+(0.25, 0.50] 0.375
+(0.50, 0.75] 0.625
+(0.75, ∞ ) 0.875
+Table: Quantized levels - 2
+Input Quantized
+value value
+(-∞ , -0.875] -1.000
+(-0.875, -0.625] -0.750
+(-0.625, -0.375] -0.500
+(-0.375, -0.25] -0.250
+(-0.125, 0.125] 0
+(0.125, 0.375] 0.250
+(0.375, 0.625] 0.500
+(0.625, ∞ ] 0.750
+“Quantized levels - 2” is preferred when most of the signal va lues are close to
+zero.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 19 / 53
+--- p20 ---
+Quantization Errors
+T wo forms of quantization error /u1D452[ /u1D45B] exist:
+1 Quantization noise: due to rounding or truncation over the range of quantizer
+outputs.
+2 Saturation (“peak clipping”): due to the input exceeding the maximum or
+minimum quantizer output.
+Both types of error are illustrated for the case of a sinusoid al signal in the
+ﬁgure on the next slide.
+Quantization noise can be minimized by choosing a suﬃcientl y small
+quantization step.
+We will derive a method for quantifying how small is “suﬃcien t”.
+Saturation can be avoided by carefully matching the full-sc ale range of an A/D
+converter to anticipated input signal amplitude ranges.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 20 / 53
+--- p21 ---
+Quantization Errors (2)
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 21 / 53
+--- p22 ---
+Error of Rounding Uniform Quantizers
+For rounding uniform quantizers, the amplitude of the quant ization noise is in
+the range − Δ/ 2 < /u1D452[ /u1D45B] ≤ Δ/ 2.
+Δ - quantization step size
+For small Δ it is reasonable to assume that /u1D452[ /u1D45B] is a random variable uniformly
+distributed over (− Δ/ 2, Δ/ 2] .
+For fairly complicated signals, it is reasonable to assume t hat successive
+quantization noise values are uncorrelated and that /u1D452[ /u1D45B] is uncorrelated with
+/u1D465[ /u1D45B] .
+Thus, /u1D452[ /u1D45B] is assumed to be a uniformly distributed white-noise sequen ce with
+a mean of zero and variance:
+/u1D70E2
+/u1D452=
+/uni222B.dsp Δ/ 2
+− Δ/ 2
+/u1D4522 1
+Δ /u1D451/u1D452= Δ2
+12 (1)
+For a ( /u1D435+ 1)-bit quantizer with full-scale /u1D44B/u1D45A, the noise variance (or power) is:
+/u1D70E2
+/u1D452= 2− 2/u1D435/u1D44B2
+/u1D45A
+12 (2)
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 22 / 53
+--- p23 ---
+SNR of a (B+1)-Bit Quantizer
+The signal-to-noise ratio (SNR) of a (B+1)-bit quantizer is :
+/u1D446/u1D441 /u1D445= 10 log10
+( /u1D70E2
+/u1D465
+/u1D70E2/u1D452
+)
+= 10 log10
+( 12 · 22/u1D435/u1D70E2
+/u1D465
+/u1D44B2/u1D45A
+)
+(3)
+= 6.02/u1D435+ 10.8 − 20 log10
+( /u1D44B/u1D45A
+/u1D70E/u1D465
+)
+(4)
+where /u1D70E/u1D465is the signal variance (or power).
+Analog signals such as speech and music typically have a Gaus sian (or
+super-Gaussian) amplitude distribution, and consequentl y, samples rarely
+exceed 3 or 4 times the standard deviation.
+To avoid saturation (peak clipping) we might set /u1D44B/u1D45A= 4/u1D70E/u1D465in which case:
+/u1D446/u1D441 /u1D445≅ 6/u1D435− 1.25/u1D451/u1D435 (5)
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 23 / 53
+--- p24 ---
+Uniform Quantization
+This uniform quantization scheme is called pulse code modul ation (PCM).
+Advantages:
+no coding delay
+not signal speciﬁc
+Disadvantages:
+high bit rates
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 24 / 53
+--- p25 ---
+Nonuniform Quantization
+Uniform quantization is suboptimal for many applications.
+If the p.d.f. of signals to be quantized is known, then an opti mal nonuniform
+quantization scheme can be derived.
+Figure: Quatieri
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 25 / 53
+--- p26 ---
+Nonuniform Quantization (2)
+Sometimes the p.d.f. of signals to be quantized is known (or c an be assumed),
+but the signal variance (power) may vary over time.
+In this case, an adaptive nonuniform quantization scheme ca n be employed.
+An alternative to nonuniform quantization:
+produce a new discrete-time signal that has a uniform distri bution.
+a uniform quantizer can consequently be applied.
+Figure: Quatieri
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 26 / 53
+--- p27 ---
+Implementation of A/D
+Successive Approximation A/D
+each bit is calculated in succession, starting from the MSB
+simple but slow
+Flash A/D
+all bits calculated in parallel
+very fast but complicated: requires 2 /u1D435+ 1 − 1 comparators
+Half-Flash A/D
+uses two ﬂash A/D converters, each for half the number of bits
+only half as fast as a full ﬂash A/D, but requires only 2 ( 2( /u1D435+ 1)/2 − 1)comparators
+Sigma-delta A/D
+high accuracy but slow and restricted to low-bandwidth sign als
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 27 / 53
+--- p28 ---
+1.3 Sampling
+t
+s(t)
+t∆
+sampling of
+analog signal
+A discrete-time representation /u1D465[ /u1D45B] of a continuous-time signal /u1D465/u1D450( /u1D461)is
+obtained through periodic sampling
+/u1D465[ /u1D45B] = /u1D465/u1D450( /u1D45B/u1D447), −∞ < /u1D45B <∞ (6)
+where /u1D447- sampling period,
+Reciprocal of sampling period /u1D453/u1D460= 1/ /u1D447is the sampling frequency.
+Individual values of /u1D465[ /u1D45B] is called samples.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 28 / 53
+--- p29 ---
+Ambiguity
+Sampling introduces ambiguity into the discrete-time repr esentation
+Many continuous-time signals can produce the same sequence of samples.
+0 5 10 15 20 250
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+n
+x[n]
+x1(t) 
+x2(t) 
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 29 / 53
+--- p30 ---
+Ambiguity(2)
+n
+u(n)
+1
+, x(n)
+signals  which  can  be  drawn  through  its  sample  points
+The  unit-step  function  and  one  of  many analog
+x(n)
+n
+Ambiguity in digital sinusoids
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 30 / 53
+--- p31 ---
+Avoiding Ambiguity
+The ambiguity introduced by sampling can be avoided by restr icting the input
+signals that go into the sampler.
+It will be shown that the limiting factor is the relationship between the
+sampling frequency and the signal bandwidth (i.e., the rang e of frequencies
+making up a signal).
+To do this, we need to consider the Fourier transform of our di screte-time
+sequence.
+More will come after studying discrete Fourier transform.
+A mathematically simpler way of doing this is to consider the sampling process
+as a two-step procedure, as shown on the next slide, and to cal culate the Fourier
+transform of a continuous-time impulse train representing the sampled signal.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 31 / 53
+--- p32 ---
+Sampling with a Periodic Impulse Train
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 32 / 53
+--- p33 ---
+Sampling with a Periodic Impulse Train (2)
+Periodic sampling can be approximated in continuous-time b y multiplying the
+continuous-time signal with a periodic impulse train:
+/u1D460( /u1D461)=
+∞/summationdisplay.1
+/u1D45B=−∞
+/u1D6FF( /u1D461− /u1D45B/u1D447)
+where /u1D6FF( /u1D461)is the unit impulse (Dirac delta) function.
+/u1D465/u1D460( /u1D461) = /u1D465/u1D450( /u1D461)/u1D460( /u1D461)
+= /u1D465/u1D450( /u1D461)
+∞/summationdisplay.1
+/u1D45B=−∞
+/u1D6FF( /u1D461− /u1D45B/u1D447)
+=
+∞/summationdisplay.1
+/u1D45B=−∞
+/u1D465/u1D450( /u1D45B/u1D447)/u1D6FF( /u1D461− /u1D45B/u1D447)
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 33 / 53
+--- p34 ---
+Sampling with a Periodic Impulse Train (3)
+Since /u1D465/u1D460( /u1D461)is the product of /u1D465/u1D450( /u1D461)and /u1D460( /u1D461), the Fourier transform of /u1D465/u1D460( /u1D461)is
+the convolution of /u1D44B/u1D450( /u1D457Ω)and /u1D446( /u1D457Ω).
+The Fourier transform of a periodic impulse train is another periodic impulse
+train:
+/u1D446( /u1D457Ω)= 2/u1D70B
+/u1D447
+∞/summationdisplay.1
+/u1D458=−∞
+/u1D6FF( Ω − /u1D458Ω/u1D460)
+where Ω/u1D460= 2/u1D70B/ /u1D447is the sampling frequency in radians/s.
+/u1D44B/u1D460( /u1D457Ω) = 1
+2/u1D70B/u1D44B/u1D450( /u1D457Ω) ∗/u1D446( /u1D457Ω)
+= 1
+/u1D447
+∞/summationdisplay.1
+/u1D458=−∞
+/u1D44B/u1D450( /u1D457( Ω − /u1D458Ω/u1D460))
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 34 / 53
+--- p35 ---
+Eﬀect in the Frequency Domain
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 35 / 53
+--- p36 ---
+Nyquist Sampling Theorem
+Let /u1D465/u1D450( /u1D461)be a bandlimited signal with
+/u1D44B/u1D450( /u1D457Ω)= 0 for | Ω| ≥ Ω/u1D441
+Then /u1D465/u1D450( /u1D461)is uniquely determined by its samples /u1D465[ /u1D45B] = /u1D465/u1D450( /u1D45B/u1D447),
+/u1D45B= 0, 1, 2. . . . , if:
+Ω/u1D446= 2/u1D70B
+/u1D447≥ 2Ω/u1D441
+The frequency Ω/u1D441is commonly referred to as the Nyquist frequency.
+The frequency 2Ω/u1D441that must be exceeded by the sampling rate to avoid
+aliasing is called the Nyquist rate.
+To ensure that a signal is bandlimited, an antialiasing ﬁlte r can be used to
+remove signal components at frequencies above the Nyquist f requency.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 36 / 53
+--- p37 ---
+Reconstruction of a Bandlimited Signal
+According to the sampling theorem, a continuous-time bandl imited signal can
+be reconstructed from its samples if they are taken frequent ly enough and the
+sampling frequency is known.
+This is illustrated on the next slide for the continuous-tim e impulse train
+representation of the sampled signal.
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 37 / 53
+--- p38 ---
+Reconstruction of a Bandlimited Signal (2)
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 38 / 53
+--- p39 ---
+Reconstruction of a Bandlimited Signal (3)
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 39 / 53
+--- p40 ---
+Reconstruction of a Bandlimited Signal (4)
+Given a sequence of samples /u1D465[ /u1D45B] , we can form an impulse train:
+/u1D465/u1D460( /u1D461)=
+∞/summationdisplay.1
+/u1D45B=−∞
+/u1D465[ /u1D45B] /u1D6FF( /u1D461− /u1D45B/u1D447)
+The reconstructed signal /u1D465/u1D45F( /u1D461)is obtained by passing /u1D465/u1D460( /u1D461)through a
+reconstruction ﬁlter with impulse response ℎ/u1D45F( /u1D461):
+/u1D465/u1D45F( /u1D461)=
+∞/summationdisplay.1
+/u1D45B=−∞
+/u1D465[ /u1D45B] ℎ/u1D45F( /u1D461− /u1D45B/u1D447)
+The ideal lowpass reconstruction ﬁlter with cutoﬀ frequenc y /u1D70B/ /u1D447has the
+impulse response:
+ℎ/u1D45F( /u1D461)= sin( /u1D70B/u1D461/ /u1D447)
+/u1D70B/u1D461/ /u1D447
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 40 / 53
+--- p41 ---
+Reconstruction of a Bandlimited Signal (5)
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 41 / 53
+--- p42 ---
+Physical Aspects of Sampling and Reconstruction
+A/D converters typically require a steady input voltage for some time period in
+order to complete the conversion.
+Ideal point sampling is consequently not possible, so an ana log circuit referred
+to as a sample-and-hold is used.
+This eﬀectively lowpass ﬁlters the analog signal, such that the required
+duration of the hold is the major factor in determining the up per limit to the
+A/D converter’s bandwidth.
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 42 / 53
+--- p43 ---
+Sample and Hold
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 43 / 53
+--- p44 ---
+Zero-Order Hold
+D/A converters typically use a zero-order hold circuit to ap proximate ideal
+conversion to an impulse train.
+Note that while the sample-and-hold circuit in the A/D descr ibed previously
+applies a zero-order hold to the unquantized signal, the zer o-order hold in a
+D/A is applied to the quantized signal.
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 44 / 53
+--- p45 ---
+Zero-Order Hold (2)
+While the zero-order hold has a lowpass frequency response, it does not have a
+sharp cutoﬀ like the ideal reconstruction (interpolating) ﬁlter.
+Consequently, it is typically necessary to apply an additio nal sharp lowpass
+reconstruction ﬁlter that can also compensate for the frequ ency response of the
+zero-order hold.
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 45 / 53
+--- p46 ---
+First-Order Hold
+An alternative reconstruction circuit is a ﬁrst-order hold , which works as
+follows:
+At time /u1D461= /u1D45B/u1D447it computes the straight line connecting ( /u1D45B/u1D447− /u1D447, /u1D465[ /u1D45B/u1D447− /u1D447])
+and ( /u1D45B/u1D447, /u1D465[ /u1D45B/u1D447]). During the interval [ /u1D45B/u1D447, /u1D45B/u1D447+ /u1D447)it takes /u1D465( /u1D461)as the ordinate
+of the point on that straight line whose abscissa is /u1D461, as shown below.
+Figure: Modiﬁed from Porat
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 46 / 53
+--- p47 ---
+Oversampling
+There is a trade-oﬀ between the simplicity of an antialiasin g ﬁlter to be placed
+in front of an A/D converter and how well it approximates an id eal lowpass
+ﬁlter, i.e., produces a truly bandlimited signal.
+One approach that avoids sharp-cutoﬀ analog ﬁlters is to use a low-order
+analog antialiasing ﬁlter and a high sampling rate in the A/D , and then to apply
+a sharp lowpass digital ﬁlter followed by sampling rate redu ction in the DSP .
+This also allows for ﬂexibility in sampling rates used inter nally by the DSP .
+Figure: Oppenheim and Schafer
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 47 / 53
+--- p48 ---
+1.4 Basic T ypes of Digital Signals
+Unit-step function:
+/u1D462[ /u1D45B] =
+{ 0, /u1D45B < 0
+1, /u1D45B≥ 0 (7)
+Unit-impulse function:
+/u1D6FF[ /u1D45B] =
+{ 1, /u1D45B= 0
+0, /u1D45B≠ 0 (8)
+Unit-step as a function of Unit-impulse function:
+/u1D462[ /u1D45B] =
+/u1D45B/summationdisplay.1
+/u1D45A=−∞
+/u1D6FF[ /u1D45A] (9)
+Unit-impulse function as a function of Unit-step as a functi on:
+/u1D6FF[ /u1D45B] = /u1D462[ /u1D45B] − /u1D462[ /u1D45B− 1] (10)
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 48 / 53
+--- p49 ---
+Basic T ypes of Digital Signals (2)
+δ
+n
+n
+u[n]
+[n]
+1
+1
+The  unit-step  and  unit-impulse  functions
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 49 / 53
+--- p50 ---
+Basic T ypes of Digital Signals (3)
+Periodic signals:
+/u1D465( /u1D461)= /u1D465( /u1D461+ /u1D447) | /u1D465[ /u1D45B] = /u1D465[ /u1D45B+ /u1D441] (11)
+Finite-energy signals:
+/u1D438=
+/uni222B.dsp ∞
+−∞
+| /u1D465( /u1D461)|2/u1D451/u1D461 <∞ | /u1D438=
+∞/summationdisplay.1
+/u1D45B=−∞
+| /u1D465[ /u1D45B] | 2 < ∞ (12)
+Finite-power signals:
+/u1D443= lim
+/u1D447→∞
+1
+2/u1D447
+/uni222B.dsp /u1D447
+− /u1D447
+| /u1D465( /u1D461)|2/u1D451/u1D461 <∞ | /u1D443= lim
+/u1D441→∞
+1
+2/u1D441
+/u1D441/summationdisplay.1
+/u1D45B=− /u1D441
+| /u1D465[ /u1D45B] | 2 < ∞ (13)
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 50 / 53
+--- p51 ---
+Complex Exponentials (cisoids)
+/u1D465( /u1D461)= /u1D434 /u1D452/u1D457( Ω/u1D461+ /u1D719)
+/barex/barex/barex /u1D465[ /u1D45B] = /u1D434 /u1D452/u1D457( /u1D714/u1D45B+ /u1D719)
+Sinusoids:
+/u1D465( /u1D461)= /u1D434sin( Ω/u1D461+ /u1D719)
+/barex/barex/barex /u1D465[ /u1D45B] = /u1D434sin( /u1D714/u1D45B+ /u1D719)
+/u1D714 − → Ω Δ/u1D461= 2/u1D70B /u1D453( 1/ /u1D453/u1D460)
+/u1D453= /u1D453/u1D460 − → /u1D714= 2/u1D70B
+/u1D452/u1D457( /u1D714/u1D45B+ /u1D719) = cos( /u1D714/u1D45B+ /u1D719) + /u1D457sin( /u1D714/u1D45B+ /u1D719)
+cos( /u1D714/u1D45B+ /u1D719) = { /u1D452/u1D457( /u1D714/u1D45B+ /u1D719)+ /u1D452− /u1D457( /u1D714/u1D45B+ /u1D719)}/ 2
+sin( /u1D714/u1D45B+ /u1D719) = { /u1D452/u1D457( /u1D714/u1D45B+ /u1D719)− /u1D452− /u1D457( /u1D714/u1D45B+ /u1D719)}/ 2 /u1D457
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 51 / 53
+--- p52 ---
+A Sine Wave Projection
+A sine wave as the projection of a complex phasor onto the imag inary axis:
+t
+Im
+Re
+Aω
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 52 / 53
+--- p53 ---
+Sampled Exponentials vs. Their Analog Counterparts
+Diﬀerences between sampled exponentials and their analog c ounterparts:
+analog exponentials and (co)sinusoids are periodic with /u1D447= 2/u1D70B/ /u1D714, discrete
+sinusoids are not necessarily periodic (although their val ues lie on a periodic
+envelope).
+Periodicity condition:
+/u1D465[ /u1D45B] = /u1D465[ /u1D45B+ /u1D441] =⇒ /u1D452/u1D457 /u1D714/u1D45B= /u1D452/u1D457 /u1D714( /u1D45B+ /u1D441) =⇒ exp{ /u1D457/u1D714/u1D441} = 1
+=⇒ /u1D714= 2/u1D70B/u1D45A
+/u1D441 or /u1D453= /u1D45A
+/u1D441 ( /u1D714= 2/u1D70B /u1D453)
+(this result applies to sines and cosines as well!)
+for sampled exponentials, the frequency /u1D714should be measured in [radians]
+rather than [radians per second]
+digital signals have ambiguity
+T opic 1: Discrete-time Systems and Sampling CompEng 4TL4 - Fall 2026 53 / 53

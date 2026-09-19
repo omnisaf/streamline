@@ -1,0 +1,47 @@
+---
+title: capstone — log
+type: project-log
+status: living
+created: 2026-09-11
+tags: [project/capstone, log]
+---
+
+# capstone — log
+
+## 2026-09-11 — project opened, idea bank built
+Read three past-project lists (2021, 2022, 2023-24 — ~129 projects total), copied into `refs/`.
+Wrote [[projects/capstone/refs/past-projects-teardown|the teardown]]: eleven crowded lanes,
+five empty ones. Cross-matched the empty lanes against his own skills and idea notes and produced
+[[projects/capstone/idea-bank|idea-bank]] — nine candidates in three tiers.
+
+Headline finding: **live-event / stage / lighting technology appears zero times in three years**,
+and it is the one lane where he holds every advantage at once — control theory, embedded, a venue,
+a crew and a paying contact. His own note for it already existed: [[ai-lighting-control-system]].
+
+Second finding: **no ADHD or behavioural-health project in three years either**, which is exactly
+where [[bfrb-adhd-stim-detection]] sits.
+
+**Next action:** take the top three to the group meeting.
+
+## 2026-09-17 — course rules pulled from Avenue
+Downloaded the 4OI6A outlines (now in [[projects/fall-2026/4OI6A-design/README|4OI6A-design]]).
+Three facts change this project:
+1. **You are in Group 2, 5 members.** Groups locked Sep 18.
+2. **Proposal due Sun Sep 27** (15%) + presentation Sep 28–Oct 8 (5%). Fall term is 45% of the year.
+3. **Module rule:** each member owns one *technical* module. "Hardware", "software", "GUI",
+   "front-end", "back-end", "testing", "integration" are banned as module names. The idea-bank
+   splits for ideas 1–3 were renamed to fit.
+
+What the group actually picked on Sep 11 is not recorded here yet.
+
+**Next action:** write down the group's chosen idea, then draft the 5 modules and who owns each.
+
+## 2026-09-17 — he owns the idea and the lead (from the term grill)
+His words: *"the idea is primarily mine so i need to lock in the hardest and do some deep work with claude fleshing the idea out and planning out how to lead the team through it for the entire year."*
+- **Self-set deadline: proposal done by Thu Sep 24** (official: Sun Sep 27). Keeps Sat Sep 26 free for the Resonnce hyperpop night.
+- Needs one deep-work session with Claude: flesh out the idea + a year-long plan for leading the team.
+
+**Which idea (2026-09-17):** lighting, but not exactly the version in the idea bank —
+> lighting type project is probably what we'll go with, but my idea is slightly different than what you suggested, need to sit and work with claude on that
+
+So the idea bank's idea 1 is the *neighbourhood*, not the spec. Next session: get his actual version out of his head first, in his words, before any module planning.

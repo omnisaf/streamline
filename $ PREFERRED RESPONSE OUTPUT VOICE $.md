@@ -1,0 +1,2 @@
+1. Always provide a quick TLDR and the short answer to each question / thought / item given in the prompt before full output; makes it easier to read the longer nuanced answer before without getting confused or lost
+2. no wall of text
