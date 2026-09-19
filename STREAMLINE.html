@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STREAMLINE v2</title>
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --surface: #ffffff;
+    --surface-2: #f4f2ee;
+    --ink: #1c1a17;
+    --ink-2: #4a4641;
+    --ink-3: #7d766c;
+    --line: #e3dfd7;
+    --accent: #b8562f;
+    --accent-soft: #f5e7e0;
+    --green: #3d7a5a;
+    --green-soft: #e4efe8;
+    --blue: #35607f;
+    --blue-soft: #e3ecf2;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161513;
+      --surface: #1f1e1b;
+      --surface-2: #26241f;
+      --ink: #f0ede7;
+      --ink-2: #c3bdb3;
+      --ink-3: #8d867a;
+      --line: #322f2a;
+      --accent: #e08256;
+      --accent-soft: #33231c;
+      --green: #7cbb96;
+      --green-soft: #1d2a23;
+      --blue: #7fb0d4;
+      --blue-soft: #1a242c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161513;
+    --surface: #1f1e1b;
+    --surface-2: #26241f;
+    --ink: #f0ede7;
+    --ink-2: #c3bdb3;
+    --ink-3: #8d867a;
+    --line: #322f2a;
+    --accent: #e08256;
+    --accent-soft: #33231c;
+    --green: #7cbb96;
+    --green-soft: #1d2a23;
+    --blue: #7fb0d4;
+    --blue-soft: #1a242c;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px 120px; }
+
+  /* ---------- header ---------- */
+  header {
+    padding: 72px 0 48px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 8px;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: clamp(38px, 8vw, 60px);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    margin: 0 0 18px;
+    font-weight: 660;
+  }
+  .lede { font-size: 20px; color: var(--ink-2); max-width: 62ch; margin: 0; }
+  .lede strong { color: var(--ink); font-weight: 620; }
+
+  /* ---------- nav ---------- */
+  nav {
+    position: sticky; top: 0; z-index: 20;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+    margin: 0 -16px 56px; padding: 11px 16px;
+    display: flex; gap: 6px; overflow-x: auto;
+    scrollbar-width: none;
+  }
+  nav::-webkit-scrollbar { display: none; }
+  nav a {
+    font-family: var(--mono); font-size: 12px;
+    color: var(--ink-3); text-decoration: none;
+    padding: 5px 10px; border-radius: 6px; white-space: nowrap;
+  }
+  nav a:hover { color: var(--ink); background: var(--surface-2); }
+
+  /* ---------- sections ---------- */
+  section { margin-bottom: 76px; scroll-margin-top: 64px; }
+  h2 {
+    font-size: 15px; font-family: var(--mono); font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 8px;
+  }
+  h3 {
+    font-size: 27px; letter-spacing: -0.02em; font-weight: 640;
+    margin: 0 0 22px; line-height: 1.2;
+  }
+  h4 {
+    font-size: 18px; font-weight: 640; margin: 34px 0 10px;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 16px; color: var(--ink-2); }
+  p strong, li strong { color: var(--ink); font-weight: 620; }
+  a { color: var(--accent); }
+
+  code {
+    font-family: var(--mono); font-size: 0.86em;
+    background: var(--surface-2); padding: 2px 6px;
+    border-radius: 4px; color: var(--ink);
+    border: 1px solid var(--line);
+  }
+
+  /* ---------- cards ---------- */
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 26px 28px; margin: 22px 0;
+  }
+  .card-tight { padding: 20px 22px; }
+
+  .callout {
+    border-left: 3px solid var(--accent);
+    background: var(--accent-soft);
+    padding: 18px 22px; border-radius: 0 10px 10px 0;
+    margin: 24px 0;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  .callout.good { border-color: var(--green); background: var(--green-soft); }
+  .callout.info { border-color: var(--blue); background: var(--blue-soft); }
+
+  blockquote {
+    margin: 20px 0; padding: 4px 0 4px 22px;
+    border-left: 3px solid var(--line);
+    font-style: italic; color: var(--ink-2);
+  }
+  blockquote p:last-child { margin-bottom: 0; }
+
+  /* ---------- the loop diagram ---------- */
+  .loop { display: grid; gap: 14px; margin: 26px 0; }
+  @media (min-width: 720px) { .loop { grid-template-columns: repeat(3, 1fr); } }
+  .step {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 22px; position: relative;
+  }
+  .step-n {
+    font-family: var(--mono); font-size: 11px; letter-spacing: .1em;
+    color: var(--accent); margin-bottom: 10px; text-transform: uppercase;
+  }
+  .step h5 { margin: 0 0 8px; font-size: 19px; font-weight: 640; letter-spacing: -.01em; }
+  .step p { font-size: 15px; margin: 0; color: var(--ink-2); }
+  .step .who {
+    display: inline-block; margin-top: 14px;
+    font-family: var(--mono); font-size: 11px;
+    padding: 3px 9px; border-radius: 20px;
+  }
+  .who-machine { background: var(--green-soft); color: var(--green); }
+  .who-you { background: var(--blue-soft); color: var(--blue); }
+
+  /* ---------- tables ---------- */
+  .tbl { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: 15.5px; }
+  .tbl th {
+    text-align: left; font-family: var(--mono); font-size: 11px;
+    letter-spacing: .09em; text-transform: uppercase; color: var(--ink-3);
+    padding: 0 14px 10px 0; border-bottom: 1px solid var(--line); font-weight: 600;
+  }
+  .tbl td { padding: 13px 14px 13px 0; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--ink-2); }
+  .tbl td:first-child { color: var(--ink); font-weight: 560; white-space: nowrap; }
+  .tbl tr:last-child td { border-bottom: none; }
+
+  .say {
+    font-family: var(--mono); font-size: 13px;
+    background: var(--surface-2); border: 1px solid var(--line);
+    padding: 3px 8px; border-radius: 5px; color: var(--accent);
+    display: inline-block; white-space: nowrap;
+  }
+
+  /* ---------- tree ---------- */
+  .tree {
+    font-family: var(--mono); font-size: 13.5px; line-height: 1.85;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 24px 26px; overflow-x: auto;
+    color: var(--ink-2); margin: 22px 0;
+  }
+  .tree .d { color: var(--accent); font-weight: 600; }
+  .tree .c { color: var(--ink-3); }
+
+  /* ---------- flow ---------- */
+  .flow {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    font-family: var(--mono); font-size: 13px; margin: 20px 0;
+  }
+  .flow .n {
+    background: var(--surface); border: 1px solid var(--line);
+    padding: 8px 13px; border-radius: 8px; color: var(--ink);
+  }
+  .flow .a { color: var(--ink-3); }
+
+  ul, ol { color: var(--ink-2); padding-left: 22px; margin: 0 0 16px; }
+  li { margin-bottom: 9px; }
+
+  .two-col { display: grid; gap: 18px; }
+  @media (min-width: 720px) { .two-col { grid-template-columns: 1fr 1fr; } }
+
+  .stat-row { display: grid; gap: 14px; margin: 24px 0; }
+  @media (min-width: 620px) { .stat-row { grid-template-columns: repeat(3, 1fr); } }
+  .stat {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; padding: 20px; text-align: center;
+  }
+  .stat .v { font-size: 34px; font-weight: 680; letter-spacing: -.03em; color: var(--accent); line-height: 1.1; }
+  .stat .l { font-size: 13px; color: var(--ink-3); margin-top: 6px; }
+
+  details {
+    border: 1px solid var(--line); border-radius: 12px;
+    padding: 16px 20px; margin: 14px 0; background: var(--surface);
+  }
+  summary { cursor: pointer; font-weight: 600; color: var(--ink); font-size: 16px; }
+  summary::-webkit-details-marker { color: var(--accent); }
+  details[open] summary { margin-bottom: 14px; }
+  details p:last-child, details ul:last-child { margin-bottom: 0; }
+
+  footer {
+    border-top: 1px solid var(--line); padding-top: 28px;
+    color: var(--ink-3); font-size: 14px;
+  }
+  .theme-btn {
+    position: fixed; right: 18px; bottom: 18px; z-index: 30;
+    background: var(--surface); border: 1px solid var(--line);
+    color: var(--ink-2); border-radius: 50%; width: 42px; height: 42px;
+    cursor: pointer; font-size: 17px; line-height: 1;
+  }
+</style>
+</head>
+<body>
+
+<button class="theme-btn" id="tt" title="Toggle light / dark">◐</button>
+
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Rebuilt 2026-09-19 · version 2</div>
+  <h1>STREAMLINE</h1>
+  <p class="lede">A workspace that holds everything you know, and <strong>projects</strong> that borrow from it and give back. This page explains how to use it, and how it actually works underneath.</p>
+</header>
+
+<nav>
+  <a href="#idea">The idea</a>
+  <a href="#loop">Daily loop</a>
+  <a href="#say">What to say</a>
+  <a href="#where">Where things live</a>
+  <a href="#how">How it works</a>
+  <a href="#changed">What changed</a>
+  <a href="#next">What's next</a>
+</nav>
+
+<!-- ============ THE IDEA ============ -->
+<section id="idea">
+  <h2>The idea</h2>
+  <h3>Workspace + projects. That's the whole thing.</h3>
+
+  <p>Imagine a workshop. Along the walls: your tools, your notes, the stuff you've learned. In the middle: a bench where you build one thing at a time.</p>
+
+  <p>The <strong>walls are the workspace</strong>. They stay. The <strong>bench is a project</strong>. A project has a real end — a proposal submitted, an event finished, a paper sent. When it's done, it's done.</p>
+
+  <p>Here's the part that makes it compound: when a project finishes, anything reusable <strong>goes back on the walls</strong>. A tool you proved works. A technique. A decision and the reason behind it. Next project starts with more than the last one did.</p>
+
+  <div class="callout good">
+    <p><strong>This already happened once.</strong> The <code>groundworks-sept5</code> project lived ten days, then died. It left behind a creator-recruitment playbook and two working scraper recipes. That's the engine — not a theory.</p>
+  </div>
+
+  <p>The word for a project that finishes without giving anything back is just <em>work</em>. The giving-back is what makes it a system.</p>
+
+  <h4>What counts as a project</h4>
+  <p>Three tests. All three, or it's not a project:</p>
+  <ol>
+    <li><strong>A real deliverable</strong>, not a topic. "Capstone proposal submitted" is a project. "Capstone" is not. "Money" is not.</li>
+    <li><strong>An end date or end condition.</strong> It has to be possible to finish.</li>
+    <li><strong>It feeds one of your two streams.</strong> If not, it waits 24 hours before you can start it. That's the passion gate, and it exists to defuse algorithm-induced enthusiasm.</li>
+  </ol>
+  <p>Anything that fails those goes to <code>§ Someday.md</code> as one line. Not lost. Not owed.</p>
+</section>
+
+<!-- ============ DAILY LOOP ============ -->
+<section id="loop">
+  <h2>The daily loop</h2>
+  <h3>Three moving parts. Everything else is a tool you call.</h3>
+
+  <div class="loop">
+    <div class="step">
+      <div class="step-n">Morning</div>
+      <h5>The ping</h5>
+      <p>One message. Today's single action, plus the line that says when you're done. Under 40 words. Readable on a lock screen.</p>
+      <span class="who who-machine">the machine starts it</span>
+    </div>
+    <div class="step">
+      <div class="step-n">Sunday, 7pm</div>
+      <h5>The 15</h5>
+      <p>Fifteen minutes. Read the deadlines, place next week's <em>starts</em> in real time slots, pick three things.</p>
+      <span class="who who-machine">calendar reminds you</span>
+    </div>
+    <div class="step">
+      <div class="step-n">Whenever</div>
+      <h5>Project sessions</h5>
+      <p>Real work with Claude and the vault. This part already works — it's how the term got planned and Groundworks got built.</p>
+      <span class="who who-you">you start it</span>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p><strong>Why the machine has to start the morning one.</strong> Version 1 needed you to open a laptop, change folders, and type a command — in order to be told what to do. The tool that fixes <em>"I don't know where to start"</em> required you to have already started. It ran once in nine weeks. That's not a motivation problem, it's a circular dependency.</p>
+  </div>
+
+  <h4>The done-line</h4>
+  <p>Every day has a small, pre-decided finish line. Right now the default is: <strong>the 8:00 deep block happened, and today's calendar blocks happened.</strong> Nothing else is owed.</p>
+  <p>This is a real feature, not a comfort. You said it yourself:</p>
+  <blockquote><p>distraction, confusion, feeling lost without direction or system or feeling behind or paralyzed, guilty from not doing enough earlier in the day</p></blockquote>
+  <p>That's a loop: <strong>no direction → paralysis → guilt → late night → no morning block → less done → more guilt.</strong> The guilt at the end of a day is what steals the next morning. A finish line you can actually reach cuts the loop. Hitting it is permission to close the laptop.</p>
+</section>
+
+<!-- ============ WHAT TO SAY ============ -->
+<section id="say">
+  <h2>The interface</h2>
+  <h3>Ten things you can say.</h3>
+
+  <p>That's the whole user interface. You open Claude in the vault folder and talk. No menus, no app.</p>
+
+  <h4>Every day</h4>
+  <table class="tbl">
+    <tr><th>Say</th><th>You get</th></tr>
+    <tr><td><span class="say">prepare my day</span></td><td><strong>One</strong> action plus the done-line. Under 40 words. Never a menu — you're not choosing, you're starting.</td></tr>
+    <tr><td><span class="say">wrap this up</span></td><td>Closes a work session. Pulls out what's worth keeping, files it, updates the project log, leaves one line as a receipt.</td></tr>
+    <tr><td><span class="say">review my day</span></td><td>Closes the day. Did you hit the done-line? Sets tomorrow's block so there's nothing to decide at 8am. <strong>Optional — skipping costs nothing.</strong></td></tr>
+  </table>
+
+  <h4>When you're stuck or coming back</h4>
+  <table class="tbl">
+    <tr><th>Say</th><th>You get</th></tr>
+    <tr><td><span class="say">I'm blocked on X</span></td><td>One physical action, under ten minutes, that needs no further decision to start. Never a plan. Never options — options are what caused the paralysis.</td></tr>
+    <tr><td><span class="say">which framework applies</span></td><td>One to three of <em>your own</em> ideas, with one line each on why it fits right now. Your number-one ask: <em>"remind me of the philosophies I forget."</em></td></tr>
+    <tr><td><span class="say">catch me up</span></td><td>What happened while you were away, and one next action. <strong>Zero questions about where you went.</strong> Ever.</td></tr>
+  </table>
+
+  <h4>Bigger moves</h4>
+  <table class="tbl">
+    <tr><th>Say</th><th>You get</th></tr>
+    <tr><td><span class="say">start a project for X</span></td><td>Sets up the folder, checks what knowledge and tools already exist, writes the first next action.</td></tr>
+    <tr><td><span class="say">exams start soon</span></td><td>Short interview, then rewrites the current-period file so every daily thing resizes itself.</td></tr>
+    <tr><td><span class="say">run a healthcheck</span></td><td>Checks nothing is silently broken. Run it after any move, rename, or delete.</td></tr>
+    <tr><td><span class="say">continue the grill</span></td><td>One question at a time about how you actually work. This is how the system's picture of you keeps growing.</td></tr>
+  </table>
+
+  <div class="callout info">
+    <p><strong>You don't have to say where things go.</strong> Dump anything; the routing is the machine's job and it's been accurate. Adding "where should this file go?" back to your side would re-import exactly the overhead this exists to delete.</p>
+  </div>
+</section>
+
+<!-- ============ WHERE ============ -->
+<section id="where">
+  <h2>The map</h2>
+  <h3>Seven places. That's the whole vault.</h3>
+
+  <table class="tbl">
+    <tr><th>Question</th><th>Where the answer is</th></tr>
+    <tr><td>Who am I?</td><td><code>_system/Me.md</code> · <code>§ Compass.md</code></td></tr>
+    <tr><td>What's true right now?</td><td><code>_system/Now.md</code></td></tr>
+    <tr><td>What am I working on?</td><td><code>projects/</code></td></tr>
+    <tr><td>What do I know?</td><td><code>memory/</code></td></tr>
+    <tr><td>What might I do later?</td><td><code>§ Someday.md</code></td></tr>
+    <tr><td>What happened?</td><td><code>daily/</code></td></tr>
+    <tr><td>Unsorted raw stuff</td><td><code>inbox/</code></td></tr>
+  </table>
+
+  <div class="tree">
+<span class="d">streamline/</span>
+├── CLAUDE.md            <span class="c">← the AI reads this first, every session</span>
+├── STREAMLINE.html      <span class="c">← this page</span>
+├── <span class="d">§ Compass.md</span>          <span class="c">who you are. changes rarely</span>
+├── <span class="d">§ Next.md</span>             <span class="c">THE LIVE FILE. 3 active, max 10 loops</span>
+├── <span class="d">§ Someday.md</span>          <span class="c">parked. one line each. nothing owed</span>
+│
+├── <span class="d">_system/</span>              <span class="c">the machinery</span>
+│   ├── Me.md            <span class="c">always loaded. the tiny snapshot</span>
+│   ├── Now.md           <span class="c">the current period. kept tiny on purpose</span>
+│   ├── Tool-Registry.md <span class="c">tools proven to work + exact commands</span>
+│   ├── skills/          <span class="c">the ten things you can say</span>
+│   ├── onboarding/      <span class="c">grill answers — how you actually work</span>
+│   ├── tools/           <span class="c">today.py (calendar) · log-session.sh (hook)</span>
+│   └── check_links.py   <span class="c">catches silent breakage</span>
+│
+├── <span class="d">memory/</span>               <span class="c">what you know, forever</span>
+│   ├── INDEX.md                      <span class="c">the router</span>
+│   ├── frameworks-and-philosophy/    <span class="c">~30 of your own cards</span>
+│   ├── stream-1-events-music-world/
+│   └── stream-2-efficient-ai/
+│
+├── <span class="d">projects/</span>             <span class="c">the work. each one dies when done</span>
+│   ├── fall-2026/       <span class="c">every course, every deadline, the .ics</span>
+│   ├── capstone/
+│   ├── event-content/
+│   └── _parked/         <span class="c">real ambitions, no trigger yet</span>
+│
+├── <span class="d">daily/</span>                <span class="c">append-only. one note a day</span>
+├── <span class="d">inbox/</span>                <span class="c">no home yet</span>
+└── <span class="d">_archive/</span>             <span class="c">frozen. nothing is ever deleted</span>
+  </div>
+
+  <h4>The two lanes in a daily note</h4>
+  <p>Each daily note has lanes, and who writes them matters:</p>
+  <table class="tbl">
+    <tr><th>Lane</th><th>Written by</th></tr>
+    <tr><td><code>## Brief</code></td><td>The morning skill. One action, one done-line.</td></tr>
+    <tr><td><code>## Dump</code></td><td><strong>You only.</strong> Agents never write here. Empty is fine and normal.</td></tr>
+    <tr><td><code>## Ingested</code></td><td>The agent lane. Receipts, never the knowledge itself.</td></tr>
+    <tr><td><code>## Log</code></td><td>The night skill. What moved, and tomorrow's block.</td></tr>
+  </table>
+  <p>Keeping the lanes separate is what stops the machine from slowly overwriting your voice with its own.</p>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how">
+  <h2>Under the hood</h2>
+  <h3>The fundamentals that make this work.</h3>
+
+  <p>None of this is magic and none of it is a database product. Here's every mechanism, in plain terms.</p>
+
+  <h4>1. It's just text files</h4>
+  <p>Every single thing here is a <strong>markdown</strong> file — plain text with a few punctuation marks for formatting. <code>**bold**</code>, <code># heading</code>, <code>- list item</code>. That's it.</p>
+  <p>This matters more than it sounds. Plain text means:</p>
+  <ul>
+    <li><strong>Any program can read it.</strong> Obsidian, Claude, a text editor, a script you write in ten years.</li>
+    <li><strong>Nothing can hold it hostage.</strong> No company can change the terms, shut down, or lock your notes behind a subscription.</li>
+    <li><strong>Search is instant and free.</strong> <code>grep</code> — a search command older than you — reads the whole vault in under a second.</li>
+    <li><strong>Version control works.</strong> More on that below.</li>
+  </ul>
+  <p>The whole knowledge base is about 1.7 MB of text. A single phone photo is bigger.</p>
+
+  <h4>2. Frontmatter — the file's label</h4>
+  <p>Every note starts with a small block between two <code>---</code> lines:</p>
+  <div class="tree">---
+title: Compass
+type: spine
+status: living
+created: 2026-09-19
+tags: [spine, load-bearing]
+required-by: [onboard, project, remind, unblock]
+---</div>
+  <p>This is called <strong>frontmatter</strong> (it sits at the front of the file). It's written in <strong>YAML</strong>, a format designed to be readable by both people and programs.</p>
+  <p>Why it matters: it turns a pile of text files into something you can <em>query</em>. "Show me every note tagged <code>adhd</code> that's still <code>living</code>" becomes a real question with a real answer. It's a database, without a database.</p>
+  <p>The <code>required-by:</code> line is doing something clever — it's the file declaring <em>"these skills depend on me."</em> More on why in point 6.</p>
+
+  <h4>3. Wikilinks — how notes connect</h4>
+  <p>Write <code>[[premature-write-off]]</code> anywhere and you've linked to that note. Double square brackets, the note's name inside. Obsidian turns it into a clickable link. That's the whole syntax.</p>
+  <p>Two things make this powerful:</p>
+  <ul>
+    <li><strong>Backlinks.</strong> Open any note and Obsidian shows you every other note that points at it. You get the reverse index for free, without ever maintaining one. Notes you forgot about resurface because something new linked to them.</li>
+    <li><strong>Forward references are allowed.</strong> Linking to a note that doesn't exist yet isn't an error — it's a marker that something is worth writing. The gap becomes visible.</li>
+  </ul>
+  <p>The vault currently has <strong>1,434 wikilinks</strong>. That web is the actual value — an isolated note is a note you'll never read again, which is why every new note has to link to at least one existing one.</p>
+
+  <h4>4. The router — why this doesn't cost a fortune in tokens</h4>
+  <p>Here's the problem. An AI has a <strong>context window</strong> — the amount of text it can hold in mind at once. Loading the whole vault into it every session would be slow, expensive, and would actually make answers <em>worse</em>, because the important part gets buried.</p>
+  <p>So the vault is built as a <strong>router</strong>: layers that narrow down, each one pointing to the next.</p>
+  <div class="flow">
+    <span class="n">Me.md</span><span class="a">→</span>
+    <span class="n">memory/INDEX.md</span><span class="a">→</span>
+    <span class="n">domain INDEX</span><span class="a">→</span>
+    <span class="n">the one note you need</span>
+  </div>
+  <p>Only <code>Me.md</code> loads by default. Everything else is pulled on demand. A session boots at roughly <strong>1,400 tokens instead of 30,000+</strong>.</p>
+  <p>One more thing worth knowing: the API is <strong>stateless</strong> — the whole conversation is re-sent on every single turn. So a big file you read once isn't paid for once; it's paid for on every turn after that. That's why the layering matters, and why starting a fresh session between unrelated tasks is the single biggest cost lever you have.</p>
+
+  <h4>5. The capture queue — how insights stop dying</h4>
+  <p>The old problem: you'd have a great session, work something out, and it would stay locked in a transcript nobody ever reads again.</p>
+  <p>Now there's a <strong>hook</strong> — a small script the tool runs automatically at a set moment. This one fires when a session ends, and appends a single line to a log:</p>
+  <div class="tree">{"ts": "2026-09-19T15:53", "session_id": "...", "transcript": "...", "processed": false}</div>
+  <p>That's all it does. It costs <strong>zero tokens</strong> — nothing is read or summarised. It just records that a session happened and where to find it. Later, when you say <span class="say">wrap this up</span>, the system picks up everything still marked <code>processed: false</code> and files the durable parts in one batch.</p>
+  <p>Capture happens automatically. Processing happens when you ask. That split is the point.</p>
+
+  <h4>6. The link checker — catching silent breakage</h4>
+  <p>Here's a real failure that already happened. On 2026-08-02, the four spine files got archived as "old build." Nothing errored. Nothing warned. <strong>Twelve of thirteen skills quietly broke</strong>, including both daily rituals, and it wasn't noticed for days.</p>
+  <p>The reason: skills reference files by name, and there's no compiler checking that those names still point at anything.</p>
+  <p>So <code>check_links.py</code> exists. It verifies four things:</p>
+  <ul>
+    <li>Every file a skill declares it reads actually exists.</li>
+    <li>Every <code>[[wikilink]]</code> resolves to a real note.</li>
+    <li>Every hardcoded path inside the Python scripts still works.</li>
+    <li><strong>The <code>required-by:</code> lists are honest in both directions</strong> — if a skill reads a file but isn't listed, that's flagged; if it's listed but no longer reads it, that's flagged too.</li>
+  </ul>
+  <p>That last one is the good bit. Most systems only check one direction and slowly drift out of sync.</p>
+  <div class="callout">
+    <p><strong>The rule that goes with it:</strong> before moving, renaming or deleting anything, search for the old name first, update every reference <em>and</em> the file in the same pass, then run the checker. There's a lock file recording the last known-good state — and you never refresh it just to make a red report go away.</p>
+  </div>
+
+  <h4>7. Git — the safety net</h4>
+  <p><strong>Git</strong> is version control: it remembers every state the vault has ever been in, so any change can be undone and nothing is ever truly lost.</p>
+  <p>Before this rebuild touched anything, the whole vault was committed as a restore point. Everything v2 removed is still there, recoverable with one command. There's also a <strong>bundle</strong> — the entire history squeezed into a single file — sitting in iCloud, so it exists off this laptop.</p>
+  <div class="callout">
+    <p><strong>Still open:</strong> an off-site copy on a real remote. One command from you: <code>gh auth login</code>, then a private repo. Until then, two copies exist but both depend on this machine and this iCloud account.</p>
+  </div>
+
+  <h4>8. The capture-voice rule</h4>
+  <p>This is the most important rule in the system and it's the one most people get wrong.</p>
+  <p><strong>Your ideas get stored word-for-word, inside a quote block.</strong> The AI writes plain scaffolding <em>around</em> the quote — a title, where it came from, one line on when it applies, links out. It never writes inside the quote.</p>
+  <p>Allowed edits inside a quote: spelling, lazy grammar, trimming with <code>[…]</code>. Nothing else.</p>
+  <p>Why so strict? Because a paraphrase becomes the source the next time a session reads that file. Then <em>that</em> gets paraphrased. The loss compounds on every pass — and here's the trap, it <strong>always reads fine</strong>. Nothing looks broken. The voice just slowly turns into generic AI prose, and by the time you notice, the original is gone.</p>
+  <div class="callout good">
+    <p>This single rule is the reason your vault still sounds like you after two months and 154,000 words. Most AI note systems don't survive that.</p>
+  </div>
+</section>
+
+<!-- ============ WHAT CHANGED ============ -->
+<section id="changed">
+  <h2>Version 2</h2>
+  <h3>What changed, and the evidence behind it.</h3>
+
+  <div class="stat-row">
+    <div class="stat"><div class="v">17→10</div><div class="l">skills</div></div>
+    <div class="stat"><div class="v">40→10</div><div class="l">open loops</div></div>
+    <div class="stat"><div class="v">4→3</div><div class="l">spine files</div></div>
+  </div>
+
+  <p>Every cut traces to a number, not a hunch. Across nine weeks and ~38 sessions:</p>
+  <ul>
+    <li><strong>Twelve of seventeen skills had never run once.</strong></li>
+    <li><strong>The morning ritual ran once.</strong> Total.</li>
+    <li>In September: eleven days with real sessions, one daily note.</li>
+  </ul>
+  <p>That last line is the diagnosis. You never stopped using Claude — you used it hard, for the term plan, capstone, Groundworks, apartments. You stopped using <em>the ritual</em>. The workspace was working. The regulator wasn't.</p>
+
+  <details>
+    <summary>What was removed, and why</summary>
+    <table class="tbl">
+      <tr><th>Removed</th><th>Runs</th><th>Where the job went</th></tr>
+      <tr><td>5 content skills</td><td>0</td><td>Event work is a <strong>project</strong> now. Groundworks proved the pattern. The knowledge survived.</td></tr>
+      <tr><td>Money engine</td><td>0</td><td>The decision it existed to answer closed 2026-08-17, on evidence.</td></tr>
+      <tr><td>Dashboard</td><td>0</td><td>Rebuild only when you can say what it should show.</td></tr>
+      <tr><td>Framework-deck editor</td><td>0</td><td>Editing notes is just editing notes.</td></tr>
+      <tr><td><code>ingest</code></td><td>0</td><td>Became <code>wrap</code>, written far simpler — you said the old one was too complicated.</td></tr>
+    </table>
+    <p>Nothing was deleted. It's all in <code>_archive/v1-removed-2026-09-19/</code> and in git.</p>
+  </details>
+
+  <details>
+    <summary>Why the open-loops file had to be cut</summary>
+    <p>It reached 26,000 words — about 40 items with no cap. A stale Premiere Pro subscription sat in the same file as the entire automation architecture, and had for 66 days.</p>
+    <p>That isn't a queue. It's a museum of intentions, and reading it produced guilt — the one thing this system promised never to do.</p>
+    <p>Now: <strong>max 10, every one with a trigger.</strong> An eleventh arrives, the weakest goes to Someday. The cap <em>is</em> the feature — a list you can read in thirty seconds is a list you'll actually read.</p>
+  </details>
+
+  <details>
+    <summary>The contradiction worth remembering</summary>
+    <p>Your sharpest idea about this system was that it should <strong>counteract</strong> your brain, not copy it. Your words:</p>
+    <blockquote><p>if my brain is so thought rich, connection rich, and pessimistic […] perhaps my system needs to counteract that instead of being the same way</p></blockquote>
+    <p>Then v1 got 17 skills, 40 open loops, a 5-skill content suite and a money council. Thought-rich, connection-rich, comprehensive. <strong>The same shape as your brain.</strong></p>
+    <p>A counterweight is small and boring on purpose. That's what v2 is trying to be.</p>
+  </details>
+</section>
+
+<!-- ============ NEXT ============ -->
+<section id="next">
+  <h2>What's next</h2>
+  <h3>One thing. Then two weeks of nothing.</h3>
+
+  <p>When the always-on PC is up, build <strong>Stage 1 only</strong>: a scheduled job that fires at 07:30, computes today's one action, and sends it to your phone. No reply path. No Slack bot. No agent suite.</p>
+
+  <div class="flow">
+    <span class="n">07:30 scheduler</span><span class="a">→</span>
+    <span class="n">reads Now + Next + calendar</span><span class="a">→</span>
+    <span class="n">writes the daily note</span><span class="a">→</span>
+    <span class="n">pings your phone</span>
+  </div>
+
+  <p><strong>Then run it for two weeks and add nothing.</strong> The test is simple: did you read it most mornings? If yes, build the reply path. If no, nothing further is worth building — and that's real information, not a failure.</p>
+
+  <div class="callout">
+    <p><strong>Why the discipline matters.</strong> The whole lesson of the last nine weeks is that capacity built ahead of use doesn't get used. Seventeen skills, five ever run. Build the one thing, prove it, then earn the next.</p>
+  </div>
+
+  <p>Full build spec, including failure handling and the vault-sync problem: <code>projects/streamline-system/ping-spec.md</code>.</p>
+
+  <h4>Also queued</h4>
+  <ul>
+    <li><strong>Push the backup to a remote.</strong> One command from you.</li>
+    <li><strong>Install Wayfinder</strong> — a planning tool for projects where the end state is genuinely unclear. It maps what can be decided now and leaves the rest marked as fog instead of guessing. Best fit: capstone.</li>
+    <li><strong>Set up the desk.</strong> One physical afternoon standing between you and six hours a week of usable study time. Not a willpower problem.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>STREAMLINE v2 · rebuilt 2026-09-19 · ten skills, three spine files, one daily action.</p>
+  <p>Full diagnosis: <code>projects/streamline-system/EVALUATION-2026-09-19.md</code> · Boot instructions: <code>CLAUDE.md</code> · Map: <code>_system/Vault-Map.md</code></p>
+</footer>
+
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('tt');
+    var root = document.documentElement;
+    try {
+      var saved = localStorage.getItem('streamline-theme');
+      if (saved) root.setAttribute('data-theme', saved);
+    } catch (e) {}
+    btn.addEventListener('click', function () {
+      var cur = root.getAttribute('data-theme');
+      if (!cur) {
+        cur = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      var next = cur === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('streamline-theme', next); } catch (e) {}
+    });
+  })();
+</script>
+
+</body>
+</html>
