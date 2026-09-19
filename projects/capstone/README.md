@@ -44,7 +44,7 @@ the proposal rubric. Report template: `projects/fall-2026/4OI6A-design/materials
 | Anything that ships | append to [[experience-ledger]] |
 
 ## Not yet done
-- Not in [[§ Goals & Active Set]]. Add it when the group and topic are locked.
+- Not in [[§ Next]]. Add it when the group and topic are locked.
 - Course code, section, deliverable dates and the rubric are not recorded here yet.
 - The wider academic system (all courses, term plan) is deferred, his call.
 

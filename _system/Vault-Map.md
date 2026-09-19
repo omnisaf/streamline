@@ -1,65 +1,116 @@
 ---
-title: Vault-Map — what lives where
-type: map
+title: Vault Map
+type: system-map
 status: living
 created: 2026-07-18
+updated: 2026-09-19
 tags: [system, map]
 ---
 
-# Vault-Map
+# Vault Map
 
-Orientation for any model landing cold. Boot via `CLAUDE.md`: load `_system/Me.md`, consult this map + `_system/Skills-Map.md`, follow write conventions. One line per location.
+Where everything lives. Rebuilt 2026-09-19 for v2.
 
-## The Spine (vault root) — the constitution, human-facing
-⚠️ **Load-bearing. Do not move these out of the vault root.** Skills declare them by bare filename and skip `_archive/` entirely, so relocating one silently breaks every skill that reads it. (This happened once — they were archived as "old build" and restored 2026-08-02.)
-- `§ Goals & Active Set.md` — summer goals + this week's active set (3 max) + the open passion-vs-money decision. **Read by 5 skills** (prepare-day, catchup, plan-period, money-opportunity-search, onboard).
-- `§ Two Streams.md` — the two passion streams that filter all attention. **Read by 5 skills** (content-hook/-plan/-research, money-opportunity-search, onboard).
-- `§ Principles.md` — his own writing: control-theory-onto-life, mantras, affirmations, operating rules. Source for the philosophy deck. **Read by 5 skills** (remind, unblock, content-hook/-plan, onboard).
-- `§ Open Loops.md` — everything parked with a trigger condition. The brain-empty backlog. **Read by 4 skills and WRITTEN by review-day** — the only spine file that is a write target.
+## The mental model
 
-### Retired spine files — now in `_archive/`, correctly (0 skills read them)
-- `00 — Blueprint.md` — original design doc; superseded by `CLAUDE.md` + `_system/sources/Life-OS Blueprint.md`.
-- `01 — Today.md` — legacy today-pointer; daily work lives in `daily/`.
-- `05 — Context.md` — legacy working-memory file; distilled into `_system/Me.md`.
+**Workspace + projects.**
 
-## daily/ — the ritual surface, human-facing, append-only
-- `_TEMPLATE.md` — the daily note skeleton (Brief / Dump / Log / Changelog).
-- `<date>.md` — one note per day. `prepare-day` fills Brief; user fills Dump; `review-day` fills Log + Changelog.
+- The **workspace** is permanent and shared. Who he is, what he knows, what
+  tools work.
+- A **project** is temporary, has a real end, and dies when done. It borrows
+  from the workspace and pushes back anything reusable.
 
-## projects/ — one folder per live project, human-facing
-- Each: `README.md` (what it is + next action) · `log.md` (dated progress + next actions) · `inbox/` (project-specific captures) · `refs/` (papers, links, files).
-- Cal Newport rule: info lands *in* the project folder, not a generic inbox. Folders may be scaffolded-but-empty until active.
-- **Exception — `event-content/` is a standing parent with subprojects.** Every event promo campaign lives at `event-content/campaigns/<name>/` and dies after scoring; the parent does not. `campaign-ledger.md` is the gate that [[_system/skills/campaign-loop/SKILL|campaign-loop]] reads first — a new campaign does not open until the previous one is scored. Shared cross-campaign data sits in `event-content/shared/`. See [[projects/event-content/README|event-content]].
+Seven places, and that is the whole vault:
 
-## memory/ — the PKB (ARMS: Memory), loaded on demand
-- **Retrieval contract: `INDEX.md` first** (the router — one line per branch), then only the needed domain's `INDEX.md`, then leaf notes. `README.md` is the PKB constitution (design rationale + evolution rule).
-- `stream-1-events-music-world/` — djing, mactechnhouse-ukg, brand-and-content (seeded from migration).
-- `stream-2-efficient-ai/` — control-systems-to-life, research (bioimpedance/TinyML), automation-systems.
-- `frameworks-and-philosophy/` — the 18-card resurfacing deck `prepare-day`/`remind`/`unblock` draw from.
-- `money-and-opportunities/` — the pool the money engine reads/writes; `LEDGER.md` caps one live bet; `OPPORTUNITY POOL.md` holds migrated business ideas.
-- `experience-ledger.md` *(domain root, cross-cutting)* — living record of roles, skills and flagship evidence across all streams. Load for résumé/application/interview/"can he do X?" questions; **append to it whenever a project ships.**
+| Question | Where |
+|---|---|
+| Who am I? | `_system/Me.md` · `§ Compass.md` |
+| What is true right now? | `_system/Now.md` |
+| What am I working on? | `projects/` |
+| What do I know? | `memory/` |
+| What might I do later? | `§ Someday.md` |
+| What happened? | `daily/` |
+| Raw stuff, not sorted yet | `inbox/` |
 
-## Root guides
-- `MASTER PLAN v1.md` — the build plan + next steps. `QUICKSTART.md` — the three daily moves. `INTERFACES.md` — how/where to use the system. `dashboard.html` — generated visual front end (regenerate via `/dashboard`).
+---
 
-## _system/ — the operating layer (ARMS)
-- `Me.md` — always-loaded identity/state snapshot. Changes only via approved profile deltas.
-- `Now.md` — tiny always-read temporal snapshot (current period/mode/priorities). Rewritten by `/plan-period`; read by every daily ritual.
-- `Vault-Map.md` — this file.
-- `Tool-Registry.md` — ⭐ **what this vault can actually do, and how to run it.** Verified capabilities only (IG/TikTok scraping, video-to-frames, browsing), with the exact recipe and known gotchas — plus an explicit *known gaps* list. Added 2026-08-29 to close the "a tool installed for one project is invisible to the next" gap. Any session that installs or proves a capability adds a row.
-- `Skills-Map.md` — generated view of all skills (rebuilt from skill frontmatter; not hand-edited).
-- `skills/<name>/SKILL.md` — the portable 15-skill suite (daily: prepare-day/review-day/catchup · support: remind/unblock/**ingest** · content-hook/-research/-plan/-autodraft · money-opportunity-search · onboard · plan-period · dashboard · healthcheck).
-- `check_links.py` — ⚠️ **the vault's compiler.** Verifies every skill dependency, wikilink, code path and load-bearing back-reference still resolves. Run after ANY structural change: `python3 _system/check_links.py`. See [[_system/skills/healthcheck/SKILL|healthcheck]].
-- `vault-lock.json` — the known-good dependency set. Drift from it is how a moved/renamed/archived file gets caught. Re-bless with `--update-lock` **only** after verifying an intentional change.
-- `dashboard/` — `generate.py` (stdlib-only) builds `dashboard.html` from the live vault. **Hardcodes spine paths** — update it when renaming a spine file.
-- `docs/how-streamline-works.html` — **start here if you're new to this vault, or explaining it to someone else.** Self-contained interactive teaching page: the architecture, the dependency graph, the 2026-08-02 silent-breakage incident, and the integrity system built in response. Open in any browser; no internet needed.
-- `routines/` — scheduled-task definitions + run-times (see `daily-routines.md`).
-- `applications/` — optional connector config (Outlook/calendar, social analytics). Enhancements, never dependencies.
-- `onboarding/` — resumable mission-onboarding state files.
-- `sources/` — preserved originals (Blueprint, spec, thought-dumps, video notes).
+## Root
 
-## inbox/ — generic capture, processed nightly
-- Loose captures and transcripts awaiting routing by `review-day`.
+| File | What it is | Changes |
+|---|---|---|
+| `CLAUDE.md` | Boot instructions for any AI session. | Rarely |
+| `STREAMLINE.html` | The human explainer. Open it in a browser. | On redesign |
+| `§ Compass.md` | Who he is, the two streams, the principles, the five design rules. | Rarely |
+| `§ Next.md` | **The live file.** Active set (max 3) + open loops (max 10). | Weekly |
+| `§ Someday.md` | Everything parked. One line each. Nothing owed. | Whenever |
 
-## _archive/ — originals preserved untouched, migrated 2026-07-18
-- `academia/`, `musiclifevisions/`, `mcrae/` (the live-stakes exemplar) + loose root files. Signal lifted into `memory/`; full sources remain here. Skills and the dashboard skip this folder.
+**The caps are the feature.** A queue you can read in thirty seconds is a queue
+you will read. `§ Open Loops.md` reached 26 KB and became a guilt engine.
+
+## `_system/` — the machinery
+
+| Path | What |
+|---|---|
+| `Me.md` | Identity snapshot. **Always loaded.** Changes only through the profile-deltas block, which he approves. |
+| `Now.md` | The current period. Tiny on purpose. Rewritten only by `/plan-period`. |
+| `Vault-Map.md` | This file. |
+| `Skills-Map.md` | The ten skills and what each does. |
+| `Tool-Registry.md` | Capabilities proven to work, with the exact commands. **This is how tooling compounds across projects.** |
+| `skills/<name>/SKILL.md` | The skills themselves. Self-describing frontmatter. |
+| `onboarding/` | The grill answers — how he actually works. This is the file set that keeps growing. |
+| `tools/today.py` | Reads the term calendar. Used by `prepare-day`. |
+| `tools/log-session.sh` | SessionEnd hook. Appends to `session-log.jsonl`. |
+| `session-log.jsonl` | The capture queue. Every session leaves a marker; `/wrap` files the durable parts later. |
+| `check_links.py` | Verifies nothing is silently broken. |
+| `vault-lock.json` | The known-good dependency snapshot. |
+
+## `memory/` — what he knows
+
+Four-layer retrieval so a session loads a few hundred tokens, not thirty thousand:
+
+```
+Me.md  →  memory/INDEX.md  →  <domain>/INDEX.md  →  the leaf note
+```
+
+| Domain | Holds |
+|---|---|
+| `frameworks-and-philosophy/` | His own mental models. ~30 cards. The deck `remind` and `unblock` draw from. |
+| `stream-1-events-music-world/` | DJing, the scene, brand, event content. |
+| `stream-2-efficient-ai/` | Control systems, research, the system itself, AI tooling. |
+
+**The capture rule:** his ideas are stored **verbatim** in a `>` quote block.
+Agents write plain scaffolding around it, never inside it.
+
+## `projects/` — the work
+
+One folder per project: `README.md` · `log.md` · `inbox/` · `refs/`.
+`log.md` always ends with a **`Next action:`** line — that is what `prepare-day` reads.
+
+- **Active:** `fall-2026` · `capstone` · `event-content` · `streamline-system` · `streamlinesaf` · `bioimpedance`
+- **Parked:** `projects/_parked/` — real ambitions, no current trigger.
+
+## `daily/` — what happened
+
+Append-only. One note per day, from `_TEMPLATE.md`.
+
+| Lane | Who writes it |
+|---|---|
+| `## Brief` | `prepare-day`. One action + done-line. |
+| `## Dump` | **Him, only.** Agents never write here. |
+| `## Ingested (agent)` | `wrap` / `review-day`. Receipts, not content. |
+| `## Log` | `review-day`. What moved, and tomorrow's block. |
+
+`daily/periods/` holds period plans written by `/plan-period`.
+
+## `inbox/` — unsorted
+
+Anything with no home yet. `/wrap` empties it.
+
+## `_archive/` — frozen
+
+Never scanned by the link checker. Stale references in here are correct as
+history. `_archive/v1-removed-2026-09-19/` holds everything v2 removed:
+8 skills, the money module, the old spine, dead projects. Nothing was deleted —
+it is all here and in git history.
+
+Related: [[_system/Skills-Map|Skills-Map]] · [[_system/Tool-Registry|Tool-Registry]] · [[CLAUDE|CLAUDE.md]] · [[§ Compass]] · [[§ Next]]

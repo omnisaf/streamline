@@ -61,4 +61,4 @@ Done: creator search ([[creator-shortlist]], from [[creator-search-prompt]]) · 
 **Still open:** MACD has no owned list (SMS/link). Reach dies with the event — [[diald-groundworks-teardown]] Finding 2.
 
 ## Related
-[[mactechnhouse-overview]] · [[brand-voice-and-scene]] · [[ukg-content-series]] · [[entertain-educate-sell]] · [[§ Open Loops]]
+[[mactechnhouse-overview]] · [[brand-voice-and-scene]] · [[ukg-content-series]] · [[entertain-educate-sell]] · [[§ Next]]

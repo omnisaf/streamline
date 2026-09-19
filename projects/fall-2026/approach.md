@@ -99,7 +99,7 @@ School this term is not competing with the streams. It is the streams, with dead
 3. **Nov 9 → Dec 10.** 4SL4 Midterm 2, A3+A4 on one day, 4SS3 Midterm 2, demo day, then two big reports on Dec 10. **Start A3/A4 on Nov 9** and have the project software working by the Nov 9 class check.
 
 ## What is deliberately not built yet
-- **The morning ping needs a scheduled task.** Needs his machine awake at that hour. Not built — see [[§ Open Loops]].
+- **The morning ping needs a scheduled task.** Needs his machine awake at that hour. Not built — see [[§ Next]].
 - **Rest-of-life structure** — his words: *"that will be done after this but in harmony with this system too."* Next session, not this one.
 - **A dashboard.** He cannot say what it would show yet, so building it now would repeat the v1 mistake ([[premature-write-off]]).
 - **Outlook sync.** The McMaster export tool is glitched. Stopgap: `fall-2026-school.ics`, imported by hand.

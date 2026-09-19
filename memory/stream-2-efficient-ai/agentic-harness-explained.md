@@ -62,6 +62,6 @@ because it names what compounds:
   same shape as [[curated-toolkit-resurfacing]] — store the tool, resurface it on cue — applied to
   *tooling* rather than to frameworks.
 
-Full question parked with a trigger in [[§ Open Loops]].
+Full question parked with a trigger in [[§ Next]].
 
 Related: [[claude-code-context-economics]] · [[streamline-ingestion-model]] · [[streamline-scoping-and-access]] · [[control-systems-model-of-life]]

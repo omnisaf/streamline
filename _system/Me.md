@@ -11,7 +11,7 @@ tags: [system, identity, always-loaded]
 *Always-loaded. The tiny snapshot every session boots with. Deeper detail lives in `memory/` and the spine files, pulled on demand. Changes only via human-approved profile deltas (see bottom).*
 
 ## Who
-Third-year Electrical Engineering, McMaster (Hamilton, ON). DJ — **@streamlinesaf**. Founder — **STRMLINE**. Researcher — bioimpedance / TinyML with **elamien**. Embedded in Hamilton's creative scene. ADHD, medicated (Vyvanse).
+Final-year Electrical Engineering, McMaster (Hamilton, ON). DJ — **@omnisaf** (he corrected this on 2026-08-19; `streamlinesaf` is the old handle). Founder — **STRMLINE**. Researcher — bioimpedance / TinyML with **elamien**. Embedded in Hamilton's creative scene. ADHD, medicated (Vyvanse).
 
 ## Two streams (the attention filter)
 1. **In-person events, music, world-building** — MacTechNHouse/UKG, the DJ brand, STRMLINE, the Hamilton scene.
@@ -22,10 +22,13 @@ Anything outside both streams holds 24 hours before it can enter the active set.
 ## How I think
 Systems thinker who maps EE control theory onto life (error / integral / derivative; magnitude vs. phase; self-reinforcing exponentials). Superpower: transferring frameworks across domains (DJing ↔ control theory ↔ business). Knowledge that is uniquely mine compounds.
 
-## Active goals (summer 2026)
-- **Bioimpedance / TinyML paper** with elamien — target early August. (Live stakes; most weight.)
-- **Post on @streamlinesaf daily** — compound the brand.
-- Deferred exams — **done** (were end of June).
+## Active goals (fall 2026 — final year)
+- **Capstone led properly.** He owns the idea. Proposal his target Thu Sep 24, official Sep 27.
+- **Land the three Stream-2 courses** — DSP, ML, Smart Systems. 4A03 gets the minimum effective dose.
+- **Keep the scene alive** without it eating mornings. @omnisaf posting, MACD, gigs.
+- Parked, not dropped: the **bioimpedance / TinyML paper** with elamien.
+
+*Three of five courses are Stream 2. School this term is not competing with the streams — it is the streams, with deadlines attached.*
 
 ## ADHD operating notes
 - **Failure mode:** over-collect, under-execute. Elite capture, weak downstream. Shiny-object overwhelm.
@@ -35,7 +38,9 @@ Systems thinker who maps EE control theory onto life (error / integral / derivat
 
 ## Current season
 *Live period, mode, dates, and priorities are in [[Now]] — always read alongside this file; set/updated via `/plan-period`.*
-Summer, pre-vacation. Deferred exams cleared. Runway to build furiously before a full final-year course load in September — every ritual must survive that at **~15 min/day** (the September test). Standing tension being watched: **passion-only vs. AI-dropshipping** (open decision in [[§ Goals & Active Set]]).
+Fall term, final year, running since 2026-09-08. Full course load. Every ritual must survive **~15 min/day** of upkeep — that is the bar, and v1 failed it.
+
+The passion-vs-fast-money tension is **closed** (2026-08-17, on evidence, not preference). The money module was deleted 2026-09-19. Re-open only if passion-stream income has produced nothing by 2027-02-17, and only with a distribution answer.
 
 ## Communication preferences
 Direct, systems-literate, warm but not fluffy. No hype, no filler. Reflect my own frameworks back at me at the right moment — my #1 ask is *"remind me of the philosophies I forget."* When I'm depleted: fewer words, one action. Forgiveness is structural — never guilt me for a gap; skipped things re-queue silently.
@@ -48,12 +53,10 @@ elamien (research lead) · venkat, david (research/eng) · troy (creative/storyt
 ## Profile deltas (pending approval)
 *`review-day` proposes durable updates here — dated, one per line. I approve; nothing self-modifies. Empty = nothing pending.*
 
-- **2026-07-24 — Money stance is shifting.** He now explicitly wants a money pipeline that need *not* be passion-linked ("the endeavour can be totally unrelated; setting up the autonomous AI pipeline is itself the valuable learning"). This re-weights the standing "passion-only vs AI-dropshipping" tension in [[§ Goals & Active Set]] / the passion-gate. *Proposed delta:* soften the "fast-money in non-passion domains dies on upkeep" note to acknowledge a carve-out — **learning-to-build-autonomous-AI is itself a valid Stream-2 motive**, provided the pipeline clears the ≤15-min/day autonomy bar. (Approve to integrate; does NOT un-shelve dropshipping.)
 - **2026-07-24 — Comms preference add.** Wants agents to reach him proactively via Slack/iMessage, not only in-session. *Proposed delta:* add to Communication preferences once wired.
 - **2026-08-12 — Low usage was a comprehension gap, not a motivation gap.** He named it himself: *"due to inconsistent use of system, realizing there were things i misunderstood about the system / didn't fully realize or understand were built well / properly yet"* — he didn't know `prepare-day` creates the daily note, and he archived the four `§` spine files not knowing 12 skills depended on them. The 08-02 read ("the fix is usage, not redesign") was therefore half right — the fix is **teaching, then usage.** *Proposed delta:* add to ADHD operating notes — **when he under-uses a feature, assume he doesn't know it exists before assuming resistance.** A nudge answers the wrong question. This is also why he asked to be quizzed on his own system.
 - **2026-08-12 — Self-identified watch-pattern: premature write-off.** He judges his own builds before exploring them (dashboard called trash unused; daily ritual assumed thinner than built; spine archived unchecked). His framing: *"redundant and saturating rather than sharp, nuanced, and strategic."* He asked for this to be stored and watched by both of us. Full card: [[premature-write-off]]. *Proposed delta:* add to ADHD operating notes under **failure modes** — pairs with the existing "over-collect, under-execute" as its design-side twin. Corrective for skills to apply: **run it before you rate it**; when he calls something broken or missing, check whether he's used it (or whether it already exists) before agreeing.
 - **2026-08-13 — The system's voice is costing him reading, not just patience.** He's tired of how it writes: sentences he has to read twice, a recognisable pattern in every output, colourful language that's decorative rather than explanatory. His formula: *high-level vocabulary is fine as long as the output also explains what the word or phrase means*, plus genuinely witty/random rather than "robotic and structured" playfulness. Reference voice: **Cal Newport** (spoken — he hasn't tested the writing yet). The reason it matters is the loop, not the taste: unreadable output means he skims, misses what was said, and re-prompts — more tokens, less understanding, and it looks exactly like the comprehension gap in the 08-12 delta above. Full capture: [[system-voice-and-readability]]. **He explicitly said not to act yet** ("I may be overly harsh right now"), so this is flagged, not applied. *Proposed delta:* add to **Communication preferences** — *explain the terms you use in the same breath you use them; a sentence he has to re-read has failed regardless of how apt it is; vary the shape of outputs.* Revisit with evidence at the Fable deep review, not on one bad day.
-- **2026-08-12 — Money goal now has a number and a date.** $2000 by ~2026-08-25, ~8–10 working hours, travelling, from a standing start; $140 Fable credits unspent. This is a materially different constraint from the open-ended "make money with AI" stance of 07-24, and it collides with his own 07-24 guardrail (*"go a little slower and try out this system before jumping the gun"*). *Proposed delta:* update **Active goals** to carry the target explicitly with its deadline, so every ritual can see the clock instead of re-deriving it. Logged as input on [[DECISION BRIEF]]; [[LEDGER]] live bet remains NONE.
 - **2026-08-14 — voice preference corroborated, and partly self-applied.** He changed the harness output style himself (*"me and the entire internet hates the new snobby and confusing and difficult output style opus 5 has"*) and set the policy for the *stored* voice: skills and memory files get rewritten slowly and opportunistically, **never in one big pass.** This is a second consecutive day on the same complaint *plus* a concrete action — the cross-day confirmation the 08-13 voice delta above was explicitly waiting for. *Proposed:* promote that 08-13 Communication-preferences delta from "watch, don't act" toward "apply gradually," and record the no-big-bang-rewrite policy so no future session tries a 15-file tone sweep. Full context: [[system-voice-and-readability]].
 
 - **2026-08-19 — he named the design rule the whole system should be judged against.** His words: *"if my brain is so thought rich, connection rich, and pessimistic (thinking of all possible scenarios) perhaps my system needs to counteract that instead of being the same way like opus 5 which exponentially grows doubt and 'preparing' instead of action."* Card: [[system-as-counterweight]]. This is not a preference — it is a **test every skill can be run against**: does this output add thought, or convert thought into action? *Proposed delta:* add to **ADHD operating notes** under *what works* — **the system counterweights him; it never mirrors him.** It sits directly beside the existing line *"the system regulates me, I do not regulate the system"* and gives it a checkable form. Two skills already pass it (`unblock`, `prepare-day`); the rest are worth re-reading against it, which is a real piece of work and should not start without your approval.

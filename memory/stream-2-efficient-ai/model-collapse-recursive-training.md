@@ -37,4 +37,4 @@ Concrete angle if it graduates from curiosity: **provenance-preserving ingestion
 
 ⚠️ Filed as a **seed, not a project.** No trigger, no active-set slot — the passion-gate applies and the active set is already full.
 
-Related: [[streamline-ingestion-model]] · [[self-reinforcing-exponentials]] · [[agentic-harness-explained]] · [[§ Open Loops]]
+Related: [[streamline-ingestion-model]] · [[self-reinforcing-exponentials]] · [[agentic-harness-explained]] · [[§ Next]]

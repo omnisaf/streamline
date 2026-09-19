@@ -2,7 +2,7 @@
 title: The control-systems model of life
 type: framework
 status: seed
-source: _archive/academia/to life.md (his seed line) + § Principles.md (his gathered writing)
+source: _archive/academia/to life.md (his seed line) + § Compass.md (his gathered writing)
 created: 2026-07-18
 tags: [frameworks, control-systems, stream-2, mental-model]
 ---
@@ -17,7 +17,7 @@ tags: [frameworks, control-systems, stream-2, mental-model]
 
 > "**Desired output is your input.** The gap between where you want to be and where you are is *error*. The morning ritual is a controller that corrects."
 >
-> — *[[§ Principles]], "The control-systems model of life"*
+> — *[[§ Compass]], "The control-systems model of life"*
 
 ⚠️ The proportional / integral / derivative split below (morning · nightly · weekly) is
 **an agent's extension of his seed line, not his writing.**

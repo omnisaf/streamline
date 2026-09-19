@@ -50,6 +50,6 @@ Live, unresolved question about *how* to slice Layer 1. He currently keeps cross
 Unresolved by design — the answer comes from spinning + a grill-me session, not from deciding on paper. The meta-goal: build an **insanely versatile library** (jungle, experimental, UKG, dub…) while managing cross-genre overlap **in a regulated, sustainable way that still unleashes creativity mid-set** — versatility without overwhelm ([[constraints-over-goals]], [[the-passion-gate]] applied to library growth).
 
 ## Why this matters
-This is the spec for any DJ-library tool he'd build ([[projects/dj-automation/inbox/]]) and a live example of him applying control-systems/feedback thinking to music. `CRATES.md` and `CONSTRAINTS > GOALS.md` in the old vault were empty placeholders — this root note holds the real thinking.
+This is the spec for any DJ-library tool he'd build ([[projects/_parked/dj-automation/inbox/]]) and a live example of him applying control-systems/feedback thinking to music. `CRATES.md` and `CONSTRAINTS > GOALS.md` in the old vault were empty placeholders — this root note holds the real thinking.
 
 Related: [[track-selection-intuition]] · [[self-reinforcing-exponentials]] · [[constraints-over-goals]] · [[controlled-chaos-release]]

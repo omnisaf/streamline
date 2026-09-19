@@ -2,7 +2,7 @@
 title: Everything I want, wants me more
 type: mantra
 status: seed
-source: § Principles.md (mantras + nightly affirmations — that file is upstream; keep them in sync)
+source: § Compass.md (mantras + nightly affirmations — that file is upstream; keep them in sync)
 created: 2026-07-18
 tags: [mantra, affirmation, mindset, abundance]
 ---
@@ -23,7 +23,7 @@ tags: [mantra, affirmation, mindset, abundance]
 > - I already live in pure abundance.
 > - I go to sleep tonight with pure joy, thinking about the beautiful people in my life.
 >
-> — *[[§ Principles]], "Mantras" + "Affirmations" — upstream; keep in sync*
+> — *[[§ Compass]], "Mantras" + "Affirmations" — upstream; keep in sync*
 
 ## When this applies
 Read it when he's contracting into scarcity or grinding from fear. When the day feels like scarcity and forcing, these reset the posture to magnetic and abundant — you pull, you don't chase. Pair with the nightly review.

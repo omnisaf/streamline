@@ -11,8 +11,7 @@ reads:
   - _system/Me.md
   - _system/Now.md
   - daily/ (all notes since the last processed entry)
-  - § Goals & Active Set.md
-  - § Open Loops.md
+  - § Next.md
   - projects/*/log.md
 writes: []
 tags: [skill, re-entry, adhd, forgiveness]
@@ -24,7 +23,7 @@ ADHD systems die on day 4 of an absence, not on the busy days. This skill is the
 
 ## Steps
 
-1. **Load context.** Read `_system/Me.md`, then `_system/Now.md` (the current period — this frames the whole re-entry). Find the last daily note that has a filled `## Log` — that's the last point of contact. Read every `daily/` note since then, plus `§ Goals & Active Set.md`, `§ Open Loops.md`, and recent `projects/*/log.md`.
+1. **Load context.** Read `_system/Me.md`, then `_system/Now.md` (the current period — this frames the whole re-entry). Find the last daily note that has a filled `## Log` — that's the last point of contact. Read every `daily/` note since then, plus `§ Next.md`, `§ Next.md`, and recent `projects/*/log.md`.
 
 2. **Reconstruct the gap, neutrally.** Summarize in 2–4 lines:
    - **Frame it by the current period first** — open with where they are in it, so re-entry lands in context ("You're 4 days into vacation-mode — the system's been holding light."). If today is past the period's end date, note it and suggest `/plan-period` for what's next.

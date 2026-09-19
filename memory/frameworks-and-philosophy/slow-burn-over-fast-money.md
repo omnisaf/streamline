@@ -14,7 +14,7 @@ tags: [frameworks, mantra, money, decision-filter]
 Money that comes from something you're passionate about compounds and sustains. Money chased in a domain you don't care about dies on contact with your ADHD — you won't do the boring maintenance. Build furiously in the domains you love; let the product emerge from mastery.
 
 ## Why it applies
-This is the deep-reflection side of the standing tension with fast-money schemes (see the open decision in [[§ Goals & Active Set]]). When a "low effort money printing" idea tempts you, this card is the counterweight: the effort is never actually low if you're not passionate — that's the whole trap.
+This is the deep-reflection side of the standing tension with fast-money schemes (see the open decision in [[§ Next]]). When a "low effort money printing" idea tempts you, this card is the counterweight: the effort is never actually low if you're not passionate — that's the whole trap.
 
 ## Field evidence (added 2026-08-17)
 

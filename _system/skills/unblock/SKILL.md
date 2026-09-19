@@ -10,7 +10,7 @@ cadence: on-demand
 reads:
   - _system/Me.md
   - memory/frameworks-and-philosophy/
-  - § Principles.md
+  - § Compass.md
   - projects/<name>/ (if the block is project-specific)
 writes: []
 tags: [skill, adhd, on-demand]
@@ -30,7 +30,7 @@ Anti-paralysis. The user names a block; you return exactly ONE physical action s
    - **Requires no further decision** to begin. The friction of choosing is the enemy.
    - It's the *first* step, not the plan. Momentum is the goal; the next step reveals itself once moving.
 
-3. **Add one framework.** From `memory/frameworks-and-philosophy/` or `§ Principles.md` — one card that reframes the block. **If the card has an `## In his words` block, quote his line rather than describing the card.** (Perfectionism → [[constraints-over-goals]]. Overwhelm → [[control-systems-model-of-life]]. Blank page → [[paper-first]]. Fear/scarcity → [[dont-give-up]].)
+3. **Add one framework.** From `memory/frameworks-and-philosophy/` or `§ Compass.md` — one card that reframes the block. **If the card has an `## In his words` block, quote his line rather than describing the card.** (Perfectionism → [[constraints-over-goals]]. Overwhelm → [[control-systems-model-of-life]]. Blank page → [[paper-first]]. Fear/scarcity → [[dont-give-up]].)
 
 4. **Deliver two lines. Stop.**
 

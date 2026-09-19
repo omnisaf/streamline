@@ -10,8 +10,7 @@ cadence: on-demand (at every real transition — vacations, exam seasons, term s
 reads:
   - _system/Me.md
   - _system/Now.md
-  - § Goals & Active Set.md
-  - § Open Loops.md
+  - § Next.md
   - daily/periods/ (prior period plans)
 writes:
   - _system/Now.md (full rewrite to the new period)
@@ -25,7 +24,7 @@ Time-period awareness. Life isn't one steady state — pre-vacation urgency, off
 
 ## Steps
 
-1. **Load context.** Read `_system/Me.md`, the current `_system/Now.md`, `§ Goals & Active Set.md`, and `§ Open Loops.md`. Note the current period so this reads as a transition, not a cold start.
+1. **Load context.** Read `_system/Me.md`, the current `_system/Now.md`, `§ Next.md`, and `§ Next.md`. Note the current period so this reads as a transition, not a cold start.
 
 2. **Interview — briefly, one question at a time.** Max ~5 questions, and skip any the user already answered in their trigger message. Cover only:
    - **Dates** — when does the period start and end? (A vacation has both; a term may be open-ended — that's fine, leave the end as an estimate.)
@@ -36,7 +35,7 @@ Time-period awareness. Life isn't one steady state — pre-vacation urgency, off
    One question per turn. Stop asking as soon as you have enough; don't run the full five out of habit.
 
 3. **Build the runway plan (only if there's a lead-up).** For the N days before the transition, lay out a **day-by-day** sequence:
-   - Pull pre-transition priorities from `§ Goals & Active Set.md`, `§ Open Loops.md`, and current `Now.md`.
+   - Pull pre-transition priorities from `§ Next.md`, `§ Next.md`, and current `Now.md`.
    - Sequence them **honestly against the days available** — if there are 3 days and 6 priorities, say so and cut to what actually fits. Never pretend everything lands.
    - Front-load anything that *must* happen before he leaves (the "can't do this from a beach" items).
    - This is a plan, not a promise — missed runway items re-queue into the next day silently.

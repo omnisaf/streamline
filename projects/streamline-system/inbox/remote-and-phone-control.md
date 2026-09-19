@@ -50,7 +50,7 @@ Fourth surfacing, now with more shape. The vision has grown from "reach the syst
 - **Two directions per agent**, same split as the read/write above: some *push* to him unprompted (deliver a thing), others *wait* for his input.
 - **Transport: Slack on his phone.**
 
-His own scoping instinct is the useful part: even though none of this can *run* until he's home with an always-on PC, the **design** can happen now — how each agent gets activated, how they stay token-efficient, and which agents exist in the first place. That's the exact "design now, build on the PC" split already agreed for this project ([[§ Open Loops]]), so this expansion drops straight into the *design* half.
+His own scoping instinct is the useful part: even though none of this can *run* until he's home with an always-on PC, the **design** can happen now — how each agent gets activated, how they stay token-efficient, and which agents exist in the first place. That's the exact "design now, build on the PC" split already agreed for this project ([[§ Next]]), so this expansion drops straight into the *design* half.
 
 ### Worked example — the nutritionist agent (folds in his 08-14 food-system dump)
 
@@ -62,8 +62,8 @@ He used a "nutritionist" as the concrete example of one suite agent, and separat
 - **On-demand + editable:** he can pull up a recipe any time, give feedback, and have changes suggested and applied on the spot.
 - **Open decision (his):** which grocery service, on price *and* fit for what he actually needs — is a **Walmart yearly membership for free deliveries** the best/cheapest option, or does another grocer win? This is a real research task, not a given.
 
-**Boundary to keep straight:** this automated nutritionist is the *deferred* build (needs the PC + the delivery integration). It is **not** the same as the near-term **September meal-prep template** ([[§ Open Loops]] → "September cooking / nutrition system", already fired) — that's a cheap 2-week high-ROI plan he can do by hand before move-in. The template feeds the term; the agent automates it later. Don't let the shiny automated version block the cheap manual one.
+**Boundary to keep straight:** this automated nutritionist is the *deferred* build (needs the PC + the delivery integration). It is **not** the same as the near-term **September meal-prep template** ([[§ Next]] → "September cooking / nutrition system", already fired) — that's a cheap 2-week high-ROI plan he can do by hand before move-in. The template feeds the term; the agent automates it later. Don't let the shiny automated version block the cheap manual one.
 
-⚠️ One agent that orders groceries with his money is the first suite member that can **spend without him in the loop** — its write-permissions (can it *place* an order, or only *prepare* one for a tap-to-confirm?) belong in the "what an agent may write without approval" question already open under [[§ Open Loops]] → *Automation architecture nuances*.
+⚠️ One agent that orders groceries with his money is the first suite member that can **spend without him in the loop** — its write-permissions (can it *place* an order, or only *prepare* one for a tap-to-confirm?) belong in the "what an agent may write without approval" question already open under [[§ Next]] → *Automation architecture nuances*.
 
 Related: [[streamline-scoping-and-access]] · [[agentic-harness-explained]] · [[projects/streamline-system/log]]

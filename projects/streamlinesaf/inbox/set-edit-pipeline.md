@@ -34,7 +34,7 @@ Two continuous angles plus scattered handheld coverage, over one continuous audi
 
 So: paid until Sept 25, doesn't launch, one reinstall already failed, and he doesn't want to go back to Adobe regardless. Treat Premiere as **gone**, not as a fallback.
 
-**This changes the Premiere-cancellation sequencing in [[§ Open Loops]].** That item said: export the clip bank as individual reels *first*, then cancel, because cancelling first turns a five-minute export into a re-subscribe. That reasoning assumed Premiere still opens. It doesn't — so the export has to happen in Resolve either way, and **the cancellation is no longer blocked by anything except confirming it's still billing.** See [[existing-clip-bank]].
+**This changes the Premiere-cancellation sequencing in [[§ Next]].** That item said: export the clip bank as individual reels *first*, then cancel, because cancelling first turns a five-minute export into a re-subscribe. That reasoning assumed Premiere still opens. It doesn't — so the export has to happen in Resolve either way, and **the cancellation is no longer blocked by anything except confirming it's still billing.** See [[existing-clip-bank]].
 
 ## What he's asking Claude to do
 
@@ -68,4 +68,4 @@ Cutting the set is session two. The point of stopping at step 4 is that it answe
 
 A full set edit is a big rock. The clip bank ([[existing-clip-bank]]) is already a list of short, individually postable moments — including the St Patty's fuck-up clip and the Dropspot clip. Exporting those in Resolve is the same install, a fraction of the work, and it's what actually feeds daily posting. Do it as part of session one while learning the interface.
 
-Related: [[existing-clip-bank]] · [[india-build-2026-08]] · [[§ Open Loops]] · [[entertain-educate-sell]]
+Related: [[existing-clip-bank]] · [[india-build-2026-08]] · [[§ Next]] · [[entertain-educate-sell]]

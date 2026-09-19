@@ -2,7 +2,7 @@
 title: Derivative thinking
 type: framework
 status: seed
-source: § Principles.md (his gathered writing) · underlying explainer in _archive/academia/to life.md was AI-written and kept by him
+source: § Compass.md (his gathered writing) · underlying explainer in _archive/academia/to life.md was AI-written and kept by him
 created: 2026-07-18
 tags: [frameworks, control-systems, stream-2, mental-model]
 ---
@@ -13,7 +13,7 @@ tags: [frameworks, control-systems, stream-2, mental-model]
 
 > "**Derivative thinking.** Respond to rate of change, not level. *"Sales growth is decreasing"* beats *"sales are low."*"
 >
-> — *[[§ Principles]], "The control-systems model of life"*
+> — *[[§ Compass]], "The control-systems model of life"*
 
 ⚠️ Provenance: the longer explanation this came from (`_archive/academia/to life.md`)
 was **AI-written and saved by him** — the line above is his own compression of it.

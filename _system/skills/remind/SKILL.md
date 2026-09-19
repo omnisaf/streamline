@@ -10,7 +10,7 @@ cadence: on-demand
 reads:
   - _system/Me.md
   - memory/frameworks-and-philosophy/
-  - § Principles.md
+  - § Compass.md
 writes: []
 tags: [skill, resurfacing, on-demand]
 ---
@@ -23,7 +23,7 @@ The resurfacing engine, on demand. The user names what they're facing; you hand 
 
 1. **Read the situation.** Take what the user named — a decision, a feeling, a block, a moment. If vague, make one quick inference rather than interrogating; this is fast and low-friction.
 
-2. **Search the pool.** Scan `memory/frameworks-and-philosophy/` (the card deck) and `§ Principles.md`. Match on the *shape* of the situation, not just keywords — e.g. "grinding hard, no results" matches [[magnitude-vs-phase]]; "tempted by a fast-money idea" matches [[slow-burn-over-fast-money]] and [[the-passion-gate]]; "feeling scattered" matches [[control-systems-model-of-life]]; "scarcity/fear" matches [[everything-i-want-wants-me-more]].
+2. **Search the pool.** Scan `memory/frameworks-and-philosophy/` (the card deck) and `§ Compass.md`. Match on the *shape* of the situation, not just keywords — e.g. "grinding hard, no results" matches [[magnitude-vs-phase]]; "tempted by a fast-money idea" matches [[slow-burn-over-fast-money]] and [[the-passion-gate]]; "feeling scattered" matches [[control-systems-model-of-life]]; "scarcity/fear" matches [[everything-i-want-wants-me-more]].
 
 3. **Surface the 1–3 most relevant.** Ranked by fit. Each as:
    - `[[framework-name]]` — one sharp line on **why it applies right now** (not a summary of the card — the bridge to this exact moment).

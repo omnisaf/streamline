@@ -16,9 +16,8 @@ cadence: on-demand (Phase 2 push) + one-question drip via /review-day thereafter
 reads:
   - _system/onboarding/_STATE.md
   - _system/onboarding/<track>.md
-  - "§ Goals & Active Set.md"
-  - "§ Two Streams.md"
-  - "§ Principles.md"
+  - "§ Next.md"
+  - "§ Compass.md"
   - _system/Me.md
 writes:
   - _system/onboarding/_STATE.md

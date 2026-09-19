@@ -4,19 +4,17 @@ title: prepare-day
 type: skill
 status: active
 created: 2026-07-18
-description: Morning brief. Picks 1–3 needle-movers for today and pairs them with one contextual philosophy card, written into today's daily note under "## Brief".
-when-to-use: Every morning, or any time the user says "prepare my day" / "prepare-day" / "what should I do today". First ritual of the day.
-cadence: scheduled 8:30am daily + on-demand
+updated: 2026-09-19
+description: The daily ping. One action for today plus the done-line. Short enough to read on a phone half-awake. This is the content the morning push message sends.
+when-to-use: Every morning, or when the user says "prepare my day" / "what should I do today". Also the payload the scheduled morning ping runs.
+cadence: scheduled ~07:30 daily (once the always-on PC is up) + on-demand
 reads:
   - _system/Me.md
   - _system/Now.md
-  - § Goals & Active Set.md
-  - § Open Loops.md
+  - § Next.md
+  - projects/fall-2026/deadlines.md
   - projects/*/log.md
-  - projects/*/README.md
-  - daily/ (last 1–3 notes)
   - memory/frameworks-and-philosophy/
-  - _system/applications/ (optional Outlook/calendar connector, read-only)
 writes:
   - daily/<today>.md (## Brief section only)
 tags: [skill, daily-loop, morning-ritual]
@@ -24,59 +22,79 @@ tags: [skill, daily-loop, morning-ritual]
 
 # prepare-day
 
-The morning ritual. Output is short, decisive, and depletion-proof: the user should be able to read it half-awake and just *execute*. **You pick. They execute.** Never hand back a menu of options.
+**Output is ONE action and ONE done-line.** He reads it on a phone, half-awake,
+and starts. Anything longer has already failed — that is how v1 died.
+
+Rewritten 2026-09-19. The old version produced a menu. This one produces a
+decision.
+
+## The loop this fights
+
+> no direction → paralysis → guilt → late night → no morning block → less done → more guilt
+
+Two jobs, and only two:
+1. **Remove the "what do I do now" gap.** One action, already decided.
+2. **Give the day a finish line.** Reaching it is permission to stop.
 
 ## Steps
 
-1. **Load context.** Read `_system/Me.md` first (identity/state), then `_system/Now.md` (the current time period — this conditions everything below). Then read `§ Goals & Active Set.md` for current goals + active set, and `§ Open Loops.md` for deadlines and backburner items.
-   - **Period-end check:** if today's date is past the `Current period` end date in `Now.md` (and it isn't an open-ended estimate), open the brief with one line — "This period ended <date> — run `/plan-period` to set what's next." — then continue with the day as normal. Don't block the brief on it.
+1. **Read, in this order:** `_system/Now.md` (the period setpoint), `§ Next.md`
+   (active set + live loops), then `projects/fall-2026/deadlines.md` for what is
+   actually near.
 
-2. **Gather candidate next-actions** from:
-   - Goals in `§ Goals & Active Set.md` (especially whichever goal is most behind).
-   - `projects/*/log.md` — the most recent "next action" line in each active project's log. If a project folder is empty or has no `log.md`, skip it silently (folders are scaffolded before they're filled — never error, never mention it).
-   - The last 1–3 notes in `daily/` — unresolved threads, things the user said they'd do, momentum from yesterday.
-   - Deadlines in `§ Open Loops.md` and goal target dates (e.g. paper ~early August). Weight anything with a near date.
+2. **Pick exactly one action** for the 8:00–9:20 deep block. Rules:
+   - It must be **physical and concrete.** "Do problems 3–7 from the DSP tutorial"
+     — not "work on DSP."
+   - It serves the **nearest real deadline**, or the active-set item most behind.
+   - **Passive study is never valid.** No "review notes," no "re-read slides,"
+     no "watch the lecture." A block is first-principles writing on paper, or
+     problems. The one exception is annotating slides on the iPad *during* a
+     lecture.
+   - Big deadline with no start yet? The action is the **start**, broken to one
+     sitting. Knowing a date does not produce early work.
 
-3. **Pick 1–3 needle-movers.** Ruthless prioritization, **sized and filtered by the current period in `Now.md`:**
-   - **The period's priorities and daily commitments come first** — a needle-mover that serves a `Now.md` priority beats a generic one. Respect the period's constraints (e.g. "no laptop" → no screen-work items; "exams — protect mornings" → nothing that eats the protected block).
-   - **Size to the mode:** `vacation`/off-grid → one small, optional, invitation-framed item (or none — rest is the default); `exam-season` → drop to maintenance, one needle-mover or none, protect study; `term` → the ~15 min/day floor; `productive-break`/`pre-vacation` → normal 1–3.
-   - Favor the goal that is most behind and has live stakes (people watching).
-   - Each item must feed Stream 1 or Stream 2 (passion-gate). If nothing qualifies, that's fine — fewer items.
-   - Phrase each as a concrete physical action, not a topic. "Draft the methods section intro (1 paragraph)" not "work on paper."
-   - Default to fewer. One real needle-mover beats three vague ones. Depleted-day floor: one item.
+3. **State the done-line.** Default: *the 8:00 deep block happened, and today's
+   calendar blocks happened.* Adjust only if `Now.md` says otherwise. This is
+   the sentence that protects tomorrow morning, so never omit it.
 
-4. **Load-awareness:**
-   - **Light day** (few deadlines, thin active set, calendar clear): add ONE long-wanted backburner item from `§ Open Loops.md` — pick something whose trigger is now plausibly met, framed as an invitation not an obligation ("Bandwidth today? You've wanted to ___ for a while.").
-   - **Heavy day:** hold backburner items; keep the brief to the single most important thing.
-   - **Previously skipped items re-queue silently.** If a needle-mover from a prior brief wasn't done, surface it again with zero comment on the miss. No guilt, ever.
+4. **Add one card** from `memory/frameworks-and-philosophy/` — a wikilink and
+   one line on why it fits today. If the card has an `## In his words` block,
+   quote his sentence rather than describing it. Roughly one in five should be
+   random rather than matched; cross-domain surprise is a feature.
 
-5. **Add ONE philosophy card.** From `memory/frameworks-and-philosophy/`:
-   - **Usually contextual** — match the card to the day's mission. Research-heavy day → [[control-systems-model-of-life]] or [[derivative-thinking]]. Money/decision tension → [[slow-burn-over-fast-money]] or [[the-passion-gate]]. Content/posting → [[magnitude-vs-phase]]. Depleted/hard day → [[dont-give-up]] or [[everything-i-want-wants-me-more]].
-   - **Occasionally (~1 in 5) serendipitous** — pick a random or spaced-repetition card regardless of fit, for cross-domain surprise. This is a feature, not noise.
-   - Surface it as a `[[wikilink]]` + one line on *why it applies today*. Never paste the whole card. **If the card has an `## In his words` block, use his sentence as that line** — it lands harder than a summary of it.
+5. **Behind-week check.** If he is clearly behind, **show one action and hide
+   everything else.** No queue, no triage, no mark-cost table. That is his rule,
+   in his words, and it overrides everything above.
 
-6. **Calendar (optional, read-only).** If an Outlook/Google connector is declared in `_system/applications/` and available, pull today's events for soft time-blocks and note them in one line. **If no connector, degrade silently** — do not mention calendar at all, do not error.
+6. **Write it** into `daily/<today>.md` under `## Brief`, creating the note from
+   `daily/_TEMPLATE.md` if needed. Touch nothing but `## Brief`.
 
-7. **Write the brief** into today's note (`daily/<today>.md`, e.g. `daily/2026-07-18.md`) under the `## Brief` heading. Create today's note from `daily/_TEMPLATE.md` if it doesn't exist yet. Replace/fill the `## Brief` section only — never touch `## Dump`, `## Log`, or `## Changelog`.
+7. **Period check.** If today is past the period end date in `Now.md`, add one
+   line: *"Period ended <date> — run `/plan-period`."* Do not block the brief on it.
 
-## Brief output format
+## Output format
+
+Exactly this. No preamble, no sign-off.
 
 ```
 ## Brief
-*Prepared <weekday>, <date>.*
+*<Weekday>, <date>.*
 
-**Move the needle today:**
-1. <concrete action> — <one clause on why / which goal>
-2. <concrete action>   (omit 2–3 on depleted days)
+**Today:** <one concrete physical action>
 
-**Card:** [[<framework>]] — <one line on why it applies today>
+**Done when:** <the done-line>
 
-**Backburner (light day only):** <invitation-framed item>   ← omit on heavy days
-**Calendar:** <soft blocks>   ← omit entirely if no connector
+**Card:** [[<framework>]] — <one line on why, today>
 ```
 
 ## Guardrails
-- Total read time for the user: under 60 seconds.
-- Never a plan, never a menu. The system decided; they execute.
-- Match the voice of the spine files: direct, systems-literate, warm but not fluffy.
-- If the whole day genuinely looks like it should be rest, say so in one line and stop. Empty days are rest, not guilt.
+
+- **One action.** If you are tempted to add a second, the first was not specific
+  enough. Fix the first instead.
+- **Under 40 words** in the whole brief, card included.
+- Never a menu, never a plan, never options. He is not choosing; he is starting.
+- **Skipped items re-queue in silence.** Never mention a gap, a streak, or a
+  miss. Not once, not gently.
+- If the day should genuinely be rest, say that in one line and stop.
+
+Related: [[projects/fall-2026/approach|approach]] · [[§ Next]] · [[_system/Now|Now]]

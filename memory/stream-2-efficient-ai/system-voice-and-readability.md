@@ -35,7 +35,7 @@ Three rules fall out of that:
 
 > "an example of a voice / language i really like is cal newport, i really enjoy the way he speaks about systematic / knowledge work based stuff aswell as nuances of lifestyle and overall deep life stuff."
 
-**Open question he raised himself:** he knows he likes Newport *spoken* (podcast), and hasn't checked whether the writing lands the same way. Worth reading some before the system copies a voice he's only ever heard. Parked in [[§ Open Loops]].
+**Open question he raised himself:** he knows he likes Newport *spoken* (podcast), and hasn't checked whether the writing lands the same way. Worth reading some before the system copies a voice he's only ever heard. Parked in [[§ Next]].
 
 Newport is already a live influence in this vault by a different route — the "store info where the work happens" rule that governs `projects/` is his ([[store-info-where-work-happens]]).
 
@@ -60,7 +60,7 @@ Two reasons to respect that beyond just obeying it:
 
 **What to do meanwhile:** write plainer *now* — that needs no config change and no permission. Explain the terms you use, in the same paragraph. Skip a metaphor that isn't doing work. The instruction is not to rewrite the skills yet; it isn't "keep writing badly."
 
-**When to revisit:** he said "soon." A concrete trigger — after a few more days of daily notes, or as part of the deep system review he wants to run with the Fable credits before school starts ([[§ Open Loops]]). Either way, bring evidence: a couple of real outputs he had to re-read.
+**When to revisit:** he said "soon." A concrete trigger — after a few more days of daily notes, or as part of the deep system review he wants to run with the Fable credits before school starts ([[§ Next]]). Either way, bring evidence: a couple of real outputs he had to re-read.
 
 ## Update 2026-08-14 — he acted on the top layer; file rewrites go slow
 

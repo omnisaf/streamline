@@ -43,4 +43,4 @@ So: **AI does the triage pass, he does the keep/kill pass.** AI reduces each ite
 - Lists likely exports to CSV → a single import pass, not a pipeline. Do this one first; it's hours-not-days and clears the bigger volume.
 - The $140 Fable credits are a plausible fit for the bulk media pass — it's exactly the kind of large, parallel, low-stakes job worth spending a fixed credit pool on rather than the main budget.
 
-Related: [[streamline-ingestion-model]] · [[§ Open Loops]] · [[idea-to-execution-kill-resistance]]
+Related: [[streamline-ingestion-model]] · [[§ Next]] · [[idea-to-execution-kill-resistance]]

@@ -12,7 +12,7 @@ project-name/
 
 The Cal Newport rule lives here: **store project info where the work will be done.** Inspiration related to a project lands inside that project's folder, not in a generic inbox.
 
-When a project moves into the Active Set in `../§ Goals & Active Set.md`, scaffold its folder here. When it finishes or hibernates, move it to `projects/archive/`.
+When a project moves into the Active Set in `../§ Next.md`, scaffold its folder here. When it finishes or hibernates, move it to `projects/archive/`.
 
 ## Candidates (not scaffolded yet — do this when each goes active)
 - `bioimpedance-paper/` — your research paper with elamien

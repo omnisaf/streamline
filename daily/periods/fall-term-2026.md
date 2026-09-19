@@ -69,4 +69,4 @@ A behind-week gets **one action, queue hidden** — his rule, his words.
 Exam period (~Dec 11 → Dec 23), then the winter term with capstone term 2 (55% of the course,
 final report Apr 7). Re-run `/plan-period` when the exam schedule is published.
 
-Related: [[Now]] · [[projects/fall-2026/README|fall-2026]] · [[projects/capstone/README|capstone]] · [[§ Goals & Active Set]]
+Related: [[Now]] · [[projects/fall-2026/README|fall-2026]] · [[projects/capstone/README|capstone]] · [[§ Next]]

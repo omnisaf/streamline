@@ -31,7 +31,7 @@ Two levels, and the distinction matters:
 - **Across topics — no niche required.** The through-line is the belief system, not the subject. This is what makes DJing, ADHD, EE/control theory and system-building coherent on one account instead of scattered. It's also the resolution to the recurring @streamlinesaf-vs-@omnisaf question: one voice can carry many topics; two accounts can't carry one voice.
 - **Within DJing — niche hard.** Find the specific gap in DJ content that his belief system is uniquely positioned to fill. Not "DJ content" generally.
 
-**Prerequisite he named himself and hasn't done:** *the belief system has to be written down.* Right now it's spread across [[§ Principles]] and the framework deck but has never been stated as a content-facing document. Until it is, "woven through all content" has nothing concrete to weave. Reasonable input for `content-plan`.
+**Prerequisite he named himself and hasn't done:** *the belief system has to be written down.* Right now it's spread across [[§ Compass]] and the framework deck but has never been stated as a content-facing document. Until it is, "woven through all content" has nothing concrete to weave. Reasonable input for `content-plan`.
 
 ## Why this matters
 Every events/music post has to sound like it came from inside this room. This is the single load-bearing context file for content in Stream 1 — the UKG series ([[ukg-content-series]]) and personal brand both sit on top of it.

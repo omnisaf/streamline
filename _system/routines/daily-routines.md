@@ -25,7 +25,7 @@ Rituals activate **one at a time**. Start with `prepare-day` only. Add `review-d
 - **Skill:** `_system/skills/review-day/SKILL.md`
 - **Trigger:** scheduled each night 10:00pm; also on-demand ("review my day").
 - **Does:** ingests today's `## Dump`, files literal + insight, routes to memory/projects/open-loops, writes `## Log` + `## Changelog`. Handles empty (rest day) and multi-day backlog. May end with one grill question; may propose a `Me.md` delta.
-- **Output:** `daily/<date>.md` logs + new/updated notes across `memory/`, `projects/`, `§ Open Loops.md`.
+- **Output:** `daily/<date>.md` logs + new/updated notes across `memory/`, `projects/`, `§ Next.md`.
 
 ### catchup — auto-suggested when gap > 2 days
 - **Skill:** `_system/skills/catchup/SKILL.md`

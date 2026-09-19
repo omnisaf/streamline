@@ -32,8 +32,8 @@ Four domains. Load the branch that matches the task. Constitution + design ratio
 **Load when:** he's stalled/depleted, needs a philosophy reflected back, or a skill (`prepare-day`/`remind`/`unblock`) needs a card. **Skills read this by literal path — do not move.**
 - 29 atomic framework cards (control-systems model, magnitude-vs-phase, passion-gate, controlled-chaos, rituals-need-live-stakes, constraints-over-goals, manifestation & laws of the universe, …). Reshaped in place by `/rework-fap`.
 
-### 4. [[money-and-opportunities/INDEX|money-and-opportunities/]] — the money engine's pool ⚠️ load-bearing path
-**Load when:** any money/opportunity question. **Read `LEDGER.md` FIRST — every time.** Hard cap: one live bet. **Skills read this by literal path — do not move.**
+### 4. ~~money-and-opportunities~~ — **removed 2026-09-19**
+The money engine was retired in the v2 rebuild. The decision it existed to answer closed on 2026-08-17 (slow burn over fast money, settled on evidence). Archived at `_archive/v1-removed-2026-09-19/memory/money-and-opportunities/` and in git history. Re-open only per the trigger in [[§ Someday]].
 - `LEDGER.md` (enforcement), `DECISION BRIEF.md`, `METHOD 1/2`, `COUNCIL REVIEW.md`, `OPPORTUNITY POOL.md` (raw seeds).
 
 ## Cross-cutting (domain root)

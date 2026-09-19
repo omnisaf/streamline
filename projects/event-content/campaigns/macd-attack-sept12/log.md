@@ -45,7 +45,7 @@ the skill, plus a visual insights page, plus a path to Meta analytics.
 persona, the client list, the standing brief (reach McMaster) and the line it must not cross
 (no idea that changes who he is). Added **Step 0 — RECON**, which is mandatory: never advise from
 memory, always pull fresh own/ecosystem/outsider data plus 4–6 new TikTok searches before any
-opinion. Registered in `§ Two Streams.md` `required-by:`.
+opinion. Registered in `§ Compass.md` `required-by:`.
 
 **Research round 2 — the biggest finding so far.**
 The **filmed transition clip** is the highest-ceiling format in this niche and nobody in Hamilton

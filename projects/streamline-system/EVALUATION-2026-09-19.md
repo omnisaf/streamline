@@ -408,4 +408,4 @@ thing was good enough to start using.
 
 Related: [[system-as-counterweight]] · [[premature-write-off]] ·
 [[optimization-anxiety]] · [[rituals-need-live-stakes]] ·
-[[projects/fall-2026/approach|approach]] · [[§ Open Loops]] · [[Now]]
+[[projects/fall-2026/approach|approach]] · [[§ Next]] · [[Now]]

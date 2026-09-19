@@ -4,7 +4,7 @@ check_links.py — vault reference-integrity checker. Stdlib only.
 
 WHY THIS EXISTS
 ---------------
-Skills declare their inputs by bare filename ("§ Goals & Active Set.md"). Nothing
+Skills declare their inputs by bare filename ("§ Next.md"). Nothing
 enforces that those files exist. On 2026-08-02 four spine files were moved into
 _archive/ as "old build" — silently breaking 12 of 13 skills, including both daily
 rituals, with no error anywhere. This script turns that class of failure loud.
@@ -52,7 +52,7 @@ def clean_entry(entry: str) -> str:
 
     Real examples from the vault:
         'daily/ (all notes since the last processed entry)'
-        '§ Open Loops.md (new open loops)'
+        '§ Next.md (new open loops)'
         'projects/streamlinesaf/refs/ (read-only — grand content plan)'
     The path is always the part before the first ' ('  or ' —'.
     """

@@ -44,9 +44,9 @@ All of this works on a phone, on a train, without wifi. It's the part of your li
 
 - **`/onboard`** — start it. It's the gate on everything personalized: the better dashboard, sharper skills, and a study system that knows how you actually learn. Checkpointed and resumable, so a 10-minute session on a bad day is real progress. Still unstarted since 07-18.
 - **Courses selected and ready** for final year.
-- **The 1–2 year outlook** — interests, goals, the manifestation piece you asked to integrate. This has never been written down anywhere in the vault; [[§ Goals & Active Set]] only holds summer.
+- **The 1–2 year outlook** — interests, goals, the manifestation piece you asked to integrate. This has never been written down anywhere in the vault; [[§ Next]] only holds summer.
 - **Highest-ROI study system** — how the vault supports coursework *and* the other four threads (money, AI tools, elamien research, DJing/events) at ~15 min/day. Think it through here, build it at home.
-- **Automation architecture** — the design half of remote/phone control and agents. Explicitly live-now work per [[§ Open Loops]]; pure thinking, no runner needed. Lands in [[projects/streamline-system/inbox/remote-and-phone-control|remote-and-phone-control]].
+- **Automation architecture** — the design half of remote/phone control and agents. Explicitly live-now work per [[§ Next]]; pure thinking, no runner needed. Lands in [[projects/streamline-system/inbox/remote-and-phone-control|remote-and-phone-control]].
 
 ### 3. Ship one creative thing
 

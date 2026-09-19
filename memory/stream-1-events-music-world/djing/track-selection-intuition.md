@@ -37,4 +37,4 @@ Claude/AI system to: consider tagging systems, CDJ track-finding optimization, l
 ## Why this matters
 The artistry layer of his DJing and the emotional-intelligence source for both content (why he selects the way he does) and any library tool. Pairs tightly with [[crate-philosophy]].
 
-Related: [[crate-philosophy]] · [[decorate-your-time]] · [[projects/dj-automation/inbox/]]
+Related: [[crate-philosophy]] · [[decorate-your-time]] · [[projects/_parked/dj-automation/inbox/]]

@@ -44,7 +44,7 @@ Exit code `0` = clean, `1` = problems. Takes well under a second.
 |---|---|---|
 | 1 | **Skill deps** — every `reads:`/`writes:` path in every `SKILL.md` | a skill pointing at a file that isn't there |
 | 2 | **Wikilinks** — every `[[link]]` in every note | broken links from renames |
-| 3 | **Code paths** — every `".md"` literal in `_system/**/*.py` | `generate.py` hardcodes `§ Open Loops.md` |
+| 3 | **Code paths** — every `".md"` literal in `_system/**/*.py` | `generate.py` hardcodes `§ Next.md` |
 | 4 | **Back-refs** — `required-by:` on load-bearing files, both directions | documentation drifting out of sync with reality |
 | 5 | **Lock drift** — anything in `vault-lock.json` that vanished | **the move/rename/archive accident** |
 

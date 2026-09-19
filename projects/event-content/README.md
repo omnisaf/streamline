@@ -82,4 +82,4 @@ ideas mid-flight — it reads the state and picks. Full contract:
 [[content-feedback-loop]] · [[campus-reach-mechanics]] · [[spoken-hook-formula]] ·
 [[calendar-handoff-hook]] · [[genre-fluid-transition-clip]] · [[brand-voice-and-scene]] ·
 [[creator-recruitment-playbook]] · [[entertain-educate-sell]] · [[Tool-Registry]] ·
-[[_system/content-watchlist]] · [[§ Open Loops]]
+[[_system/content-watchlist]] · [[§ Next]]

@@ -77,7 +77,7 @@ produces a beautiful summary and no quote has destroyed the input.
   → `memory/`
 - **Rewrite freely — tasks, status, next actions, requested edits, project
   logistics.** Nothing is lost by cleaning these up.
-  → `projects/`, `§ Open Loops.md`, `## Log`, `## Changelog`
+  → `projects/`, `§ Next.md`, `## Log`, `## Changelog`
 
 When it is not obvious which one you are holding, **treat it as an idea.**
 Over-quoting costs a few tokens. Over-writing costs the source, permanently.

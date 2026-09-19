@@ -13,7 +13,7 @@ His thesis: **streamline real workflows with cheap DIY automation, using the Ham
 ## Concrete seeds
 - **New warehouse automations for Diald / Dropspot:** DIY face-entry access, misc cost-saving automations.
 - **Automated photo send-out system** (e.g. auto-send event photos for Dave/Ethan) — an idea, not yet real.
-- **Personal cloud storage + Rekordbox personal cloud** (à la Simi's idea) — phone crating "is totally possible." (See the DJ-tooling version in [[projects/dj-automation/inbox/]].)
+- **Personal cloud storage + Rekordbox personal cloud** (à la Simi's idea) — phone crating "is totally possible." (See the DJ-tooling version in [[projects/_parked/dj-automation/inbox/]].)
 
 ## Why this matters
 This is the operational spine of STRMLINE: prove automation value on friends' real businesses first, then productize. It overlaps the money module — the *business* version of these ideas lives in [[OPPORTUNITY POOL]] under the LEDGER's one-live-bet cap. Keep the technical/vision notes here; keep the go/no-go and spend decisions there.

@@ -22,7 +22,7 @@ project ends. One line per capability: what it does, how to run it, and what is 
 Verified capabilities only — "should work" does not go in this file.
 
 Related: [[agentic-harness-explained]] (the four-part model) · [[curated-toolkit-resurfacing]] (same
-problem, for frameworks instead of tools) · [[§ Open Loops]].
+problem, for frameworks instead of tools) · [[§ Next]].
 
 ---
 
@@ -158,7 +158,52 @@ problem, for frameworks instead of tools) · [[§ Open Loops]].
   5. Then `GET /{ig-user-id}/media?fields=insights.metric(reach,saved,shares,total_interactions)`.
   **Needs him logged in — an agent cannot complete the OAuth step.** Roughly 30 minutes of his
   time, once. Until then every score in [[content-feedback-loop]] uses public proxies and says so.
-- **Vault backup / sync.** Still none ([[§ Open Loops]]).
+- **Vault backup / sync.** Still none ([[§ Next]]).
 
 ## Connectors needing authorization (unusable until he authorizes, in an interactive session)
 Slack · Notion · Linear · Asana · Atlassian · ClickUp · Monday · GitHub · Datadog · PagerDuty
+
+---
+
+## System tooling (added 2026-09-19, v2 rebuild)
+
+### Calendar — what does today actually look like
+- **Status:** ✅ verified working 2026-09-19
+- **Run:** `python3 _system/tools/today.py` · `python3 _system/tools/today.py 2026-09-24` · `--week`
+- **Does:** parses `projects/fall-2026/fall-2026-school.ics` (plain events **and** weekly RRULEs),
+  prints the day's blocks, then scans `projects/fall-2026/deadlines.md` for anything due in 10 days.
+- **No dependencies.** Pure stdlib, so it runs anywhere including the future always-on PC.
+- **Used by:** `prepare-day`, so the morning ping knows the real shape of the day.
+- **⚠️ Limit:** reads the `.ics` file, not the live Outlook or Apple calendar. If his timetable
+  changes, the `.ics` must be regenerated. Upstream Outlook sync is still broken → [[§ Next]].
+
+### Session logging — automatic capture queue
+- **Status:** ✅ verified working 2026-09-19
+- **What:** a `SessionEnd` hook in `.claude/settings.json` runs `_system/tools/log-session.sh`,
+  which appends one JSON line to `_system/session-log.jsonl` whenever a session in the vault ends.
+- **Costs zero tokens.** It records *that* a session happened and where the transcript is. Nothing
+  is read or summarised until `/wrap` runs.
+- **Why:** insights used to die in transcripts. Now every session leaves a marker, and `wrap` or
+  `review-day` files the durable parts later, in batch.
+- **Fields:** `ts`, `session_id`, `transcript`, `cwd`, `reason`, `processed`.
+- **⚠️ Fires only for sessions started inside the vault directory.** Work done elsewhere is not queued.
+
+### Backup — git + iCloud bundle
+- **Status:** ✅ local verified 2026-09-19 · ⏳ remote not yet pushed
+- **Local:** the vault is a git repo. `git add -A && git commit` after structural work.
+- **Off-machine:** `git bundle create ~/Library/Mobile\ Documents/com~apple~CloudDocs/streamline-backups/streamline-$(date +%F).bundle --all`
+- **Restore from a bundle:** `git clone <bundle-path> streamline-restored`
+- **⚠️ Remote is the gap.** `gh` is installed but not authenticated. One command from him:
+  `gh auth login`, then `gh repo create streamline --private --source=. --push`.
+
+### Wayfinder — planning when the end state is fuzzy
+- **Status:** ⏳ not installed yet → [[§ Next]] loop 6
+- **What:** Matt Pocock's Claude Code planning skill. Treats what cannot be decided yet as **fog on
+  a shared map** instead of burying it under reasonable defaults. It finds the frontier of what is
+  decidable now, dispatches child sessions for exploration, and synthesises back into one spec.
+- **Best fit here:** **capstone** — a large project where the end state genuinely is not settled.
+  Also migration-shaped or greenfield work.
+- **Why it matters for him:** it is a counterweight tool. It converts "too many possibilities" into
+  "here is what can be decided today," which is exactly design rule 3 in [[§ Compass]].
+- **Install:** from `github.com/mattpocock/skills`, path `skills/engineering/wayfinder`.
+- **Pairs with:** the `project` skill — `project` opens the folder, Wayfinder plans the fog.

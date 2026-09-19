@@ -1,5 +1,5 @@
 > [!done] ROUTED 2026-08-14 by `review-day` (captured 2026-07-21).
-> Verdicts for every item are in **[[§ Open Loops]] → "YouTube tutorials to ingest"**.
+> Verdicts for every item are in **[[§ Next]] → "YouTube tutorials to ingest"**.
 > Short version: most of this was answered by what got built. Two things survive —
 > take notes on the 3-step prompting-framework video, and evaluate the "Top 5 Claude
 > skills" screenshot (low priority).

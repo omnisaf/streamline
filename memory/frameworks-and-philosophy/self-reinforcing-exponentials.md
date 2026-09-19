@@ -2,7 +2,7 @@
 title: Self-reinforcing systems become exponential
 type: framework
 status: seed
-source: § Principles.md (his gathered writing) · underlying explainer in _archive/academia/to life.md was AI-written and kept by him
+source: § Compass.md (his gathered writing) · underlying explainer in _archive/academia/to life.md was AI-written and kept by him
 created: 2026-07-18
 tags: [frameworks, control-systems, compounding, stream-1, stream-2, mental-model]
 ---
@@ -13,7 +13,7 @@ tags: [frameworks, control-systems, compounding, stream-1, stream-2, mental-mode
 
 > "**Self-reinforcing systems become exponential.** Trust, brand, skill accumulation, network — they all follow this. Build for compound."
 >
-> — *[[§ Principles]], "The control-systems model of life"*
+> — *[[§ Compass]], "The control-systems model of life"*
 
 ⚠️ Provenance: same as [[derivative-thinking]] — the source explainer was AI-written
 and saved by him; this line is his own compression of it.

@@ -10,7 +10,7 @@ created: 2026-08-12
 
 ---
 
-- **2026-08-12 — Project created.** System-build work had no home; it was scattered across daily notes and [[§ Open Loops]]. Now tracked here. Three specs captured from the 08-12 dump:
+- **2026-08-12 — Project created.** System-build work had no home; it was scattered across daily notes and [[§ Next]]. Now tracked here. Three specs captured from the 08-12 dump:
   - [[projects/streamline-system/inbox/dashboard-v2-spec|dashboard v2]] — v1 declared a graph toy, respec not iterate. Load-bearing requirement is *zero friction from seeing → acting* (links that open the `.md`, the URL, or a terminal with the skill pre-loaded). Key unlock found while speccing: **the nightly `## Changelog` can serve as the update feed**, so the dashboard never re-parses the vault — that solves his "token-intelligent refresh" constraint.
   - [[projects/streamline-system/inbox/remote-and-phone-control|phone/remote control]] — third time raised (07-21, 07-24, 08-12). Surfaced a forced ordering: **sync+backup → runner → automations.** Automations on a sleeping MacBook do not fire, so the automation plan depends on this, not the other way round.
   - [[projects/streamline-system/inbox/media-backlog-ingestion|media + Lists backlog]] — split into live-capture (compounds) vs backlog (a chore that ends). Design: AI triages, human keeps/kills, batch-capped.

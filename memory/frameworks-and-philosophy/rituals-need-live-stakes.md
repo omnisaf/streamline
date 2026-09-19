@@ -17,7 +17,7 @@ tags: [frameworks, adhd, rituals, operating-rule, meta-lesson]
 
 > "**Live stakes or it dies.** Daily rituals stick only when tied to real-stakes projects. Your `mcrae` logs proved this."
 >
-> — *[[§ Principles]], "ADHD design principles for this system"*
+> — *[[§ Compass]], "ADHD design principles for this system"*
 
 ⚠️ **This card is the one place in the deck where the core claim is an agent's
 inference, not his sentence.** It was read off his `mcrae` logs, put to him, and he

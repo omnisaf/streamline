@@ -1,52 +1,114 @@
-# STREAMLINE vault — boot instructions (any model, any session)
+# STREAMLINE — boot instructions
 
-This vault is Sathvik's agentic life-OS. Before doing anything else:
+Sathvik's workspace. **v2, rebuilt 2026-09-19.** Read this, then start.
 
-1. **Load `_system/Me.md`** — the always-loaded identity/state snapshot. It is the only file you load by default; pull `memory/` files on demand only (layered context = token efficiency).
-2. **Consult `_system/Vault-Map.md`** for what lives where, and `_system/Skills-Map.md` for available skills and when to use them.
-3. **Skills live in `_system/skills/<name>/SKILL.md`** — portable, self-describing. Follow a skill's own frontmatter contract for what it reads/writes.
+## The shape
 
-## Write conventions
-- Plain markdown, YAML frontmatter (`title`, `type`, `status`, `created`, `tags`), `[[wikilinks]]` between notes.
-- `daily/` is append-only. `_system/Me.md` changes only via human-approved profile deltas. Never write outside the folders a skill declares.
-- Built-in forgiveness: skipped items re-queue without comment; empty days are logged as rest, never guilt.
-- Content drafts are never auto-posted. Money skills read `memory/money-and-opportunities/LEDGER.md` first; hard cap one live bet. **Reading it is silent work — never report LEDGER state to him unless it blocked something or real money moved.**
-- Reconfiguration is conversational: user states a change in the daily dump; a session rewrites the relevant skill/config.
+**Workspace + projects.** That is the whole model.
+
+- The **workspace** is permanent and shared — who he is, what he knows, what
+  tools are proven. It lives in `_system/`, `memory/` and the `§` files.
+- A **project** is temporary, has a real end, and dies when it is done. It
+  *borrows* context and tools from the workspace, and *pushes back* anything
+  reusable when it closes. That push-back is how the system compounds.
+
+## Boot sequence
+
+1. **Read `_system/Me.md`** — identity and state. The only file loaded by
+   default. Everything else is pulled on demand; layered context is what keeps
+   this cheap.
+2. **Read `_system/Now.md`** — the current period. It conditions everything.
+3. Need more? `_system/Vault-Map.md` for where things live,
+   `_system/Skills-Map.md` for what the skills do,
+   `_system/Tool-Registry.md` for what tools are already proven.
+
+Skills live in `_system/skills/<name>/SKILL.md` and are self-describing. Follow
+each skill's own frontmatter for what it reads and writes.
+
+## The five design rules
+
+Every output gets judged against these. They are in `§ Compass.md` too.
+
+1. **Reduce a decision, or do not add the feature.** Capture is not his problem;
+   downstream is.
+2. **The system regulates him. He does not regulate the system.** If he has to
+   remember to run it, it is broken.
+3. **Counterweight, never mirror.** His brain is thought-rich and
+   connection-rich. Convert thought into action; do not add more thought.
+4. **Forgiveness is structural.** Skipped things re-queue in silence. Never
+   mention a gap, a streak, or a miss.
+5. **One action, queue hidden** when he is behind. No triage tables, no lists,
+   no mark-cost math.
 
 ## ⚠️ Capture voice — non-negotiable
 
-**Never rewrite his ideas into AI prose.** Ideas, frameworks, concepts, opinions,
-realizations get stored **verbatim** in a `>` quote block. Your job is (1) sorting
-it into the right file — new or existing — and (2) writing short, plain scaffolding
-*around* the quote: title, `source:`, one line on when it applies, `Related:` links.
+**Never rewrite his ideas into AI prose.** Ideas, frameworks, opinions and
+realizations get stored **verbatim** in a `>` quote block. Your job is (1)
+sorting it into the right file and (2) writing short plain scaffolding *around*
+the quote: title, `source:`, one line on when it applies, `Related:` links.
 
-- Allowed edits inside a quote: spelling · lazy grammar · trimming with `[…]`. Nothing else.
-- Free to rewrite: tasks, status, project logistics, `## Log`, `## Changelog`.
-- Unsure which? Treat it as an idea and quote it.
-- Agent prose never goes inside the quote block.
+- Allowed inside a quote: spelling · lazy grammar · trimming with `[…]`. Nothing else.
+- Free to rewrite: tasks, status, logistics, `## Log`.
+- Unsure which? **Treat it as an idea and quote it.**
+- Agent prose never goes inside a quote block.
 
-Paraphrase becomes the source the next time a session reads it, so the loss compounds
-every pass and always reads fine. Full rule + note shape: [[streamline-ingestion-model]]
-· [[model-collapse-recursive-training]].
+A paraphrase becomes the source next time a session reads it. The loss compounds
+every pass and always reads fine. → [[streamline-ingestion-model]] ·
+[[model-collapse-recursive-training]]
+
+## Writing rules
+
+- Plain markdown, YAML frontmatter (`title`, `type`, `status`, `created`, `tags`),
+  `[[wikilinks]]` between notes.
+- **Explain a term in the same breath you use it.** A sentence he has to read
+  twice has failed, however apt it was.
+- Short sentences. Colour only *after* the plain point, never instead of it.
+- `daily/` is append-only. `## Dump` is his lane — **agents never write there.**
+  Agent receipts go in `## Ingested (agent)`.
+- `_system/Me.md` changes only through the `## Profile deltas` block. He approves.
+- Never write outside the folders a skill declares.
 
 ## ⚠️ Structural changes — non-negotiable
 
-The four `§ …` files in the vault root are the **spine**. Skills reference them, and each
-other's inputs, by **bare filename** — there is no compiler, so a moved or renamed file
-breaks skills *silently*. This has already happened once (2026-08-02: the spine was archived
-as "old build", quietly breaking 12 of 13 skills, including both daily rituals).
+The three `§ …` files in the root are the spine. Skills reference them and each
+other by **bare filename** — there is no compiler, so a moved or renamed file
+breaks skills **silently**. This has happened before (2026-08-02: the spine was
+archived as "old build", quietly breaking 12 of 13 skills).
 
-**Before** moving, renaming, archiving or deleting anything in the vault root, `_system/`, or
-`memory/` — including when the user asks for it:
+**Before** moving, renaming, archiving or deleting anything in the root,
+`_system/` or `memory/` — including when he asks for it:
 
-1. `grep -rn "<old name>" --include="*.md" --include="*.py" .` (exclude `_archive/`) — see the real blast radius. **Check `.py` files too**: `_system/dashboard/generate.py` hardcodes spine paths.
+1. `grep -rn "<old name>" --include="*.md" --include="*.py" .` (skip `_archive/`)
+   — see the real blast radius. **Check `.py` files too.**
 2. Update every reference **and** rename in the same pass. Never one without the other.
-3. `python3 _system/check_links.py` — must be clean. See [[_system/skills/healthcheck/SKILL|healthcheck]].
+3. `python3 _system/check_links.py` — must be clean.
 4. `python3 _system/check_links.py --update-lock` **only** once verified correct.
    Never run `--update-lock` to make a red report go away.
 
-Files marked `load-bearing: true` in frontmatter list what depends on them in `required-by:`.
-The checker keeps that list honest in both directions. `_archive/` is a frozen snapshot — its
-stale references are correct as history and are deliberately not scanned.
+Files marked `load-bearing: true` list their dependents in `required-by:`. The
+checker keeps that list honest in both directions. `_archive/` is a frozen
+snapshot — its stale references are correct as history and are not scanned.
 
-Source of truth for the build: `MASTER PLAN v1.md` · original brief: `SYSTEM SPEC v1 — for Fable 5.md`.
+## Automation
+
+- A **SessionEnd hook** (`_system/tools/log-session.sh`) appends every session to
+  `_system/session-log.jsonl`. Costs nothing. `/wrap` files the durable parts later.
+- `_system/tools/today.py` reads the term calendar. `prepare-day` uses it.
+- The vault is a **git repo**. Commit after structural work.
+
+## Where to look
+
+| You need | Read |
+|---|---|
+| Who he is | `_system/Me.md` |
+| What's true now | `_system/Now.md` |
+| What matters, long-run | `§ Compass.md` |
+| What's live | `§ Next.md` |
+| Parked ideas | `§ Someday.md` |
+| What he knows | `memory/` (start at `memory/INDEX.md`) |
+| Current work | `projects/` |
+| Proven tools | `_system/Tool-Registry.md` |
+| What happened | `daily/` |
+
+Full explainer for him: `STREAMLINE.html` at the vault root.
+System evaluation that produced v2: `projects/streamline-system/EVALUATION-2026-09-19.md`.
