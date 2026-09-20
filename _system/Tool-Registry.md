@@ -207,3 +207,24 @@ Slack · Notion · Linear · Asana · Atlassian · ClickUp · Monday · GitHub �
   "here is what can be decided today," which is exactly design rule 3 in [[§ Compass]].
 - **Install:** from `github.com/mattpocock/skills`, path `skills/engineering/wayfinder`.
 - **Pairs with:** the `project` skill — `project` opens the folder, Wayfinder plans the fog.
+
+### Calendar splitting — avoid duplicating Outlook
+- **Status:** ✅ verified working 2026-09-20
+- **Run:** `python3 _system/tools/split-calendar.py`
+- **Why:** McMaster's timetable→Outlook sync started working 2026-09-20, so Outlook now owns
+  classes, tutorials and labs with rooms. Importing the full generated `.ics` on top would
+  **duplicate every class**. This splits it so the two calendars never overlap.
+- **Produces:** `fall-2026-deadlines.ics` (13 events — DUE dates, midterms, demo day, his own
+  targets) and `fall-2026-blocks.ics` (112 — deep blocks, home blocks, Sunday plan, quiz nights).
+  189 class events are dropped because Outlook already has them.
+- **Re-run it** whenever `deadlines.md` changes, then re-import.
+- **⚠️ Import is manual and one-way.** Outlook does not subscribe to a local file. A changed
+  deadline means regenerate, delete the old imported calendar, re-import.
+
+### Writing to Outlook calendar — NOT currently possible
+- **Status:** ❌ checked 2026-09-20, no clean path
+- The official **Microsoft 365 connector** is read-only for calendar: `outlook_calendar_search`
+  and `find_meeting_availability`. There is **no create_event**. Claude cannot add events with it.
+- Community Outlook/Graph MCP servers exist but need an **Azure app registration** on McMaster's
+  tenant, which a student account usually cannot consent to alone.
+- **Working alternative:** the `.ics` route above. Zero auth, works today.
