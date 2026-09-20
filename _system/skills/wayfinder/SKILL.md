@@ -22,7 +22,7 @@ The map is a single issue on this repo's issue tracker, labelled `wayfinder:map`
 
 The map is an **index**, not a store. It lists the decisions made and points at the tickets that hold their detail; a decision lives in exactly one place, its ticket, so the map never restates it, only gists it and links.
 
-**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** **This vault's tracker is defined in `_system/skills/wayfinder/issue-tracker.md` — read it first.** The map lives inside the project folder it belongs to (`projects/<project>/wayfinder/`), not in `.scratch/`. Ignore `/setup-matt-pocock-skills`; it is not installed here.
+**Where the map, its child tickets, blocking, and frontier queries physically live is tracker-specific.** **Read `wayfinder-tracker.md` at the root of the repo you are working in — that file defines this repo's tracker.** If there is none, fall back to `_system/skills/wayfinder/issue-tracker.md`, the STREAMLINE vault default (local markdown, map inside the project folder). Never use `.scratch/`. Ignore `/setup-matt-pocock-skills`; it is not installed here.
 
 ### The map body
 

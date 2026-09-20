@@ -45,3 +45,16 @@ His words: *"the idea is primarily mine so i need to lock in the hardest and do 
 > lighting type project is probably what we'll go with, but my idea is slightly different than what you suggested, need to sit and work with claude on that
 
 So the idea bank's idea 1 is the *neighbourhood*, not the spec. Next session: get his actual version out of his head first, in his words, before any module planning.
+
+
+## 2026-09-20 — decision record moved to GitHub
+Wayfinder installed and wired to a **separate private repo**: `omnisaf/capstone-4oi6a`
+(`~/Documents/academics/capstone-4oi6a`). The map and every decision ticket live as GitHub
+issues so the group can read them without any tooling. Labels created:
+`wayfinder:map` · `research` · `prototype` · `grilling` · `task`.
+
+The vault repo was deliberately **not** used — it holds his whole personal life and
+groupmates would get all of it.
+
+**Next action:** run `/wayfinder` from `~/Documents/academics/capstone-4oi6a` and give it the
+lighting idea in his own words. Get the idea out of his head first; module planning comes after.

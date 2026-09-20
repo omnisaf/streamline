@@ -8,6 +8,16 @@ tags: [project/capstone, academic, stream-2]
 
 # capstone — final-year EE capstone project
 
+> [!IMPORTANT] **The shared decision record lives outside this vault.**
+> `github.com/omnisaf/capstone-4oi6a` — private, on disk at
+> `~/Documents/academics/capstone-4oi6a`. Run `/wayfinder` **from there**, not from here.
+>
+> **Why the split:** groupmates can read every issue in that repo. This vault is private and
+> stays that way. The repo holds capstone decisions; this folder holds his own thinking, the
+> idea bank, and the `log.md` that the morning brief reads.
+> Set up 2026-09-20.
+
+
 ## What this is
 The final-year capstone (EE 4OI6 shape: a group of ~5, a year, a demo at a showcase).
 Right now this folder holds **idea selection only**. Group not locked, topic not locked.

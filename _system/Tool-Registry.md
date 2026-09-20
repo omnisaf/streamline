@@ -228,3 +228,19 @@ Slack · Notion · Linear · Asana · Atlassian · ClickUp · Monday · GitHub �
 - Community Outlook/Graph MCP servers exist but need an **Azure app registration** on McMaster's
   tenant, which a student account usually cannot consent to alone.
 - **Working alternative:** the `.ics` route above. Zero auth, works today.
+
+### Wayfinder — planning when the end state is fuzzy
+- **Status:** ✅ installed and wired 2026-09-20
+- **What:** Matt Pocock's planning skill. Treats what cannot be decided yet as **fog on a shared
+  map** instead of guessing at defaults. One ticket per open decision, worked one at a time.
+- **Where:** `_system/skills/wayfinder/` (symlinked into `.claude/skills/` in both repos).
+- **How it picks a tracker:** it reads `wayfinder-tracker.md` at the root of whatever repo you
+  run it in. No file there → falls back to `_system/skills/wayfinder/issue-tracker.md`, the
+  vault default (local markdown, map inside `projects/<project>/wayfinder/`).
+- **Capstone runs on GitHub:** `github.com/omnisaf/capstone-4oi6a`, local clone at
+  `~/Documents/academics/capstone-4oi6a`. Map and tickets are GitHub issues so groupmates can
+  read the decision record with no tooling. Labels already created.
+- **⚠️ Run it from the right directory.** `gh` infers the repo from `git remote -v`. Running
+  `/wayfinder` inside the vault would target `omnisaf/streamline` — his private life. Capstone
+  work happens in `~/Documents/academics/capstone-4oi6a`.
+- **Pairs with:** the `project` skill — `project` opens the folder, Wayfinder clears the fog.
