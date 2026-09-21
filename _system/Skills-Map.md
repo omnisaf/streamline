@@ -9,7 +9,7 @@ tags: [system, map, skills]
 
 # Skills Map
 
-Ten skills. Source of truth is each skill's own frontmatter in
+Eleven skills (wayfinder and course-sync added after the cut). Source of truth is each skill's own frontmatter in
 `_system/skills/<name>/SKILL.md`.
 
 Cut from 17 on 2026-09-19. Twelve of the old skills had never run once; the work
@@ -40,6 +40,12 @@ they were meant to do happens inside projects instead. The removed ones are in
 |---|---|---|
 | **project** | "start a project for X" / "pick up X again" | Sets up the folder, pulls in the context and tools that already exist, writes the first next action. |
 | **plan-period** | "exams start soon" / "plan the break" | Short interview, then rewrites `Now.md` so every ritual conditions on the new period. |
+
+## School
+
+| Skill | Say this | What you get |
+|---|---|---|
+| **course-sync** | "sync my courses" / "anything new on Avenue?" | New Avenue files saved to the vault, printed into OneNote (one page each, Q + Sol together), and added to the course's NotebookLM notebook. Silent when nothing is new. |
 
 ## Keeping the system honest
 

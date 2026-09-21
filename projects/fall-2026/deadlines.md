@@ -25,8 +25,8 @@ Last pulled from Avenue: **2026-09-17**. Re-pull when an announcement changes a 
 | Mon Sep 21 | 4OI6A | Presentation + meeting schedule posted on Avenue — check your slot | — | info |
 | **Tue Sep 22** | 4TL4 | **Lab 1**, your section L02, 2:30–5:20. Individual. Demo code to TA in the lab. | — | ⚠️ attend |
 | Thu Sep 24 | 4TL4 (optional) | MATLAB Onramp party, 5:30–7:30 pm, ITB A113. Free pizza + certificate. | — | optional |
-| **Sun Sep 27** | **4OI6A** | **Capstone proposal report** on Avenue + confirmation email to Dr. Chen, cc all members | **15%** | ⚠️ |
-| Sep 28 – Oct 8 | 4OI6A | Proposal presentation, in lecture/tutorial time | 5% | ⚠️ |
+| **Sun Sep 27** | **4OI6A** | **Capstone proposal report** on Avenue (Sep 19 notice says "Monday, Sept. 27" — Sep 27 is a Sunday; treat Sunday as the deadline) + confirmation email to Dr. Chen, cc all members | **15%** | ⚠️ |
+| Sep 28 – Oct 8 | 4OI6A | Proposal presentation: 10 min + 5 min Q&A, **every member presents**, use the slide template. Attendance is taken — 3% off per absence | 5% | ⚠️ |
 
 ## October
 | Date | Course | What | Weight | Type |
@@ -35,6 +35,7 @@ Last pulled from Avenue: **2026-09-17**. Re-pull when an announcement changes a 
 | **Sat Oct 3** | 4TL4 | Lab 1 report + MATLAB code | 5% | ⚠️ **−50% per day late** |
 | **Sat Oct 3** | 4SL4 | Lab 1 — overfitting vs underfitting. Seed = last 4 digits of your student ID. | 5% | ⚠️ |
 | **Thu Oct 8** | 4SL4 | **Midterm 1**, in class 11:30 | 15% | ⚠️ |
+| **Sun Oct 11** | 4OI6A | Post at least one peer feedback in Discussions → "Capstone Presentation Feedback" + log it. 11:59 pm | 3% | ⚠️ |
 | Oct 12–16 | all | Thanksgiving + reading week. No 4SS3 classes. | — | break |
 | **Tue Oct 20** | 4SS3 | **Midterm 1** (L01–L15), in class | 15% | ⚠️ |
 | Thu Oct 29 | 4SS3 | Assignment 2 | 6.25% | ⚠️ |

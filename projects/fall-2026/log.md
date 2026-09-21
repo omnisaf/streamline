@@ -21,3 +21,12 @@ Found on the way:
 - 4SS3 has no final exam. 4A03 quizzes have no late penalty until after the final.
 
 **Next action:** grill for the study approach, then set the term period.
+
+## 2026-09-21 — Avenue sync, OneNote, NotebookLM, course-sync skill
+- Avenue: 17 new files (DSP Tutorial 2 + demo schedules, 4SS3 L06 + code, capstone meeting schedule + templates, 4SL4 Topics 3 & 4). Saved straight to the vault through a local receiver — no Save dialog.
+- OneNote FALL 2026: ~45 printouts. ML, DSP (tutorials, all 7 past midterms Q + Sol), 4SS3 (L04–L06, A1, outline, project, textbook ch 2–3), Capstone (outline, schedule, proposal template). Ethics skipped by request.
+- NotebookLM: 5 notebooks, 67 sources. 4SL4 / 4TL4 / 4SS3 chat set to first-principles tutor mode.
+- New: [[_system/skills/course-sync/SKILL|course-sync]] skill + [[projects/fall-2026/notebooklm/study-playbook|study playbook]].
+- New deadline: capstone peer feedback, Sun Oct 11 (3%).
+
+**Next action:** open 4SL4 in NotebookLM and run step 1 of the playbook on Topic 3 before Thursday's lecture.

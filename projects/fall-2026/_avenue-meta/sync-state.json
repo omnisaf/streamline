@@ -1,0 +1,634 @@
+{
+ "topics": {
+  "5705116": {
+   "mod": "2026-08-17T19:10:22.953Z",
+   "file": "4TL4-dsp/materials/Outline/Fall-2026-COMPENG-4TL4-L04-THARMR-Digital-Signal-Processing.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5778815": {
+   "mod": "2026-09-09T13:37:05.577Z",
+   "file": "4TL4-dsp/materials/Lecture Notes/Topic0-Introduction.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5778816": {
+   "mod": "2026-09-09T13:37:03.790Z",
+   "file": "4TL4-dsp/materials/Lecture Notes/Topic1-Discrete-timeSystems.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5792661": {
+   "mod": "2026-09-16T13:36:08.383Z",
+   "file": "4TL4-dsp/materials/Lecture Notes/Topic1-Questions-NoAnswer.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5783892": {
+   "mod": "2026-09-11T13:07:57.787Z",
+   "file": "4TL4-dsp/materials/Tutorials/Tutorial-0.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5783889": {
+   "mod": "2026-09-11T13:08:08.007Z",
+   "file": "4TL4-dsp/materials/Tutorials/Tutorial-1.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5783890": {
+   "mod": "2026-09-11T15:40:42.643Z",
+   "file": "4TL4-dsp/materials/Tutorials/Tutorial-1 Answer.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795858": {
+   "mod": "2026-09-18T16:46:58.293Z",
+   "file": "4TL4-dsp/materials/Tutorials/Tutorial-2.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795871": {
+   "mod": "2026-09-18T16:46:59.793Z",
+   "file": "4TL4-dsp/materials/Tutorials/Tutorial-2 Answer - Copy.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705068": {
+   "mod": "2025-09-09T23:40:57.320Z",
+   "file": "4TL4-dsp/materials/Labs/MatlabHelp.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795859": {
+   "mod": "2026-09-18T16:42:01.530Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1 Demo Schedule/Lab1-Demo-Schedule-L01.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795860": {
+   "mod": "2026-09-18T16:42:03.207Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1 Demo Schedule/Lab1-Demo-Schedule-L02.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795861": {
+   "mod": "2026-09-18T16:42:04.853Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1 Demo Schedule/Lab1-Demo-Schedule-L03.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795862": {
+   "mod": "2026-09-18T16:42:06.523Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1 Demo Schedule/Lab1-Demo-Schedule-L04.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795863": {
+   "mod": "2026-09-18T16:42:10.860Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1 Demo Schedule/Lab1-Demo-Schedule-L05.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795864": {
+   "mod": "2026-09-18T16:42:15.160Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1 Demo Schedule/Lab1-Demo-Schedule-L06.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5750527": {
+   "mod": "2026-09-02T18:07:07.770Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1/Lab1 - Copy.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705084": {
+   "mod": "2026-09-02T18:07:09.507Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1/Lab1-Marking-Scheme_for_students - Copy.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705085": {
+   "mod": "2026-09-02T18:07:12.780Z",
+   "file": "4TL4-dsp/materials/Labs/Lab1/defineit.zip",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705053": {
+   "mod": "2025-08-28T16:12:37.340Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2024_M.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705054": {
+   "mod": "2025-08-28T16:12:39.037Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2024_M_sol.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705055": {
+   "mod": "2025-08-28T16:12:40.800Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2022_M.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705056": {
+   "mod": "2025-08-28T16:12:42.443Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2022_M_sol.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705057": {
+   "mod": "2025-08-28T16:12:44.267Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2021_M.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705058": {
+   "mod": "2025-08-28T16:12:46.220Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2021_M_sol.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705059": {
+   "mod": "2025-08-28T16:12:49.690Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2020_M.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705060": {
+   "mod": "2025-08-28T16:12:51.797Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2020_M_sol.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705061": {
+   "mod": "2025-08-28T16:12:53.940Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2019_M.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705062": {
+   "mod": "2025-08-28T16:12:56.057Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2019_M_sol.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705063": {
+   "mod": "2025-08-28T16:12:59.003Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2017_M.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705064": {
+   "mod": "2025-08-28T16:13:00.343Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2017_M_sol.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705065": {
+   "mod": "2025-08-28T16:13:02.347Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2003_M.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705066": {
+   "mod": "2025-08-28T16:13:04.060Z",
+   "file": "4TL4-dsp/materials/Past Midterms/2003_M_sol.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5743884": {
+   "mod": "2026-09-01T14:22:32.340Z",
+   "file": "4SS3-smart-systems/materials/Course Outline and Schedule/Course Outline 2026 ME 4SS3 WU 2026-08-11.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5788731": {
+   "mod": "2026-09-14T14:19:50.537Z",
+   "file": "4SS3-smart-systems/materials/Course Outline and Schedule/ME 4SS3 - Schedule - R03 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5743893": {
+   "mod": "2026-09-01T14:28:12.380Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L01 - R01 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5743894": {
+   "mod": "2026-09-08T17:51:22.280Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L02 - R01 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5788733": {
+   "mod": "2026-09-14T16:21:10.953Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L03 - R01 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5791231": {
+   "mod": "2026-09-15T15:15:24.713Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L04 - R01 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5793993": {
+   "mod": "2026-09-16T23:33:54.517Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L05 - R02 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5794000": {
+   "mod": "2026-09-17T13:23:58.133Z",
+   "file": "4SS3-smart-systems/materials/Lectures/latest",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5796820": {
+   "mod": "2026-09-19T23:38:54.047Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L06 - R02 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5796823": {
+   "mod": "2026-09-19T23:46:37.033Z",
+   "file": "4SS3-smart-systems/materials/Code/L06_Lagrangian_Modelling.ipynb",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5796824": {
+   "mod": "2026-09-19T23:46:35.720Z",
+   "file": "4SS3-smart-systems/materials/Code/L06_Lagrangian_Modelling.mlx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5791242": {
+   "mod": "2026-09-15T15:19:19.853Z",
+   "file": "4SS3-smart-systems/materials/Assignments/ME 4SS3  Assignment 1  R02 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5751769": {
+   "mod": "2026-09-02T20:12:27.640Z",
+   "file": "4SS3-smart-systems/materials/Project/MECH_4SS3_Project_Overview (1).pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5797766": {
+   "mod": "2026-09-21T14:13:37.683Z",
+   "file": "4SS3-smart-systems/materials/Project/edit?usp=sharing",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5744112": {
+   "mod": "2026-09-01T15:15:03.827Z",
+   "file": "4SS3-smart-systems/materials/Resources/c02ModelingInTheFrequencyDomain.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5744113": {
+   "mod": "2026-09-01T15:15:03.013Z",
+   "file": "4SS3-smart-systems/materials/Resources/c02Solutions.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5744114": {
+   "mod": "2026-09-01T15:15:00.643Z",
+   "file": "4SS3-smart-systems/materials/Resources/c03ModelingInTheTimeDomain.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5744115": {
+   "mod": "2026-09-01T15:14:58.960Z",
+   "file": "4SS3-smart-systems/materials/Resources/c03Solutions.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5744116": {
+   "mod": "2026-09-01T15:14:57.077Z",
+   "file": "4SS3-smart-systems/materials/Resources/The Matrix Cookbook - 2012.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5773683": {
+   "mod": "2026-09-08T15:06:11.163Z",
+   "file": "4SS3-smart-systems/materials/Course surveys and feedbacks/quickLink.d2l?ou=783093&type=survey&rCode=Mac-4576677",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699776": {
+   "mod": "2026-08-13T14:04:15.787Z",
+   "file": "4A03-ethics/materials/Course Outline/E4A3 Course Outline_2026.07.13_forfall.docx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699777": {
+   "mod": "2025-01-06T23:55:54.933Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L01.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699779": {
+   "mod": "2026-01-12T21:55:07.637Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L02.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699782": {
+   "mod": "2026-01-02T13:54:15.833Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L03.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699784": {
+   "mod": "2025-01-27T23:57:21.873Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L04.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699786": {
+   "mod": "2026-06-09T00:56:50.073Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L05.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699787": {
+   "mod": "2025-10-20T20:33:30.503Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L06.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699790": {
+   "mod": "2026-03-03T00:53:41.210Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L07.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699791": {
+   "mod": "2026-08-13T14:05:05.750Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L08.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699800": {
+   "mod": "2026-03-16T20:51:31.897Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L09 - Copy.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699794": {
+   "mod": "2025-11-17T20:18:48.943Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L10.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699796": {
+   "mod": "2025-03-24T22:58:11.157Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L11.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699798": {
+   "mod": "2025-03-31T22:57:30.163Z",
+   "file": "4A03-ethics/materials/Lecture Slides/E4A3 L12.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699778": {
+   "mod": "2025-12-09T14:30:33.953Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L01.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699780": {
+   "mod": "2026-01-12T21:55:31.557Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L02.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699781": {
+   "mod": "2026-01-02T13:54:03.330Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L03.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699783": {
+   "mod": "2025-01-27T23:57:06.743Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L04.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699785": {
+   "mod": "2026-06-09T00:57:37.040Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L05.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699788": {
+   "mod": "2025-10-20T20:33:48.493Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L06.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699789": {
+   "mod": "2026-03-03T00:54:06.830Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L07.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699792": {
+   "mod": "2026-06-29T16:57:53.327Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L08.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699793": {
+   "mod": "2026-03-16T20:51:54.480Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L09.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699795": {
+   "mod": "2025-03-17T22:56:47.280Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L10.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699797": {
+   "mod": "2025-03-24T22:58:18.573Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L11.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5699799": {
+   "mod": "2025-03-31T22:57:57.533Z",
+   "file": "4A03-ethics/materials/Lecture Slide PDFs/E4A3 L12.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5722673": {
+   "mod": "2026-08-25T15:02:15.423Z",
+   "file": "4OI6A-design/materials/Course Outline/ElecEng_4OI6_outline_2026-27.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5779639": {
+   "mod": "2026-09-09T16:01:03.353Z",
+   "file": "4OI6A-design/materials/Course Outline/L00_Course_Outline_2026-27_Term1.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5796480": {
+   "mod": "2026-09-18T23:26:29.763Z",
+   "file": "4OI6A-design/materials/Course Outline/EE4OI6_Meeting_Schedule_2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5779544": {
+   "mod": "2026-09-09T15:40:57.370Z",
+   "file": "4OI6A-design/materials/Library Session/ELECENG4OI6_Consolidated_20260909.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5796505": {
+   "mod": "2026-09-19T01:53:34.917Z",
+   "file": "4OI6A-design/materials/Report Templates/EE4OI6 Proposal Report Template_2026-27.docx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5795258": {
+   "mod": "2026-09-19T01:52:57.693Z",
+   "file": "4OI6A-design/materials/Report Templates/ELECENG4OI6A-C02_Presentation Template_2026.pptx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5779556": {
+   "mod": "2026-09-09T15:47:32.917Z",
+   "file": "4OI6A-design/materials/Report Templates/EE4OI6 Final Report Template_2026-27.docx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5722182": {
+   "mod": "2019-08-31T11:59:00.673Z",
+   "file": "4OI6A-design/materials/Projects 2018/Projects Summary 2018.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5722183": {
+   "mod": "2019-08-31T14:27:12.817Z",
+   "file": "4OI6A-design/materials/Projects 2019/project summary 2019.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5722185": {
+   "mod": "2020-09-05T11:30:38.857Z",
+   "file": "4OI6A-design/materials/Projects 2020/Projects 2020.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5722193": {
+   "mod": "2022-08-30T20:51:15.120Z",
+   "file": "4OI6A-design/materials/Projects 2021/Group Data Summary 2021.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5722196": {
+   "mod": "2023-09-01T21:37:10.243Z",
+   "file": "4OI6A-design/materials/Projects 2022/ece_projects2022.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5722200": {
+   "mod": "2024-07-26T17:12:26.730Z",
+   "file": "4OI6A-design/materials/Projects 2023/EE4OI6 C01 Projects 23-24.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5792428": {
+   "mod": "2026-09-16T01:36:49.517Z",
+   "file": "4OI6A-design/materials/Project 2024/Capstone 2025-Student List for Judges.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5770252": {
+   "mod": "2026-09-07T21:22:01.543Z",
+   "file": "4SL4-ml/materials/Echo360/quickLink.d2l?ou=807802&type=lti&rcode=Mac-4573400&srcou=807802",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5770219": {
+   "mod": "2026-09-07T21:03:51.633Z",
+   "file": "4SL4-ml/materials/Course Outline/CompEng_4SL4_outline_2026-27.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5770002": {
+   "mod": "2026-09-07T20:37:55.177Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 0 Introduction.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5782715": {
+   "mod": "2026-09-10T16:57:42.417Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 1a Supervised Learning General Framework.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5784204": {
+   "mod": "2026-09-11T14:47:24.417Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 1b Supervised Learning General Framework.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5785830": {
+   "mod": "2026-09-12T01:27:59.763Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 2a Linear Regression.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5785831": {
+   "mod": "2026-09-12T01:28:02.180Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 2b Linear Regression.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5785832": {
+   "mod": "2026-09-12T01:27:56.827Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 2c LInear Regression.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5796851": {
+   "mod": "2026-09-20T02:01:19.713Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 3 Statistical Decision Theory.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5796881": {
+   "mod": "2026-09-20T03:00:18.137Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 4 Nearest Neighbours.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5785836": {
+   "mod": "2026-09-12T01:49:22.187Z",
+   "file": "4SL4-ml/materials/Lab Assignments/Lab 1.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5785848": {
+   "mod": "2026-09-12T02:01:17.340Z",
+   "file": "4SL4-ml/materials/Practice Problems/Linear Regression/PQLinRegr.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5785849": {
+   "mod": "2026-09-12T02:01:13.540Z",
+   "file": "4SL4-ml/materials/Practice Problems/Linear Regression/Solutions PQLinRegr.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  }
+ }
+}

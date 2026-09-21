@@ -138,6 +138,18 @@ problem, for frameworks instead of tools) · [[§ Next]].
   - `/overview` returns 404 on every course.
 - **Output lives in:** `projects/fall-2026/` — `<course>/materials/`, `_avenue-meta/`, `_extracted/` (text via `pypdf` in a scratch venv; `.docx`/`.pptx` via unzip + XML strip).
 
+### Avenue → OneNote + NotebookLM — incremental course sync
+- **Status:** ✅ verified working 2026-09-21 (17 new files pulled; ~45 OneNote printouts; 5 NotebookLM notebooks, 67 sources)
+- **Skill:** [[_system/skills/course-sync/SKILL|course-sync]] holds the full procedure.
+- **No Save dialog any more:** `_system/tools/avenue_receiver.py` (localhost:8765) takes file bytes
+  POSTed from the Avenue tab. `avenue_pull.js` diffs against `_avenue-meta/sync-state.json` by topic id + last-modified.
+- **OneNote web:** resubmit the WOPI form with `target=_self` so the editor is top-level and scriptable,
+  intercept `HTMLInputElement.prototype.click` so the file picker never opens, then `file_upload`.
+  Menu items need a JS `.click()`. Never Cmd+Z (global undo).
+- **NotebookLM** (now branded "Gemini Notebook", notebook.google.com): same picker intercept; one
+  `file_upload` call takes many files (keep under 10 MB). Custom chat prompt up to 10,000 chars.
+- **Blocked:** Mac OneNote app (computer-use access declined); Graph token via SharePoint (not allowed).
+
 ## Known gaps — things asked for that do NOT exist yet
 
 - **Instagram / Meta ads tooling.** His `inbox/macd prompt.md` names a *"specialized claude ads tool"*
