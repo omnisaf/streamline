@@ -72,4 +72,7 @@ group can read the full scope — the Sep 24 draft proposal only covers mic → 
 - **Not merged into `fall-2026/4OI6A-design`.** The capstone runs to April; `fall-2026` closes Dec 23.
   The course folder keeps the rules; this folder keeps the project. Both already link to each other.
 
+All 4 research tickets answered and closed the same day (existing products, DMX path, DJ-gear data,
+citation bank). Rig fixture is almost certainly a Betopper LPC1818 — mode photo added to the rig ticket.
+
 **Next action:** in `~/Documents/academics/capstone-4oi6a`, run `/wayfinder` on "What must work by April (baseline), and what is stretch?" (issue #8).
