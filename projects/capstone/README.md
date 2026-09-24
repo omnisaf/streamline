@@ -42,8 +42,8 @@ schedule — comes later and will link back here.
   Full rules: [[projects/fall-2026/4OI6A-design/README|4OI6A-design]].
 
 ## Next action
-Record which idea the group picked. Then draft the 5 modules and who owns each — that is 30% of
-the proposal rubric. Report template: `projects/fall-2026/4OI6A-design/materials/Report Templates/`.
+Map charted 2026-09-24: `github.com/omnisaf/capstone-4oi6a/issues/1`. Next: `/wayfinder` on the
+baseline ticket (issue #8), run from `~/Documents/academics/capstone-4oi6a`. See [[projects/capstone/log|log]].
 
 ## Where things live
 | Thing | Lives in |

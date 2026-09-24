@@ -58,3 +58,18 @@ groupmates would get all of it.
 
 **Next action:** run `/wayfinder` from `~/Documents/academics/capstone-4oi6a` and give it the
 lighting idea in his own words. Get the idea out of his head first; module planning comes after.
+
+## 2026-09-24 — map charted on GitHub
+Ran `/wayfinder` on [[projects/capstone/Proposing Idea|Proposing Idea]]. The map is live at
+`github.com/omnisaf/capstone-4oi6a/issues/1` (pinned). His idea is pinned verbatim as issue #2 so the
+group can read the full scope — the Sep 24 draft proposal only covers mic → FFT → LED strip.
+
+- **Destination:** a spec the group agrees on — baseline vs stretch, five modules + owners + data
+  between them, who it helps, a dated plan to Apr 7. The proposal is written *from* it.
+- **10 tickets.** 4 research tickets sent to agents. Critical path: baseline → modules → group
+  sign-off (Fri lab 2:30) → Gantt (Mo) → write.
+- Sketch moved from vault root to `refs/idea-sketch-2026-09-23.pdf`.
+- **Not merged into `fall-2026/4OI6A-design`.** The capstone runs to April; `fall-2026` closes Dec 23.
+  The course folder keeps the rules; this folder keeps the project. Both already link to each other.
+
+**Next action:** in `~/Documents/academics/capstone-4oi6a`, run `/wayfinder` on "What must work by April (baseline), and what is stretch?" (issue #8).
