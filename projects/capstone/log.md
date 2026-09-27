@@ -76,3 +76,12 @@ All 4 research tickets answered and closed the same day (existing products, DMX 
 citation bank). Rig fixture is almost certainly a Betopper LPC1818 — mode photo added to the rig ticket.
 
 **Next action:** in `~/Documents/academics/capstone-4oi6a`, run `/wayfinder` on "What must work by April (baseline), and what is stretch?" (issue #8).
+
+## 2026-09-26 — baseline ticket closed
+Worked "What must work by April (baseline), and what is stretch?" (issue #8) with Sathvik. Closed.
+
+- **Baseline:** mic-only beat show inside a plug-in platform, plus DJ controls over MIDI as one layer on top. His word for it: **superposition**. Dec 10 = simple UI + DMX at Resonnce + baseline + first MIDI layer test. Expo = live mini rig + Resonnce video.
+- **Stretch** is a set, not a list. The open nuances went to the map's fog.
+- Draft five-module proposal posted on issue #10 (modules 3–5: rhythm/tempo, superposition engine, ML). Not decided yet.
+
+**Next action:** read the module draft on github.com/omnisaf/capstone-4oi6a/issues/10, then send it to the group for the Sep 27 report.
