@@ -13,7 +13,7 @@ One list, sorted by date. `prepare-day` reads this to pick the next move.
 **⚠️ = hard.** Late is expensive or impossible. **~ = soft.** There is slack built in.
 Times are Hamilton time. "Midnight" means 11:59 pm.
 
-Last pulled from Avenue: **2026-09-17**. Re-pull when an announcement changes a date.
+Last pulled from Avenue: **2026-09-28**. Re-pull when an announcement changes a date.
 
 ## September
 | Date | Course | What | Weight | Type |
@@ -23,28 +23,34 @@ Last pulled from Avenue: **2026-09-17**. Re-pull when an announcement changes a 
 | Sun Sep 20 | 4A03 | Quiz 1 | 4% | ~ no late penalty |
 | any time | 4OI6A | Safety quiz (posted Sep 17). Retake until perfect. | 0% | ⚠️ gates the lab |
 | Mon Sep 21 | 4OI6A | Presentation + meeting schedule posted on Avenue — check your slot | — | info |
-| **Tue Sep 22** | 4TL4 | **Lab 1**, your section L02, 2:30–5:20. Individual. Demo code to TA in the lab. | — | ⚠️ attend |
+| **Tue Sep 22** | 4TL4 | **Lab 1**, your section L02, 2:30–5:20. Individual. Demo code to TA in the lab. **Missed — ask the TA/prof for a late demo.** | — | ⚠️ open |
 | Thu Sep 24 | 4TL4 (optional) | MATLAB Onramp party, 5:30–7:30 pm, ITB A113. Free pizza + certificate. | — | optional |
 | **Sun Sep 27** | **4OI6A** | **Capstone proposal report** on Avenue (Sep 19 notice says "Monday, Sept. 27" — Sep 27 is a Sunday; treat Sunday as the deadline) + confirmation email to Dr. Chen, cc all members | **15%** | ⚠️ |
-| Sep 28 – Oct 8 | 4OI6A | Proposal presentation: 10 min + 5 min Q&A, **every member presents**, use the slide template. Attendance is taken — 3% off per absence | 5% | ⚠️ |
+| Mon Sep 28 | 4OI6A | Group 2 presented, 9:45. ✓ | 5% | done |
+| Sep 28 – Oct 8 | 4OI6A | **Attend every presentation day**: Mon Sep 28, Thu Oct 1, Mon Oct 5, Wed Oct 7, Thu Oct 8, ~9:30–11:15 (MDCL 1110, then PGCLL M16 / HSC 1A6). −3% per absence. No class Wed Sep 30. | — | ⚠️ attend |
 
 ## October
 | Date | Course | What | Weight | Type |
 |---|---|---|---|---|
 | Thu Oct 1 | 4SS3 | Assignment 1 (L01–L10). Individual. Handwritten photo PDF is fine + `.m` code. | 6.25% | ⚠️ |
 | **Sat Oct 3** | 4TL4 | Lab 1 report + MATLAB code | 5% | ⚠️ **−50% per day late** |
-| **Sat Oct 3** | 4SL4 | Lab 1 — overfitting vs underfitting. Seed = last 4 digits of your student ID. | 5% | ⚠️ |
-| **Thu Oct 8** | 4SL4 | **Midterm 1**, in class 11:30 | 15% | ⚠️ |
+| **Sat Oct 3** | 4SL4 | Assignment 1 (Avenue dropbox name) — overfitting vs underfitting. Seed = last 4 digits of your student ID. 11:59 pm | 5% | ⚠️ |
+| Tue Oct 6 | 4TL4 | **Lab 2**, L02, 2:30. **In pairs** — find a partner first. Hardware lab, attend from 2:30. MATLAB code on Avenue by the end of the session. | — | ⚠️ attend |
+| **Thu Oct 8** | 4SL4 | **Midterm 1**, in class 11:30. Up to Topic 3 (decision theory). Closed book, formula sheet given, standard calculator only. | 15% | ⚠️ |
 | **Sun Oct 11** | 4OI6A | Post at least one peer feedback in Discussions → "Capstone Presentation Feedback" + log it. 11:59 pm | 3% | ⚠️ |
 | Oct 12–16 | all | Thanksgiving + reading week. No 4SS3 classes. | — | break |
+| **Wed Oct 14** | music (summer) | **Deferred exam, 1:00 pm** | — | ⚠️ |
+| **Mon Oct 19** | 4OI6A | **1st group meeting with Dr. Chen**, Group 2, 9:55–10:20, MDCL 1110. −3% if missed. | — | ⚠️ attend |
 | **Tue Oct 20** | 4SS3 | **Midterm 1** (L01–L15), in class | 15% | ⚠️ |
+| **Sat Oct 24** | 4TL4 | Lab 2 report, one per pair (demo 30 + report 10) | 5% | ⚠️ **−50% per day late** |
+| **Sat Oct 24** | 4SL4 | Assignment 2 — k-NN + cross-validation. 11:59 pm | 5% | ⚠️ |
 | Thu Oct 29 | 4SS3 | Assignment 2 | 6.25% | ⚠️ |
 | mid-Oct → early Nov | 4TL4 | **Midterm** — date not posted yet. No make-up, but weight moves to the final. | 30% | ⚠️ |
 
 ## November
 | Date | Course | What | Weight | Type |
 |---|---|---|---|---|
-| Nov / Dec | 4OI6A | Group meetings with Dr. Chen, about every 2 weeks. **−3% per missed meeting.** | 5% | ⚠️ attend |
+| **Mon Nov 9** | 4OI6A | 2nd group meeting with Dr. Chen, Group 2, 9:55–10:20, MDCL 1110. | 5% | ⚠️ attend |
 | **Thu Nov 12** | 4SL4 | **Midterm 2**, in class | 15% | ⚠️ |
 | Thu Nov 19 | 4SS3 | Assignments 3 **and** 4 (both on one day) | 12.5% | ⚠️ |
 | **Tue Nov 24** | 4SS3 | **Midterm 2** (L17–L29). The schedule also says Nov 26 in one column — confirm in class. | 15% | ⚠️ |

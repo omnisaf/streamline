@@ -1,6 +1,12 @@
 {
  "COMPENG_4TL4_tharmr_2269": [
   {
+   "id": 1088119,
+   "title": "Lab 2",
+   "date": "2026-09-25T16:24:00.000Z",
+   "text": "Lab 2 is released."
+  },
+  {
    "id": 1086147,
    "title": "Lab 1 Demo Schedule",
    "date": "2026-09-18T20:11:00.000Z",
@@ -61,6 +67,12 @@
  ],
  "ELECENG_4OI6A_chench_2269": [
   {
+   "id": 1086985,
+   "title": "ELECENG 4OI6A – Define Technical Modules with AI Assistance",
+   "date": "2026-09-22T16:40:00.000Z",
+   "text": "Dear ELECENG 4OI6 Students:\r\nIf you’re having trouble defining the technical modules for your project, here is a suggestion: use AI (e.g., Google Gemini) for help. Type the following questions and replace the $$$ with three/four/five, depending on your group members, and the #### in the problem to resolve, the existing solution, and the project description with yours.\r\nI need to extract $$$ technical modules for an electrical and computer engineering project. Each technical module should be framed around a core engineering challenge requiring a dedicated literature review, standard evaluation, and architectural design, not just tasks to complete. Here is the problem we want to solve: ####. The existing solution has ####. Our proposed project would consist of ####.\r\nBest regards,\r\nChih-Hung (James) Chen, Ph.D., P.Eng."
+  },
+  {
    "id": 1086261,
    "title": "ELECENG 4OI6 - Class Presentation and Feedback",
    "date": "2026-09-19T17:32:00.000Z",
@@ -116,6 +128,24 @@
   }
  ],
  "COMPENG_4SL4_chenjun_2269": [
+  {
+   "id": 1088322,
+   "title": "Lab 2",
+   "date": "2026-09-26T21:57:00.000Z",
+   "text": "Lab 2 has been posted.\r\nDue date: Saturday, October 24, 2026."
+  },
+  {
+   "id": 1088304,
+   "title": "Midterm 1",
+   "date": "2026-09-26T16:29:00.000Z",
+   "text": "Please note that Midterm 1 will take place in class on Thursday, October 8, 2026.\r\nCoverage: All material up to and including Topic 3 (Statistical Decision Theory).\r\nExam Rules: This is a closed-book examination. A formula sheet will be provided with the exam paper. Only approved McMaster Standard Calculators are allowed; no other electronic devices or personal notes are permitted.\r\n"
+  },
+  {
+   "id": 1087157,
+   "title": "Practice Questions for Linear Regression – Additional Solutions",
+   "date": "2026-09-23T03:12:00.000Z",
+   "text": "Solutions to Questions 2, 3, and 5 are now available for your reference."
+  },
   {
    "id": 1083929,
    "title": "Lab 1",

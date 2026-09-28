@@ -27,9 +27,9 @@ Replaces `§ Goals & Active Set.md` and `§ Open Loops.md` (2026-09-19).
 *Max 3. Re-picked every Sunday, 7 pm, in 15 minutes. The term setpoint lives in
 [[_system/Now|Now]].*
 
-1. **Capstone proposal** — his target **Thu Sep 24**, official Sep 27. Group 2, he owns the idea. → [[projects/capstone/log|capstone]]
-2. **Survive crunch window 1** (Sep 20 → Oct 8) — safety quizzes, Lab 1, 4SS3 A1, two lab reports Oct 3, 4SL4 Midterm 1 Oct 8. → [[projects/fall-2026/deadlines|deadlines]]
-3. *(open — pick Sunday)*
+1. **Crunch window 1** (Sep 29 → Oct 8) — 4TL4 Lab 1 late demo, 4SS3 A1 Oct 1, 4TL4 Lab 1 report + 4SL4 A1 Oct 3, 4TL4 Lab 2 Oct 6, 4SL4 Midterm 1 Oct 8. Day by day: [[october-reset-2026]]
+2. **Capstone: build plan** — attend presentation days (Oct 1, 5, 7, 8), then plan the build in reading week, ready for the Oct 19 meeting. → [[projects/capstone/log|capstone]]
+3. **Reset day, Sun Oct 4** — apartment, budget setup, errands.
 
 **Today's done-line:** the 8:00–9:20 deep block happened, and today's calendar
 blocks happened. Nothing else is owed. Hitting it is permission to stop.
@@ -61,10 +61,10 @@ One physical afternoon standing between him and ~6 hours a week of study time.
 Not a willpower problem.
 **Trigger:** none. Any low-energy afternoon. Smallest version: clear the surface, put a lamp on it.
 
-### 4. 4TL4 lab partner
+### 4. 4TL4 lab partner — needed by Tue Oct 6
 Lab 1 (Sep 22) is individual. **Labs 2–5 are in pairs**, 5% each, and he is not
 in an Avenue LabGroup yet. Lab weight cannot move to the final.
-**Trigger:** the Sep 22 lab — ask someone there, then join the group on Avenue.
+**Trigger:** Lab 2 is **Tue Oct 6** (L02). Message someone before then, then join the group on Avenue.
 
 ### 5. Rest-of-life structure — the other half of the term
 His words, deliberately deferred:

@@ -46,6 +46,39 @@
  {
   "ou": 783056,
   "folder": "4TL4-dsp",
+  "path": "Lecture Notes",
+  "title": "Topic1-Questions&Answers",
+  "id": 5802479,
+  "type": "File",
+  "fn": "Topic1-Questions&Answers.pdf",
+  "mod": "2026-09-24T15:09:33.343Z",
+  "hidden": false
+ },
+ {
+  "ou": 783056,
+  "folder": "4TL4-dsp",
+  "path": "Lecture Notes",
+  "title": "Topic2-Time-DomainAnalysis",
+  "id": 5799304,
+  "type": "File",
+  "fn": "Topic2-Time-DomainAnalysis.pdf",
+  "mod": "2026-09-22T13:28:08.373Z",
+  "hidden": false
+ },
+ {
+  "ou": 783056,
+  "folder": "4TL4-dsp",
+  "path": "Lecture Notes",
+  "title": "Topic2-Questions-NoAnswer",
+  "id": 5802499,
+  "type": "File",
+  "fn": "Topic2-Questions-NoAnswer.pdf",
+  "mod": "2026-09-24T15:17:45.837Z",
+  "hidden": false
+ },
+ {
+  "ou": 783056,
+  "folder": "4TL4-dsp",
   "path": "Tutorials",
   "title": "Tutorial-0",
   "id": 5783892,
@@ -96,6 +129,28 @@
   "type": "File",
   "fn": "Tutorial-2 Answer - Copy.pdf",
   "mod": "2026-09-18T16:46:59.793Z",
+  "hidden": false
+ },
+ {
+  "ou": 783056,
+  "folder": "4TL4-dsp",
+  "path": "Tutorials",
+  "title": "Tutorial-3",
+  "id": 5803789,
+  "type": "File",
+  "fn": "Tutorial-3.pdf",
+  "mod": "2026-09-25T15:55:53.713Z",
+  "hidden": false
+ },
+ {
+  "ou": 783056,
+  "folder": "4TL4-dsp",
+  "path": "Tutorials",
+  "title": "Tutorial-3 Answers",
+  "id": 5803790,
+  "type": "File",
+  "fn": "Tutorial-3 Answers.pdf",
+  "mod": "2026-09-25T15:55:52.197Z",
   "hidden": false
  },
  {
@@ -206,6 +261,39 @@
   "type": "File",
   "fn": "defineit.zip",
   "mod": "2026-09-02T18:07:12.780Z",
+  "hidden": false
+ },
+ {
+  "ou": 783056,
+  "folder": "4TL4-dsp",
+  "path": "Labs / Lab2",
+  "title": "Lab2",
+  "id": 5799756,
+  "type": "File",
+  "fn": "Lab2 - Copy.pdf",
+  "mod": "2026-09-22T14:46:27.433Z",
+  "hidden": false
+ },
+ {
+  "ou": 783056,
+  "folder": "4TL4-dsp",
+  "path": "Labs / Lab2",
+  "title": "required_files",
+  "id": 5705087,
+  "type": "File",
+  "fn": "required_files.zip",
+  "mod": "2026-09-22T14:46:31.187Z",
+  "hidden": false
+ },
+ {
+  "ou": 783056,
+  "folder": "4TL4-dsp",
+  "path": "Labs / Lab2",
+  "title": "Lab2-Marking-Scheme",
+  "id": 5705088,
+  "type": "File",
+  "fn": "Lab2-Marking-Scheme.txt",
+  "mod": "2026-09-22T14:46:33.220Z",
   "hidden": false
  },
  {
@@ -464,6 +552,50 @@
  {
   "ou": 783093,
   "folder": "4SS3-smart-systems",
+  "path": "Lectures",
+  "title": "ME 4SS3 - L07 - R01 - 2026",
+  "id": 5800021,
+  "type": "File",
+  "fn": "ME 4SS3 - L07 - R01 - 2026.pdf",
+  "mod": "2026-09-22T16:59:39.930Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
+  "path": "Lectures",
+  "title": "ME 4SS3 - L08 - R02 - 2026",
+  "id": 5801763,
+  "type": "File",
+  "fn": "ME 4SS3 - L08 - R02 - 2026.pdf",
+  "mod": "2026-09-23T21:52:36.647Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
+  "path": "Lectures",
+  "title": "ME 4SS3 - L08 - R02 - 2026.mp4",
+  "id": 5801829,
+  "type": "ContentService",
+  "fn": "latest",
+  "mod": "2026-09-23T22:40:30.313Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
+  "path": "Lectures",
+  "title": "ME 4SS3 - L09 - R02 - 2026",
+  "id": 5804895,
+  "type": "File",
+  "fn": "ME 4SS3 - L09 - R02 - 2026 - Copy.pdf",
+  "mod": "2026-09-27T22:46:03.073Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
   "path": "Code",
   "title": "L06_Lagrangian_Modelling",
   "id": 5796823,
@@ -481,6 +613,50 @@
   "type": "File",
   "fn": "L06_Lagrangian_Modelling.mlx",
   "mod": "2026-09-19T23:46:35.720Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
+  "path": "Code",
+  "title": "L08_state_space_example_MATLAB",
+  "id": 5801844,
+  "type": "File",
+  "fn": "L08_state_space_example.m",
+  "mod": "2026-09-23T22:42:30.167Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
+  "path": "Code",
+  "title": "L08_State_space_example_python",
+  "id": 5801845,
+  "type": "File",
+  "fn": "L08_State_space_example.ipynb",
+  "mod": "2026-09-23T22:42:44.457Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
+  "path": "Code",
+  "title": "L09_Pendulum_simulation_python",
+  "id": 5804898,
+  "type": "File",
+  "fn": "L09_Pendulum_Simulation.ipynb",
+  "mod": "2026-09-27T22:53:31.130Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
+  "path": "Code",
+  "title": "L09_Pendulum_simulation_MATLAB",
+  "id": 5804899,
+  "type": "File",
+  "fn": "L09_Pendulum_Simulation.mlx",
+  "mod": "2026-09-27T22:53:29.083Z",
   "hidden": false
  },
  {
@@ -569,6 +745,17 @@
   "type": "File",
   "fn": "The Matrix Cookbook - 2012.pdf",
   "mod": "2026-09-01T15:14:57.077Z",
+  "hidden": false
+ },
+ {
+  "ou": 783093,
+  "folder": "4SS3-smart-systems",
+  "path": "Resources",
+  "title": "Nonlinear System Paper",
+  "id": 5805406,
+  "type": "File",
+  "fn": "Nonlinear System Paper - Copy.pdf",
+  "mod": "2026-09-28T14:43:19.153Z",
   "hidden": false
  },
  {
@@ -909,7 +1096,7 @@
   "id": 5796505,
   "type": "File",
   "fn": "EE4OI6 Proposal Report Template_2026-27.docx",
-  "mod": "2026-09-19T01:53:34.917Z",
+  "mod": "2026-09-22T16:56:08.913Z",
   "hidden": false
  },
  {
@@ -1082,10 +1269,10 @@
   "folder": "4SL4-ml",
   "path": "Lecture Notes",
   "title": "Topic 2b Linear Regression",
-  "id": 5785831,
+  "id": 5799306,
   "type": "File",
   "fn": "Topic 2b Linear Regression.pdf",
-  "mod": "2026-09-12T01:28:02.180Z",
+  "mod": "2026-09-22T13:29:31.420Z",
   "hidden": false
  },
  {
@@ -1124,12 +1311,111 @@
  {
   "ou": 807802,
   "folder": "4SL4-ml",
+  "path": "Lecture Notes",
+  "title": "Topic 5 Cross-validation",
+  "id": 5804318,
+  "type": "File",
+  "fn": "Topic 5 Cross-validation.pdf",
+  "mod": "2026-09-26T13:59:04.840Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
   "path": "Lab Assignments",
   "title": "Lab 1",
   "id": 5785836,
   "type": "File",
   "fn": "Lab 1.pdf",
   "mod": "2026-09-12T01:49:22.187Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Lab Assignments",
+  "title": "Lab 2",
+  "id": 5804916,
+  "type": "File",
+  "fn": "Lab 2.pdf",
+  "mod": "2026-09-27T23:13:40.047Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Probabilities",
+  "title": "Tutorial on Probabilities 2024",
+  "id": 5804963,
+  "type": "File",
+  "fn": "Tutorial on Probabilities 2024.pdf",
+  "mod": "2026-09-28T00:30:12.457Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Probabilities",
+  "title": "Homework 1",
+  "id": 5804964,
+  "type": "File",
+  "fn": "Homework 1.pdf",
+  "mod": "2026-09-28T00:30:14.250Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Probabilities",
+  "title": "Homework 2",
+  "id": 5804965,
+  "type": "File",
+  "fn": "Homework 2.pdf",
+  "mod": "2026-09-28T00:30:16.450Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Probabilities",
+  "title": "P1",
+  "id": 5804966,
+  "type": "File",
+  "fn": "P1.pdf",
+  "mod": "2026-09-28T00:30:18.967Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Probabilities",
+  "title": "P2",
+  "id": 5804967,
+  "type": "File",
+  "fn": "P2.pdf",
+  "mod": "2026-09-28T00:30:21.243Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Probabilities",
+  "title": "Solutions Homework 1",
+  "id": 5804968,
+  "type": "File",
+  "fn": "Solutions Homework 1.pdf",
+  "mod": "2026-09-28T00:30:24.170Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Probabilities",
+  "title": "Solutions Homework 2",
+  "id": 5804969,
+  "type": "File",
+  "fn": "Solutions Homework 2.pdf",
+  "mod": "2026-09-28T00:30:07.407Z",
   "hidden": false
  },
  {
@@ -1152,6 +1438,83 @@
   "type": "File",
   "fn": "Solutions PQLinRegr.pdf",
   "mod": "2026-09-12T02:01:13.540Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Linear Regression",
+  "title": "partial_solution_tutorial_1_4sl4",
+  "id": 5800700,
+  "type": "File",
+  "fn": "partial_solution_tutorial_1_4sl4.pdf",
+  "mod": "2026-09-23T03:12:15.920Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Decision Theory",
+  "title": "PQ DecisionTheory",
+  "id": 5804974,
+  "type": "File",
+  "fn": "PQ DecisionTheory.pdf",
+  "mod": "2026-09-28T00:34:34.323Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Decision Theory",
+  "title": "Solutions PQ DecisionTheory",
+  "id": 5804973,
+  "type": "File",
+  "fn": "Solutions PQ DecisionTheory.pdf",
+  "mod": "2026-09-28T00:34:36.363Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Decision Theory",
+  "title": "Q1Solution",
+  "id": 5804975,
+  "type": "File",
+  "fn": "Q1Solution.pdf",
+  "mod": "2026-09-28T00:34:38.313Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Decision Theory",
+  "title": "Q4SolutionContinued",
+  "id": 5804976,
+  "type": "File",
+  "fn": "Q4SolutionContinued.pdf",
+  "mod": "2026-09-28T00:34:41.037Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Decision Theory",
+  "title": "Q7b Solution",
+  "id": 5804977,
+  "type": "File",
+  "fn": "Q7b Solution.pdf",
+  "mod": "2026-09-28T00:34:43.547Z",
+  "hidden": false
+ },
+ {
+  "ou": 807802,
+  "folder": "4SL4-ml",
+  "path": "Practice Problems / Decision Theory",
+  "title": "Q9Solution",
+  "id": 5804978,
+  "type": "File",
+  "fn": "Q9Solution.pdf",
+  "mod": "2026-09-28T00:34:23.963Z",
   "hidden": false
  }
 ]

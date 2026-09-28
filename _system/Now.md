@@ -10,12 +10,12 @@ tags: [system, temporal, always-loaded]
 
 *Always-read by every daily ritual. Kept tiny on purpose. Rewritten only by `/plan-period`. This is a regulation setpoint, not a contract.*
 
-**Current period:** Fall term, final year · `final-year-term` mode · 2026-09-08 → 2026-12-23 · plan: [[fall-term-2026]]
-**Mode note:** full course load. Only what survives ~15 min/day of system upkeep. School runs off the calendar and [[projects/fall-2026/deadlines|deadlines]], not memory.
-**Priorities (max 3):** 1) **Capstone led properly** — he owns the idea; proposal by **Thu Sep 24** (official Sep 27) · 2) Land the three Stream-2 courses (DSP · ML · Smart Systems); 4A03 gets the minimum · 3) Keep the scene alive without it eating mornings
-**Daily commitments:** 8:00–9:20 deep block, one course, chosen the night before · done-line = deep block + today's calendar blocks, then stop guilt-free · Mon night 4A03 quiz + one crib-sheet line · **Sunday 7 pm, 15-min weekly plan**
-**Constraints:** mornings are the only reliable deep window, and they die if the night runs past ~1 am · the late night comes from having no finish line, not hyperfocus — give him one · passive study does not count (iPad annotation + paper + past papers only) · home 6:30–8:30 block blocked until the desk is set up · one live bet cap, one live bet cap retired 2026-09-19
-**Delivery:** one phone ping a day with the single next action. Not a file he has to open. (Automation not built yet — see [[§ Next]].)
+**Current period:** October reset · `term-reset` mode · 2026-09-29 → 2026-11-01 · plan: [[october-reset-2026]] (inside [[fall-term-2026]])
+**Mode note:** events step back; school, capstone and home step forward. Catch up *through* the deliverables — the lab or assignment is the lesson.
+**Priorities (max 3):** 1) Catch up via deliverables, then midterms (4SL4 Oct 8 · 4SS3 Oct 20) · 2) Capstone: attend presentation days, build plan ready for group meeting **Mon Oct 19 9:55** · 3) Order at home — reset day **Sun Oct 4**, then small upkeep
+**Daily commitments:** 8:00–9:20 deep block (the runway table picks it) · done-line = deep block + calendar blocks, then stop · invitations only: 5 min meditation, workout ~3×/wk, 10 min Ableton, 1 talking video/wk · **Sunday 7 pm, 15-min weekly plan + budget look**
+**Constraints:** mornings die past ~1 am · new events only Fri/Sat nights, never before a deadline night · 4TL4 labs come first in any tie (no make-up, no transfer) · passive study does not count
+**Delivery:** one phone ping a day with the single next action. (Automation not built yet — see [[§ Next]].)
 **Behind-week rule:** one action, queue hidden. No lists, no triage, no mark-cost math.
-**Next period:** exam period ~Dec 11 → Dec 23, then winter term (capstone term 2, final report Apr 7). Re-run `/plan-period` when the exam schedule drops.
-**Last updated:** 2026-09-17
+**Next period:** plain [[fall-term-2026]] rhythm from Nov 2, then exams ~Dec 11 → Dec 23. Re-run `/plan-period` when the exam schedule drops.
+**Last updated:** 2026-09-28
