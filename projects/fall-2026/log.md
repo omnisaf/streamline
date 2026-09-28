@@ -30,3 +30,12 @@ Found on the way:
 - New deadline: capstone peer feedback, Sun Oct 11 (3%).
 
 **Next action:** open 4SL4 in NotebookLM and run step 1 of the playbook on Topic 3 before Thursday's lecture.
+
+## 2026-09-28 — Avenue sync + October period plan
+- Avenue: 34 new/changed files. 4TL4 Topic 1 Q&A, Topic 2 + questions, Tutorial 3, Lab 2. 4SS3 L07–L09 + code. 4SL4 Topic 2b, Topic 5, Lab 2, probability + decision-theory practice with solutions. Capstone proposal template (changed).
+- NotebookLM: 28 sources added (4TL4 +7, 4SS3 +3, Capstone +1, 4SL4 +17).
+- OneNote: 18 pages. Grouped on purpose: Tutorial 3 (Q + Answer), Probability practice (P1 + P2), PQ DecisionTheory + 4 extra solutions on one page. Skipped: 4SL4 Topic 2b (page already existed), capstone template (proposal is in).
+- Found: 4TL4 Lab 1 dropbox has no submission and the demo was missed. 4SL4 "Lab 1" is the Avenue dropbox "Assignment 1", due Oct 3. 4TL4 Lab 2 is Oct 6 (pairs), report Oct 24. 4SL4 A2 due Oct 24. Capstone meeting 1 = Mon Oct 19 9:55. 4SS3 has no dropbox yet for A1.
+- Deadlines updated. Period plan: [[october-reset-2026]].
+
+**Next action:** email the 4TL4 TA/prof for a late Lab 1 demo, then 4SS3 A1.

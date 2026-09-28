@@ -493,7 +493,7 @@
    "notebooklm": "done"
   },
   "5796505": {
-   "mod": "2026-09-19T01:53:34.917Z",
+   "mod": "2026-09-22T16:56:08.913Z",
    "file": "4OI6A-design/materials/Report Templates/EE4OI6 Proposal Report Template_2026-27.docx",
    "onenote": "done",
    "notebooklm": "done"
@@ -627,6 +627,204 @@
   "5785849": {
    "mod": "2026-09-12T02:01:13.540Z",
    "file": "4SL4-ml/materials/Practice Problems/Linear Regression/Solutions PQLinRegr.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5802479": {
+   "mod": "2026-09-24T15:09:33.343Z",
+   "file": "4TL4-dsp/materials/Lecture Notes/Topic1-Questions&Answers.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5799304": {
+   "mod": "2026-09-22T13:28:08.373Z",
+   "file": "4TL4-dsp/materials/Lecture Notes/Topic2-Time-DomainAnalysis.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5802499": {
+   "mod": "2026-09-24T15:17:45.837Z",
+   "file": "4TL4-dsp/materials/Lecture Notes/Topic2-Questions-NoAnswer.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5803789": {
+   "mod": "2026-09-25T15:55:53.713Z",
+   "file": "4TL4-dsp/materials/Tutorials/Tutorial-3.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5803790": {
+   "mod": "2026-09-25T15:55:52.197Z",
+   "file": "4TL4-dsp/materials/Tutorials/Tutorial-3 Answers.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5799756": {
+   "mod": "2026-09-22T14:46:27.433Z",
+   "file": "4TL4-dsp/materials/Labs/Lab2/Lab2 - Copy.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705087": {
+   "mod": "2026-09-22T14:46:31.187Z",
+   "file": "4TL4-dsp/materials/Labs/Lab2/required_files.zip",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5705088": {
+   "mod": "2026-09-22T14:46:33.220Z",
+   "file": "4TL4-dsp/materials/Labs/Lab2/Lab2-Marking-Scheme.txt",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5800021": {
+   "mod": "2026-09-22T16:59:39.930Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L07 - R01 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5801763": {
+   "mod": "2026-09-23T21:52:36.647Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L08 - R02 - 2026.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804895": {
+   "mod": "2026-09-27T22:46:03.073Z",
+   "file": "4SS3-smart-systems/materials/Lectures/ME 4SS3 - L09 - R02 - 2026 - Copy.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5801844": {
+   "mod": "2026-09-23T22:42:30.167Z",
+   "file": "4SS3-smart-systems/materials/Code/L08_state_space_example.m",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5801845": {
+   "mod": "2026-09-23T22:42:44.457Z",
+   "file": "4SS3-smart-systems/materials/Code/L08_State_space_example.ipynb",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804898": {
+   "mod": "2026-09-27T22:53:31.130Z",
+   "file": "4SS3-smart-systems/materials/Code/L09_Pendulum_Simulation.ipynb",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804899": {
+   "mod": "2026-09-27T22:53:29.083Z",
+   "file": "4SS3-smart-systems/materials/Code/L09_Pendulum_Simulation.mlx",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5805406": {
+   "mod": "2026-09-28T14:43:19.153Z",
+   "file": "4SS3-smart-systems/materials/Resources/Nonlinear System Paper - Copy.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5799306": {
+   "mod": "2026-09-22T13:29:31.420Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 2b Linear Regression.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804318": {
+   "mod": "2026-09-26T13:59:04.840Z",
+   "file": "4SL4-ml/materials/Lecture Notes/Topic 5 Cross-validation.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804916": {
+   "mod": "2026-09-27T23:13:40.047Z",
+   "file": "4SL4-ml/materials/Lab Assignments/Lab 2.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804963": {
+   "mod": "2026-09-28T00:30:12.457Z",
+   "file": "4SL4-ml/materials/Practice Problems/Probabilities/Tutorial on Probabilities 2024.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804964": {
+   "mod": "2026-09-28T00:30:14.250Z",
+   "file": "4SL4-ml/materials/Practice Problems/Probabilities/Homework 1.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804965": {
+   "mod": "2026-09-28T00:30:16.450Z",
+   "file": "4SL4-ml/materials/Practice Problems/Probabilities/Homework 2.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804966": {
+   "mod": "2026-09-28T00:30:18.967Z",
+   "file": "4SL4-ml/materials/Practice Problems/Probabilities/P1.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804967": {
+   "mod": "2026-09-28T00:30:21.243Z",
+   "file": "4SL4-ml/materials/Practice Problems/Probabilities/P2.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804968": {
+   "mod": "2026-09-28T00:30:24.170Z",
+   "file": "4SL4-ml/materials/Practice Problems/Probabilities/Solutions Homework 1.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804969": {
+   "mod": "2026-09-28T00:30:07.407Z",
+   "file": "4SL4-ml/materials/Practice Problems/Probabilities/Solutions Homework 2.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5800700": {
+   "mod": "2026-09-23T03:12:15.920Z",
+   "file": "4SL4-ml/materials/Practice Problems/Linear Regression/partial_solution_tutorial_1_4sl4.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804974": {
+   "mod": "2026-09-28T00:34:34.323Z",
+   "file": "4SL4-ml/materials/Practice Problems/Decision Theory/PQ DecisionTheory.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804973": {
+   "mod": "2026-09-28T00:34:36.363Z",
+   "file": "4SL4-ml/materials/Practice Problems/Decision Theory/Solutions PQ DecisionTheory.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804975": {
+   "mod": "2026-09-28T00:34:38.313Z",
+   "file": "4SL4-ml/materials/Practice Problems/Decision Theory/Q1Solution.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804976": {
+   "mod": "2026-09-28T00:34:41.037Z",
+   "file": "4SL4-ml/materials/Practice Problems/Decision Theory/Q4SolutionContinued.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804977": {
+   "mod": "2026-09-28T00:34:43.547Z",
+   "file": "4SL4-ml/materials/Practice Problems/Decision Theory/Q7b Solution.pdf",
+   "onenote": "done",
+   "notebooklm": "done"
+  },
+  "5804978": {
+   "mod": "2026-09-28T00:34:23.963Z",
+   "file": "4SL4-ml/materials/Practice Problems/Decision Theory/Q9Solution.pdf",
    "onenote": "done",
    "notebooklm": "done"
   }
