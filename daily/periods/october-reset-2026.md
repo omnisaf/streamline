@@ -20,4 +20,4 @@ source: chat, 2026-09-28
 
 Applies when: planning the Sep 29 → end of Oct stretch, or when event invites pull at him before November.
 
-Related: [[fall-term-2026]] · [[event-content]] · `_system/Now.md`
+Related: [[fall-term-2026]] · [[projects/event-content/README|event-content]] · `_system/Now.md`
