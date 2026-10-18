@@ -54,4 +54,4 @@ Atomic framework cards — his own mental models, in his own language. Surface o
 ## Creative philosophy
 - [[decorate-your-time]] — music decorates time; genres as living reactions to their era.
 
-*29 cards. New cards may be proposed via `/review-day` profile deltas or `/monthly-health-check`, and the deck is reshaped in place by [[_system/skills/rework-fap/SKILL|/rework-fap]] — see [[README]] evolution rule.*
+*29 cards. New cards may be proposed via `/review-day` profile deltas or `/monthly-health-check`, and the deck is reshaped in place by [[_system/skills/rework-fap/SKILL|/rework-fap]] — see [[memory/README]] evolution rule.*

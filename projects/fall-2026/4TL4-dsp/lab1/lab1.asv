@@ -1,0 +1,120 @@
+%% COMP ENG 4TL4 - Lab 1: Introduction to Digital Signals using MATLAB
+
+clear; close all; clc;
+set(0, 'DefaultFigureWindowStyle', 'normal');   % every figure in its own window
+PLAY = true;          
+SAVE_FIGS = true;    % set true to export every figure as PNG
+
+%% Q1(a) Point sampling of a sinusoid
+Fs = 100;                       % sampling frequency (Hz)
+Ts = 1/Fs;                      % sampling period (s)
+t  = 0:Ts:0.5;                  % sample instants, 0 to 0.5 s (51 samples)
+n  = 0:length(t)-1;             % sample number
+tc = 0:1e-4:0.5;                % dense time axis to draw the "analog" signal
+
+A   = [5 5 5 5 5 5];
+f   = [10 25 40 60 40 60];
+phi = [0 0 0 0 pi/2 pi/2];
+lbl = 'ABCDEF';
+
+figure('Name','Q1 sampled sinusoids','Position',[50 50 1100 800]);
+for k = 1:6
+    x  = A(k)*cos(2*pi*f(k)*t  + phi(k));   % x[n] = x(nTs)
+    xc = A(k)*cos(2*pi*f(k)*tc + phi(k));   % continuous-time reference
+    subplot(3,2,k);
+    plot(tc, xc, 'Color', [0.7 0.7 0.7]); hold on;
+    stem(t, x, 'filled', 'MarkerSize', 3);
+    hold off; grid on;
+    xlabel('Time t = nT_s (s)'); ylabel('Amplitude');
+    title(sprintf('Case %s: A=%d, f=%d Hz, \\phi=%.3g rad', lbl(k), A(k), f(k), phi(k)));
+    legend('x(t) continuous','x[n] sampled','Location','southoutside','Orientation','horizontal');
+    ylim([-6 6]);
+end
+
+% Same data against sample number n 
+figure('Name','Q1 vs sample number','Position',[80 80 1100 800]);
+for k = 1:6
+    x = A(k)*cos(2*pi*f(k)*t + phi(k));
+    subplot(3,2,k);
+    stem(n, x, 'filled', 'MarkerSize', 3); grid on;
+    xlabel('Sample number n'); ylabel('x[n]');
+    title(sprintf('Case %s: f=%d Hz, \\phi=%.3g rad', lbl(k), f(k), phi(k)));
+    ylim([-6 6]);
+end
+
+% Digital frequency and period in samples (for part b)
+for k = 1:6
+    fprintf('Case %s: f/Fs = %.2f cycles/sample, analog period = %.4f s\n', ...
+        lbl(k), f(k)/Fs, 1/f(k));
+end
+
+%% Q2(a) Unit impulse and unit step
+n = 1:30;
+delta16 = double(n == 16);      % delta[n-16]
+u12     = double(n >= 12);      % u[n-12]
+
+figure('Name','Q2a','Position',[50 50 900 600]);
+subplot(2,1,1); stem(n, delta16, 'filled'); grid on;
+xlabel('Sample number n'); ylabel('Amplitude'); title('Unit impulse \delta[n-16]');
+ylim([-0.2 1.2]);
+subplot(2,1,2); stem(n, u12, 'filled'); grid on;
+xlabel('Sample number n'); ylabel('Amplitude'); title('Unit step u[n-12]');
+ylim([-0.2 1.2]);
+
+%% Q2(b) x1[n] = u[n-14] - u[n-15]
+x1 = double(n >= 14) - double(n >= 15);
+k1 = n(x1 == 1);
+figure('Name','Q2b','Position',[100 100 800 450]);
+stem(n, x1, 'filled'); grid on; ylim([-0.2 1.2]);
+xlabel('Sample number n'); ylabel('Amplitude');
+title(sprintf('x_1[n] = u[n-14] - u[n-15] = \\delta[n-%d]', k1));
+
+%% Q2(c) x2[n] = u[n-9] - u[n-16]
+x2 = double(n >= 9) - double(n >= 16);
+width = sum(x2);
+figure('Name','Q2c','Position',[150 150 800 450]);
+stem(n, x2, 'filled'); grid on; ylim([-0.2 1.2]);
+xlabel('Sample number n'); ylabel('Amplitude');
+title(sprintf('x_2[n] = u[n-9] - u[n-16]  (pulse width = %d samples)', width));
+% As a sum of impulses: x2[n] = sum_{k=9}^{15} delta[n-k]
+x2_check = zeros(size(n));
+for k = 9:15
+    x2_check = x2_check + double(n == k);
+end
+fprintf('Pulse width = %d, sum-of-impulses matches: %d\n', width, isequal(x2, x2_check));
+
+%% Q3(a) Complex exponential in the complex plane
+n = 1:40;
+Ac = 1; w = pi/10;
+xc3 = Ac*exp(1j*w*n);
+
+figure('Name','Q3a','Position',[200 100 600 600]);
+plot(real(xc3), imag(xc3), 'o-'); grid on; axis equal;
+xlabel('Real part \Re\{x[n]\}'); ylabel('Imaginary part \Im\{x[n]\}');
+title('x[n] = e^{j\pin/10} in the complex plane, n = 1..40');
+
+%% Q3(b) Real and imaginary parts
+figure('Name','Q3b','Position',[250 150 900 600]);
+subplot(2,1,1); stem(n, real(xc3), 'filled'); grid on;
+xlabel('Sample number n'); ylabel('\Re\{x[n]\}'); title('Real part: cos(\pin/10)');
+subplot(2,1,2); stem(n, imag(xc3), 'filled'); grid on;
+xlabel('Sample number n'); ylabel('\Im\{x[n]\}'); title('Imaginary part: sin(\pin/10)');
+
+%% Q3(c) Magnitude and phase
+ph  = angle(xc3);           
+
+figure('Name','Q3c','Position',[50 50 900 800]);
+subplot(3,1,1); stem(n, abs(xc3), 'filled'); grid on; ylim([0 1.2]);
+xlabel('Sample number n'); ylabel('|x[n]|'); title('Magnitude');
+subplot(3,1,2); stem(n, ph, 'filled'); grid on;
+xlabel('Sample number n'); ylabel('\angle x[n] (rad)'); title('Phase (angle())');
+
+
+%% Save figures (optional)
+if SAVE_FIGS
+    figs = findall(0, 'Type', 'figure');
+    for i = 1:numel(figs)
+        exportgraphics(figs(i), sprintf('fig_%s.png', ...
+            regexprep(figs(i).Name, '\W+', '_')), 'Resolution', 110);
+    end
+end

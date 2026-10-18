@@ -8,7 +8,7 @@ tags: [project/drift-or-die-oct30, stream-1, world-building]
 
 # Stage 2 concept — draft
 
-Claude's draft, 2026-10-13. Nothing here is decided. His brief is in [[README]].
+Claude's draft, 2026-10-13. Nothing here is decided. His brief is in [[projects/event-content/campaigns/drift-or-die-oct30/README]].
 
 ## The idea in one line
 
@@ -95,4 +95,4 @@ For [[event-content/README|event-content]]. Stage 2 is pitched as the secret sta
 2. How long and how wide is the hallway for the portal?
 3. Set times after 11 PM.
 
-Related: [[README]] · [[log]] · [[idea-oct30-prototype-day]]
+Related: [[projects/event-content/campaigns/drift-or-die-oct30/README]] · [[projects/event-content/campaigns/drift-or-die-oct30/log]] · [[idea-oct30-prototype-day]]

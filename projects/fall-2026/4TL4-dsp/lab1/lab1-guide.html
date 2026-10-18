@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4TL4 Lab 1 Guide</title>
+<style>
+:root{
+  --bg:#f7f6f2; --card:#ffffff; --ink:#1d1d1b; --muted:#6b6a65; --line:#e3e1da;
+  --accent:#2f6fdf; --accent-soft:#e7effd; --good:#1f8a4c; --good-soft:#e3f4ea;
+  --warn:#b25e00; --warn-soft:#fdf0df; --code:#f1f0ea; --plot1:#2f6fdf; --plot2:#d9480f; --plot3:#9a9892;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#16171a; --card:#1f2024; --ink:#ecebe6; --muted:#9d9c96; --line:#33343a;
+    --accent:#7aa7ff; --accent-soft:#1f2b44; --good:#5cc98a; --good-soft:#18301f;
+    --warn:#f0a44b; --warn-soft:#352716; --code:#26272c; --plot1:#7aa7ff; --plot2:#ff8a5c; --plot3:#5e5f66;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#16171a; --card:#1f2024; --ink:#ecebe6; --muted:#9d9c96; --line:#33343a;
+  --accent:#7aa7ff; --accent-soft:#1f2b44; --good:#5cc98a; --good-soft:#18301f;
+  --warn:#f0a44b; --warn-soft:#352716; --code:#26272c; --plot1:#7aa7ff; --plot2:#ff8a5c; --plot3:#5e5f66;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px 120px}
+h1{font-size:1.7rem;margin:0 0 4px;letter-spacing:-.01em}
+h2{font-size:1.25rem;margin:0}
+h3{font-size:1.02rem;margin:22px 0 6px}
+p{margin:8px 0}
+.sub{color:var(--muted);margin:0 0 18px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86rem}
+:not(pre)>code{background:var(--code);padding:1px 5px;border-radius:4px}
+pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;margin:8px 0;position:relative;line-height:1.45}
+.copy{position:absolute;top:6px;right:6px;font:12px sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:3px 8px;cursor:pointer}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.prog{flex:1;min-width:140px;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.prog>div{height:100%;background:var(--good);width:0;transition:width .3s}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.9rem}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.timer{font-variant-numeric:tabular-nums;font-weight:600}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:14px 0;overflow:hidden}
+.step>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.step>summary::-webkit-details-marker{display:none}
+.step[open]>summary{border-bottom:1px solid var(--line)}
+.num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.step.done .num{background:var(--good);color:#fff}
+.mins{margin-left:auto;color:var(--muted);font-size:.85rem;white-space:nowrap}
+.body{padding:4px 16px 16px}
+.check{display:flex;gap:10px;align-items:flex-start;margin:8px 0;cursor:pointer}
+.check input{margin-top:5px;width:17px;height:17px;flex:none;accent-color:var(--good)}
+.note{border-left:3px solid var(--accent);background:var(--accent-soft);padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
+.warn{border-left:3px solid var(--warn);background:var(--warn-soft);padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
+.say{border-left:3px solid var(--good);background:var(--good-soft);padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
+.say b:first-child{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--good)}
+.term{border-bottom:1px dotted var(--accent);cursor:help}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+th{color:var(--muted);font-weight:600}
+.tw{overflow-x:auto}
+.lab{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin:12px 0}
+.lab canvas{width:100%;height:220px;display:block}
+.ctl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:.9rem;margin-top:8px}
+.ctl input[type=range]{flex:1;min-width:160px}
+.readout{font-variant-numeric:tabular-nums;font-size:.9rem;color:var(--muted);margin-top:6px}
+.card{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--card)}
+.card summary{cursor:pointer;padding:10px 12px;font-weight:600}
+.card div{padding:0 12px 10px}
+.gl dt{font-weight:700;margin-top:10px}
+.gl dd{margin:2px 0 0 0;color:var(--ink)}
+.pill{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:10px;background:var(--warn-soft);color:var(--warn);font-weight:600;margin-left:6px}
+.pill.demo{background:var(--accent-soft);color:var(--accent)}
+#tip{position:fixed;z-index:20;max-width:300px;background:var(--ink);color:var(--bg);padding:8px 10px;border-radius:8px;font-size:.85rem;display:none;pointer-events:none}
+.lbl table,.lbl tbody{display:block}
+.lbl tr{display:grid;grid-template-columns:2.2em 1fr;border-bottom:1px solid var(--line);padding:6px 0}
+.lbl tr:first-child{display:none}
+.lbl td{border:0;padding:2px 6px;font-size:.88rem}
+.lbl td:nth-child(3){grid-column:2}
+.lbl td:nth-child(2) code{display:block;white-space:pre-wrap;word-break:break-word;background:var(--code);padding:4px 8px;border-radius:6px}
+.lbl .ln{color:var(--muted);font-variant-numeric:tabular-nums;padding-top:6px}
+.lbl tr.sec{background:var(--accent-soft);border-radius:6px}
+.lbl tr.sec td{font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>4TL4 Lab 1 — step by step</h1>
+<p class="sub">Digital signals in MATLAB. Demo is 30 of 40 marks. Target: done and rehearsed in 90 minutes. Dotted words <span class="term" data-t="Hover or tap a dotted word to see what it means.">explain themselves</span>.</p>
+
+<div class="bar">
+  <span class="timer" id="clock">90:00</span>
+  <button class="btn primary" id="tbtn">Start 90-min timer</button>
+  <div class="prog"><div id="pbar"></div></div>
+  <span id="ptxt" class="readout" style="margin:0">0 / 0</span>
+</div>
+
+<!-- STEP 0 -->
+<details class="step" open data-step>
+<summary><span class="num">0</span><h2>Set up (the code is already written)</h2><span class="mins">5 min</span></summary>
+<div class="body">
+<p>The folder already has everything:</p>
+<pre><code>projects/fall-2026/4TL4-dsp/lab1/
+  lab1.m          ← the whole lab, split into sections
+  quant3.m        ← the 3-bit quantizer function (Q4)
+  defineit.wav    ← the speech file (unzipped for you)</code></pre>
+<label class="check"><input type="checkbox"><span>Open MATLAB. In the Current Folder bar, go to <code>…/4TL4-dsp/lab1</code>.</span></label>
+<label class="check"><input type="checkbox"><span>Open <code>lab1.m</code>. Press <b>Run</b> (F5) once. All figures should pop up with no red errors.</span></label>
+<label class="check"><input type="checkbox"><span>Close the figures. From now on, click in one section and press <b>Cmd+Enter</b> ("Run Section") to run only that section.</span></label>
+<div class="warn"><b>Not tested in MATLAB yet.</b> MATLAB would not start from the terminal (it wanted a sign-in). I checked every number in Python. If you get a red error, the fix is usually one line — read the line number it gives.</div>
+<div class="note">A <span class="term" data-t="A block of code that starts with %%. MATLAB draws a line between sections. Cmd+Enter runs just the section your cursor is in.">section</span> is a code block that starts with <code>%%</code>. In the demo, run one section per question. The TA sees one clean figure at a time.</div>
+<p>Also: pass the <b>ECE Lab Safety Quiz</b> (80%) first, or the TA will not let you demo.</p>
+</div>
+</details>
+
+<!-- STEP 1 -->
+<details class="step" data-step>
+<summary><span class="num">1</span><h2>Q1 — Sampling a sinusoid</h2><span class="mins">20 min · 6 marks</span></summary>
+<div class="body">
+<h3>The idea in one line</h3>
+<p>You take a smooth cosine and only look at it every 0.01 s. That is <span class="term" data-t="Taking the value of x(t) at t = nTs only. x[n] = x(nTs). Ts = 1/Fs is the time between samples.">point sampling</span>. Some frequencies survive. Some pretend to be other frequencies.</p>
+
+<h3>Terms</h3>
+<dl class="gl">
+<dt>Fs = 100 Hz, Ts = 0.01 s</dt><dd>100 samples per second. One sample every 10 ms. From 0 to 0.5 s you get 51 samples (n = 0 … 50).</dd>
+<dt>x[n] = A cos(2π f n Ts + φ)</dt><dd>The sampled signal. Square brackets = discrete (only integer n).</dd>
+<dt>Digital frequency f/Fs</dt><dd>Cycles per <i>sample</i>. 10 Hz at Fs = 100 → 0.1 cycles/sample → repeats every 10 samples.</dd>
+<dt>Nyquist frequency = Fs/2 = 50 Hz</dt><dd>The highest frequency you can sample without confusion. Sampling theorem: you need Fs &gt; 2f.</dd>
+<dt><span class="term" data-t="A frequency above Fs/2 shows up as a lower 'fake' frequency after sampling. The samples are identical, so you cannot tell them apart.">Aliasing</span></dt><dd>A tone above 50 Hz folds back. 60 Hz lands on 100 − 60 = <b>40 Hz</b>. Its samples are the same as a 40 Hz tone.</dd>
+</dl>
+
+<h3>Play with it</h3>
+<div class="lab">
+  <canvas id="q1c"></canvas>
+  <div class="ctl">
+    <label>f = <b id="q1fv">40</b> Hz</label>
+    <input type="range" id="q1f" min="0" max="100" step="1" value="40">
+    <label><input type="checkbox" id="q1p"> φ = π/2</label>
+  </div>
+  <div class="ctl">
+    <button class="btn" data-f="10">A 10</button><button class="btn" data-f="25">B 25</button>
+    <button class="btn" data-f="40">C 40</button><button class="btn" data-f="60">D 60</button>
+  </div>
+  <div class="readout" id="q1r"></div>
+</div>
+<p>Grey = the real continuous cosine. Dots = samples. Orange dashed = what the dots <i>look</i> like (the alias). Slide past 50 Hz and watch the orange line slow down.</p>
+
+<h3>The code (section "Q1(a)")</h3>
+<p>It loops over the 6 cases and makes a 3×2 grid of <code>stem()</code> plots. Figure 1 uses <b>time in seconds</b> on the x-axis. The marking scheme asks for seconds. Figure 2 shows the same data against sample number n, as the handout says. Show Figure 1 first.</p>
+<pre><code>%% Q1(a) Point sampling of a sinusoid
+Fs = 100;                       % sampling frequency (Hz)
+Ts = 1/Fs;                      % sampling period (s)
+t  = 0:Ts:0.5;                  % sample instants, 0 to 0.5 s (51 samples)
+n  = 0:length(t)-1;             % sample number
+tc = 0:1e-4:0.5;                % dense time axis to draw the &quot;analog&quot; signal
+
+A   = [5 5 5 5 5 5];
+f   = [10 25 40 60 40 60];
+phi = [0 0 0 0 pi/2 pi/2];
+lbl = &#x27;ABCDEF&#x27;;
+
+figure(&#x27;Name&#x27;,&#x27;Q1 sampled sinusoids&#x27;,&#x27;Position&#x27;,[50 50 1100 800]);
+for k = 1:6
+    x  = A(k)*cos(2*pi*f(k)*t  + phi(k));   % x[n] = x(nTs)
+    xc = A(k)*cos(2*pi*f(k)*tc + phi(k));   % continuous-time reference
+    subplot(3,2,k);
+    plot(tc, xc, &#x27;Color&#x27;, [0.7 0.7 0.7]); hold on;
+    stem(t, x, &#x27;filled&#x27;, &#x27;MarkerSize&#x27;, 3);
+    hold off; grid on;
+    xlabel(&#x27;Time t = nT_s (s)&#x27;); ylabel(&#x27;Amplitude&#x27;);
+    title(sprintf(&#x27;Case %s: A=%d, f=%d Hz, \\phi=%.3g rad&#x27;, lbl(k), A(k), f(k), phi(k)));
+    legend(&#x27;x(t) continuous&#x27;,&#x27;x[n] sampled&#x27;,&#x27;Location&#x27;,&#x27;southoutside&#x27;,&#x27;Orientation&#x27;,&#x27;horizontal&#x27;);
+    ylim([-6 6]);
+end
+
+% Same data against sample number n (the handout asks for x[n] vs n)
+figure(&#x27;Name&#x27;,&#x27;Q1 vs sample number&#x27;,&#x27;Position&#x27;,[80 80 1100 800]);
+for k = 1:6
+    x = A(k)*cos(2*pi*f(k)*t + phi(k));
+    subplot(3,2,k);
+    stem(n, x, &#x27;filled&#x27;, &#x27;MarkerSize&#x27;, 3); grid on;
+    xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;x[n]&#x27;);
+    title(sprintf(&#x27;Case %s: f=%d Hz, \\phi=%.3g rad&#x27;, lbl(k), f(k), phi(k)));
+    ylim([-6 6]);
+end
+
+% Digital frequency and period in samples (for part b)
+for k = 1:6
+    fprintf(&#x27;Case %s: f/Fs = %.2f cycles/sample, analog period = %.4f s\n&#x27;, ...
+        lbl(k), f(k)/Fs, 1/f(k));
+end</code></pre>
+
+<h3>Answers (b) — period</h3>
+<div class="tw"><table>
+<tr><th>Case</th><th>f</th><th>f/Fs</th><th>Analog period</th><th>Discrete period</th><th>What you see</th></tr>
+<tr><td>A</td><td>10 Hz</td><td>0.1</td><td>0.1 s</td><td>10 samples = 0.1 s</td><td>Same. Nice smooth cosine.</td></tr>
+<tr><td>B</td><td>25 Hz</td><td>0.25</td><td>0.04 s</td><td>4 samples = 0.04 s</td><td>Same period. Looks like 5, 0, −5, 0.</td></tr>
+<tr><td>C</td><td>40 Hz</td><td>0.4</td><td>0.025 s</td><td>5 samples = 0.05 s</td><td>Period doubles. 2 analog cycles fit in 5 samples. Still below Nyquist, but only 2.5 samples/cycle, so it looks jagged.</td></tr>
+<tr><td>D</td><td>60 Hz</td><td>0.6</td><td>0.0167 s</td><td>5 samples = 0.05 s</td><td><b>Identical to C.</b> 60 &gt; 50 → aliases to 40 Hz.</td></tr>
+<tr><td>E</td><td>40 Hz, φ=π/2</td><td>0.4</td><td>0.025 s</td><td>5 samples</td><td>= −5 sin(0.8πn)</td></tr>
+<tr><td>F</td><td>60 Hz, φ=π/2</td><td>0.6</td><td>0.0167 s</td><td>5 samples</td><td><b>= +5 sin(0.8πn) = −E.</b> Flipped upside down.</td></tr>
+</table></div>
+<p><b>Why the discrete period is sometimes longer:</b> x[n] repeats only when n·f/Fs is a whole number. For f/Fs = 0.4 = 2/5, the smallest n is 5. So the period is 5 samples, even though the analog signal did 2 full cycles.</p>
+
+<h3>Answers (c) — phase</h3>
+<p>C and D look the same because cos is <span class="term" data-t="Even: cos(−θ) = cos(θ). Flipping the sign of the angle changes nothing.">even</span>. E and F are mirror images. Here is why:</p>
+<pre><code>60 Hz at Fs=100:  cos(2π·0.6·n + φ) = cos(2πn − 2π·0.4·n + φ)
+                                   = cos(−2π·0.4·n + φ)       (2πn does nothing)
+                                   = cos( 2π·0.4·n − φ)       (cos is even)</code></pre>
+<p>So an aliased tone comes back at 40 Hz <b>with its phase negated</b>. With φ = 0 you cannot see it. With φ = π/2 you get cos(… − π/2) instead of cos(… + π/2), and that flips the sign.</p>
+
+<div class="say"><b>Say this in the demo</b>Nyquist is 50 Hz. A, B and C are below it. D and F are at 60 Hz, which aliases to 100 − 60 = 40 Hz. So D matches C. F is E flipped, because aliasing also negates the phase. At φ = 0 you cannot see that, because cosine is even.</div>
+<label class="check"><input type="checkbox"><span>Q1 section runs. Both figures show 6 labelled subplots.</span></label>
+<label class="check"><input type="checkbox"><span>I can say the aliasing line above without reading it.</span></label>
+</div>
+</details>
+
+<!-- STEP 2 -->
+<details class="step" data-step>
+<summary><span class="num">2</span><h2>Q2 — Impulses and steps</h2><span class="mins">10 min · 6 marks</span></summary>
+<div class="body">
+<h3>Terms</h3>
+<dl class="gl">
+<dt>Unit impulse δ[n]</dt><dd>1 at n = 0, 0 everywhere else. One spike.</dd>
+<dt>Unit step u[n]</dt><dd>0 for n &lt; 0, 1 for n ≥ 0. A switch that turns on and stays on.</dd>
+<dt>Shift δ[n − k]</dt><dd>Moves the spike to n = k. <b>Minus means move right.</b> δ[n−16] spikes at n = 16.</dd>
+</dl>
+<div class="note">MATLAB trick: <code>n == 16</code> gives a vector of 0s and 1s. That <i>is</i> δ[n−16]. <code>n &gt;= 12</code> <i>is</i> u[n−12]. <code>double()</code> turns true/false into numbers.</div>
+<pre><code>%% Q2(a) Unit impulse and unit step
+n = 1:30;
+delta16 = double(n == 16);      % delta[n-16]
+u12     = double(n &gt;= 12);      % u[n-12]
+
+figure(&#x27;Name&#x27;,&#x27;Q2a&#x27;,&#x27;Position&#x27;,[50 50 900 600]);
+subplot(2,1,1); stem(n, delta16, &#x27;filled&#x27;); grid on;
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Unit impulse \delta[n-16]&#x27;);
+ylim([-0.2 1.2]);
+subplot(2,1,2); stem(n, u12, &#x27;filled&#x27;); grid on;
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Unit step u[n-12]&#x27;);
+ylim([-0.2 1.2]);
+
+%% Q2(b) x1[n] = u[n-14] - u[n-15]
+x1 = double(n &gt;= 14) - double(n &gt;= 15);
+k1 = n(x1 == 1);
+figure(&#x27;Name&#x27;,&#x27;Q2b&#x27;);
+stem(n, x1, &#x27;filled&#x27;); grid on; ylim([-0.2 1.2]);
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;Amplitude&#x27;);
+title(sprintf(&#x27;x_1[n] = u[n-14] - u[n-15] = \\delta[n-%d]&#x27;, k1));
+
+%% Q2(c) x2[n] = u[n-9] - u[n-16]
+x2 = double(n &gt;= 9) - double(n &gt;= 16);
+width = sum(x2);
+figure(&#x27;Name&#x27;,&#x27;Q2c&#x27;);
+stem(n, x2, &#x27;filled&#x27;); grid on; ylim([-0.2 1.2]);
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;Amplitude&#x27;);
+title(sprintf(&#x27;x_2[n] = u[n-9] - u[n-16]  (pulse width = %d samples)&#x27;, width));
+% As a sum of impulses: x2[n] = sum_{k=9}^{15} delta[n-k]
+x2_check = zeros(size(n));
+for k = 9:15
+    x2_check = x2_check + double(n == k);
+end
+fprintf(&#x27;Pulse width = %d, sum-of-impulses matches: %d\n&#x27;, width, isequal(x2, x2_check));</code></pre>
+<h3>Answers</h3>
+<ul>
+<li><b>(a)</b> Spike at n = 16. Step turns on at n = 12.</li>
+<li><b>(b)</b> u[n−14] − u[n−15]: both are 1 from n = 15 on, so they cancel. Only n = 14 is left. So x₁[n] = δ[n−14], <b>k = 14</b>.</li>
+<li><b>(c)</b> u[n−9] − u[n−16] = 1 for n = 9 … 15. <b>Width = 7 samples</b> (16 − 9). As impulses: <code>x₂[n] = δ[n−9] + δ[n−10] + … + δ[n−15] = Σ_{k=9}^{15} δ[n−k]</code>.</li>
+</ul>
+<div class="say"><b>Say this in the demo</b>A difference of two steps is a rectangle. It starts at the first shift and stops one before the second. When the shifts are 1 apart, the rectangle is 1 wide, so it is an impulse.</div>
+<label class="check"><input type="checkbox"><span>Q2 sections run. Titles show k = 14 and width = 7.</span></label>
+</div>
+</details>
+
+<!-- STEP 3 -->
+<details class="step" data-step>
+<summary><span class="num">3</span><h2>Q3 — Complex signal</h2><span class="mins">15 min · 6 marks</span></summary>
+<div class="body">
+<h3>The idea in one line</h3>
+<p>x[n] = e^{jωn} is a dot that walks around the unit circle. Each sample it steps ω = π/10 radians (18°).</p>
+<dl class="gl">
+<dt>Euler</dt><dd>e^{jθ} = cos θ + j sin θ. So the real part is a cosine and the imaginary part is a sine.</dd>
+<dt>Magnitude |x[n]|</dt><dd>Distance from the origin. Here always A = 1.</dd>
+<dt>Phase ∠x[n]</dt><dd>The angle. Here ωn. <code>angle()</code> wraps it into (−π, π], so it jumps down by 2π every 20 samples.</dd>
+<dt><span class="term" data-t="unwrap() adds or subtracts 2π wherever the phase jumps by more than π. The result is a smooth line.">unwrap()</span></dt><dd>Removes the 2π jumps. The phase becomes a straight line.</dd>
+</dl>
+<div class="lab">
+  <canvas id="q3c" style="height:240px"></canvas>
+  <div class="ctl"><label>n = <b id="q3nv">1</b></label><input type="range" id="q3n" min="1" max="40" value="12"></div>
+  <div class="readout" id="q3r"></div>
+</div>
+<pre><code>%% Q3(a) Complex exponential in the complex plane
+n = 1:40;
+Ac = 1; w = pi/10;
+xc3 = Ac*exp(1j*w*n);
+
+figure(&#x27;Name&#x27;,&#x27;Q3a&#x27;);
+plot(real(xc3), imag(xc3), &#x27;o-&#x27;); grid on; axis equal;
+xlabel(&#x27;Real part \Re\{x[n]\}&#x27;); ylabel(&#x27;Imaginary part \Im\{x[n]\}&#x27;);
+title(&#x27;x[n] = e^{j\pin/10} in the complex plane, n = 1..40&#x27;);
+
+%% Q3(b) Real and imaginary parts
+figure(&#x27;Name&#x27;,&#x27;Q3b&#x27;);
+subplot(2,1,1); stem(n, real(xc3), &#x27;filled&#x27;); grid on;
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;\Re\{x[n]\}&#x27;); title(&#x27;Real part: cos(\pin/10)&#x27;);
+subplot(2,1,2); stem(n, imag(xc3), &#x27;filled&#x27;); grid on;
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;\Im\{x[n]\}&#x27;); title(&#x27;Imaginary part: sin(\pin/10)&#x27;);
+
+%% Q3(c) Magnitude and phase
+ph  = angle(xc3);           % wrapped to (-pi, pi]
+phu = unwrap(ph);           % unwrapped: removes the 2*pi jumps
+slope = mean(diff(phu));
+
+figure(&#x27;Name&#x27;,&#x27;Q3c&#x27;,&#x27;Position&#x27;,[50 50 900 800]);
+subplot(3,1,1); stem(n, abs(xc3), &#x27;filled&#x27;); grid on; ylim([0 1.2]);
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;|x[n]|&#x27;); title(&#x27;Magnitude&#x27;);
+subplot(3,1,2); stem(n, ph, &#x27;filled&#x27;); grid on;
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;\angle x[n] (rad)&#x27;); title(&#x27;Phase (wrapped, angle())&#x27;);
+subplot(3,1,3); stem(n, phu, &#x27;filled&#x27;); grid on;
+xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;\angle x[n] (rad)&#x27;);
+title(sprintf(&#x27;Phase (unwrapped) - slope = %.4f rad/sample = \\pi/10&#x27;, slope));
+fprintf(&#x27;Phase slope = %.4f rad/sample (pi/10 = %.4f)\n&#x27;, slope, pi/10);</code></pre>
+<h3>Answers</h3>
+<ul>
+<li><b>(a)</b> The points sit on a circle of radius 1. One lap = 2π/ω = <b>20 samples</b>. 40 samples = 2 laps, so the points land on top of each other. <code>axis equal</code> keeps it round.</li>
+<li><b>(b)</b> Real part = cos(πn/10). Imag part = sin(πn/10). Both have period 20. The sine lags the cosine by a quarter period (5 samples).</li>
+<li><b>(c)</b> Magnitude = 1 for every n. Yes, that makes sense: |e^{jθ}| = 1 always. The phase is a sawtooth (wrapped). Unwrapped, it is a straight line with <b>slope = π/10 ≈ 0.314 rad/sample = ω</b>. The slope of phase vs n <i>is</i> the frequency.</li>
+</ul>
+<div class="say"><b>Say this in the demo</b>It is a phasor on the unit circle. Magnitude is constant at A = 1. Phase grows by ω each sample, so the unwrapped slope is ω = π/10. The jumps in the wrapped plot come from angle() limiting the output to ±π.</div>
+<label class="check"><input type="checkbox"><span>Q3 sections run. Circle, real/imag subplots, magnitude/phase figure.</span></label>
+</div>
+</details>
+
+<!-- STEP 4 -->
+<details class="step" data-step>
+<summary><span class="num">4</span><h2>Q4 — Quantizing speech</h2><span class="mins">25 min · 12 marks (biggest)</span></summary>
+<div class="body">
+<h3>The idea in one line</h3>
+<p><span class="term" data-t="Rounding each sample's amplitude to one of a fixed set of levels, so it fits in B bits.">Quantization</span> rounds every sample to the nearest allowed level. With 3 bits you only get 2³ = 8 levels. The rounding mistake is <b>quantization noise</b>.</p>
+<dl class="gl">
+<dt>Bits B → levels L = 2^B</dt><dd>3 bits → 8 levels. 16 bits → 65 536 levels.</dd>
+<dt>Step size Δ</dt><dd>Gap between levels. Range [−1, 1] is 2 wide. Δ = 2/8 = <b>0.25</b>.</dd>
+<dt>Rounding quantizer</dt><dd>Goes to the <i>nearest</i> level. So the error is never more than Δ/2 = 0.125.</dd>
+<dt>Saturation / peak clipping</dt><dd>Input bigger than the range. The quantizer just outputs its top level. The error can then be huge.</dd>
+<dt>Standard noise model</dt><dd>Error e is uniform on [−Δ/2, Δ/2], mean 0, variance Δ²/12, and unrelated to the signal. Holds when the signal crosses many levels.</dd>
+<dt>SQNR</dt><dd>Signal-to-quantization-noise ratio. Rule of thumb: about 6 dB per bit.</dd>
+</dl>
+
+<h3>Our quantizer (quant3.m)</h3>
+<p>8 equal bins across [−1, 1]. Each sample goes to its bin's centre. Levels: −0.875, −0.625, −0.375, −0.125, +0.125, +0.375, +0.625, +0.875. This is called <span class="term" data-t="Mid-rise: no level at 0. The staircase 'rises' at 0. Symmetric, exactly 8 levels, error always ≤ Δ/2 inside [−1, 1].">mid-rise</span>. There is no level at 0, so silence becomes ±0.125.</p>
+<pre><code>% QUANT3  3-bit rounding uniform quantizer on [-1, 1].
+%   q = quant3(x) rounds each sample to the nearest of 8 levels
+%   (-0.875, -0.625, ..., 0.875). Inputs outside [-1, 1] saturate.
+function q = quant3(x)
+    B = 3;                    % bits
+    L = 2^B;                  % 8 levels
+    D = 2/L;                  % step size = 0.25
+    % Levels sit at the centres of 8 equal bins: -0.875, -0.625, ..., 0.875
+    idx = floor((x + 1)/D);   % which bin each sample falls in (0..7)
+    idx = min(max(idx, 0), L-1);   % saturate: anything outside [-1,1] goes to the end bin
+    q = -1 + D/2 + idx*D;     % round to that bin&#x27;s centre
+end</code></pre>
+<div class="note"><b>If the TA asks why not <code>round(x/Δ)*Δ</code>:</b> that is <span class="term" data-t="Mid-tread: has a level at 0. The staircase has a flat 'tread' at 0.">mid-tread</span>. It has a level at 0, but with 8 levels on [−1, 1] it is lopsided (−1 … +0.75), and a peak of 1 would clip. Mid-rise is symmetric and uses all 8 levels. Both are valid rounding quantizers.</div>
+
+<div class="lab">
+  <canvas id="q4c"></canvas>
+  <div class="ctl"><label>Gain = <b id="q4gv">1.0</b>×</label><input type="range" id="q4g" min="0.2" max="5" step="0.1" value="1"></div>
+  <div class="readout" id="q4r"></div>
+</div>
+<p>Grey = input. Blue = 3-bit output. Orange = error. Push the gain past 1 and watch the tops get cut flat. That is part (g).</p>
+
+<h3>The code</h3>
+<pre><code>%% Q4(a,b) Load speech, plot waveform and histogram
+[y, fs] = audioread(&#x27;defineit.wav&#x27;);
+info = audioinfo(&#x27;defineit.wav&#x27;);
+fprintf(&#x27;Bits per sample = %d, fs = %d Hz, duration = %.3f s\n&#x27;, ...
+    info.BitsPerSample, fs, info.Duration);
+ty = (0:length(y)-1)/fs;
+
+figure(&#x27;Name&#x27;,&#x27;Q4b original&#x27;,&#x27;Position&#x27;,[50 50 900 700]);
+subplot(2,1,1); plot(ty, y); grid on;
+xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Original speech y (16-bit)&#x27;);
+subplot(2,1,2); histogram(y, 50); grid on;
+xlabel(&#x27;Amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of y (50 bins)&#x27;);
+
+%% Q4(c) Listen
+if PLAY, soundsc(y, fs); end
+
+%% Q4(d,e,f) 3-bit quantizer, scaled input, error
+y_scaled = y / max(abs(y));          % peak is now exactly 1: full range, no clipping
+y3bit    = quant3(y_scaled);
+e        = y_scaled - y3bit;
+
+figure(&#x27;Name&#x27;,&#x27;Q4f quantized&#x27;,&#x27;Position&#x27;,[50 50 900 700]);
+subplot(2,1,1); plot(ty, y3bit); grid on;
+xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;3-bit quantized y\_scaled (y3bit)&#x27;);
+subplot(2,1,2); histogram(y3bit, 50); grid on;
+xlabel(&#x27;Amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of y3bit (50 bins)&#x27;);
+
+figure(&#x27;Name&#x27;,&#x27;Q4f error&#x27;,&#x27;Position&#x27;,[80 80 900 700]);
+subplot(2,1,1); plot(ty, e); grid on;
+xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Quantization error e = y\_scaled - y3bit&#x27;);
+subplot(2,1,2); histogram(e, 50); grid on;
+xlabel(&#x27;Error amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of e (50 bins)&#x27;);
+
+D = 2/2^3;
+fprintf(&#x27;Step = %.3f, max|e| = %.4f (D/2 = %.4f), var(e) = %.5f (D^2/12 = %.5f)\n&#x27;, ...
+    D, max(abs(e)), D/2, var(e), D^2/12);
+fprintf(&#x27;SQNR = %.2f dB\n&#x27;, 10*log10(var(y_scaled)/var(e)));
+
+if PLAY, pause(1.5); soundsc(y3bit, fs); end
+
+%% Q4(g) Peak clipping
+y_pclip     = 5 * y_scaled;           % peaks now at 5, far past the [-1,1] range
+y3bit_pclip = quant3(y_pclip);
+e_pclip     = y_pclip - y3bit_pclip;
+
+figure(&#x27;Name&#x27;,&#x27;Q4g clipped&#x27;,&#x27;Position&#x27;,[50 50 900 700]);
+subplot(2,1,1); plot(ty, y3bit_pclip); grid on;
+xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;3-bit quantized, peak-clipped (y3bit\_pclip)&#x27;);
+subplot(2,1,2); histogram(y3bit_pclip, 50); grid on;
+xlabel(&#x27;Amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of y3bit\_pclip (50 bins)&#x27;);
+
+figure(&#x27;Name&#x27;,&#x27;Q4g error&#x27;,&#x27;Position&#x27;,[80 80 900 700]);
+subplot(2,1,1); plot(ty, e_pclip); grid on;
+xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Error e = y\_pclip - y3bit\_pclip&#x27;);
+subplot(2,1,2); histogram(e_pclip, 50); grid on;
+xlabel(&#x27;Error amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of clipped error (50 bins)&#x27;);
+
+fprintf(&#x27;Clipped samples: %.1f %%\n&#x27;, 100*mean(abs(y_pclip) &gt; 1));
+if PLAY, pause(1.5); soundsc(y3bit_pclip, fs); end
+
+%% Save figures (optional)
+if SAVE_FIGS
+    figs = findall(0, &#x27;Type&#x27;, &#x27;figure&#x27;);
+    for i = 1:numel(figs)
+        exportgraphics(figs(i), sprintf(&#x27;fig_%s.png&#x27;, ...
+            regexprep(figs(i).Name, &#x27;\W+&#x27;, &#x27;_&#x27;)), &#x27;Resolution&#x27;, 110);
+    end
+end</code></pre>
+
+<h3>What you will see, and what to say</h3>
+<div class="tw"><table>
+<tr><th>Part</th><th>Result</th><th>Meaning</th></tr>
+<tr><td>(b) info</td><td>16 bits, 16 kHz, 0.89 s, 14 259 samples</td><td>16-bit file = 65 536 levels. Peak is only 0.089. The recording is quiet.</td></tr>
+<tr><td>(b) histogram</td><td>Tall narrow spike at 0, long thin tails</td><td>Speech has a <span class="term" data-t="Laplacian (or gamma) pdf: sharp peak at zero, heavier tails than a Gaussian. Most of the time speech is quiet; rarely it is loud.">Laplacian-like pdf</span>. Mostly small values (pauses, quiet parts), rare large peaks.</td></tr>
+<tr><td>(c) listen</td><td>Clean and clear</td><td>16 bits is plenty for speech.</td></tr>
+<tr><td>(e) scale</td><td><code>y / max(abs(y))</code></td><td>Largest peak becomes exactly 1. Uses the full range, never clips.</td></tr>
+<tr><td>(f) y3bit</td><td>Staircase waveform. Histogram = only 8 bars.</td><td>Sounds harsh, buzzy, grainy, but you can still understand it.</td></tr>
+<tr><td>(f) error</td><td>Stays inside ±0.125 = ±Δ/2. Variance ≈ 0.0079 vs Δ²/12 = 0.0052. SQNR ≈ 4.8 dB.</td><td>Bounded like the model says. <b>But not uniform</b>: 75% of samples are in the quiet zone |x| &lt; 0.125, so the error piles up near ±0.125. With only 3 bits the quiet parts do not cross many levels, so the "uniform, unrelated to signal" model breaks down.</td></tr>
+<tr><td>(g) y_pclip = 5·y_scaled</td><td>≈ 14% of samples clipped. Error up to ≈ 4.1.</td><td>Peaks are cut flat at ±0.875. Error is huge at peaks and not bounded by Δ/2. Sounds loud and badly distorted. Quiet parts actually get finer detail (they now span more levels).</td></tr>
+</table></div>
+<div class="say"><b>Say this in the demo</b>Δ is 0.25, so the error stays within ±0.125. The model says uniform error with variance Δ²/12. It holds for the bound, but speech is mostly near zero, so the error bunches at the edges. When I clip, the error is no longer bounded, because the input leaves the quantizer's range.</div>
+<div class="warn">The marking scheme says the TA wants <b>all the part (f) plots</b> in the demo: y3bit waveform, y3bit histogram, error waveform, error histogram. The code makes all four. Bring headphones for <code>soundsc</code>.</div>
+<label class="check"><input type="checkbox"><span>Q4 sections run. I heard the original, the 3-bit and the clipped versions.</span></label>
+<label class="check"><input type="checkbox"><span>I can explain Δ = 0.25, error ≤ Δ/2, and why clipping breaks the bound.</span></label>
+</div>
+</details>
+
+<!-- STEP 5 -->
+<details class="step" data-step>
+<summary><span class="num">5</span><h2>Rehearse and submit</h2><span class="mins">15 min</span></summary>
+<div class="body">
+<h3>Likely TA questions — tap to check yourself</h3>
+<details class="card"><summary>Why is case D the same as case C?</summary><div>60 Hz is above Nyquist (50 Hz). It aliases to 100 − 60 = 40 Hz. The samples are identical.</div></details>
+<details class="card"><summary>Why is F upside down compared with E?</summary><div>Aliasing folds the tone to a negative frequency, which negates the phase. cos(θ + π/2) becomes cos(θ − π/2). That is a sign flip of the sine.</div></details>
+<details class="card"><summary>What is the period of case C in samples and why?</summary><div>5 samples. f/Fs = 0.4 = 2/5. x[n] repeats when 0.4n is a whole number. Smallest n = 5.</div></details>
+<details class="card"><summary>What does δ[n−k] mean?</summary><div>A single 1 at n = k. Minus shifts right.</div></details>
+<details class="card"><summary>What is the slope of the unwrapped phase?</summary><div>ω = π/10 ≈ 0.314 rad per sample. Phase = ωn.</div></details>
+<details class="card"><summary>What is your step size and max error?</summary><div>Δ = 2/2³ = 0.25. Max error = Δ/2 = 0.125 (without clipping).</div></details>
+<details class="card"><summary>Why divide by max(abs(y))?</summary><div>So the biggest peak is exactly 1. Full range is used and nothing clips.</div></details>
+<details class="card"><summary>What would more bits do?</summary><div>Each extra bit halves Δ and gives about 6 dB more SQNR.</div></details>
+
+<h3>Checklist</h3>
+<label class="check"><input type="checkbox"><span>Every plot has a title, x-label and y-label (points come off otherwise). The code already does this.</span></label>
+<label class="check"><input type="checkbox"><span>Upload <code>lab1.m</code> and <code>quant3.m</code> to Avenue <b>before you leave the lab</b>.</span></label>
+<label class="check"><input type="checkbox"><span>Set <code>SAVE_FIGS = true</code> and run once. It saves every figure as a PNG for the report.</span></label>
+<label class="check"><input type="checkbox"><span>Report due <b>Sat Oct 3, 11:59 pm</b>. −50% per day late.</span></label>
+<div class="note"><b>Report marks (10):</b> Q1 b & c explanations, Q3 answers, Q4 f statistics and g comparison. The tables above are the content. Write them in your own words.</div>
+</div>
+</details>
+
+<!-- LINE BY LINE -->
+<details class="step" data-step>
+<summary><span class="num">L</span><h2>Line-by-line code breakdown</h2><span class="mins">reference</span></summary>
+<div class="body">
+<p>Every line of <code>lab1.m</code> and <code>quant3.m</code>. Line numbers match the MATLAB editor. Blue rows start a section (Cmd+Enter runs one).</p>
+<h3>lab1.m</h3>
+<div class="tw lbl"><table><tr><th>#</th><th>Code</th><th>What it does</th></tr>
+<tr class="sec"><td class="ln">1</td><td><code>%% COMP ENG 4TL4 - Lab 1: Introduction to Digital Signals using MATLAB</code></td><td>Title comment. <code>%%</code> starts a section.</td></tr>
+<tr><td class="ln">3</td><td><code>clear; close all; clc;</code></td><td>Wipe old variables, close old figures, clear the command window. Fresh start.</td></tr>
+<tr><td class="ln">4</td><td><code>set(0, &#x27;DefaultFigureWindowStyle&#x27;, &#x27;normal&#x27;);   % every figure in its own window</code></td><td>Make every figure open as its own window (not docked inside MATLAB). <code>0</code> means 'the whole MATLAB session'.</td></tr>
+<tr><td class="ln">5</td><td><code>PLAY = true;</code></td><td>Switch: <code>true</code> plays the audio in Q4. Set <code>false</code> to stay quiet.</td></tr>
+<tr><td class="ln">6</td><td><code>SAVE_FIGS = true;    % set true to export every figure as PNG</code></td><td>Switch: <code>true</code> saves every figure as a PNG at the end (for the report).</td></tr>
+<tr class="sec"><td class="ln">8</td><td><code>%% Q1(a) Point sampling of a sinusoid</code></td><td>Section Q1(a). Cmd+Enter runs only this block.</td></tr>
+<tr><td class="ln">9</td><td><code>Fs = 100;                       % sampling frequency (Hz)</code></td><td>Sampling frequency Fs = 100 samples per second.</td></tr>
+<tr><td class="ln">10</td><td><code>Ts = 1/Fs;                      % sampling period (s)</code></td><td>Sampling period Ts = 1/Fs = 0.01 s. Time between samples.</td></tr>
+<tr><td class="ln">11</td><td><code>t  = 0:Ts:0.5;                  % sample instants, 0 to 0.5 s (51 samples)</code></td><td>Sample times: 0, 0.01, 0.02 … 0.5 s. <code>a:step:b</code> makes a list. 51 values.</td></tr>
+<tr><td class="ln">12</td><td><code>n  = 0:length(t)-1;             % sample number</code></td><td>Sample numbers 0 … 50. One per sample time. So t = n·Ts.</td></tr>
+<tr><td class="ln">13</td><td><code>tc = 0:1e-4:0.5;                % dense time axis to draw the &quot;analog&quot; signal</code></td><td>A very fine time grid (every 0.1 ms). Used only to draw the smooth 'analog' cosine behind the dots.</td></tr>
+<tr><td class="ln">15</td><td><code>A   = [5 5 5 5 5 5];</code></td><td>Amplitude for cases A–F. All 5.</td></tr>
+<tr><td class="ln">16</td><td><code>f   = [10 25 40 60 40 60];</code></td><td>Frequency (Hz) for cases A–F.</td></tr>
+<tr><td class="ln">17</td><td><code>phi = [0 0 0 0 pi/2 pi/2];</code></td><td>Phase (rad) for cases A–F. E and F get π/2.</td></tr>
+<tr><td class="ln">18</td><td><code>lbl = &#x27;ABCDEF&#x27;;</code></td><td>Letters for the plot titles. <code>lbl(k)</code> picks the k-th letter.</td></tr>
+<tr><td class="ln">20</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q1 sampled sinusoids&#x27;,&#x27;Position&#x27;,[50 50 1100 800]);</code></td><td>Open Figure 1. <code>Position</code> = [left bottom width height] in pixels.</td></tr>
+<tr><td class="ln">21</td><td><code>for k = 1:6</code></td><td>Loop over the 6 cases. <code>k</code> = 1, 2, … 6.</td></tr>
+<tr><td class="ln">22</td><td><code>    x  = A(k)*cos(2*pi*f(k)*t  + phi(k));   % x[n] = x(nTs)</code></td><td><b>The sampling.</b> Evaluate x(t) = A cos(2πft + φ) only at the sample times t. This is x[n]. <code>.*</code> is not needed because A(k) is one number.</td></tr>
+<tr><td class="ln">23</td><td><code>    xc = A(k)*cos(2*pi*f(k)*tc + phi(k));   % continuous-time reference</code></td><td>Same cosine on the fine grid. This is the 'continuous' reference x(t).</td></tr>
+<tr><td class="ln">24</td><td><code>    subplot(3,2,k);</code></td><td>Split the figure into 3 rows × 2 columns. Draw in slot k.</td></tr>
+<tr><td class="ln">25</td><td><code>    plot(tc, xc, &#x27;Color&#x27;, [0.7 0.7 0.7]); hold on;</code></td><td>Draw the smooth cosine in light grey. <code>hold on</code> keeps it, so the next plot goes on top.</td></tr>
+<tr><td class="ln">26</td><td><code>    stem(t, x, &#x27;filled&#x27;, &#x27;MarkerSize&#x27;, 3);</code></td><td><b>Stem plot</b> of the samples: a vertical line + dot at each sample. x-axis is time in seconds (marking scheme asks for this).</td></tr>
+<tr><td class="ln">27</td><td><code>    hold off; grid on;</code></td><td>Stop adding to this plot. Turn on the grid.</td></tr>
+<tr><td class="ln">28</td><td><code>    xlabel(&#x27;Time t = nT_s (s)&#x27;); ylabel(&#x27;Amplitude&#x27;);</code></td><td>Axis labels. Marks come off without them. <code>T_s</code> shows as T with subscript s.</td></tr>
+<tr><td class="ln">29</td><td><code>    title(sprintf(&#x27;Case %s: A=%d, f=%d Hz, \\phi=%.3g rad&#x27;, lbl(k), A(k), f(k), phi(k)));</code></td><td>Title like 'Case D: A=5, f=60 Hz, φ=0 rad'. <code>sprintf</code> fills the <code>%s %d %.3g</code> holes with values. <code>\\phi</code> becomes the Greek φ.</td></tr>
+<tr><td class="ln">30</td><td><code>    legend(&#x27;x(t) continuous&#x27;,&#x27;x[n] sampled&#x27;,&#x27;Location&#x27;,&#x27;southoutside&#x27;,&#x27;Orientation&#x27;,&#x27;horizontal&#x27;);</code></td><td>Legend under the plot: grey line vs dots.</td></tr>
+<tr><td class="ln">31</td><td><code>    ylim([-6 6]);</code></td><td>Fix the y-axis to −6 … 6 so all 6 plots share a scale.</td></tr>
+<tr><td class="ln">32</td><td><code>end</code></td><td>End of the loop / if block.</td></tr>
+<tr><td class="ln">34</td><td><code>% Same data against sample number n</code></td><td>Comment: second figure, same data, x-axis = n instead of seconds.</td></tr>
+<tr><td class="ln">35</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q1 vs sample number&#x27;,&#x27;Position&#x27;,[80 80 1100 800]);</code></td><td>Open Figure 2.</td></tr>
+<tr><td class="ln">36</td><td><code>for k = 1:6</code></td><td>Loop over the 6 cases. <code>k</code> = 1, 2, … 6.</td></tr>
+<tr><td class="ln">37</td><td><code>    x = A(k)*cos(2*pi*f(k)*t + phi(k));</code></td><td>Same sampled cosine as before.</td></tr>
+<tr><td class="ln">38</td><td><code>    subplot(3,2,k);</code></td><td>Split the figure into 3 rows × 2 columns. Draw in slot k.</td></tr>
+<tr><td class="ln">39</td><td><code>    stem(n, x, &#x27;filled&#x27;, &#x27;MarkerSize&#x27;, 3); grid on;</code></td><td>Stem plot against sample number n (what the handout literally asks).</td></tr>
+<tr><td class="ln">40</td><td><code>    xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;x[n]&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">41</td><td><code>    title(sprintf(&#x27;Case %s: f=%d Hz, \\phi=%.3g rad&#x27;, lbl(k), f(k), phi(k)));</code></td><td>Title with case, f and φ.</td></tr>
+<tr><td class="ln">42</td><td><code>    ylim([-6 6]);</code></td><td>Fix the y-axis to −6 … 6 so all 6 plots share a scale.</td></tr>
+<tr><td class="ln">43</td><td><code>end</code></td><td>End of the loop / if block.</td></tr>
+<tr><td class="ln">45</td><td><code>% Digital frequency and period in samples (for part b)</code></td><td>Comment: print numbers you need for Q1(b).</td></tr>
+<tr><td class="ln">46</td><td><code>for k = 1:6</code></td><td>Loop over the 6 cases. <code>k</code> = 1, 2, … 6.</td></tr>
+<tr><td class="ln">47</td><td><code>    fprintf(&#x27;Case %s: f/Fs = %.2f cycles/sample, analog period = %.4f s\n&#x27;, ...</code></td><td>Print f/Fs (cycles per sample) and the analog period 1/f in the command window. <code>\n</code> = new line. <code>...</code> = the line continues below.</td></tr>
+<tr><td class="ln">48</td><td><code>        lbl(k), f(k)/Fs, 1/f(k));</code></td><td>(Continuation of the fprintf line: the values to print.)</td></tr>
+<tr><td class="ln">49</td><td><code>end</code></td><td>End of the loop / if block.</td></tr>
+<tr class="sec"><td class="ln">51</td><td><code>%% Q2(a) Unit impulse and unit step</code></td><td>Section Q2(a).</td></tr>
+<tr><td class="ln">52</td><td><code>n = 1:30;</code></td><td>Sample numbers 1 … 30 (handout says so).</td></tr>
+<tr><td class="ln">53</td><td><code>delta16 = double(n == 16);      % delta[n-16]</code></td><td><b>δ[n−16].</b> <code>n == 16</code> is 1 only where n is 16, else 0. <code>double()</code> turns true/false into 1/0.</td></tr>
+<tr><td class="ln">54</td><td><code>u12     = double(n &gt;= 12);      % u[n-12]</code></td><td><b>u[n−12].</b> <code>n &gt;= 12</code> is 1 from n = 12 onward.</td></tr>
+<tr><td class="ln">56</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q2a&#x27;,&#x27;Position&#x27;,[50 50 900 600]);</code></td><td>Open Figure 3.</td></tr>
+<tr><td class="ln">57</td><td><code>subplot(2,1,1); stem(n, delta16, &#x27;filled&#x27;); grid on;</code></td><td>Top half: stem plot of the impulse.</td></tr>
+<tr><td class="ln">58</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Unit impulse \delta[n-16]&#x27;);</code></td><td>Labels and title.</td></tr>
+<tr><td class="ln">59</td><td><code>ylim([-0.2 1.2]);</code></td><td>y-axis from −0.2 to 1.2 so the 0 and 1 dots are easy to see.</td></tr>
+<tr><td class="ln">60</td><td><code>subplot(2,1,2); stem(n, u12, &#x27;filled&#x27;); grid on;</code></td><td>Bottom half: stem plot of the step.</td></tr>
+<tr><td class="ln">61</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Unit step u[n-12]&#x27;);</code></td><td>Labels and title.</td></tr>
+<tr><td class="ln">62</td><td><code>ylim([-0.2 1.2]);</code></td><td>y-axis from −0.2 to 1.2 so the 0 and 1 dots are easy to see.</td></tr>
+<tr class="sec"><td class="ln">64</td><td><code>%% Q2(b) x1[n] = u[n-14] - u[n-15]</code></td><td>Section Q2(b).</td></tr>
+<tr><td class="ln">65</td><td><code>x1 = double(n &gt;= 14) - double(n &gt;= 15);</code></td><td><b>x₁ = u[n−14] − u[n−15].</b> Both are 1 from n = 15 on, so they cancel. Only n = 14 is left.</td></tr>
+<tr><td class="ln">66</td><td><code>k1 = n(x1 == 1);</code></td><td>Find the n where x₁ is 1. That is k (= 14). <code>n(mask)</code> picks the entries where the mask is true.</td></tr>
+<tr><td class="ln">67</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q2b&#x27;,&#x27;Position&#x27;,[100 100 800 450]);</code></td><td>Open Figure 4.</td></tr>
+<tr><td class="ln">68</td><td><code>stem(n, x1, &#x27;filled&#x27;); grid on; ylim([-0.2 1.2]);</code></td><td>Stem plot of x₁, grid, y-limits.</td></tr>
+<tr><td class="ln">69</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;Amplitude&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">70</td><td><code>title(sprintf(&#x27;x_1[n] = u[n-14] - u[n-15] = \\delta[n-%d]&#x27;, k1));</code></td><td>Title prints the answer: = δ[n−14].</td></tr>
+<tr class="sec"><td class="ln">72</td><td><code>%% Q2(c) x2[n] = u[n-9] - u[n-16]</code></td><td>Section Q2(c).</td></tr>
+<tr><td class="ln">73</td><td><code>x2 = double(n &gt;= 9) - double(n &gt;= 16);</code></td><td><b>x₂ = u[n−9] − u[n−16].</b> 1 for n = 9 … 15, 0 elsewhere. A rectangle.</td></tr>
+<tr><td class="ln">74</td><td><code>width = sum(x2);</code></td><td>Width = number of 1s = 7.</td></tr>
+<tr><td class="ln">75</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q2c&#x27;,&#x27;Position&#x27;,[150 150 800 450]);</code></td><td>Open Figure 5.</td></tr>
+<tr><td class="ln">76</td><td><code>stem(n, x2, &#x27;filled&#x27;); grid on; ylim([-0.2 1.2]);</code></td><td>Stem plot of x₂.</td></tr>
+<tr><td class="ln">77</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;Amplitude&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">78</td><td><code>title(sprintf(&#x27;x_2[n] = u[n-9] - u[n-16]  (pulse width = %d samples)&#x27;, width));</code></td><td>Title prints the width.</td></tr>
+<tr><td class="ln">79</td><td><code>% As a sum of impulses: x2[n] = sum_{k=9}^{15} delta[n-k]</code></td><td>Comment: build x₂ again as δ[n−9] + … + δ[n−15] to prove they match.</td></tr>
+<tr><td class="ln">80</td><td><code>x2_check = zeros(size(n));</code></td><td>Start with all zeros.</td></tr>
+<tr><td class="ln">81</td><td><code>for k = 9:15</code></td><td>Loop k = 9 … 15.</td></tr>
+<tr><td class="ln">82</td><td><code>    x2_check = x2_check + double(n == k);</code></td><td>Add one impulse δ[n−k] each time.</td></tr>
+<tr><td class="ln">83</td><td><code>end</code></td><td>End of the loop / if block.</td></tr>
+<tr><td class="ln">84</td><td><code>fprintf(&#x27;Pulse width = %d, sum-of-impulses matches: %d\n&#x27;, width, isequal(x2, x2_check));</code></td><td>Print the width and 1 if the two versions are equal (<code>isequal</code>).</td></tr>
+<tr class="sec"><td class="ln">86</td><td><code>%% Q3(a) Complex exponential in the complex plane</code></td><td>Section Q3(a).</td></tr>
+<tr><td class="ln">87</td><td><code>n = 1:40;</code></td><td>Sample numbers 1 … 40.</td></tr>
+<tr><td class="ln">88</td><td><code>Ac = 1; w = pi/10;</code></td><td>A = 1 and ω = π/10 rad/sample. (Named Ac so it does not overwrite the Q1 list A.)</td></tr>
+<tr><td class="ln">89</td><td><code>xc3 = Ac*exp(1j*w*n);</code></td><td><b>x[n] = A·e^{jωn}.</b> <code>1j</code> is the imaginary unit j. Result is a list of 40 complex numbers.</td></tr>
+<tr><td class="ln">91</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q3a&#x27;,&#x27;Position&#x27;,[200 100 600 600]);</code></td><td>Open Figure 6.</td></tr>
+<tr><td class="ln">92</td><td><code>plot(real(xc3), imag(xc3), &#x27;o-&#x27;); grid on; axis equal;</code></td><td>x-axis = real part, y-axis = imaginary part. Dots joined by lines. <code>axis equal</code> makes the circle round, not oval.</td></tr>
+<tr><td class="ln">93</td><td><code>xlabel(&#x27;Real part \Re\{x[n]\}&#x27;); ylabel(&#x27;Imaginary part \Im\{x[n]\}&#x27;);</code></td><td>Labels. <code>\Re \Im</code> show as the ℜ ℑ symbols.</td></tr>
+<tr><td class="ln">94</td><td><code>title(&#x27;x[n] = e^{j\pin/10} in the complex plane, n = 1..40&#x27;);</code></td><td>Title.</td></tr>
+<tr class="sec"><td class="ln">96</td><td><code>%% Q3(b) Real and imaginary parts</code></td><td>Section Q3(b).</td></tr>
+<tr><td class="ln">97</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q3b&#x27;,&#x27;Position&#x27;,[250 150 900 600]);</code></td><td>Open Figure 7.</td></tr>
+<tr><td class="ln">98</td><td><code>subplot(2,1,1); stem(n, real(xc3), &#x27;filled&#x27;); grid on;</code></td><td>Top: stem plot of the real part = cos(πn/10).</td></tr>
+<tr><td class="ln">99</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;\Re\{x[n]\}&#x27;); title(&#x27;Real part: cos(\pin/10)&#x27;);</code></td><td>Labels and title.</td></tr>
+<tr><td class="ln">100</td><td><code>subplot(2,1,2); stem(n, imag(xc3), &#x27;filled&#x27;); grid on;</code></td><td>Bottom: stem plot of the imaginary part = sin(πn/10).</td></tr>
+<tr><td class="ln">101</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;\Im\{x[n]\}&#x27;); title(&#x27;Imaginary part: sin(\pin/10)&#x27;);</code></td><td>Labels and title.</td></tr>
+<tr class="sec"><td class="ln">103</td><td><code>%% Q3(c) Magnitude and phase</code></td><td>Section Q3(c).</td></tr>
+<tr><td class="ln">104</td><td><code>ph  = angle(xc3);           % wrapped to (-pi, pi]</code></td><td>Phase of each sample. <code>angle()</code> always answers in (−π, π], so it jumps every 20 samples.</td></tr>
+<tr><td class="ln">105</td><td><code>phu = unwrap(ph);           % unwrapped: removes the 2*pi jumps</code></td><td><code>unwrap</code> adds/subtracts 2π at each jump, so the phase becomes a straight line ωn.</td></tr>
+<tr><td class="ln">106</td><td><code>slope = mean(diff(phu));</code></td><td><code>diff</code> = step from one sample to the next. Average step = slope ≈ 0.3142 = π/10.</td></tr>
+<tr><td class="ln">108</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q3c&#x27;,&#x27;Position&#x27;,[50 50 900 800]);</code></td><td>Open Figure 8.</td></tr>
+<tr><td class="ln">109</td><td><code>subplot(3,1,1); stem(n, abs(xc3), &#x27;filled&#x27;); grid on; ylim([0 1.2]);</code></td><td>Top: magnitude |x[n]|. All 1.</td></tr>
+<tr><td class="ln">110</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;|x[n]|&#x27;); title(&#x27;Magnitude&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">111</td><td><code>subplot(3,1,2); stem(n, ph, &#x27;filled&#x27;); grid on;</code></td><td>Middle: wrapped phase (sawtooth).</td></tr>
+<tr><td class="ln">112</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;\angle x[n] (rad)&#x27;); title(&#x27;Phase (wrapped, angle())&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">113</td><td><code>subplot(3,1,3); stem(n, phu, &#x27;filled&#x27;); grid on;</code></td><td>Bottom: unwrapped phase (straight line).</td></tr>
+<tr><td class="ln">114</td><td><code>xlabel(&#x27;Sample number n&#x27;); ylabel(&#x27;\angle x[n] (rad)&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">115</td><td><code>title(sprintf(&#x27;Phase (unwrapped) - slope = %.4f rad/sample = \\pi/10&#x27;, slope));</code></td><td>Title prints the slope.</td></tr>
+<tr><td class="ln">116</td><td><code>fprintf(&#x27;Phase slope = %.4f rad/sample (pi/10 = %.4f)\n&#x27;, slope, pi/10);</code></td><td>Print the slope next to π/10 to compare.</td></tr>
+<tr class="sec"><td class="ln">118</td><td><code>%% Q4(a,b) Load speech, plot waveform and histogram</code></td><td>Section Q4(a,b).</td></tr>
+<tr><td class="ln">119</td><td><code>[y, fs] = audioread(&#x27;defineit.wav&#x27;);</code></td><td>Load the speech. <code>y</code> = samples scaled to [−1, 1]. <code>fs</code> = 16 000 samples/s.</td></tr>
+<tr><td class="ln">120</td><td><code>info = audioinfo(&#x27;defineit.wav&#x27;);</code></td><td>File details. <code>info.BitsPerSample</code> = 16.</td></tr>
+<tr><td class="ln">121</td><td><code>fprintf(&#x27;Bits per sample = %d, fs = %d Hz, duration = %.3f s\n&#x27;, ...</code></td><td>Print bits, fs, and length in seconds.</td></tr>
+<tr><td class="ln">122</td><td><code>    info.BitsPerSample, fs, info.Duration);</code></td><td>(Continuation: the values.)</td></tr>
+<tr><td class="ln">123</td><td><code>ty = (0:length(y)-1)/fs;</code></td><td>Time axis for the speech: sample number ÷ fs = seconds.</td></tr>
+<tr><td class="ln">125</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q4b original&#x27;,&#x27;Position&#x27;,[50 50 900 700]);</code></td><td>Open Figure 9.</td></tr>
+<tr><td class="ln">126</td><td><code>subplot(2,1,1); plot(ty, y); grid on;</code></td><td>Top: the speech waveform. <code>plot</code> (a line), not stem: 14 259 points is too many for stems.</td></tr>
+<tr><td class="ln">127</td><td><code>xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Original speech y (16-bit)&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">128</td><td><code>subplot(2,1,2); histogram(y, 50); grid on;</code></td><td>Bottom: histogram with 50 bins. Shows how often each amplitude happens. Tall spike at 0 = speech is mostly quiet.</td></tr>
+<tr><td class="ln">129</td><td><code>xlabel(&#x27;Amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of y (50 bins)&#x27;);</code></td><td>Labels.</td></tr>
+<tr class="sec"><td class="ln">131</td><td><code>%% Q4(c) Listen</code></td><td>Section Q4(c).</td></tr>
+<tr><td class="ln">132</td><td><code>if PLAY, soundsc(y, fs); end</code></td><td>Play it. <code>soundsc</code> scales the volume to fit the speaker, so a quiet file is still loud enough.</td></tr>
+<tr class="sec"><td class="ln">134</td><td><code>%% Q4(d,e,f) 3-bit quantizer, scaled input, error</code></td><td>Section Q4(d,e,f).</td></tr>
+<tr><td class="ln">135</td><td><code>y_scaled = y / max(abs(y));          % peak is now exactly 1: full range, no clipping</code></td><td><b>Part (e).</b> Divide by the biggest |sample|. Peak becomes exactly 1. Uses the full range, never clips.</td></tr>
+<tr><td class="ln">136</td><td><code>y3bit    = quant3(y_scaled);</code></td><td><b>Part (f).</b> Run it through our 3-bit quantizer (quant3.m).</td></tr>
+<tr><td class="ln">137</td><td><code>e        = y_scaled - y3bit;</code></td><td>Quantization error = what went in − what came out.</td></tr>
+<tr><td class="ln">139</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q4f quantized&#x27;,&#x27;Position&#x27;,[50 50 900 700]);</code></td><td>Open Figure 10.</td></tr>
+<tr><td class="ln">140</td><td><code>subplot(2,1,1); plot(ty, y3bit); grid on;</code></td><td>Top: quantized waveform. A staircase.</td></tr>
+<tr><td class="ln">141</td><td><code>xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;3-bit quantized y\_scaled (y3bit)&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">142</td><td><code>subplot(2,1,2); histogram(y3bit, 50); grid on;</code></td><td>Bottom: histogram. Only 8 bars, because only 8 levels exist.</td></tr>
+<tr><td class="ln">143</td><td><code>xlabel(&#x27;Amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of y3bit (50 bins)&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">145</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q4f error&#x27;,&#x27;Position&#x27;,[80 80 900 700]);</code></td><td>Open Figure 11.</td></tr>
+<tr><td class="ln">146</td><td><code>subplot(2,1,1); plot(ty, e); grid on;</code></td><td>Top: error over time. Stays inside ±0.125 = ±Δ/2.</td></tr>
+<tr><td class="ln">147</td><td><code>xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Quantization error e = y\_scaled - y3bit&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">148</td><td><code>subplot(2,1,2); histogram(e, 50); grid on;</code></td><td>Bottom: error histogram. Model says flat (uniform). Ours bunches near ±0.125 because most speech is near 0.</td></tr>
+<tr><td class="ln">149</td><td><code>xlabel(&#x27;Error amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of e (50 bins)&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">151</td><td><code>D = 2/2^3;</code></td><td>Step size Δ = range / levels = 2 / 8 = 0.25.</td></tr>
+<tr><td class="ln">152</td><td><code>fprintf(&#x27;Step = %.3f, max|e| = %.4f (D/2 = %.4f), var(e) = %.5f (D^2/12 = %.5f)\n&#x27;, ...</code></td><td>Print Δ, max error vs Δ/2, and error variance vs the model's Δ²/12.</td></tr>
+<tr><td class="ln">153</td><td><code>    D, max(abs(e)), D/2, var(e), D^2/12);</code></td><td>(Continuation: the values.)</td></tr>
+<tr><td class="ln">154</td><td><code>fprintf(&#x27;SQNR = %.2f dB\n&#x27;, 10*log10(var(y_scaled)/var(e)));</code></td><td>SQNR in dB = 10·log10(signal power / noise power). About 4.8 dB.</td></tr>
+<tr><td class="ln">156</td><td><code>if PLAY, pause(1.5); soundsc(y3bit, fs); end</code></td><td>Wait 1.5 s (so the sounds do not overlap), then play the 3-bit version.</td></tr>
+<tr class="sec"><td class="ln">158</td><td><code>%% Q4(g) Peak clipping</code></td><td>Section Q4(g).</td></tr>
+<tr><td class="ln">159</td><td><code>y_pclip     = 5 * y_scaled;           % peaks now at 5, far past the [-1,1] range</code></td><td><b>Part (g).</b> Multiply by 5. Peaks now reach ±5, far past the quantizer's ±1.</td></tr>
+<tr><td class="ln">160</td><td><code>y3bit_pclip = quant3(y_pclip);</code></td><td>Quantize. Everything above 1 gets stuck at the top level 0.875 (clipping).</td></tr>
+<tr><td class="ln">161</td><td><code>e_pclip     = y_pclip - y3bit_pclip;</code></td><td>Error. Now as big as ~4.1 at the peaks.</td></tr>
+<tr><td class="ln">163</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q4g clipped&#x27;,&#x27;Position&#x27;,[50 50 900 700]);</code></td><td>Open Figure 12.</td></tr>
+<tr><td class="ln">164</td><td><code>subplot(2,1,1); plot(ty, y3bit_pclip); grid on;</code></td><td>Top: clipped waveform. Flat tops.</td></tr>
+<tr><td class="ln">165</td><td><code>xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;3-bit quantized, peak-clipped (y3bit\_pclip)&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">166</td><td><code>subplot(2,1,2); histogram(y3bit_pclip, 50); grid on;</code></td><td>Bottom: histogram. Big bars at the two end levels ±0.875 (all the clipped samples).</td></tr>
+<tr><td class="ln">167</td><td><code>xlabel(&#x27;Amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of y3bit\_pclip (50 bins)&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">169</td><td><code>figure(&#x27;Name&#x27;,&#x27;Q4g error&#x27;,&#x27;Position&#x27;,[80 80 900 700]);</code></td><td>Open Figure 13.</td></tr>
+<tr><td class="ln">170</td><td><code>subplot(2,1,1); plot(ty, e_pclip); grid on;</code></td><td>Top: clipped error over time. Huge spikes at the loud parts.</td></tr>
+<tr><td class="ln">171</td><td><code>xlabel(&#x27;Time (s)&#x27;); ylabel(&#x27;Amplitude&#x27;); title(&#x27;Error e = y\_pclip - y3bit\_pclip&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">172</td><td><code>subplot(2,1,2); histogram(e_pclip, 50); grid on;</code></td><td>Bottom: error histogram. Long tails way past ±0.125. The noise model fails.</td></tr>
+<tr><td class="ln">173</td><td><code>xlabel(&#x27;Error amplitude&#x27;); ylabel(&#x27;Count&#x27;); title(&#x27;Histogram of clipped error (50 bins)&#x27;);</code></td><td>Labels.</td></tr>
+<tr><td class="ln">175</td><td><code>fprintf(&#x27;Clipped samples: %.1f %%\n&#x27;, 100*mean(abs(y_pclip) &gt; 1));</code></td><td>Print the % of samples that went past ±1 (~14%).</td></tr>
+<tr><td class="ln">176</td><td><code>if PLAY, pause(1.5); soundsc(y3bit_pclip, fs); end</code></td><td>Play the clipped version. Loud and distorted.</td></tr>
+<tr class="sec"><td class="ln">178</td><td><code>%% Save figures (optional)</code></td><td>Section: save figures.</td></tr>
+<tr><td class="ln">179</td><td><code>if SAVE_FIGS</code></td><td>Only run if the switch is on.</td></tr>
+<tr><td class="ln">180</td><td><code>    figs = findall(0, &#x27;Type&#x27;, &#x27;figure&#x27;);</code></td><td>Get a list of every open figure.</td></tr>
+<tr><td class="ln">181</td><td><code>    for i = 1:numel(figs)</code></td><td>Loop over them.</td></tr>
+<tr><td class="ln">182</td><td><code>        exportgraphics(figs(i), sprintf(&#x27;fig_%s.png&#x27;, ...</code></td><td>Save figure i as a PNG, 110 dpi.</td></tr>
+<tr><td class="ln">183</td><td><code>            regexprep(figs(i).Name, &#x27;\W+&#x27;, &#x27;_&#x27;)), &#x27;Resolution&#x27;, 110);</code></td><td>File name = 'fig_' + figure name with spaces turned into _.</td></tr>
+<tr><td class="ln">184</td><td><code>    end</code></td><td>End of the loop / if block.</td></tr>
+<tr><td class="ln">185</td><td><code>end</code></td><td>End of the loop / if block.</td></tr>
+</table></div>
+<h3>quant3.m</h3>
+<div class="tw lbl"><table><tr><th>#</th><th>Code</th><th>What it does</th></tr>
+<tr><td class="ln">1</td><td><code>% QUANT3  3-bit rounding uniform quantizer on [-1, 1].</code></td><td>Help text. <code>help quant3</code> prints these lines.</td></tr>
+<tr><td class="ln">2</td><td><code>%   q = quant3(x) rounds each sample to the nearest of 8 levels</code></td><td>Help text.</td></tr>
+<tr><td class="ln">3</td><td><code>%   (-0.875, -0.625, ..., 0.875). Inputs outside [-1, 1] saturate.</code></td><td>Help text.</td></tr>
+<tr><td class="ln">4</td><td><code>function q = quant3(x)</code></td><td>Defines a function. Input x (any list), output q.</td></tr>
+<tr><td class="ln">5</td><td><code>    B = 3;                    % bits</code></td><td>3 bits.</td></tr>
+<tr><td class="ln">6</td><td><code>    L = 2^B;                  % 8 levels</code></td><td>2³ = 8 levels.</td></tr>
+<tr><td class="ln">7</td><td><code>    D = 2/L;                  % step size = 0.25</code></td><td>Δ = 2/8 = 0.25 (the range [−1, 1] is 2 wide).</td></tr>
+<tr><td class="ln">8</td><td><code>    % Levels sit at the centres of 8 equal bins: -0.875, -0.625, ..., 0.875</code></td><td>Comment: the 8 output levels.</td></tr>
+<tr><td class="ln">9</td><td><code>    idx = floor((x + 1)/D);   % which bin each sample falls in (0..7)</code></td><td>Which of the 8 bins each sample is in. Shift by +1 so −1 → 0, divide by Δ, round down. −1…−0.75 → 0, …, 0.75…1 → 7.</td></tr>
+<tr><td class="ln">10</td><td><code>    idx = min(max(idx, 0), L-1);   % saturate: anything outside [-1,1] goes to the end bin</code></td><td><b>Saturation.</b> Force bin numbers into 0 … 7. Anything below −1 → bin 0, above 1 → bin 7. This is where clipping happens.</td></tr>
+<tr><td class="ln">11</td><td><code>    q = -1 + D/2 + idx*D;     % round to that bin&#x27;s centre</code></td><td>Output the centre of that bin: −1 + 0.125 + bin·0.25. Nearest level = rounding.</td></tr>
+<tr><td class="ln">12</td><td><code>end</code></td><td>End of the function.</td></tr>
+</table></div>
+<label class="check"><input type="checkbox"><span>I read through the line-by-line and can explain each section.</span></label>
+</div>
+</details>
+
+</div>
+<div id="tip"></div>
+<script>
+// ---------- progress + persistence ----------
+const KEY='4tl4-lab1-guide';
+let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const boxes=[...document.querySelectorAll('.check input')];
+boxes.forEach((b,i)=>{b.checked=!!(st.c&&st.c[i]);b.addEventListener('change',()=>{st.c=boxes.map(x=>x.checked);save();prog()})});
+function prog(){
+  const d=boxes.filter(b=>b.checked).length;
+  document.getElementById('pbar').style.width=(100*d/boxes.length)+'%';
+  document.getElementById('ptxt').textContent=d+' / '+boxes.length+' done';
+  document.querySelectorAll('[data-step]').forEach(s=>{const bs=[...s.querySelectorAll('.check input')];s.classList.toggle('done',bs.length&&bs.every(b=>b.checked))});
+}
+prog();
+// ---------- timer ----------
+const clock=document.getElementById('clock'),tbtn=document.getElementById('tbtn');
+function tick(){if(!st.t0)return;const left=Math.max(0,90*60-(Date.now()-st.t0)/1000);const m=Math.floor(left/60),s=Math.floor(left%60);clock.textContent=m+':'+String(s).padStart(2,'0');clock.style.color=left<15*60?'var(--warn)':''}
+tbtn.onclick=()=>{if(st.t0&&!confirm('Restart the timer?'))return;st.t0=Date.now();save();tbtn.textContent='Restart timer';tick()};
+if(st.t0)tbtn.textContent='Restart timer';setInterval(tick,1000);tick();
+// ---------- copy buttons ----------
+document.querySelectorAll('pre').forEach(p=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';b.onclick=e=>{e.preventDefault();navigator.clipboard.writeText(p.innerText.replace(/Copy$|Copied$/,'').trim());b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200)};p.appendChild(b)});
+// ---------- tooltips ----------
+const tip=document.getElementById('tip');
+document.querySelectorAll('.term').forEach(t=>{
+  const show=e=>{tip.textContent=t.dataset.t;tip.style.display='block';const r=t.getBoundingClientRect();tip.style.left=Math.min(innerWidth-310,Math.max(8,r.left))+'px';tip.style.top=(r.bottom+6)+'px'};
+  t.addEventListener('mouseenter',show);t.addEventListener('click',show);t.addEventListener('mouseleave',()=>tip.style.display='none');
+});
+document.addEventListener('scroll',()=>tip.style.display='none',{passive:true});
+// ---------- canvas helpers ----------
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+function setup(c){const r=c.getBoundingClientRect(),d=devicePixelRatio||1;c.width=r.width*d;c.height=r.height*d;const g=c.getContext('2d');g.scale(d,d);return [g,r.width,r.height]}
+function axes(g,W,H,pad){g.strokeStyle=css('--line');g.lineWidth=1;g.beginPath();g.moveTo(pad,H/2);g.lineTo(W-6,H/2);g.stroke()}
+// ---------- Q1 aliasing ----------
+const q1c=document.getElementById('q1c'),q1f=document.getElementById('q1f'),q1p=document.getElementById('q1p');
+function drawQ1(){
+  const [g,W,H]=setup(q1c);const f=+q1f.value,ph=q1p.checked?Math.PI/2:0,Fs=100,T=0.2,pad=8;
+  document.getElementById('q1fv').textContent=f;
+  const X=t=>pad+(W-pad-6)*t/T,Y=v=>H/2-v*(H/2-14);
+  axes(g,W,H,pad);
+  const fa=Math.abs(((f+Fs/2)%Fs)-Fs/2);const sgn=((f%Fs)>Fs/2)?-1:1;
+  g.strokeStyle=css('--plot3');g.lineWidth=1.2;g.beginPath();for(let i=0;i<=800;i++){const t=T*i/800;const y=Math.cos(2*Math.PI*f*t+ph);i?g.lineTo(X(t),Y(y)):g.moveTo(X(t),Y(y))}g.stroke();
+  g.strokeStyle=css('--plot2');g.setLineDash([5,4]);g.lineWidth=1.6;g.beginPath();for(let i=0;i<=800;i++){const t=T*i/800;const y=Math.cos(2*Math.PI*fa*t+sgn*ph);i?g.lineTo(X(t),Y(y)):g.moveTo(X(t),Y(y))}g.stroke();g.setLineDash([]);
+  g.fillStyle=css('--plot1');g.strokeStyle=css('--plot1');
+  for(let n=0;n<=T*Fs;n++){const t=n/Fs,y=Math.cos(2*Math.PI*f*t+ph);g.beginPath();g.moveTo(X(t),Y(0));g.lineTo(X(t),Y(y));g.stroke();g.beginPath();g.arc(X(t),Y(y),3.2,0,7);g.fill()}
+  let per='—';if(f>0){for(let N=1;N<=100;N++){if(Math.abs(N*f/Fs-Math.round(N*f/Fs))<1e-9){per=N+' samples ('+(N/Fs).toFixed(2)+' s)';break}}}
+  document.getElementById('q1r').innerHTML=`f/Fs = ${(f/Fs).toFixed(2)} · looks like <b>${fa} Hz</b>${f>50?' (aliased, phase flipped)':''} · discrete period = ${per} · Nyquist = 50 Hz · showing 0–0.2 s`;
+}
+q1f.oninput=drawQ1;q1p.onchange=drawQ1;document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{q1f.value=b.dataset.f;drawQ1()});
+// ---------- Q3 circle ----------
+const q3c=document.getElementById('q3c'),q3n=document.getElementById('q3n');
+function drawQ3(){
+  const [g,W,H]=setup(q3c);const N=+q3n.value,w=Math.PI/10;document.getElementById('q3nv').textContent=N;
+  const R=H/2-18,cx=Math.min(W*0.28,R+20),cy=H/2;
+  g.strokeStyle=css('--line');g.beginPath();g.arc(cx,cy,R,0,7);g.stroke();g.beginPath();g.moveTo(cx-R-8,cy);g.lineTo(cx+R+8,cy);g.moveTo(cx,cy-R-8);g.lineTo(cx,cy+R+8);g.stroke();
+  for(let n=1;n<=40;n++){g.fillStyle=n<=N?css('--plot1'):css('--plot3');g.beginPath();g.arc(cx+R*Math.cos(w*n),cy-R*Math.sin(w*n),n===N?5:2.5,0,7);g.fill()}
+  g.strokeStyle=css('--plot2');g.lineWidth=2;g.beginPath();g.moveTo(cx,cy);g.lineTo(cx+R*Math.cos(w*N),cy-R*Math.sin(w*N));g.stroke();g.lineWidth=1;
+  // phase plot
+  const x0=cx+R+30,x1=W-8,ph=n=>Math.atan2(Math.sin(w*n),Math.cos(w*n));const PX=n=>x0+(x1-x0)*(n-1)/39,PY=v=>(H-10)-(v+Math.PI)/(5*Math.PI)*(H-30);
+  if(x1-x0>80){g.strokeStyle=css('--line');g.beginPath();g.moveTo(x0,PY(0));g.lineTo(x1,PY(0));g.stroke();
+   for(let n=1;n<=40;n++){g.fillStyle=css('--plot3');g.beginPath();g.arc(PX(n),PY(w*n),2,0,7);g.fill();g.fillStyle=n<=N?css('--plot1'):css('--line');g.beginPath();g.arc(PX(n),PY(ph(n)),2.6,0,7);g.fill()}
+   g.fillStyle=css('--muted');g.font='11px sans-serif';g.fillText('phase vs n: blue = wrapped, grey = unwrapped',x0,14)}
+  const p=ph(N);document.getElementById('q3r').innerHTML=`x[${N}] = ${Math.cos(w*N).toFixed(3)} ${Math.sin(w*N)<0?'−':'+'} j${Math.abs(Math.sin(w*N)).toFixed(3)} · |x| = 1 · angle() = ${p.toFixed(3)} rad · unwrapped = ${(w*N).toFixed(3)} = ${N}·π/10`;
+}
+q3n.oninput=drawQ3;
+// ---------- Q4 quantizer ----------
+const q4c=document.getElementById('q4c'),q4g=document.getElementById('q4g');
+const quant=x=>{const D=0.25;let i=Math.floor((x+1)/D);i=Math.min(Math.max(i,0),7);return -1+D/2+i*D};
+function drawQ4(){
+  const [g,W,H]=setup(q4c);const G=+q4g.value;document.getElementById('q4gv').textContent=G.toFixed(1);
+  const pad=8,M=Math.max(1.2,G*1.05),X=i=>pad+(W-pad-6)*i/600,Y=v=>H/2-v/M*(H/2-8);
+  g.strokeStyle=css('--line');g.setLineDash([3,3]);[-1,1].forEach(v=>{g.beginPath();g.moveTo(pad,Y(v));g.lineTo(W,Y(v));g.stroke()});g.setLineDash([]);
+  const sig=i=>G*(0.75*Math.sin(2*Math.PI*i/300)*Math.exp(-Math.pow((i-300)/200,2)*1.2)+0.2*Math.sin(2*Math.PI*i/37));
+  const line=(fn,col,w)=>{g.strokeStyle=col;g.lineWidth=w;g.beginPath();for(let i=0;i<=600;i++){i?g.lineTo(X(i),Y(fn(i))):g.moveTo(X(i),Y(fn(i)))}g.stroke()};
+  line(sig,css('--plot3'),1.2);line(i=>quant(sig(i)),css('--plot1'),1.6);line(i=>sig(i)-quant(sig(i)),css('--plot2'),1.2);
+  let me=0,cl=0;for(let i=0;i<=600;i++){const s=sig(i);me=Math.max(me,Math.abs(s-quant(s)));if(Math.abs(s)>1)cl++}
+  document.getElementById('q4r').innerHTML=`Δ = 0.25 · max |error| = <b>${me.toFixed(3)}</b> ${me>0.1251?'<span class="pill">past Δ/2 — clipping</span>':'(≤ Δ/2 = 0.125)'} · clipped samples: ${(100*cl/601).toFixed(0)}% · dashed lines = ±1 range`;
+}
+q4g.oninput=drawQ4;
+const all=()=>{drawQ1();drawQ3();drawQ4()};
+document.querySelectorAll('details.step').forEach(d=>d.addEventListener('toggle',all));
+addEventListener('resize',all);all();
+</script>
+</body>
+</html>

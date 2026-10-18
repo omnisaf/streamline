@@ -28,10 +28,10 @@ starts from measured results instead of borrowed ones.
 | 1 | [[campaigns/groundworks-sept5/README\|groundworks-sept5]] | 2026-09-05 | ✅ 2026-09-07 | **58,900** (MACD) | **17.8x** | [[campaigns/groundworks-sept5/postmortem\|postmortem]] |
 | 2 | [[campaigns/macd-attack-sept12/README\|macd-attack-sept12]] | 2026-09-12 | ✅ 2026-09-15 | **31,165** (MACD) | **9.4x** | [[campaigns/macd-attack-sept12/postmortem\|postmortem]] |
 | 3 | [[campaigns/resonnce-chippy-hoco/README\|resonnce-chippy-hoco]] | **2026-09-19** ⚠️ *accounts disagree — PR1* | ❌ **not scored — due 09-21** | — | — | — |
+| 4 | [[campaigns/hyperres-sept26/README\|hyperres-sept26]] | **2026-09-26** | ❌ not scored | — | — | — |
 
-**Next action: campaign 3 is live and the event is in 4 days.** Six prerequisites, 26 minutes,
-four of them messages rather than content —
-[[campaigns/resonnce-chippy-hoco/campaign-plan|campaign-plan]]. Score due **2026-09-21**.
+**Next action:** campaign 3 scores **2026-09-21**. Campaign 4 (HyperRes) opened 2026-09-20 — its
+caption is ready: [[campaigns/hyperres-sept26/ig-caption|ig-caption]].
 
 ---
 
@@ -99,6 +99,6 @@ time. **Never delete a row** — the ledger is the calibration history, and a ca
 never scored is itself a finding worth keeping visible.
 
 ## Related
-[[README]] · [[ecosystem-baselines]] · [[_system/skills/campaign-loop/SKILL|campaign-loop]] ·
+[[projects/event-content/README]] · [[ecosystem-baselines]] · [[_system/skills/campaign-loop/SKILL|campaign-loop]] ·
 [[content-feedback-loop]] · [[campus-reach-mechanics]] · [[spoken-hook-formula]] ·
 [[calendar-handoff-hook]] · [[genre-fluid-transition-clip]]

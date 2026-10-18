@@ -1,0 +1,11 @@
+% QUANT3  3-bit rounding uniform quantizer on [-1, 1].
+
+function q = quant3(x)
+    B = 3;                    % bits
+    L = 2^B;                  % 8 levels
+    D = 2/L;                  % step size = 0.25
+    % Levels sit at the centres of 8 equal bins: -0.875, -0.625, ..., 0.875
+    idx = floor((x + 1)/D);   % which bin each sample falls in (0..7)
+    idx = min(max(idx, 0), L-1);   % saturate: anything outside [-1,1] goes to the end bin
+    q = -1 + D/2 + idx*D;     % round to that bin's centre
+end

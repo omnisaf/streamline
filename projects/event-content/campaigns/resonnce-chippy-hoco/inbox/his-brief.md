@@ -47,4 +47,4 @@ He is comparing this night to a past night. **@itsresonnce's own post says @youn
 Saturday's bill.** The thing he is using as the benchmark is on the lineup. That is the campaign.
 
 ## Related
-[[README]] · [[campaign-plan]] · [[predictions]]
+[[memory/README]] · [[campaign-plan]] · [[predictions]]

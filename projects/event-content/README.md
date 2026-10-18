@@ -45,7 +45,9 @@ has not closed the loop.
 | Campaign | Event | Status |
 |---|---|---|
 | [[campaigns/groundworks-sept5/README\|groundworks-sept5]] | 2026-09-05 | ✅ scored 09-07 — 58,900 peak, 17.8x median |
-| [[campaigns/macd-attack-sept12/README\|macd-attack-sept12]] | 2026-09-12 | ⚠️ **unscored — overdue since 09-14** |
+| [[campaigns/macd-attack-sept12/README\|macd-attack-sept12]] | 2026-09-12 | ✅ scored 09-15 — 31,165 peak, 9.4x median |
+| [[campaigns/resonnce-chippy-hoco/README\|resonnce-chippy-hoco]] | 2026-09-19 | scores 09-21 |
+| [[campaigns/hyperres-sept26/README\|hyperres-sept26]] | 2026-09-26 | open — caption ready |
 
 Full rows, predictions and verdicts: [[campaign-ledger]].
 

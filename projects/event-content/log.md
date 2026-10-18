@@ -28,7 +28,7 @@ rule and the structural rule collide there; the structural rule is the more spec
 for a move, so the links were repaired. No logged content was touched.)*
 
 **Built.**
-- [[README]] — the hub: clients, standing brief, where things live, how to open a campaign.
+- [[projects/event-content/README]] — the hub: clients, standing brief, where things live, how to open a campaign.
 - [[campaign-ledger]] — **the gate.** One row per campaign with a Scored column, the
   cross-campaign prediction scoreboard, and the four blockers that have survived every postmortem.
 - [[ecosystem-baselines]] — followers + median plays per account, dated, append-only. Two blocks
@@ -68,3 +68,9 @@ best-performing format is someone else's footage of her set.
 [[content-feedback-loop]] · [[genre-fluid-transition-clip]].
 **Ledger:** campaign 2 closed, campaign 3 row added, all four blockers re-dated, B1/B2 escalated to
 a named call-out at three campaigns. **Baselines:** 2026-09-15 block appended.
+
+## 2026-09-20 — campaign 4 opened: HyperRes
+
+Hyperpop night at Resonnce, **Saturday 2026-09-26**, $10 door. @omnisaf · Kezselo · DJ Snowfake.
+Folder, his brief (verbatim), poster, IG caption and hyperpop-wording research are in
+[[campaigns/hyperres-sept26/README|hyperres-sept26]]. Ledger row 4 added.

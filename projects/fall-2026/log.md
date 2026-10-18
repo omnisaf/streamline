@@ -39,3 +39,24 @@ Found on the way:
 - Deadlines updated. Period plan: [[october-reset-2026]].
 
 **Next action:** email the 4TL4 TA/prof for a late Lab 1 demo, then 4SS3 A1.
+
+## 2026-10-08 — 4SS3 A1 guide, OneNote tidy, planning backlog
+- 4SL4 midterm 1 skipped by choice (no MSAF; weight moves to the final). Reading week next. Still owed: 4SL4 lab 1 (Avenue "Assignment 1"), 4SS3 A1, music deferred exam.
+- New: 4SS3 A1 study guide → `4SS3-smart-systems/a1/a1-study-guide.pdf` (+ `a1_q2.m`, source in `a1/guide-src/`). Key results: G(s) = (s²+s+2)/(s⁶+3s⁵+11s⁴+17s³+26s²+18s+10); x1 overshoot ≈ 23.4 %. Checked in plain Python (no MATLAB on this Mac).
+- Backlog: four planning sessions added as [[§ Next]] loop 10.
+
+## 2026-10-16 — plan to Halloween
+Thu + Fri went to content, events and community. School started late Friday: 4SS3 state-space basics with NotebookLM.
+New: [[projects/fall-2026/4SS3-smart-systems/a1/one-mass-breakdown|one-mass breakdown]] (fixes units: N/m is spring stiffness K, not force).
+
+His plan:
+- **Fri night:** after the premiere, clean room + room plan, read the one-mass breakdown once, glance at 4SL4 Lab 1 basics (`4SL4-ml/lab1/lab1-study-guide.pdf`).
+- **Sat–Sun:** finish + understand 4SS3 A1 · 4SL4 Lab 1 · capstone planning (Halloween prototype idea, order parts ASAP, split of modules) · room set up.
+- **Mon Oct 19:** capstone meeting, Dr. Chen, 9:55.
+- **Tue Oct 20:** 4SS3 midterm 1.
+- **Tue–Fri Oct 20–23:** 4SL4 A2 + 4TL4 Lab 2 report (both due **Sat Oct 24**, so submit before Montreal). Bit of Halloween prep.
+- **Thu Oct 22:** tothenines (evening). **Oct 24–25:** Montreal. DJ crate prep in the car.
+- **After Montreal:** 4SS3 A2 (due Thu Oct 29, his birthday night) · 4TL4 midterm 2 study · capstone prototype work.
+- **Oct 30–31:** Halloweekend, promo + lighting + equipment setup for the 30th.
+
+**Next action:** read `4SS3-smart-systems/a1/one-mass-breakdown.md` once tonight.

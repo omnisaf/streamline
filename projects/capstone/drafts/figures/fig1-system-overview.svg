@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1400" height="820" fill="#ffffff"/>
+<text x="700" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">System overview: a base layer, with add-ons superposed on top</text>
+
+<!-- column headers -->
+<g font-size="15" font-weight="700" fill="#64748b" text-anchor="middle" letter-spacing="1">
+<text x="170" y="80">INPUTS</text><text x="510" y="80">ANALYSIS</text><text x="850" y="80">SUPERPOSITION</text><text x="1215" y="80">OUTPUT</text>
+</g>
+
+<!-- inputs -->
+<g font-size="15" fill="#0f172a">
+<text x="40" y="112" font-size="13" font-weight="700" fill="#2563eb">BASE (always on)</text>
+<rect x="40" y="122" width="260" height="48" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="170" y="151" text-anchor="middle">Microphone</text>
+<rect x="40" y="182" width="260" height="48" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="170" y="204" text-anchor="middle">Line-in from mixer</text>
+<text x="170" y="222" text-anchor="middle" font-size="12" fill="#64748b">better input: replaces mic</text>
+
+<text x="40" y="272" font-size="13" font-weight="700" fill="#7c3aed">LAYERS (add-ons)</text>
+<rect x="40" y="282" width="260" height="48" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="170" y="304" text-anchor="middle">DJ controls (MIDI)</text>
+<text x="170" y="322" text-anchor="middle" font-size="12" fill="#64748b">in baseline: knobs, loops, FX</text>
+<rect x="40" y="342" width="260" height="48" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="170" y="364" text-anchor="middle">CDJ data (Pro DJ Link)</text>
+<text x="170" y="382" text-anchor="middle" font-size="12" fill="#64748b">track, beat grid, position</text>
+<rect x="40" y="402" width="260" height="48" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="170" y="424" text-anchor="middle">Camera</text>
+<text x="170" y="442" text-anchor="middle" font-size="12" fill="#64748b">crowd movement</text>
+
+<text x="40" y="492" font-size="13" font-weight="700" fill="#0891b2">PLANNED (built-in options)</text>
+<rect x="40" y="502" width="260" height="48" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="170" y="524" text-anchor="middle">Highlight cues</text>
+<text x="170" y="542" text-anchor="middle" font-size="12" fill="#64748b">timecoded moments, chosen tracks</text>
+<rect x="40" y="562" width="260" height="48" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="170" y="584" text-anchor="middle">AI show draft</text>
+<text x="170" y="602" text-anchor="middle" font-size="12" fill="#64748b">made ahead, human edits it</text>
+</g>
+
+<!-- analysis modules -->
+<g font-size="15" fill="#0f172a">
+<rect x="380" y="122" width="260" height="108" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+<text x="510" y="148" text-anchor="middle" font-weight="700" fill="#1d4ed8">M1 · Signal processing</text>
+<text x="510" y="172" text-anchor="middle" font-size="13">capture · preamp · ADC</text>
+<text x="510" y="192" text-anchor="middle" font-size="13">FFT → frequency bands</text>
+<text x="510" y="212" text-anchor="middle" font-size="12" fill="#64748b">WHAT is in the sound</text>
+
+<rect x="380" y="262" width="260" height="108" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>
+<text x="510" y="288" text-anchor="middle" font-weight="700" fill="#047857">M3 · Rhythm and tempo</text>
+<text x="510" y="312" text-anchor="middle" font-size="13">onsets · beats · BPM</text>
+<text x="510" y="332" text-anchor="middle" font-size="13">next-beat prediction</text>
+<text x="510" y="352" text-anchor="middle" font-size="12" fill="#64748b">WHEN things happen</text>
+
+<rect x="380" y="402" width="260" height="108" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="510" y="428" text-anchor="middle" font-weight="700" fill="#be185d">M5 · Machine learning</text>
+<text x="510" y="452" text-anchor="middle" font-size="13">mood (valence, arousal)</text>
+<text x="510" y="472" text-anchor="middle" font-size="13">crowd energy (camera)</text>
+<text x="510" y="492" text-anchor="middle" font-size="12" fill="#64748b">HOW it feels</text>
+</g>
+
+<!-- engine -->
+<rect x="720" y="100" width="260" height="560" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+<text x="850" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#6d28d9">M4 · Superposition engine</text>
+<g font-size="13" fill="#0f172a" text-anchor="middle">
+<rect x="740" y="146" width="220" height="52" rx="6" fill="#fff" stroke="#a78bfa"/>
+<text x="850" y="168" font-weight="700">Base layer u₀</text><text x="850" y="187" font-size="12" fill="#64748b">show from audio features</text>
+<text x="850" y="220" font-size="22" fill="#7c3aed">+</text>
+<rect x="740" y="232" width="220" height="52" rx="6" fill="#fff" stroke="#a78bfa"/>
+<text x="850" y="254" font-weight="700">Layers Σ wₖ·Δuₖ</text><text x="850" y="273" font-size="12" fill="#64748b">weighted by confidence</text>
+<line x1="850" y1="284" x2="850" y2="310" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="740" y="312" width="220" height="52" rx="6" fill="#fff" stroke="#a78bfa"/>
+<text x="850" y="334" font-weight="700">Blend per parameter</text><text x="850" y="353" font-size="12" fill="#64748b">HTP · interpolate · LTP</text>
+<line x1="850" y1="364" x2="850" y2="390" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="740" y="392" width="220" height="52" rx="6" fill="#fff" stroke="#a78bfa"/>
+<text x="850" y="414" font-weight="700">Soft limiter</text><text x="850" y="433" font-size="12" fill="#64748b">+ brightness curve</text>
+<line x1="850" y1="444" x2="850" y2="470" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="740" y="472" width="220" height="52" rx="6" fill="#fef2f2" stroke="#dc2626"/>
+<text x="850" y="494" font-weight="700" fill="#b91c1c">Safety limit</text><text x="850" y="513" font-size="12" fill="#64748b">≤ 3 flashes per second</text>
+<rect x="740" y="560" width="220" height="80" rx="6" fill="#fff" stroke="#a78bfa" stroke-dasharray="4 3"/>
+<text x="850" y="584" font-weight="700">Latency monitor</text>
+<text x="850" y="604" font-size="12" fill="#64748b">measures delay of every path</text>
+<text x="850" y="622" font-size="12" fill="#64748b">→ shown in the show builder</text>
+</g>
+
+<!-- output -->
+<rect x="1060" y="146" width="310" height="120" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2.5"/>
+<text x="1215" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#b45309">M2 · Lighting output</text>
+<text x="1215" y="198" text-anchor="middle" font-size="13">fixture mapper: one show → any rig</text>
+<text x="1215" y="218" text-anchor="middle" font-size="13">DMX512 · Art-Net / sACN · LED data</text>
+<text x="1215" y="244" text-anchor="middle" font-size="12" fill="#64748b">laptop → microcontroller DMX bridge</text>
+<g font-size="14" text-anchor="middle" fill="#0f172a">
+<rect x="1060" y="320" width="310" height="44" rx="8" fill="#fff" stroke="#d97706" stroke-width="2"/><text x="1215" y="347">LED strip (home / expo)</text>
+<rect x="1060" y="376" width="310" height="44" rx="8" fill="#fff" stroke="#d97706" stroke-width="2"/><text x="1215" y="403">A few DMX lights (mini rig)</text>
+<rect x="1060" y="432" width="310" height="44" rx="8" fill="#fff" stroke="#d97706" stroke-width="2"/><text x="1215" y="459">Full club rig (Resonnce)</text>
+</g>
+<line x1="1215" y1="266" x2="1215" y2="316" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+
+<!-- arrows inputs → analysis -->
+<g stroke="#334155" stroke-width="2" fill="none">
+<path d="M300,146 H340 V176 H376" marker-end="url(#a)"/>
+<path d="M300,206 H340 V176" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<path d="M440,230 V258" marker-end="url(#a)"/>
+<path d="M300,306 H325 V246 H700 V258 H736" marker-end="url(#a)"/>
+<path d="M300,366 H350 V316 H376" stroke="#94a3b8" stroke-dasharray="5 4" marker-end="url(#ad)"/>
+<path d="M300,426 H350 V456 H376" stroke="#94a3b8" stroke-dasharray="5 4" marker-end="url(#ad)"/>
+<path d="M300,526 H710 V278 H736" stroke="#94a3b8" stroke-dasharray="5 4" marker-end="url(#ad)"/>
+<path d="M300,586 H710 V526" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<path d="M640,176 H680 V172 H736" marker-end="url(#a)"/>
+<path d="M640,316 H680 V172" />
+<path d="M640,456 H690 V268 H736" stroke="#94a3b8" stroke-dasharray="5 4" marker-end="url(#ad)"/>
+<path d="M980,498 H1020 V206 H1056" marker-end="url(#a)"/>
+</g>
+
+<!-- legend -->
+<g font-size="13" fill="#334155">
+<line x1="40" y1="700" x2="90" y2="700" stroke="#334155" stroke-width="2.5"/><text x="100" y="705">Baseline: must work alone by April</text>
+<line x1="40" y1="730" x2="90" y2="730" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="6 4"/><text x="100" y="735">Add-on: used if connected that night; show still runs without it</text>
+<text x="40" y="775" font-size="13" fill="#64748b">M1–M5 = the five technical modules. Each is built and tested alone against a shared data format, so all five run in parallel.</text>
+</g>
+<g font-size="13" fill="#334155">
+<rect x="720" y="690" width="14" height="14" fill="#2563eb"/><text x="740" y="702">M1</text>
+<rect x="780" y="690" width="14" height="14" fill="#d97706"/><text x="800" y="702">M2</text>
+<rect x="840" y="690" width="14" height="14" fill="#059669"/><text x="860" y="702">M3</text>
+<rect x="900" y="690" width="14" height="14" fill="#7c3aed"/><text x="920" y="702">M4</text>
+<rect x="960" y="690" width="14" height="14" fill="#db2777"/><text x="980" y="702">M5</text>
+</g>
+</svg>

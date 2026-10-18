@@ -270,6 +270,6 @@ All three are messages and account setup, not content. **Content is the fourth l
 first.** That is the finding.
 
 ## Related
-[[README]] · [[predictions]] · [[projects/event-content/campaigns/macd-attack-sept12/postmortem|last postmortem]] ·
+[[projects/event-content/campaigns/resonnce-chippy-hoco/README]] · [[predictions]] · [[projects/event-content/campaigns/macd-attack-sept12/postmortem|last postmortem]] ·
 [[calendar-handoff-hook]] · [[spoken-hook-formula]] · [[campus-reach-mechanics]] ·
 [[genre-fluid-transition-clip]] · [[brand-voice-and-scene]] · [[content-feedback-loop]]

@@ -20,6 +20,15 @@ is how account growth gets measured.
 
 ---
 
+## 2026-10-15 — DIALD format check (Sep 24 → Oct 15)
+
+| Account | Platform | Followers | Median plays | Best ever |
+|---|---|---|---|---|
+| @dialdentertainment | IG | **8,089** | **7,524** (12 reels) · **5,463** (7 reels in window) | 147,603 |
+| @dialdtiktok | TikTok | 3,946 | — | no posts since 2026-07-09 |
+
+Raw: `shared/diald-metrics-2026-10-15.json`.
+
 ## 2026-09-15 — after macd-attack-sept12 / before resonnce-chippy-hoco
 
 Medians over each account's 12 most recent reels, pulled 2026-09-15.
@@ -94,5 +103,5 @@ Then add a dated block above, newest first. Median is over that account's own re
 **excluding the campaign being scored.**
 
 ## Related
-[[README]] · [[campaign-ledger]] · [[_system/skills/campaign-loop/SKILL|campaign-loop]] ·
+[[memory/README]] · [[campaign-ledger]] · [[_system/skills/campaign-loop/SKILL|campaign-loop]] ·
 [[content-feedback-loop]] · [[Tool-Registry]]

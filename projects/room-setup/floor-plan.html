@@ -1,0 +1,170 @@
+<title>Sathvik's Room Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: one column. Plan drawing first, then the morning steps and the key. */
+:root{
+  --bg:#eef1ec; --paper:#f8faf6; --ink:#1f2a24; --muted:#5c6b62; --line:#2f3d35;
+  --floor:#fbfcf9; --slope:#c9d3cb; --wood:#c89a62; --woodfill:#ead7bd;
+  --heat:#c2553a; --window:#3f7fa8; --plant:#4f8a52; --light:#d9a521; --accent:#2f6b4f;
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",ui-sans-serif,system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#161c19; --paper:#1d2521; --ink:#e4ebe6; --muted:#9aaba1; --line:#c9d6ce;
+  --floor:#222b26; --slope:#34423a; --wood:#d9ad74; --woodfill:#4a3b28;
+  --heat:#e2765a; --window:#6fb0d8; --plant:#79b57c; --light:#f0c24a; --accent:#7cc39f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#161c19; --paper:#1d2521; --ink:#e4ebe6; --muted:#9aaba1; --line:#c9d6ce;
+  --floor:#222b26; --slope:#34423a; --wood:#d9ad74; --woodfill:#4a3b28;
+  --heat:#e2765a; --window:#6fb0d8; --plant:#79b57c; --light:#f0c24a; --accent:#7cc39f; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:24px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-weight:500;font-size:20px;margin:0 0 8px}
+.sub{color:var(--muted);margin:6px 0 0;max-width:62ch}
+.plan{background:var(--paper);border:1px solid var(--slope);border-radius:6px;overflow-x:auto;padding:12px}
+.plan svg{display:block;width:100%;min-width:560px;height:auto}
+svg text{font-family:var(--mono);fill:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.cols>*{min-width:0}
+ol,ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.key li{list-style:none;margin-left:-20px;display:flex;gap:10px;align-items:baseline}
+.sw{flex:0 0 14px;height:14px;border-radius:2px;transform:translateY(2px)}
+.note{font-family:var(--mono);font-size:13px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>My room, decided</h1>
+    <p class="sub">Seen from above. Built from 10 answers in the 2026-10-17 session. Drawn from the measure photos, so it is a sketch, not to scale.</p>
+  </header>
+
+  <div class="plan" role="img" aria-label="Floor plan from above: bed on the left under the slope, dormer window beside the bed, desk on the top wall facing the wall, tall shelf and hooks on the right wall by the door, closet corner bottom left.">
+    <svg viewBox="-130 -55 620 480" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <rect width="8" height="8" fill="var(--floor)"/>
+          <line x1="0" y1="0" x2="0" y2="8" stroke="var(--slope)" stroke-width="4"/>
+        </pattern>
+      </defs>
+
+      <!-- floor + low-ceiling zones -->
+      <rect x="0" y="0" width="350" height="360" fill="var(--floor)"/>
+      <rect x="0" y="0" width="115" height="285" fill="url(#hatch)"/>
+      <rect x="115" y="0" width="235" height="45" fill="url(#hatch)"/>
+
+      <!-- dormer recess -->
+      <rect x="-45" y="80" width="45" height="95" fill="var(--floor)"/>
+      <path d="M0 80 H-45 V175 H0" fill="none" stroke="var(--line)" stroke-width="3"/>
+      <line x1="-45" y1="92" x2="-45" y2="163" stroke="var(--window)" stroke-width="6"/>
+      <circle cx="-33" cy="128" r="8" fill="var(--plant)"/>
+
+      <!-- walls (gap for dormer + door) -->
+      <path d="M0 80 V0 H350 V360 H330" fill="none" stroke="var(--line)" stroke-width="3"/>
+      <path d="M240 360 H0 V175" fill="none" stroke="var(--line)" stroke-width="3"/>
+
+      <!-- heater along top wall -->
+      <line x1="125" y1="5" x2="340" y2="5" stroke="var(--heat)" stroke-width="3" stroke-dasharray="6 4"/>
+
+      <!-- bed -->
+      <rect x="5" y="5" width="100" height="200" rx="4" fill="var(--woodfill)" stroke="var(--wood)" stroke-width="2"/>
+      <rect x="15" y="12" width="80" height="28" rx="6" fill="var(--floor)" stroke="var(--wood)"/>
+      <text x="55" y="120" font-size="12" text-anchor="middle" font-weight="500">BED</text>
+      <text x="55" y="136" font-size="9" text-anchor="middle" fill="var(--muted)">stays · same facing</text>
+      <text x="55" y="190" font-size="8.5" text-anchor="middle" fill="var(--muted)">under: rare-use</text>
+
+      <!-- sunrise clock -->
+      <rect x="112" y="12" width="26" height="26" rx="4" fill="var(--paper)" stroke="var(--light)" stroke-width="2"/>
+      <circle cx="125" cy="25" r="6" fill="var(--light)"/>
+
+      <!-- desk + chair -->
+      <rect x="190" y="20" width="130" height="58" rx="3" fill="var(--woodfill)" stroke="var(--wood)" stroke-width="2"/>
+      <text x="255" y="47" font-size="11" text-anchor="middle" font-weight="500">DESK</text>
+      <text x="255" y="61" font-size="8.5" text-anchor="middle" fill="var(--muted)">faces the wall</text>
+      <circle cx="304" cy="32" r="5" fill="var(--light)"/>
+      <rect x="200" y="28" width="14" height="14" rx="3" fill="var(--heat)"/>
+      <circle cx="255" cy="104" r="17" fill="var(--paper)" stroke="var(--line)" stroke-width="1.5"/>
+
+      <!-- tall shelf + hooks -->
+      <rect x="312" y="130" width="35" height="85" fill="var(--woodfill)" stroke="var(--wood)" stroke-width="2"/>
+      <line x1="347" y1="232" x2="347" y2="282" stroke="var(--accent)" stroke-width="7"/>
+
+      <!-- door -->
+      <line x1="240" y1="360" x2="240" y2="270" stroke="var(--line)" stroke-width="2"/>
+      <path d="M240 270 A90 90 0 0 1 330 360" fill="none" stroke="var(--muted)" stroke-dasharray="3 3"/>
+      <text x="285" y="352" font-size="9" text-anchor="middle" fill="var(--muted)">door</text>
+
+      <!-- closet corner -->
+      <rect x="4" y="295" width="110" height="61" fill="none" stroke="var(--muted)" stroke-dasharray="4 3"/>
+      <text x="59" y="322" font-size="9" text-anchor="middle">closet corner</text>
+      <text x="59" y="336" font-size="8.5" text-anchor="middle" fill="var(--muted)">rack: decide w/ roommates</text>
+
+      <!-- ceiling bulbs -->
+      <g fill="var(--light)"><circle cx="210" cy="200" r="6"/><circle cx="160" cy="250" r="6"/></g>
+      <text x="185" y="228" font-size="8.5" text-anchor="middle" fill="var(--muted)">smart bulbs</text>
+
+      <!-- callouts, left -->
+      <g font-size="9.5">
+        <line x1="-52" y1="128" x2="-70" y2="128" stroke="var(--muted)"/>
+        <text x="-74" y="118" text-anchor="end">DORMER</text>
+        <text x="-74" y="131" text-anchor="end" fill="var(--muted)">blackout blind</text>
+        <text x="-74" y="143" text-anchor="end" fill="var(--muted)">+ plant on sill</text>
+      </g>
+      <!-- callouts, top -->
+      <g font-size="9.5">
+        <line x1="125" y1="10" x2="125" y2="-14" stroke="var(--muted)"/>
+        <text x="125" y="-20" text-anchor="middle">sunrise clock</text>
+        <line x1="207" y1="28" x2="207" y2="-14" stroke="var(--muted)"/>
+        <text x="215" y="-34" text-anchor="start">loud alarm (5 min later)</text>
+        <text x="232" y="-6" fill="var(--heat)">heater · keep desk 15 cm off</text>
+      </g>
+      <!-- callouts, right -->
+      <g font-size="9.5">
+        <line x1="352" y1="172" x2="372" y2="172" stroke="var(--muted)"/>
+        <text x="376" y="160">TALL SHELF</text>
+        <text x="376" y="173" fill="var(--muted)">top: display</text>
+        <text x="376" y="185" fill="var(--muted)">lower: 4–5 bins</text>
+        <line x1="352" y1="257" x2="372" y2="257" stroke="var(--muted)"/>
+        <text x="376" y="252">HOOKS</text>
+        <text x="376" y="265" fill="var(--muted)">keys, bag, headphones</text>
+        <text x="376" y="300" fill="var(--muted)">this wall: 3.01 m tall</text>
+      </g>
+      <!-- dimension: desk wall -->
+      <g font-size="9" fill="var(--muted)">
+        <text x="-6" y="250" text-anchor="end" fill="var(--muted)">low slope</text>
+        <text x="-6" y="262" text-anchor="end" fill="var(--muted)">over bed</text>
+        <line x1="0" y1="395" x2="350" y2="395" stroke="var(--muted)"/>
+        <line x1="0" y1="389" x2="0" y2="401" stroke="var(--muted)"/>
+        <line x1="350" y1="389" x2="350" y2="401" stroke="var(--muted)"/>
+        <text x="175" y="412" text-anchor="middle" fill="var(--muted)">desk wall ≈ 3.49 m (sketch, not to scale)</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2>The morning</h2>
+      <ol>
+        <li>The sunrise clock fades up beside the bed.</li>
+        <li>About 5 minutes later, the loud alarm goes off on the desk. You stand up to stop it.</li>
+        <li>You open the blind on the way back.</li>
+        <li>The smart bulbs are already bright and cool.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Key</h2>
+      <ul class="key">
+        <li><span class="sw" style="background:repeating-linear-gradient(45deg,var(--slope) 0 3px,var(--floor) 3px 6px)"></span>Low ceiling (slope). You cannot stand here.</li>
+        <li><span class="sw" style="background:var(--woodfill);border:1px solid var(--wood)"></span>Furniture</li>
+        <li><span class="sw" style="background:var(--light)"></span>Light: sunrise clock, desk lamp, bulbs</li>
+        <li><span class="sw" style="background:var(--heat)"></span>Heater, and the loud alarm</li>
+        <li><span class="sw" style="background:var(--window)"></span>Window with blackout blind</li>
+        <li><span class="sw" style="background:var(--accent)"></span>Hooks by the door</li>
+      </ul>
+    </section>
+  </div>
+
+  <p class="note">Budget: core set ≈ $355 CAD. Full list in plan-2026-10-17.md.<br>Measure first: window width, free desk-wall length, tall-wall width.</p>
+</div>

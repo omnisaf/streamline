@@ -29,6 +29,6 @@ outside the niche) · 4 transcripts · 9 frames of last campaign's winner · 7 p
 - **`#hoco` alone is a trap** — that hashtag is US high-school homecoming (18.5M plays of dress
   GRWMs). Only `#mcmaster` variants target the right people.
 
-**Written.** [[README]] · [[campaign-plan]] · [[predictions]] · [[inbox/his-brief|his-brief]].
+**Written.** [[projects/event-content/campaigns/resonnce-chippy-hoco/README]] · [[campaign-plan]] · [[predictions]] · [[inbox/his-brief|his-brief]].
 
 **Next action:** PR1–PR6. 26 minutes. Four of the six are messages, not content.

@@ -52,7 +52,7 @@ source: Sathvik, chat 2026-10-13
 ## Files
 
 - [[concept]] — the stage 2 world. Claude's draft. Start here.
-- [[log]] — what happened, and the next action.
+- [[projects/event-content/campaigns/drift-or-die-oct30/log]] — what happened, and the next action.
 
 ## Borrowed from the workspace
 

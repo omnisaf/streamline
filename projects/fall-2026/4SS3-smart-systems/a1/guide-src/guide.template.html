@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4SS3 Assignment 1 Study Guide</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+@page { size: 7.5in 10in; margin: 0.6in 0.6in 0.7in; }
+:root { --ink:#1f2328; --muted:#5b636b; --accent:#1c7ed6; --warm:#d9480f; --green:#2b8a3e; --rule:#dde1e5; --soft:#f4f6f8; }
+* { box-sizing: border-box; }
+body { font-family: "Charter", "Georgia", serif; font-size: 11.5pt; line-height: 1.5; color: var(--ink); background:#fff; margin:0; }
+h1, h2, h3, .label, th, .cover-sub, .toc { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1 { font-size: 26pt; line-height:1.15; margin: 0 0 8pt; }
+h2 { font-size: 17pt; margin: 0 0 6pt; padding-top: 2pt; break-before: page; color: var(--ink); }
+h2 .num { color: var(--accent); margin-right: 6pt; }
+h3 { font-size: 12.5pt; margin: 16pt 0 4pt; }
+p { margin: 0 0 8pt; }
+ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+li { margin-bottom: 3pt; }
+figure { margin: 10pt 0 12pt; break-inside: avoid; }
+figure img { width: 100%; display:block; }
+figcaption { font-size: 9.5pt; color: var(--muted); margin-top: 3pt; font-family: "Helvetica Neue", Arial, sans-serif; }
+.box { border-left: 3pt solid var(--accent); background: var(--soft); padding: 7pt 10pt; margin: 10pt 0; break-inside: avoid; }
+.box.warn { border-color: var(--warm); }
+.box.win { border-color: var(--green); }
+.box .label { font-size: 8.5pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); display:block; margin-bottom: 2pt; }
+.box.warn .label { color: var(--warm); }
+.box.win .label { color: var(--green); }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.lab { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 9pt; color: var(--muted); border:1px solid var(--rule); border-radius: 4pt; padding: 5pt 8pt; margin: 0 0 10pt; }
+.lab b { color: var(--ink); }
+table { border-collapse: collapse; width: 100%; margin: 8pt 0 12pt; font-size: 10pt; break-inside: avoid; }
+th, td { border-bottom: 1px solid var(--rule); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+th { font-size: 9pt; color: var(--muted); font-weight: 600; }
+code, pre { font-family: "SF Mono", Menlo, monospace; font-size: 9pt; }
+pre { background: var(--soft); padding: 7pt 9pt; border-radius: 4pt; white-space: pre-wrap; break-inside: avoid; margin: 6pt 0 10pt; }
+.cover { height: 8.4in; display:flex; flex-direction:column; justify-content:center; }
+.cover-sub { color: var(--muted); font-size: 12pt; margin-bottom: 26pt; }
+.toc { font-size: 11pt; }
+.toc ol { padding-left: 16pt; }
+.toc li { margin-bottom: 4pt; }
+.katex { font-size: 1.05em; }
+.katex-display { margin: 8pt 0; }
+.q { font-weight: 600; margin-top: 8pt; margin-bottom: 2pt; }
+.a { color: var(--muted); }
+.two { display:grid; grid-template-columns: 1fr 1fr; gap: 12pt; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="label" style="font-family:Helvetica,Arial;color:#1c7ed6;font-weight:700;letter-spacing:.08em;font-size:9pt;">MECH ENG 4SS3 · FALL 2026 · ASSIGNMENT 1 (L01–L10)</div>
+  <h1>Three masses, springs and dampers:<br>from equations to a simulation</h1>
+  <p class="cover-sub">A worked guide to both questions: equations of motion, transfer function, state space, discrete-time simulation in MATLAB, and percent overshoot.</p>
+  <div class="toc">
+    <ol>
+      <li>What the assignment asks, and the final answers</li>
+      <li>Reading the diagram</li>
+      <li>Equations of motion (Newton's second law, once per mass)</li>
+      <li>Transfer function G(s) = X₂(s)/F(s)</li>
+      <li>State-space model</li>
+      <li>Discretizing for the simulation</li>
+      <li>The MATLAB simulation and the overshoot</li>
+      <li>What to write down and submit</li>
+      <li>Check yourself</li>
+    </ol>
+  </div>
+  <p style="font-size:9pt;color:#5b636b;margin-top:22pt;font-family:Helvetica,Arial">Try each step on paper first. Then compare with the guide. The numbers marked "check" are there so you can catch an error early, before it carries into the next step.</p>
+</section>
+
+<h2><span class="num">1</span>What the assignment asks, and the final answers</h2>
+
+<p>The assignment has two questions, 25 marks each. Both use the same system: three masses connected by springs and dampers, pushed by one force $F$ on the top mass.</p>
+
+<h3>Question 1: model the system</h3>
+<ol>
+  <li>Write the <b>equations of motion</b>. These are three differential equations, one per mass, from Newton's second law.</li>
+  <li>Find the <b>transfer function</b> $G(s) = X_2(s)/F(s)$. A transfer function is the output divided by the input after a Laplace transform. It tells you how $x_2$ responds to $F$.</li>
+  <li>Write the <b>state-space representation</b>, with $x_2$ as the output. State space is the same model rewritten as first-order equations in matrix form: $\dot{\mathbf{x}} = A\mathbf{x} + Bf$ and $y = C\mathbf{x}$.</li>
+</ol>
+
+<h3>Question 2: simulate the model in MATLAB</h3>
+<ol>
+  <li>Convert the state-space model from continuous time to <b>discrete time</b> (steps of 1 ms). The loop in MATLAB works step by step, so it needs the discrete form.</li>
+  <li>Simulate 20 s with a constant force of 2 N. All states and measurements start at zero. No noise.</li>
+  <li>Plot the <b>true position of mass 1</b>, $x_1$, against time. It is not $x_2$.</li>
+  <li>Compute the <b>percent overshoot</b> of $x_1$, if there is any.</li>
+  <li>Include the code.</li>
+</ol>
+
+<p><b>Submission:</b> one PDF on Avenue (handwritten photos are allowed) plus the <code>.m</code> file. The assignment says the questions follow the lecture material in order and reuse the code from class. This guide does the same.</p>
+
+<div class="box win"><span class="label">Final answers (check against these at the end)</span>
+<table>
+<tr><th>Item</th><th>Result</th></tr>
+<tr><td>Equations of motion</td><td>$\ddot{x}_1 = -4x_1 - \dot{x}_1 + x_2 + F$ &nbsp;·&nbsp; $\ddot{x}_2 = x_1 - 2x_2 - \dot{x}_2 + x_3$ &nbsp;·&nbsp; $\ddot{x}_3 = x_2 - 2x_3 - \dot{x}_3$</td></tr>
+<tr><td>Transfer function</td><td>$G(s)=\dfrac{s^2+s+2}{s^6+3s^5+11s^4+17s^3+26s^2+18s+10}$</td></tr>
+<tr><td>Size of state space</td><td>6 states (3 positions, 3 velocities). Matches the degree-6 denominator.</td></tr>
+<tr><td>$x_1$ settles at</td><td>{{FINAL}} m (exactly 0.6 m)</td></tr>
+<tr><td>$x_1$ peak</td><td>{{PEAK}} m at {{TPEAK}} s</td></tr>
+<tr><td>Percent overshoot of $x_1$</td><td>about {{OS}} %</td></tr>
+</table></div>
+
+<h2><span class="num">2</span>Reading the diagram</h2>
+
+<div class="two">
+<div>{{FIG_SYS}}</div>
+<div>
+<p>The positions $x_1, x_2, x_3$ are measured <b>downward</b> from each mass's resting position. Zero means "sitting still, springs already holding the weight". That is why gravity does not appear in the equations.</p>
+<p>Each mass connects to its neighbours like this:</p>
+<table>
+<tr><th>Mass</th><th>Connected to</th></tr>
+<tr><td>$M_1$</td><td>ceiling by $k_1$ and $c_1$ · $M_2$ by $k_2$ · force $F$ pushes it down</td></tr>
+<tr><td>$M_2$</td><td>$M_1$ by $k_2$ · $M_3$ by $k_3$ · ground by $c_2$</td></tr>
+<tr><td>$M_3$</td><td>$M_2$ by $k_3$ · ground by $k_4$ and $c_3$</td></tr>
+</table>
+</div></div>
+
+<p>Values: $M_1=M_2=M_3=1$ kg · $c_1=c_2=c_3=1$ N·s/m · $k_1=3$ N/m · $k_2=k_3=k_4=1$ N/m.</p>
+
+<div class="box"><span class="label">Two force rules you need</span>
+<p><b>Spring:</b> force $= k \times$ (stretch). The stretch is the difference between the two ends' positions. A spring between two masses has stretch $x_a - x_b$. A spring to the fixed ceiling or ground has stretch equal to the mass's own position.</p>
+<p><b>Damper:</b> force $= c \times$ (difference in velocity). It works the same way as a spring, but with velocities $\dot{x}$ instead of positions. A damper resists motion, so it always pulls against the velocity.</p></div>
+
+<p>Only $M_1$ and $M_2$ touch each other through $k_2$. Only $M_2$ and $M_3$ touch through $k_3$. $c_2$ attaches to $M_2$ and the ground, not to $M_3$. Check this in the diagram before you write any equations. Misreading one connection is the most common error in this kind of question.</p>
+
+<h2><span class="num">3</span>Equations of motion</h2>
+
+<p><b>Newton's second law:</b> mass × acceleration = the sum of all forces on it. Take downward as positive. For each mass, list every spring and damper touching it and decide the direction of each force.</p>
+
+<h3>Mass 1</h3>
+<p>Forces on $M_1$ (positive is down):</p>
+<ul>
+  <li>The applied force pushes it down: $+F$.</li>
+  <li>$k_1$ connects to the ceiling. If $M_1$ moves down by $x_1$, the spring pulls it back up: $-k_1 x_1$.</li>
+  <li>$c_1$ connects to the ceiling. It resists the velocity: $-c_1 \dot{x}_1$.</li>
+  <li>$k_2$ connects to $M_2$. Its stretch is $x_1 - x_2$. If $M_1$ is lower than $M_2$, the spring is compressed and pushes $M_1$ back up: $-k_2(x_1 - x_2)$.</li>
+</ul>
+$$M_1\ddot{x}_1 = F - k_1x_1 - c_1\dot{x}_1 - k_2(x_1 - x_2)$$
+
+<h3>Mass 2</h3>
+<ul>
+  <li>$k_2$ to $M_1$: stretch is $x_2 - x_1$, so $-k_2(x_2 - x_1)$.</li>
+  <li>$k_3$ to $M_3$: stretch is $x_2 - x_3$, so $-k_3(x_2 - x_3)$.</li>
+  <li>$c_2$ to the ground: $-c_2\dot{x}_2$.</li>
+</ul>
+$$M_2\ddot{x}_2 = -k_2(x_2 - x_1) - k_3(x_2 - x_3) - c_2\dot{x}_2$$
+
+<h3>Mass 3</h3>
+<ul>
+  <li>$k_3$ to $M_2$: $-k_3(x_3 - x_2)$.</li>
+  <li>$k_4$ to the ground: $-k_4 x_3$.</li>
+  <li>$c_3$ to the ground: $-c_3\dot{x}_3$.</li>
+</ul>
+$$M_3\ddot{x}_3 = -k_3(x_3 - x_2) - k_4x_3 - c_3\dot{x}_3$$
+
+<h3>Put the numbers in</h3>
+<p>Every mass is 1 kg and every damper is 1. Group the terms by $x_1, x_2, x_3$:</p>
+$$\ddot{x}_1 + \dot{x}_1 + 4x_1 - x_2 = F$$
+$$\ddot{x}_2 + \dot{x}_2 - x_1 + 2x_2 - x_3 = 0$$
+$$\ddot{x}_3 + \dot{x}_3 - x_2 + 2x_3 = 0$$
+
+<div class="box warn"><span class="label">Check</span>
+<p>The coefficient of $x_1$ in the first equation is $k_1 + k_2 = 3 + 1 = 4$. The coefficient of $x_2$ in the second is $k_2 + k_3 = 2$. The coefficient of $x_3$ in the third is $k_3 + k_4 = 2$. Each "own" coefficient is the sum of every spring touching that mass. Each coupling term is $-k$ for the spring shared with the neighbour. The same pattern holds for the damper terms.</p></div>
+
+<h2><span class="num">4</span>Transfer function</h2>
+
+<h3>Step 1: Laplace transform</h3>
+<p>The <b>Laplace transform</b> converts a differential equation into an algebra equation. With zero initial conditions, a derivative $\frac{d}{dt}$ becomes multiplication by $s$. So $\dot{x} \to sX(s)$ and $\ddot{x} \to s^2X(s)$.</p>
+<p>Apply it to the three equations. Every mass-damper pair gives $s^2 + s$. The hint tells you to call this $u = s^2 + s$ to shorten the algebra:</p>
+$$(u + 4)X_1 - X_2 = F$$
+$$-X_1 + (u + 2)X_2 - X_3 = 0$$
+$$-X_2 + (u + 2)X_3 = 0$$
+
+<h3>Step 2: matrix form</h3>
+<p>Write the three equations as one matrix equation. The matrix on the left is the <b>impedance matrix</b>. Its diagonal entries are the "own" terms ($u+4$, $u+2$, $u+2$). The off-diagonal entries are the couplings.</p>
+$$\begin{bmatrix} u+4 & -1 & 0 \\ -1 & u+2 & -1 \\ 0 & -1 & u+2 \end{bmatrix}\begin{bmatrix} X_1 \\ X_2 \\ X_3 \end{bmatrix} = \begin{bmatrix} F \\ 0 \\ 0 \end{bmatrix}$$
+
+<h3>Step 3: solve for $X_2$ with Cramer's rule</h3>
+<p><b>Cramer's rule</b> says $X_2 = \det(\Delta_2)/\det(\Delta)$. Here $\Delta$ is the impedance matrix. $\Delta_2$ is $\Delta$ with its <i>second column</i> replaced by the right-hand side $[F, 0, 0]^T$.</p>
+
+<p>The determinant of $\Delta$:</p>
+$$\det\Delta = (u+4)\big[(u+2)^2 - 1\big] - (u+2)$$
+<p>Factor the bracket: $(u+2)^2 - 1 = (u+1)(u+3)$. Then expand:</p>
+$$\det\Delta = (u+4)(u+1)(u+3) - (u+2) = u^3 + 8u^2 + 18u + 10$$
+
+<p>The determinant of $\Delta_2$:</p>
+$$\Delta_2 = \begin{bmatrix} u+4 & F & 0 \\ -1 & 0 & -1 \\ 0 & 0 & u+2 \end{bmatrix}, \qquad \det\Delta_2 = F\,(u+2)$$
+<p>(Expand along the third row: only $(u+2)$ survives, times the $2\times2$ minor $0\cdot(u+4)-F\cdot(-1)$, which is $F$.)</p>
+
+<p>Divide:</p>
+$$G(s) = \frac{X_2}{F} = \frac{u + 2}{u^3 + 8u^2 + 18u + 10}$$
+
+<h3>Step 4: substitute $u = s^2 + s$ back</h3>
+<p>Use $u^2 = s^4 + 2s^3 + s^2$ and $u^3 = s^6 + 3s^5 + 3s^4 + s^3$. Collect powers of $s$:</p>
+$$G(s) = \frac{s^2 + s + 2}{s^6 + 3s^5 + 11s^4 + 17s^3 + 26s^2 + 18s + 10}$$
+
+<div class="box warn"><span class="label">Checks</span>
+<ul>
+<li><b>Order.</b> Three masses, each with a second derivative, give a 6th-order system. The denominator has degree 6.</li>
+<li><b>DC gain.</b> Set $s = 0$: $G(0) = 2/10 = 0.2$ m/N. A constant 2 N therefore moves $x_2$ to $0.4$ m. Question 2 should show this.</li>
+<li><b>Second route.</b> From the third equation, $X_3 = X_2/(u+2)$. From the second, $X_1 = (u+2)X_2 - X_3$. Substitute both into the first equation and you get the same $G(s)$.</li>
+</ul></div>
+
+<h2><span class="num">5</span>State-space model</h2>
+
+<p>A second-order equation can be split into two first-order ones. For each mass, introduce a velocity variable. The <b>state vector</b> collects everything that describes the system at one instant. Here that is every position and every velocity. It has 6 entries. Use the same ordering as the L08 example, which alternates position and velocity:</p>
+$$\mathbf{x} = \begin{bmatrix} x_1 & \dot{x}_1 & x_2 & \dot{x}_2 & x_3 & \dot{x}_3 \end{bmatrix}^T$$
+
+<p>Each state gets one first-order equation. The rule has two cases:</p>
+<ul>
+<li><b>A position state.</b> Its derivative is the velocity. $\dot{x}_1 = \dot{x}_1$ is trivial: the row just has a 1 in the velocity column.</li>
+<li><b>A velocity state.</b> Its derivative is the acceleration. Solve each equation of motion for $\ddot{x}$:</li>
+</ul>
+$$\ddot{x}_1 = -4x_1 - \dot{x}_1 + x_2 + F$$
+$$\ddot{x}_2 = x_1 - 2x_2 - \dot{x}_2 + x_3$$
+$$\ddot{x}_3 = x_2 - 2x_3 - \dot{x}_3$$
+
+<p>Read the coefficients off row by row:</p>
+$$\dot{\mathbf{x}} = \underbrace{\begin{bmatrix} 0&1&0&0&0&0 \\ -4&-1&1&0&0&0 \\ 0&0&0&1&0&0 \\ 1&0&-2&-1&1&0 \\ 0&0&0&0&0&1 \\ 0&0&1&0&-2&-1 \end{bmatrix}}_{A}\mathbf{x} + \underbrace{\begin{bmatrix} 0\\1\\0\\0\\0\\0 \end{bmatrix}}_{B} F$$
+$$y = \underbrace{\begin{bmatrix} 0&0&1&0&0&0 \end{bmatrix}}_{C}\mathbf{x}, \qquad D = 0$$
+
+<p>$B$ has a single 1 in row 2 because $F$ only enters the acceleration of $M_1$ (divided by $M_1 = 1$). $C$ picks out the third state, which is $x_2$. This is the "output is $x_2$" requirement from the question.</p>
+
+<div class="box warn"><span class="label">Checks</span>
+<ul>
+<li>Rows 1, 3, 5 each have a single 1 (position derivative = velocity).</li>
+<li>Rows 2, 4, 6 match the three acceleration equations, including the signs.</li>
+<li>$A$ is 6×6, $B$ is 6×1, $C$ is 1×6.</li>
+<li>In MATLAB, <code>ss2tf(A,B,C,0)</code> should return the same $G(s)$ as Section 4. It needs the Control System Toolbox. If you can run it, it checks Question 1 for free.</li>
+</ul></div>
+
+<h2><span class="num">6</span>Discretizing for the simulation</h2>
+
+<p>The continuous model gives the <b>rate of change</b> of the state: $\dot{\mathbf{x}} = A_c\mathbf{x} + B_cF$. A MATLAB loop needs the <b>next value</b> of the state. Going from one to the other is called <b>discretization</b>. $T$ is the time step. Here $T = 1$ ms.</p>
+
+<p>L08 uses the simplest method, <b>Euler's method</b>: the next value is the current value plus the rate times the time step.</p>
+$$\mathbf{x}_{k+1} = \mathbf{x}_k + T\,\dot{\mathbf{x}}_k = \mathbf{x}_k + T(A_c\mathbf{x}_k + B_cF_k)$$
+<p>Group the terms:</p>
+$$\mathbf{x}_{k+1} = \underbrace{(I + T A_c)}_{A_d}\mathbf{x}_k + \underbrace{T B_c}_{B_d}F_k$$
+
+<div class="box warn"><span class="label">Why the assignment says "it will blow up"</span>
+<p>If you put the continuous $A_c$ directly into <code>x(:,k+1) = A*x(:,k) + B*u(k)</code>, the loop treats $A_c$ as "the next state". But $A_c$ holds rates of change, not a one-step update. The loop would apply entries like $-4$ to the state at every step instead of $-4 \times 0.001$, so the numbers grow by a large factor each step. Always build <code>A = eye(n) + T*Ac</code> and <code>B = T*Bc</code> first.</p></div>
+
+<p>The measurement equation does not change: $z_{k+1} = C\,\mathbf{x}_{k+1}$. $T = 1$ ms is small compared with the system's motion (it oscillates with a period of a few seconds), so Euler is accurate here. A check with a more precise method (Runge–Kutta 4) gave an overshoot about 0.1 percentage points from the Euler result.</p>
+
+<h2><span class="num">7</span>The MATLAB simulation and the overshoot</h2>
+
+<p>The code follows the layout of the L08 example: workspace setup, parameters, matrices, loop, plots. The new parts are the 6-state matrices and the overshoot calculation at the end.</p>
+
+<pre>{{CODE}}</pre>
+
+<h3>What each part does</h3>
+<ul>
+<li><b>Sections 2 to 4</b> set $T$, the time vector (20 001 points from 0 to 20 s), the matrices from Section 5 and the Euler conversion from Section 6.</li>
+<li><b>Section 5</b> makes the constant 2 N force. States and measurements start at zero, as the question requires.</li>
+<li><b>Section 6</b> is the simulation loop, identical in form to L08.</li>
+<li><b>Section 7</b> plots <code>x(1,:)</code>, the first state. This is the <b>true</b> position of $M_1$. The array <code>z</code> holds the measurement, which is $x_2$. The question asks for $x_1$, so plot <code>x(1,:)</code>, not <code>z</code>.</li>
+</ul>
+
+<h3>The expected plot</h3>
+<figure>{{FIG_RESP}}<figcaption>True position of M1 for a constant 2 N force. It overshoots its final value, then oscillates and settles.</figcaption></figure>
+
+<h3>Percent overshoot</h3>
+<p><b>Percent overshoot</b> measures how far the response goes beyond its final value, as a percentage of that final value (L07):</p>
+$$\%OS = \frac{x_{\text{peak}} - x_{\text{final}}}{x_{\text{final}}}\times 100$$
+<p>Read each value from the data. $x_{\text{peak}}$ is the maximum of <code>x(1,:)</code>. $x_{\text{final}}$ is the last value (the response has settled by 20 s).</p>
+$$\%OS = \frac{{{PEAK}} - {{FINAL}}}{{{FINAL}}}\times 100 \approx {{OS}}\,\%$$
+
+<div class="box warn"><span class="label">Checks before you submit</span>
+<ul>
+<li><b>Final values from physics.</b> At rest, all derivatives are zero, so the springs alone balance the 2 N force. Solving the three equations with derivatives set to zero gives $x_1 = 0.6$, $x_2 = 0.4$, $x_3 = 0.2$ m. Test: $4(0.6) - 0.4 = 2$ ✓ · $-0.6 + 2(0.4) - 0.2 = 0$ ✓ · $-0.4 + 2(0.2) = 0$ ✓. Your simulation should end at these values.</li>
+<li><b>The $x_2$ trap.</b> If you plot $x_2$ (the output) by mistake, the final value is 0.4 m and the overshoot is a different number (about 16 %). The question asks for $x_1$.</li>
+<li><b>Flat line at zero or numbers that explode.</b> You skipped the discretization, or you wrote <code>B</code> instead of <code>T*Bc</code>.</li>
+</ul></div>
+
+<h2><span class="num">8</span>What to write down and submit</h2>
+
+<table>
+<tr><th>Page</th><th>Contents</th></tr>
+<tr><td>Q1, page 1</td><td>The three force lists and equations of motion (Section 3). The Laplace-transformed equations (Section 4, Step 1).</td></tr>
+<tr><td>Q1, page 2</td><td>The matrix equation, the two determinants, the division, the final $G(s)$ in powers of $s$.</td></tr>
+<tr><td>Q1, page 3</td><td>The state vector, the matrices $A$, $B$, $C$, $D$.</td></tr>
+<tr><td>Q2</td><td>Discretization formulas ($A_d = I + TA_c$, $B_d = TB_c$). The plot of $x_1$ with labelled axes. The overshoot formula with the numbers substituted in. The code printed at the end.</td></tr>
+<tr><td>Files</td><td>One PDF, plus <code>a1_q2.m</code>, both to the A1 dropbox on Avenue.</td></tr>
+</table>
+
+<p>The marks are most likely split between method and result. Show each step, even when it is short. A correct final answer with no work shown can lose marks. A small slip with the work shown usually keeps most of them.</p>
+
+<h2><span class="num">9</span>Check yourself</h2>
+
+<p class="q">1. Why does gravity not appear in the equations?</p>
+<p class="a">The positions are measured from the static equilibrium. The initial spring stretch already carries each mass's weight, so only the changes from rest produce force.</p>
+
+<p class="q">2. What is the stretch of the spring $k_2$ between $M_1$ and $M_2$?</p>
+<p class="a">$x_1 - x_2$, the difference in position. It pulls on $M_1$ by $-k_2(x_1-x_2)$ and on $M_2$ by $+k_2(x_1-x_2)$.</p>
+
+<p class="q">3. What does $s$ do to a signal in the Laplace domain?</p>
+<p class="a">Multiplying by $s$ means taking a derivative (with zero initial conditions). $s^2$ is a second derivative.</p>
+
+<p class="q">4. Why is the denominator of $G(s)$ degree 6?</p>
+<p class="a">Three masses, each second order. The system has 6 states, and the denominator's degree always equals the number of states.</p>
+
+<p class="q">5. Why is the first row of $A$ equal to $[0\;1\;0\;0\;0\;0]$?</p>
+<p class="a">The first state is $x_1$. Its derivative is the second state, $\dot{x}_1$.</p>
+
+<p class="q">6. Why is $C = [0\;0\;1\;0\;0\;0]$?</p>
+<p class="a">The output is $x_2$, which is the third state.</p>
+
+<p class="q">7. What is $A_d$ in terms of $A_c$ and $T$?</p>
+<p class="a">$A_d = I + TA_c$. The next state is the current state plus $T$ times its rate.</p>
+
+<p class="q">8. How do you get the percent overshoot from the simulation?</p>
+<p class="a">Take the peak of $x_1$ and its final value. Overshoot is (peak − final) / final × 100.</p>
+
+<p class="q">9. What should $x_1$, $x_2$, $x_3$ settle to under a constant 2 N?</p>
+<p class="a">0.6, 0.4 and 0.2 m. These come from setting all derivatives to zero.</p>
+
+<script>
+renderMathInElement(document.body, {delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}], throwOnError:false});
+</script>
+</body>
+</html>

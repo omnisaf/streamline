@@ -70,5 +70,5 @@ W1–W5 are 5-minute actions. **If they all come back ✅ CORRECT again, the pro
 strategy and this skill should say so instead of producing another plan.**
 
 ## Related
-[[campaign-plan]] · [[README]] · [[content-feedback-loop]] ·
+[[campaign-plan]] · [[projects/event-content/campaigns/resonnce-chippy-hoco/README]] · [[content-feedback-loop]] ·
 [[projects/event-content/campaigns/macd-attack-sept12/postmortem|last postmortem]]

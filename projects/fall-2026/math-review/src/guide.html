@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Math Review 4SL4 4SS3</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+@page { size: 7.5in 10in; margin: 0.6in 0.6in 0.7in; }
+:root { --ink:#1f2328; --muted:#5b636b; --accent:#1c7ed6; --warm:#d9480f; --green:#2b8a3e; --rule:#dde1e5; --soft:#f4f6f8; }
+* { box-sizing: border-box; }
+body { font-family: "Charter", "Georgia", serif; font-size: 11.5pt; line-height: 1.5; color: var(--ink); background:#fff; margin:0; }
+h1, h2, h3, .label, th, .cover-sub, .toc { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1 { font-size: 26pt; line-height:1.15; margin: 0 0 8pt; }
+h2 { font-size: 17pt; margin: 0 0 6pt; padding-top: 2pt; break-before: page; color: var(--ink); }
+h2 .num { color: var(--accent); margin-right: 6pt; }
+h3 { font-size: 12.5pt; margin: 16pt 0 4pt; }
+p { margin: 0 0 8pt; }
+ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+li { margin-bottom: 3pt; }
+figure { margin: 10pt 0 12pt; break-inside: avoid; }
+figure img { width: 100%; display:block; }
+figcaption { font-size: 9.5pt; color: var(--muted); margin-top: 3pt; font-family: "Helvetica Neue", Arial, sans-serif; }
+.box { border-left: 3pt solid var(--accent); background: var(--soft); padding: 7pt 10pt; margin: 10pt 0; break-inside: avoid; }
+.box.warn { border-color: var(--warm); }
+.box.win { border-color: var(--green); }
+.box .label { font-size: 8.5pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); display:block; margin-bottom: 2pt; }
+.box.warn .label { color: var(--warm); }
+.box.win .label { color: var(--green); }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.lab { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 9pt; color: var(--muted); border:1px solid var(--rule); border-radius: 4pt; padding: 5pt 8pt; margin: 0 0 10pt; }
+.lab b { color: var(--ink); }
+table { border-collapse: collapse; width: 100%; margin: 8pt 0 12pt; font-size: 10pt; break-inside: avoid; }
+th, td { border-bottom: 1px solid var(--rule); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+th { font-size: 9pt; color: var(--muted); font-weight: 600; }
+code, pre { font-family: "SF Mono", Menlo, monospace; font-size: 9pt; }
+pre { background: var(--soft); padding: 7pt 9pt; border-radius: 4pt; white-space: pre-wrap; break-inside: avoid; margin: 6pt 0 10pt; }
+.cover { height: 8.4in; display:flex; flex-direction:column; justify-content:center; }
+.cover-sub { color: var(--muted); font-size: 12pt; margin-bottom: 26pt; }
+.toc { font-size: 11pt; }
+.toc ol { padding-left: 16pt; }
+.toc li { margin-bottom: 4pt; }
+.katex { font-size: 1.05em; }
+.katex-display { margin: 8pt 0; }
+.q { font-weight: 600; margin-top: 8pt; margin-bottom: 2pt; }
+.a { color: var(--muted); }
+.two { display:grid; grid-template-columns: 1fr 1fr; gap: 12pt; }
+</style>
+<body>
+
+<section class="cover">
+  <div class="label" style="font-family:Helvetica,Arial;color:#1c7ed6;font-weight:700;letter-spacing:.08em;font-size:9pt;">COMPENG 4SL4 + MECHENG 4SS3 · FALL 2026 · MATH REVIEW</div>
+  <h1>The math under both guides,<br>from first principles</h1>
+  <p class="cover-sub">Matrix arithmetic, notation, and the physics of springs and dampers. Every idea has a worked example with real numbers. Read this before you continue the 4SL4 Lab 1 guide and the 4SS3 A1 guide.</p>
+  <div class="toc">
+    <ol>
+      <li>How to read the symbols</li>
+      <li>Vectors, matrices, and shapes</li>
+      <li>Matrix times vector</li>
+      <li>Matrix times matrix</li>
+      <li>Transpose</li>
+      <li>Identity, inverse, and "solve"</li>
+      <li>Determinants and Cramer's rule</li>
+      <li>4SL4: sums, mean, variance, RMSE</li>
+      <li>4SL4: least squares by hand</li>
+      <li>4SL4: gradient = slope of the bowl</li>
+      <li>4SL4: ridge and standardization by hand</li>
+      <li>4SS3: position, velocity, acceleration, and the dot</li>
+      <li>4SS3: Newton, springs, dampers</li>
+      <li>4SS3: one mass, start to finish</li>
+      <li>4SS3: two masses (the bridge to A1)</li>
+      <li>4SS3: Laplace and the transfer function</li>
+      <li>4SS3: Euler simulation and overshoot</li>
+      <li>Cheat sheet</li>
+      <li>Check yourself</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 1 -->
+<h2><span class="num">1</span>How to read the symbols</h2>
+<p>Most "hard" math is hard because of the notation. Here is every symbol the two guides use, in one table.</p>
+<table>
+<tr><th>Symbol</th><th>Say it as</th><th>Means</th></tr>
+<tr><td>$x$ (plain, thin)</td><td>"x"</td><td>One number (a <b>scalar</b>).</td></tr>
+<tr><td>$\mathbf{w}$, $\mathbf{x}$ (bold, small)</td><td>"vector w"</td><td>A list of numbers in a column.</td></tr>
+<tr><td>$X$, $A$ (capital)</td><td>"matrix A"</td><td>A grid of numbers, rows and columns.</td></tr>
+<tr><td>$x_1, x_2$</td><td>"x one, x two"</td><td>Subscript = which one. Item 1, item 2. Not a power.</td></tr>
+<tr><td>$x^{(i)}$</td><td>"x of example i"</td><td>4SL4: the $i$-th data point. The brackets say "label, not a power".</td></tr>
+<tr><td>$x^2$</td><td>"x squared"</td><td>A real power. No brackets.</td></tr>
+<tr><td>$a_{ij}$</td><td>"a, row i, column j"</td><td>One entry of matrix $A$. Row first, always.</td></tr>
+<tr><td>$\sum_{i=1}^{N}$</td><td>"sum for i from 1 to N"</td><td>Add up the thing after it, once for each $i$.</td></tr>
+<tr><td>$\dot{x}$</td><td>"x dot"</td><td>4SS3: how fast $x$ changes in time. Velocity.</td></tr>
+<tr><td>$\ddot{x}$</td><td>"x double dot"</td><td>How fast the velocity changes. Acceleration.</td></tr>
+<tr><td>$A^T$</td><td>"A transpose"</td><td>Flip rows into columns (section 5).</td></tr>
+<tr><td>$A^{-1}$</td><td>"A inverse"</td><td>The matrix that undoes $A$ (section 6).</td></tr>
+<tr><td>$I$</td><td>"identity"</td><td>The matrix version of the number 1.</td></tr>
+<tr><td>$\det(A)$, $|A|$</td><td>"determinant of A"</td><td>One number from a square matrix (section 7).</td></tr>
+<tr><td>$\nabla C$</td><td>"gradient of C"</td><td>The list of slopes of $C$, one per weight (section 10).</td></tr>
+<tr><td>$\text{diag}(a,b,c)$</td><td>"diagonal"</td><td>A matrix with $a,b,c$ down the diagonal and 0 everywhere else.</td></tr>
+<tr><td>$\in$</td><td>"is in"</td><td>$x \in [0,1]$: $x$ is between 0 and 1.</td></tr>
+<tr><td>$\approx$</td><td>"about"</td><td>Close to, not exact.</td></tr>
+</table>
+
+<div class="box warn"><span class="label">The 4SS3 trap</span>
+<p>In 4SS3, plain $x_1$ is the <b>position of mass 1</b>. Bold $\mathbf{x}$ is the <b>state vector</b>: the whole list of positions <i>and</i> velocities. So in $\dot{\mathbf{x}} = A\mathbf{x} + Bu$, the $\mathbf{x}$ is the list, not one position. Same letter, two jobs. Look for the bold.</p>
+</div>
+
+<!-- 2 -->
+<h2><span class="num">2</span>Vectors, matrices, and shapes</h2>
+<p>A <b>vector</b> is a column of numbers. A <b>matrix</b> is a grid of numbers.</p>
+$$\mathbf{v} = \begin{pmatrix} 5 \\ 6 \end{pmatrix} \qquad A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$$
+<p>The <b>shape</b> of a matrix is (rows × columns). Always rows first. $A$ above is 2×2. $\mathbf{v}$ is 2×1 (two rows, one column).</p>
+<p>Entry $a_{ij}$ sits in row $i$, column $j$. In $A$ above: $a_{12} = 2$ (row 1, column 2). $a_{21} = 3$ (row 2, column 1).</p>
+
+<h3>Why the shape matters</h3>
+<p>Before any multiplication, check the shapes. Most errors in code and on paper are shape errors. In numpy, <code>X.shape</code> tells you the shape. Print it often.</p>
+
+<table>
+<tr><th>Object</th><th>Shape</th><th>Where you meet it</th></tr>
+<tr><td>Design matrix $X$</td><td>$N \times (M+1)$</td><td>4SL4. One row per data point. One column per weight.</td></tr>
+<tr><td>Weights $\mathbf{w}$</td><td>$(M+1) \times 1$</td><td>4SL4.</td></tr>
+<tr><td>Targets $\mathbf{t}$</td><td>$N \times 1$</td><td>4SL4.</td></tr>
+<tr><td>State $\mathbf{x}$</td><td>$n \times 1$</td><td>4SS3. $n$ = number of states. One mass: $n=2$. Three masses: $n=6$.</td></tr>
+<tr><td>$A$</td><td>$n \times n$</td><td>4SS3. Always square.</td></tr>
+<tr><td>$B$</td><td>$n \times 1$</td><td>4SS3, one input force.</td></tr>
+<tr><td>$C$</td><td>$1 \times n$</td><td>4SS3, one output.</td></tr>
+</table>
+
+<!-- 3 -->
+<h2><span class="num">3</span>Matrix times vector</h2>
+<p>This is the most important operation in both courses. The rule: <b>each row of the matrix times the column, then add up</b>.</p>
+$$\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\begin{pmatrix} 5 \\ 6 \end{pmatrix} = \begin{pmatrix} 1\cdot 5 + 2 \cdot 6 \\ 3 \cdot 5 + 4 \cdot 6 \end{pmatrix} = \begin{pmatrix} 17 \\ 39 \end{pmatrix}$$
+<p>Row 1 is $(1, 2)$. Pair it with the column $(5, 6)$: first with first, second with second. Multiply each pair. Add. $5 + 12 = 17$.</p>
+<p>Row 2 is $(3, 4)$. $15 + 24 = 39$.</p>
+<p>One row gives one answer. A 2-row matrix gives a 2-number answer.</p>
+
+<div class="box"><span class="label">The other way to see it (very useful in 4SS3)</span>
+<p>A matrix times a vector is also "a mix of the columns". The vector says how much of each column to take:</p>
+$$\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\begin{pmatrix} 5 \\ 6 \end{pmatrix} = 5\begin{pmatrix} 1 \\ 3 \end{pmatrix} + 6\begin{pmatrix} 2 \\ 4 \end{pmatrix}$$
+<p>So column $j$ of $A$ = "what state $j$ does to every other state". Row $i$ of $A$ = "everything that changes state $i$". Your one-mass note said this: rows are the states that change, columns are the states that cause it.</p>
+</div>
+
+<h3>The shape rule</h3>
+<p>The matrix must have as many <b>columns</b> as the vector has <b>rows</b>. Otherwise the pairs do not line up. (2×2) times (2×1) works. (2×3) times (2×1) does not.</p>
+
+<h3>Where you use it</h3>
+<ul>
+<li><b>4SL4:</b> $\mathbf{y} = X\mathbf{w}$. Row $i$ of $X$ is $(1, x^{(i)}, (x^{(i)})^2, \ldots)$. Times $\mathbf{w}$, it gives $w_0 + w_1 x^{(i)} + w_2 (x^{(i)})^2 + \ldots$. That is the prediction for point $i$. All $N$ predictions in one multiplication.</li>
+<li><b>4SS3:</b> $A\mathbf{x}$. Row $i$ of $A$ times the state list gives "how fast state $i$ changes".</li>
+</ul>
+
+<h3>Try one</h3>
+<p class="q">Compute $\begin{pmatrix} 0 & 1 \\ -1 & -1 \end{pmatrix}\begin{pmatrix} 2 \\ 3 \end{pmatrix}$.</p>
+<p class="a">Row 1: $0 \cdot 2 + 1 \cdot 3 = 3$. Row 2: $-2 - 3 = -5$. Answer $(3, -5)$. This is the one-mass $A$: at position 2 and speed 3, the position grows at 3 and the speed changes at −5.</p>
+
+<!-- 4 -->
+<h2><span class="num">4</span>Matrix times matrix</h2>
+<p>Same rule, done once for each column of the second matrix. Entry (row $i$, column $j$) of the answer = row $i$ of the left matrix times column $j$ of the right matrix.</p>
+$$\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} = \begin{pmatrix} 1\cdot0+2\cdot1 & 1\cdot1+2\cdot0 \\ 3\cdot0+4\cdot1 & 3\cdot1+4\cdot0 \end{pmatrix} = \begin{pmatrix} 2 & 1 \\ 4 & 3 \end{pmatrix}$$
+
+<h3>Shape rule</h3>
+$$(m \times \underline{n})\,(\underline{n} \times p) = (m \times p)$$
+<p>The two inside numbers must match. They "cancel". The two outside numbers give the answer's shape.</p>
+<p>4SL4 example: $X$ is $9 \times 4$ (9 points, $M=3$). $X^T$ is $4 \times 9$. So $X^TX$ is $(4\times9)(9\times4) = 4\times4$. Small and square. That is why it can be inverted.</p>
+
+<div class="box warn"><span class="label">Order matters</span>
+<p>Swap the two matrices above:</p>
+$$\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix} = \begin{pmatrix} 3 & 4 \\ 1 & 2 \end{pmatrix}$$
+<p>Different answer. With numbers $2\cdot3 = 3\cdot2$. With matrices, $AB \ne BA$ in general. Never swap the order.</p>
+</div>
+
+<p>In numpy, matrix multiplication is <code>@</code>. The <code>*</code> sign does something else (multiplies entry by entry). <code>X @ w</code> is right. <code>X * w</code> is a bug.</p>
+
+<!-- 5 -->
+<h2><span class="num">5</span>Transpose</h2>
+<p><b>Transpose</b> = flip the matrix over its diagonal. Row 1 becomes column 1. Row 2 becomes column 2.</p>
+$$A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{pmatrix} \quad\Longrightarrow\quad A^T = \begin{pmatrix} 1 & 4 \\ 2 & 5 \\ 3 & 6 \end{pmatrix}$$
+<p>Shape flips too: $2\times3$ becomes $3\times2$. Entry $a_{ij}$ moves to position $(j, i)$.</p>
+<p>A column vector transposed is a row: $\begin{pmatrix} 1 \\ 2 \end{pmatrix}^T = (1 \;\; 2)$. That is why the A1 guide writes the state as $\mathbf{x} = [x_1 \; \dot x_1 \; x_2 \ldots]^T$: it is a column, written sideways to save space.</p>
+
+<h3>Three facts you need</h3>
+<ol>
+<li><b>Row times column = sum of squares.</b> If $\mathbf{e} = (3, 4)$ as a column, then
+$$\mathbf{e}^T\mathbf{e} = (3 \;\; 4)\begin{pmatrix} 3 \\ 4 \end{pmatrix} = 9 + 16 = 25$$
+This is how 4SL4 writes "sum of squared errors": $(X\mathbf{w} - \mathbf{t})^T(X\mathbf{w} - \mathbf{t})$. The vector inside is the list of errors.</li>
+<li><b>Transpose of a product flips the order:</b> $(AB)^T = B^TA^T$.</li>
+<li><b>$X^TX$ is always square and symmetric.</b> Symmetric means it equals its own transpose: the entry at $(i,j)$ equals the entry at $(j,i)$.</li>
+</ol>
+
+<!-- 6 -->
+<h2><span class="num">6</span>Identity, inverse, and "solve"</h2>
+<h3>Identity</h3>
+<p>The <b>identity</b> $I$ has 1s on the diagonal and 0s elsewhere. It does nothing when you multiply: $I\mathbf{v} = \mathbf{v}$. It is the matrix "1".</p>
+$$I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$$
+
+<h3>Inverse</h3>
+<p>For numbers, $3 \cdot \frac{1}{3} = 1$. For matrices, the <b>inverse</b> $A^{-1}$ is the matrix with $A^{-1}A = I$. It "undoes" $A$.</p>
+<p>Why you care: to solve $A\mathbf{w} = \mathbf{b}$ for $\mathbf{w}$, multiply both sides by $A^{-1}$. You get $\mathbf{w} = A^{-1}\mathbf{b}$. This is matrix "division".</p>
+
+<h3>The 2×2 inverse formula</h3>
+$$\begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad - bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$$
+<p>In words: swap the two diagonal entries. Flip the sign of the other two. Divide everything by $ad - bc$.</p>
+<p>Example: $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$. Here $ad - bc = 2 - 1 = 1$. So the inverse is $\begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix}$.</p>
+<p>Check: $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}\begin{pmatrix} 1 & -1 \\ -1 & 2 \end{pmatrix} = \begin{pmatrix} 2-1 & -2+2 \\ 1-1 & -1+2 \end{pmatrix} = I$. ✓</p>
+
+<div class="box warn"><span class="label">When there is no inverse</span>
+<p>If $ad - bc = 0$, you divide by zero. No inverse exists. The matrix is called <b>singular</b>. If $ad-bc$ is <i>almost</i> zero, the inverse exists but the computer gets it badly wrong. That is the 4SL4 "numerical trap" at $M = 8$.</p>
+</div>
+
+<h3>"Solve" vs "inverse" in code</h3>
+<p><code>np.linalg.solve(A, b)</code> finds $\mathbf{w}$ in $A\mathbf{w} = \mathbf{b}$ directly. It never builds $A^{-1}$. Same answer, fewer rounding errors. Use it.</p>
+
+<!-- 7 -->
+<h2><span class="num">7</span>Determinants and Cramer's rule</h2>
+<p>The 4SS3 A1 guide finds the transfer function with Cramer's rule. Cramer's rule needs determinants. Here is both, from zero.</p>
+
+<h3>2×2 determinant</h3>
+<p>The <b>determinant</b> is one number made from a square matrix. For 2×2 it is the $ad - bc$ from the inverse formula:</p>
+$$\det\begin{pmatrix} a & b \\ c & d \end{pmatrix} = ad - bc$$
+<p>Down-right diagonal product, minus up-right diagonal product. $\det\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} = 2 - 1 = 1$.</p>
+
+<h3>3×3 determinant (expand along row 1)</h3>
+<p>Walk along the top row. For each entry: cover its row and column. A 2×2 is left. Take that 2×2's determinant. Multiply by the entry. Use signs $+, -, +$.</p>
+$$\det\begin{pmatrix} a & b & c \\ d & e & f \\ g & h & i \end{pmatrix} = a\begin{vmatrix} e & f \\ h & i \end{vmatrix} - b\begin{vmatrix} d & f \\ g & i \end{vmatrix} + c\begin{vmatrix} d & e \\ g & h \end{vmatrix}$$
+<p>Example. This matrix has the same pattern as the A1 impedance matrix (own terms on the diagonal, −1 couplings next to it):</p>
+$$\Delta = \begin{pmatrix} 2 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 2 \end{pmatrix}$$
+$$\det\Delta = 2\,(2\cdot2 - (-1)(-1)) - (-1)\,((-1)\cdot 2 - (-1)\cdot 0) + 0 = 2(3) + 1(-2) = 4$$
+<p>Tip: a 0 in the top row kills that whole term. Free work saved.</p>
+
+<h3>Cramer's rule</h3>
+<p>To solve $\Delta\mathbf{X} = \mathbf{b}$ for <b>one</b> unknown, say the 2nd one:</p>
+<ol>
+<li>Copy $\Delta$. Replace its <b>2nd column</b> with $\mathbf{b}$. Call it $\Delta_2$.</li>
+<li>$X_2 = \det(\Delta_2) / \det(\Delta)$.</li>
+</ol>
+<p>Example: solve $\Delta\mathbf{X} = (1, 0, 0)^T$ for $X_2$.</p>
+$$\Delta_2 = \begin{pmatrix} 2 & \mathbf{1} & 0 \\ -1 & \mathbf{0} & -1 \\ 0 & \mathbf{0} & 2 \end{pmatrix}, \quad \det\Delta_2 = 2(0 - 0) - 1((-1)(2) - 0) + 0 = 2$$
+<p>So $X_2 = 2/4 = 0.5$. The full answer is $\mathbf{X} = (0.75,\, 0.5,\, 0.25)$. Check row 1: $2(0.75) - 0.5 = 1$. ✓</p>
+<p>In A1, the entries are not numbers but expressions like $u + 4$, with $u = s^2 + s$. The steps are exactly the same. Only the algebra is longer.</p>
+
+<!-- 8 -->
+<h2><span class="num">8</span>4SL4: sums, mean, variance, RMSE</h2>
+<h3>Reading a sum</h3>
+$$\sum_{i=1}^{4} i^2 = 1 + 4 + 9 + 16 = 30$$
+<p>Start $i$ at the bottom number. Do the thing. Add 1 to $i$. Stop after the top number. Add all the results.</p>
+
+<h3>Mean, variance, standard deviation</h3>
+<p>Data: 1, 2, 3, 6. Four numbers, so $N = 4$.</p>
+<ul>
+<li><b>Mean</b> $\mu$ (mu) = the average. $\frac{1}{N}\sum x^{(i)} = (1+2+3+6)/4 = 3$.</li>
+<li><b>Variance</b> $\sigma^2$ = the average squared distance from the mean. Distances: −2, −1, 0, 3. Squares: 4, 1, 0, 9. Average: $14/4 = 3.5$.</li>
+<li><b>Standard deviation</b> $\sigma$ (sigma) = the square root of the variance. $\sqrt{3.5} \approx 1.87$. It is in normal units. "Typical distance from the mean."</li>
+</ul>
+<p>This is why the lab's noise "variance 0.04" gives typical nudges of $\sqrt{0.04} = 0.2$.</p>
+
+<h3>RMSE, by hand</h3>
+<p>Guesses $y$ = 0.83, 2.33, 3.83. Truths $t$ = 1, 2, 4.</p>
+<table>
+<tr><th>Step</th><th>Point 1</th><th>Point 2</th><th>Point 3</th></tr>
+<tr><td>Error $y - t$</td><td>−0.167</td><td>0.333</td><td>−0.167</td></tr>
+<tr><td>Squared</td><td>0.0278</td><td>0.1111</td><td>0.0278</td></tr>
+</table>
+<p>Mean of the squares: $0.1667/3 = 0.0556$. Root: $\sqrt{0.0556} = 0.236$. RMSE ≈ 0.24. "Typically off by about 0.24."</p>
+
+<!-- 9 -->
+<h2><span class="num">9</span>4SL4: least squares by hand</h2>
+<p>This is section 6 of the Lab 1 guide, with numbers small enough to do on paper.</p>
+<p>Data: three points. $x$ = 0, 1, 2. $t$ = 1, 2, 4. Fit a straight line ($M = 1$): $f(x) = w_0 + w_1x$.</p>
+
+<h3>Step 1: build $X$ and $\mathbf{t}$</h3>
+<p>One row per point. Column 1 is all 1s (it multiplies $w_0$). Column 2 is $x$.</p>
+$$X = \begin{pmatrix} 1 & 0 \\ 1 & 1 \\ 1 & 2 \end{pmatrix}, \qquad \mathbf{t} = \begin{pmatrix} 1 \\ 2 \\ 4 \end{pmatrix}$$
+<p>Shape: $X$ is $3 \times 2$. Three points, two weights.</p>
+
+<h3>Step 2: compute $X^TX$</h3>
+$$X^T X = \begin{pmatrix} 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}\begin{pmatrix} 1 & 0 \\ 1 & 1 \\ 1 & 2 \end{pmatrix} = \begin{pmatrix} 3 & 3 \\ 3 & 5 \end{pmatrix}$$
+<p>Top-left: $1+1+1 = 3$ (the number of points). Top-right: $0+1+2 = 3$ (sum of $x$). Bottom-right: $0+1+4 = 5$ (sum of $x^2$).</p>
+
+<h3>Step 3: compute $X^T\mathbf{t}$</h3>
+$$X^T\mathbf{t} = \begin{pmatrix} 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}\begin{pmatrix} 1 \\ 2 \\ 4 \end{pmatrix} = \begin{pmatrix} 7 \\ 10 \end{pmatrix}$$
+
+<h3>Step 4: solve $(X^TX)\mathbf{w} = X^T\mathbf{t}$</h3>
+<p>Use the 2×2 inverse. $ad - bc = 15 - 9 = 6$.</p>
+$$\mathbf{w} = \frac{1}{6}\begin{pmatrix} 5 & -3 \\ -3 & 3 \end{pmatrix}\begin{pmatrix} 7 \\ 10 \end{pmatrix} = \frac{1}{6}\begin{pmatrix} 35 - 30 \\ -21 + 30 \end{pmatrix} = \begin{pmatrix} 0.833 \\ 1.5 \end{pmatrix}$$
+<p>The best line is $f(x) = 0.833 + 1.5x$. Its predictions are 0.83, 2.33, 3.83. Those are the numbers in the RMSE example in section 8.</p>
+
+<div class="box win"><span class="label">What changes in the lab</span>
+<p>Only the size. With $M = 3$ you add columns $x^2$ and $x^3$. $X$ becomes $9 \times 4$. $X^TX$ becomes $4\times4$. The computer does the inverse. The recipe is identical.</p>
+</div>
+
+<!-- 10 -->
+<h2><span class="num">10</span>4SL4: gradient = slope of the bowl</h2>
+<h3>One weight</h3>
+<p>Take a cost with one weight: $C(w) = (w - 3)^2$. Its graph is a bowl with the bottom at $w = 3$.</p>
+<p>The <b>derivative</b> $\frac{dC}{dw}$ is the slope of the graph at each point. Here $\frac{dC}{dw} = 2(w - 3)$.</p>
+<ul>
+<li>At $w = 5$: slope $= 4$. Uphill to the right. Go left.</li>
+<li>At $w = 1$: slope $= -4$. Downhill to the right. Go right.</li>
+<li>At $w = 3$: slope $= 0$. Flat. This is the bottom.</li>
+</ul>
+<p>So: <b>to find the bottom, set the slope to zero and solve.</b> $2(w-3) = 0 \Rightarrow w = 3$.</p>
+
+<h3>Many weights</h3>
+<p>With weights $w_0, w_1$, there is a slope in each direction. The <b>partial derivative</b> $\frac{\partial C}{\partial w_0}$ is the slope when you move only $w_0$ and hold the rest still. The <b>gradient</b> $\nabla C$ stacks these slopes in a column.</p>
+<p>Example: $C = (w_0 - 1)^2 + 2(w_1 + 2)^2$.</p>
+$$\nabla C = \begin{pmatrix} \partial C/\partial w_0 \\ \partial C/\partial w_1 \end{pmatrix} = \begin{pmatrix} 2(w_0 - 1) \\ 4(w_1 + 2) \end{pmatrix}$$
+<p>Set both to zero: $w_0 = 1$, $w_1 = -2$. That is the bottom of the bowl.</p>
+<p>The lab does exactly this, in matrix form. The gradient is $\frac{2}{N}(X^TX\mathbf{w} - X^T\mathbf{t})$. Setting it to zero gives $X^TX\mathbf{w} = X^T\mathbf{t}$: the equation you solved by hand in section 9.</p>
+
+<!-- 11 -->
+<h2><span class="num">11</span>4SL4: ridge and standardization by hand</h2>
+<h3>Ridge: add a number to the diagonal</h3>
+<p>Ridge regression changes one thing. Before you solve, add $N\lambda$ to the diagonal of $X^TX$. Skip the top-left entry, so $w_0$ is not penalized.</p>
+<p>Same data as section 9 ($N = 3$). Take $\lambda = 1$, so $N\lambda = 3$:</p>
+$$\begin{pmatrix} 3 & 3 \\ 3 & 5 + 3 \end{pmatrix}\mathbf{w} = \begin{pmatrix} 7 \\ 10 \end{pmatrix} \quad\Longrightarrow\quad \mathbf{w} = \begin{pmatrix} 1.733 \\ 0.6 \end{pmatrix}$$
+<p>The slope fell from 1.5 to 0.6. The intercept rose to make up for it. That is ridge in one picture: <b>weights get pulled toward zero, and the curve gets flatter.</b> A bigger $\lambda$ pulls harder.</p>
+<p>In matrix form: $\text{diag}(0, N\lambda, N\lambda, \ldots)$ is the matrix you add. It is $N\lambda I$ with the top-left 1 changed to 0.</p>
+
+<h3>Standardization</h3>
+<p>For each feature column: subtract its mean, divide by its standard deviation.</p>
+$$x^{(st)} = \frac{x - \mu}{\sigma}$$
+<p>Data 1, 2, 3, 6 (from section 8): $\mu = 3$, $\sigma = 1.87$. The value 6 becomes $(6 - 3)/1.87 = 1.60$. "1.6 standard deviations above the mean." The value 3 becomes 0.</p>
+<p>After this, every column has mean 0 and spread 1. The ridge penalty then treats every weight fairly.</p>
+
+<h3>Powers of ten and log axes</h3>
+<p>$10^{-14}$ = 0.00000000000001 (a 1 at the 14th decimal place). $10^{2} = 100$. The lab's 17 values of $\lambda$ go up by ×10 each step. On a <b>log axis</b>, each ×10 is one equal step. On a normal axis, the first 15 values would all sit squashed at zero.</p>
+
+<!-- 12 -->
+<h2><span class="num">12</span>4SS3: position, velocity, acceleration, and the dot</h2>
+<p>Everything in 4SS3 A1 is about things that change in time.</p>
+<table>
+<tr><th>Quantity</th><th>Symbol</th><th>Unit</th><th>Means</th></tr>
+<tr><td>Position</td><td>$x$</td><td>m</td><td>Where the mass is, measured from its rest spot.</td></tr>
+<tr><td>Velocity</td><td>$v = \dot{x}$</td><td>m/s</td><td>How fast the position changes.</td></tr>
+<tr><td>Acceleration</td><td>$a = \dot{v} = \ddot{x}$</td><td>m/s²</td><td>How fast the velocity changes.</td></tr>
+</table>
+<p>The <b>dot</b> means "rate of change in time", $\frac{d}{dt}$. One dot = once. Two dots = twice.</p>
+<p>So $\dot{x} = v$ is not a law of physics to memorize. It is the <b>definition</b> of velocity. That is why the "position rows" of $A$ are so simple: they just copy the velocity.</p>
+
+<h3>A differential equation</h3>
+<p>An equation that contains $\dot{x}$ or $\ddot{x}$ is a <b>differential equation</b>. "Second-order" means the highest is $\ddot{x}$ (two dots). Example: $\ddot{x} = -x - \dot{x} + u$.</p>
+<p>State space turns one second-order equation into <b>two first-order equations</b> (one dot each). The trick is to give the velocity its own name, $v$:</p>
+$$\ddot{x} = -x - \dot{x} + u \quad\Longrightarrow\quad \begin{cases} \dot{x} = v \\ \dot{v} = -x - v + u \end{cases}$$
+<p>Same physics. Now each line has one dot. This is the form a computer can step through.</p>
+
+<!-- 13 -->
+<h2><span class="num">13</span>4SS3: Newton, springs, dampers</h2>
+<h3>Newton's second law</h3>
+$$M\ddot{x} = \text{sum of all forces on the mass}$$
+<p>Mass (kg) times acceleration (m/s²) equals force (N). Pick one direction as positive. Then every force is $+$ if it pushes that way and $-$ if it pushes the other way.</p>
+
+<h3>The spring</h3>
+<figure>
+<svg viewBox="0 0 560 120" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica,Arial,sans-serif">
+<line x1="20" y1="10" x2="20" y2="110" stroke="#1f2328" stroke-width="3"/>
+<polyline points="20,40 50,40 60,25 75,55 90,25 105,55 120,25 135,55 145,40 180,40" fill="none" stroke="#1f2328" stroke-width="1.6"/>
+<text x="95" y="18" font-size="13" text-anchor="middle" fill="#1f2328">spring k</text>
+<line x1="20" y1="85" x2="80" y2="85" stroke="#1f2328" stroke-width="1.6"/>
+<rect x="80" y="74" width="40" height="22" fill="none" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="100" y1="78" x2="100" y2="92" stroke="#1f2328" stroke-width="1.6"/>
+<line x1="100" y1="85" x2="180" y2="85" stroke="#1f2328" stroke-width="1.6"/>
+<text x="100" y="114" font-size="13" text-anchor="middle" fill="#1f2328">damper c</text>
+<rect x="180" y="28" width="90" height="70" fill="#f4f6f8" stroke="#1f2328" stroke-width="1.6"/>
+<text x="225" y="68" font-size="16" text-anchor="middle" font-weight="700" fill="#1f2328">M</text>
+<line x1="270" y1="63" x2="340" y2="63" stroke="#d9480f" stroke-width="2.5"/>
+<polygon points="340,57 352,63 340,69" fill="#d9480f"/>
+<text x="360" y="68" font-size="13" fill="#d9480f">push u</text>
+<line x1="225" y1="105" x2="300" y2="105" stroke="#1c7ed6" stroke-width="1.5"/>
+<polygon points="300,101 309,105 300,109" fill="#1c7ed6"/>
+<text x="318" y="110" font-size="13" fill="#1c7ed6">x positive this way</text>
+</svg>
+<figcaption>One mass. A spring and a damper tie it to the wall. You push it with force u.</figcaption>
+</figure>
+<p>A spring pulls back in proportion to how far it is stretched:</p>
+$$F_{\text{spring}} = -kx$$
+<ul>
+<li>$k$ is the <b>spring constant</b>. Unit N/m: newtons of pull per metre of stretch. $k = 4$ N/m means 1 m of stretch pulls back with 4 N.</li>
+<li>The minus sign says "back toward rest". Move right ($x > 0$), it pulls left.</li>
+</ul>
+
+<h3>The damper</h3>
+<p>A damper (a shock absorber) drags in proportion to <b>speed</b>, not position:</p>
+$$F_{\text{damper}} = -c\dot{x}$$
+<ul>
+<li>$c$ is the <b>damping constant</b>. Unit N·s/m: newtons of drag per m/s of speed.</li>
+<li>Standing still = no damper force, wherever the mass is. That is the key difference from a spring.</li>
+</ul>
+
+<h3>Spring or damper <i>between</i> two masses</h3>
+<p>Now it connects mass 1 and mass 2. What matters is the <b>difference</b>: how much it is stretched, $x_1 - x_2$.</p>
+<ul>
+<li>Force on mass 1: $-k(x_1 - x_2)$</li>
+<li>Force on mass 2: $-k(x_2 - x_1)$. Equal size, opposite direction (Newton's third law).</li>
+</ul>
+<p>Rule to remember: <b>"my position minus your position"</b>. When writing the force on mass $i$, always put $x_i$ first. Then the sign is always minus. A damper between masses works the same with velocities: $-c(\dot{x}_1 - \dot{x}_2)$.</p>
+<p>Sanity check: if both masses move together by the same amount, $x_1 - x_2 = 0$. The spring is not stretched. No force. ✓</p>
+
+<!-- 14 -->
+<h2><span class="num">14</span>4SS3: one mass, start to finish</h2>
+<p>This is your one-mass note, made complete. $M = 1$ kg, $k = 1$ N/m, $c = 1$ N·s/m.</p>
+<h3>1. Forces → equation of motion</h3>
+$$M\ddot{x} = u - kx - c\dot{x} \quad\Longrightarrow\quad \ddot{x} = u - x - \dot{x}$$
+<h3>2. Pick the state</h3>
+<p>The <b>state</b> is the smallest list of numbers that tells you everything about the system right now. For one mass: position and velocity.</p>
+$$\mathbf{x} = \begin{pmatrix} x \\ v \end{pmatrix}$$
+<p>Why both? Knowing only where it is, you cannot tell where it goes next. You also need how fast it moves. Rule: <b>number of states = 2 × number of masses.</b></p>
+<h3>3. One first-order equation per state</h3>
+$$\dot{x} = v, \qquad \dot{v} = -x - v + u$$
+<h3>4. Pack into $\dot{\mathbf{x}} = A\mathbf{x} + Bu$</h3>
+$$\begin{pmatrix} \dot{x} \\ \dot{v} \end{pmatrix} = \underbrace{\begin{pmatrix} 0 & 1 \\ -1 & -1 \end{pmatrix}}_{A}\begin{pmatrix} x \\ v \end{pmatrix} + \underbrace{\begin{pmatrix} 0 \\ 1 \end{pmatrix}}_{B}u$$
+<table>
+<tr><th>Piece</th><th>Name</th><th>What it does</th></tr>
+<tr><td>$\dot{\mathbf{x}}$</td><td>derivative of the state</td><td>How fast every state changes right now.</td></tr>
+<tr><td>$A$</td><td>system matrix</td><td>How the current state drives the change. Springs and dampers live here.</td></tr>
+<tr><td>$B$</td><td>input matrix</td><td>Where the outside push enters. A 1 in the velocity row of the pushed mass, divided by its mass.</td></tr>
+<tr><td>$u$</td><td>input</td><td>The outside force.</td></tr>
+</table>
+<h3>5. Check it: multiply it out (section 3)</h3>
+<p>Row 1: $0\cdot x + 1 \cdot v + 0 \cdot u = v$. ✓ matches $\dot{x} = v$.</p>
+<p>Row 2: $-1\cdot x - 1 \cdot v + 1 \cdot u = -x - v + u$. ✓ matches $\dot{v}$.</p>
+<h3>6. Reading $A$ back as physics</h3>
+<ul>
+<li>$a_{21} = -1 = -k/M$: the spring. Position pushes the speed back.</li>
+<li>$a_{22} = -1 = -c/M$: the damper. Speed slows itself down.</li>
+<li>$a_{12} = 1$: the definition $\dot{x} = v$. Always 1.</li>
+</ul>
+<p>With general values: $A = \begin{pmatrix} 0 & 1 \\ -k/M & -c/M \end{pmatrix}$, $B = \begin{pmatrix} 0 \\ 1/M \end{pmatrix}$. Divide by $M$ because $\ddot{x} = \text{force}/M$.</p>
+<h3>7. Output $y = C\mathbf{x} + Du$</h3>
+<p>$C$ picks what you measure. Want position: $C = (1 \;\; 0)$. Then $C\mathbf{x} = 1\cdot x + 0 \cdot v = x$. $D$ = how much the input shows up in the output directly. For these mechanical systems, $D = 0$.</p>
+
+<!-- 15 -->
+<h2><span class="num">15</span>4SS3: two masses (the bridge to A1)</h2>
+<p>One step up from one mass, one step down from A1. All constants = 1.</p>
+<ul>
+<li>Mass 1: spring $k_1$ and damper $c_1$ to the wall. Push $u$ on it.</li>
+<li>Spring $k_2$ between mass 1 and mass 2.</li>
+<li>Mass 2: damper $c_2$ to the ground.</li>
+</ul>
+<h3>Forces, mass by mass</h3>
+<p>Mass 1: push $+u$, own spring $-x_1$, own damper $-\dot{x}_1$, middle spring $-(x_1 - x_2)$.</p>
+$$\ddot{x}_1 = u - x_1 - \dot{x}_1 - (x_1 - x_2) = -2x_1 - \dot{x}_1 + x_2 + u$$
+<p>Mass 2: middle spring $-(x_2 - x_1)$ ("my position minus yours"), damper $-\dot{x}_2$.</p>
+$$\ddot{x}_2 = x_1 - x_2 - \dot{x}_2$$
+<h3>State and matrices</h3>
+<p>4 states. Same order as the A1 guide: $\mathbf{x} = (x_1, \dot{x}_1, x_2, \dot{x}_2)^T$.</p>
+$$A = \begin{pmatrix} 0 & 1 & 0 & 0 \\ -2 & -1 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ 1 & 0 & -1 & -1 \end{pmatrix}, \quad B = \begin{pmatrix} 0 \\ 1 \\ 0 \\ 0 \end{pmatrix}, \quad C = (0\;\;0\;\;1\;\;0)$$
+<table>
+<tr><th>Row</th><th>Says</th><th>How to fill it</th></tr>
+<tr><td>1</td><td>$\dot{x}_1 = \dot{x}_1$</td><td>A 1 in the $\dot{x}_1$ column. Done.</td></tr>
+<tr><td>2</td><td>$\ddot{x}_1 = -2x_1 - \dot{x}_1 + x_2$</td><td>Read the numbers in front of $x_1, \dot{x}_1, x_2, \dot{x}_2$: −2, −1, 1, 0.</td></tr>
+<tr><td>3</td><td>$\dot{x}_2 = \dot{x}_2$</td><td>A 1 in the $\dot{x}_2$ column.</td></tr>
+<tr><td>4</td><td>$\ddot{x}_2 = x_1 - x_2 - \dot{x}_2$</td><td>1, 0, −1, −1.</td></tr>
+</table>
+<div class="box"><span class="label">Patterns that let you check A</span>
+<ul>
+<li>Position rows (1, 3, 5…) are all 0 except a single 1.</li>
+<li>A spring between masses $i$ and $j$ puts a <b>positive</b> number in row $\ddot{x}_i$, column $x_j$. And the same positive number in row $\ddot{x}_j$, column $x_i$. Here: row 2 col 3 = 1, row 4 col 1 = 1. Symmetric. ✓</li>
+<li>The diagonal-ish entry (row $\ddot{x}_i$, column $x_i$) = minus the sum of all springs touching mass $i$. Mass 1 has $k_1 + k_2 = 2$, so −2. ✓</li>
+</ul>
+</div>
+<p>A1 is this, with one more mass. 6 states. $A$ is 6×6. Same three patterns. Check the A1 guide's $A$ against them: they all hold.</p>
+
+<!-- 16 -->
+<h2><span class="num">16</span>4SS3: Laplace and the transfer function</h2>
+<p>The <b>Laplace transform</b> turns a differential equation into ordinary algebra. With zero starting conditions, the rule you need is one line:</p>
+$$\dot{x} \;\to\; sX(s), \qquad \ddot{x} \;\to\; s^2X(s)$$
+<p>Each dot becomes one factor of $s$. Capital $X(s)$ is the transformed $x$. You do not need to know what $s$ "is" yet. Treat it as a letter.</p>
+<h3>One mass</h3>
+$$\ddot{x} + \dot{x} + x = u \quad\to\quad s^2X + sX + X = U \quad\to\quad (s^2 + s + 1)X = U$$
+<p>The <b>transfer function</b> $G(s)$ is output divided by input:</p>
+$$G(s) = \frac{X(s)}{U(s)} = \frac{1}{s^2 + s + 1}$$
+<p>General one mass: $G(s) = \dfrac{1}{Ms^2 + cs + k}$. Mass goes with $s^2$, damper with $s$, spring with 1.</p>
+<div class="box"><span class="label">Link to state space</span>
+<p>The bottom of $G(s)$ has degree 2 (highest power $s^2$). One mass has 2 states. This always matches: A1's denominator has degree 6, and A1 has 6 states.</p>
+</div>
+<h3>Several masses</h3>
+<p>Each mass gives one equation in $X_1, X_2, \ldots$. Together they form a matrix equation (section 2 of A1). Then Cramer's rule (section 7 here) gets one $X$ out. That is the whole A1 transfer-function method.</p>
+
+<!-- 17 -->
+<h2><span class="num">17</span>4SS3: Euler simulation and overshoot</h2>
+<h3>Euler's method</h3>
+<p>The computer cannot follow time smoothly. It takes small steps of size $T$. Each step: "new = old + step × rate of change".</p>
+$$\mathbf{x}[k+1] = \mathbf{x}[k] + T\,(A\mathbf{x}[k] + Bu)$$
+<p>$[k]$ means "at step $k$". By hand, one mass, $u = 1$, $T = 0.1$, start at rest:</p>
+<table>
+<tr><th>Step</th><th>$x$</th><th>$v$</th><th>$\dot{x} = v$</th><th>$\dot{v} = -x - v + 1$</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0 + 0.1(0) = 0</td><td>0 + 0.1(1) = 0.1</td><td>0.1</td><td>0.9</td></tr>
+<tr><td>2</td><td>0.01</td><td>0.19</td><td>0.19</td><td>0.8</td></tr>
+<tr><td>3</td><td>0.029</td><td>0.27</td><td></td><td></td></tr>
+</table>
+<p>That is all the MATLAB loop does, 20 000 times with $T = 0.001$. A smaller $T$ is more accurate but needs more steps.</p>
+<h3>Final value</h3>
+<p>When it settles, nothing changes: $\dot{x} = 0$ and $\dot{v} = 0$. So $v = 0$, and $0 = -x + 1$, so $x = 1$. In general, final $x = u/k$: the spring stretches until it balances the push.</p>
+<h3>Percent overshoot</h3>
+<p>The mass passes its final value, then comes back. <b>Percent overshoot</b> = how far past, as a percent of the final value:</p>
+$$\%OS = \frac{\text{peak} - \text{final}}{\text{final}} \times 100$$
+<p>For one mass there is a shortcut. The <b>damping ratio</b> is $\zeta = \dfrac{c}{2\sqrt{kM}}$ (zeta). Here $\zeta = 1/2$. Then $\%OS = 100\,e^{-\zeta\pi/\sqrt{1-\zeta^2}} \approx 16.3\%$. For three masses there is no shortcut: read the peak off the simulation, as A1 does.</p>
+
+<!-- 18 -->
+<h2><span class="num">18</span>Cheat sheet</h2>
+<table>
+<tr><th>Thing</th><th>Rule</th></tr>
+<tr><td>Shape</td><td>rows × columns. Rows first.</td></tr>
+<tr><td>Matrix × vector</td><td>Each row times the column, add up. Columns of left = rows of right.</td></tr>
+<tr><td>Matrix × matrix</td><td>$(m\times n)(n\times p) = m\times p$. Order matters.</td></tr>
+<tr><td>Transpose</td><td>Rows ↔ columns. $(AB)^T = B^TA^T$. $\mathbf{e}^T\mathbf{e}$ = sum of squares.</td></tr>
+<tr><td>2×2 inverse</td><td>Swap diagonal, negate the others, divide by $ad - bc$.</td></tr>
+<tr><td>3×3 det</td><td>Along row 1, signs $+-+$, each times its 2×2 det.</td></tr>
+<tr><td>Cramer</td><td>$X_j = \det(\Delta_j)/\det(\Delta)$. $\Delta_j$ = column $j$ replaced by the right side.</td></tr>
+<tr><td>RMSE</td><td>Error, square, mean, root.</td></tr>
+<tr><td>Least squares</td><td>$X^TX\mathbf{w} = X^T\mathbf{t}$. Code: <code>np.linalg.solve(X.T@X, X.T@t)</code>.</td></tr>
+<tr><td>Ridge</td><td>Add $N\lambda$ to the diagonal of $X^TX$, not the top-left.</td></tr>
+<tr><td>Standardize</td><td>$(x-\mu)/\sigma$, with $\mu, \sigma$ from training only.</td></tr>
+<tr><td>Spring / damper</td><td>$-kx$ / $-c\dot{x}$. Between masses: "my position minus yours".</td></tr>
+<tr><td>States</td><td>2 per mass: position and velocity.</td></tr>
+<tr><td>One mass $A, B$</td><td>$\begin{pmatrix}0&1\\-k/M&-c/M\end{pmatrix}$, $\begin{pmatrix}0\\1/M\end{pmatrix}$</td></tr>
+<tr><td>Laplace</td><td>Each dot → one $s$. $G = $ output / input.</td></tr>
+<tr><td>Euler</td><td>new = old + $T$ × rate.</td></tr>
+<tr><td>%OS</td><td>(peak − final) / final × 100.</td></tr>
+</table>
+
+<!-- 19 -->
+<h2><span class="num">19</span>Check yourself</h2>
+<p>Cover the answers. Do each on paper.</p>
+<p class="q">1. What shape is $(3\times 2)(2\times 5)$? Can you compute $(3\times 2)(3\times 2)$?</p>
+<p class="a">3×5. No: the inside numbers (2 and 3) do not match.</p>
+<p class="q">2. Compute $\begin{pmatrix} 2 & 0 \\ 1 & 3 \end{pmatrix}\begin{pmatrix} 4 \\ -1 \end{pmatrix}$.</p>
+<p class="a">$(8,\; 4 - 3) = (8, 1)$.</p>
+<p class="q">3. Transpose $\begin{pmatrix} 1 & 2 \\ 3 & 4 \\ 5 & 6\end{pmatrix}$.</p>
+<p class="a">$\begin{pmatrix} 1 & 3 & 5 \\ 2 & 4 & 6\end{pmatrix}$.</p>
+<p class="q">4. Invert $\begin{pmatrix} 4 & 2 \\ 1 & 1 \end{pmatrix}$.</p>
+<p class="a">$ad - bc = 2$. Inverse $= \frac12\begin{pmatrix} 1 & -2 \\ -1 & 4 \end{pmatrix} = \begin{pmatrix} 0.5 & -1 \\ -0.5 & 2 \end{pmatrix}$.</p>
+<p class="q">5. Fit a line to $x = 0, 1, 2$ and $t = 0, 1, 1$. Give $X^TX$, $X^T\mathbf{t}$ and $\mathbf{w}$.</p>
+<p class="a">$X^TX = \begin{pmatrix} 3 & 3 \\ 3 & 5\end{pmatrix}$, $X^T\mathbf{t} = (2, 3)$. $\mathbf{w} = \frac16(10 - 9,\; -6 + 9) = (1/6,\; 1/2)$.</p>
+<p class="q">6. Errors are 1, −1, 2, 0. What is the RMSE?</p>
+<p class="a">Squares 1, 1, 4, 0. Mean 1.5. RMSE $= \sqrt{1.5} \approx 1.22$.</p>
+<p class="q">7. One mass: $M = 2$, $k = 8$, $c = 4$. Write $A$ and $B$.</p>
+<p class="a">$A = \begin{pmatrix} 0 & 1 \\ -4 & -2\end{pmatrix}$, $B = \begin{pmatrix} 0 \\ 0.5\end{pmatrix}$. Divide $k$, $c$ and the 1 by $M$.</p>
+<p class="q">8. A spring $k = 3$ joins mass 2 and mass 3. Write its force on mass 3.</p>
+<p class="a">$-3(x_3 - x_2)$. "My position minus yours".</p>
+<p class="q">9. The two-mass system in section 15. Measure the velocity of mass 1. What is $C$?</p>
+<p class="a">$C = (0\;\;1\;\;0\;\;0)$. It picks the 2nd state, $\dot{x}_1$.</p>
+<p class="q">10. Transfer function for $M = 2$, $c = 4$, $k = 8$?</p>
+<p class="a">$G(s) = \dfrac{1}{2s^2 + 4s + 8}$.</p>
+<p class="q">11. In question 7, push with $u = 4$ N. Where does the mass settle?</p>
+<p class="a">$x = u/k = 4/8 = 0.5$ m.</p>
+
+<script>
+renderMathInElement(document.body, {delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}], throwOnError:false});
+</script>
+</body>
+</html>

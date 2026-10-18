@@ -11,7 +11,7 @@ tags: [memory, index, router, pkb]
 > [!IMPORTANT] Token-efficiency contract
 > **Load order: `_system/Me.md` (always) → this INDEX → the ONE domain INDEX you need → the ONE leaf note.** Never load the whole `memory/` tree. Each layer is small on purpose; you should almost never need to open more than one domain branch to answer a question. If you're loading three domains, re-read the query.
 
-Four domains. Load the branch that matches the task. Constitution + design rationale: [[README]].
+Four domains. Load the branch that matches the task. Constitution + design rationale: [[memory/README]].
 
 ## The four domains
 

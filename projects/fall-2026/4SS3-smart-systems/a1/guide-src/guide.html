@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4SS3 Assignment 1 Study Guide</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+@page { size: 7.5in 10in; margin: 0.6in 0.6in 0.7in; }
+:root { --ink:#1f2328; --muted:#5b636b; --accent:#1c7ed6; --warm:#d9480f; --green:#2b8a3e; --rule:#dde1e5; --soft:#f4f6f8; }
+* { box-sizing: border-box; }
+body { font-family: "Charter", "Georgia", serif; font-size: 11.5pt; line-height: 1.5; color: var(--ink); background:#fff; margin:0; }
+h1, h2, h3, .label, th, .cover-sub, .toc { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1 { font-size: 26pt; line-height:1.15; margin: 0 0 8pt; }
+h2 { font-size: 17pt; margin: 0 0 6pt; padding-top: 2pt; break-before: page; color: var(--ink); }
+h2 .num { color: var(--accent); margin-right: 6pt; }
+h3 { font-size: 12.5pt; margin: 16pt 0 4pt; }
+p { margin: 0 0 8pt; }
+ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+li { margin-bottom: 3pt; }
+figure { margin: 10pt 0 12pt; break-inside: avoid; }
+figure img { width: 100%; display:block; }
+figcaption { font-size: 9.5pt; color: var(--muted); margin-top: 3pt; font-family: "Helvetica Neue", Arial, sans-serif; }
+.box { border-left: 3pt solid var(--accent); background: var(--soft); padding: 7pt 10pt; margin: 10pt 0; break-inside: avoid; }
+.box.warn { border-color: var(--warm); }
+.box.win { border-color: var(--green); }
+.box .label { font-size: 8.5pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); display:block; margin-bottom: 2pt; }
+.box.warn .label { color: var(--warm); }
+.box.win .label { color: var(--green); }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.lab { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 9pt; color: var(--muted); border:1px solid var(--rule); border-radius: 4pt; padding: 5pt 8pt; margin: 0 0 10pt; }
+.lab b { color: var(--ink); }
+table { border-collapse: collapse; width: 100%; margin: 8pt 0 12pt; font-size: 10pt; break-inside: avoid; }
+th, td { border-bottom: 1px solid var(--rule); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+th { font-size: 9pt; color: var(--muted); font-weight: 600; }
+code, pre { font-family: "SF Mono", Menlo, monospace; font-size: 9pt; }
+pre { background: var(--soft); padding: 7pt 9pt; border-radius: 4pt; white-space: pre-wrap; break-inside: avoid; margin: 6pt 0 10pt; }
+.cover { height: 8.4in; display:flex; flex-direction:column; justify-content:center; }
+.cover-sub { color: var(--muted); font-size: 12pt; margin-bottom: 26pt; }
+.toc { font-size: 11pt; }
+.toc ol { padding-left: 16pt; }
+.toc li { margin-bottom: 4pt; }
+.katex { font-size: 1.05em; }
+.katex-display { margin: 8pt 0; }
+.q { font-weight: 600; margin-top: 8pt; margin-bottom: 2pt; }
+.a { color: var(--muted); }
+.two { display:grid; grid-template-columns: 1fr 1fr; gap: 12pt; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="label" style="font-family:Helvetica,Arial;color:#1c7ed6;font-weight:700;letter-spacing:.08em;font-size:9pt;">MECH ENG 4SS3 · FALL 2026 · ASSIGNMENT 1 (L01–L10)</div>
+  <h1>Three masses, springs and dampers:<br>from equations to a simulation</h1>
+  <p class="cover-sub">A worked guide to both questions: equations of motion, transfer function, state space, discrete-time simulation in MATLAB, and percent overshoot.</p>
+  <div class="toc">
+    <ol>
+      <li>What the assignment asks, and the final answers</li>
+      <li>Reading the diagram</li>
+      <li>Equations of motion (Newton's second law, once per mass)</li>
+      <li>Transfer function G(s) = X₂(s)/F(s)</li>
+      <li>State-space model</li>
+      <li>Discretizing for the simulation</li>
+      <li>The MATLAB simulation and the overshoot</li>
+      <li>What to write down and submit</li>
+      <li>Check yourself</li>
+    </ol>
+  </div>
+  <p style="font-size:9pt;color:#5b636b;margin-top:22pt;font-family:Helvetica,Arial">Try each step on paper first. Then compare with the guide. The numbers marked "check" are there so you can catch an error early, before it carries into the next step.</p>
+</section>
+
+<h2><span class="num">1</span>What the assignment asks, and the final answers</h2>
+
+<p>The assignment has two questions, 25 marks each. Both use the same system: three masses connected by springs and dampers, pushed by one force $F$ on the top mass.</p>
+
+<h3>Question 1: model the system</h3>
+<ol>
+  <li>Write the <b>equations of motion</b>. These are three differential equations, one per mass, from Newton's second law.</li>
+  <li>Find the <b>transfer function</b> $G(s) = X_2(s)/F(s)$. A transfer function is the output divided by the input after a Laplace transform. It tells you how $x_2$ responds to $F$.</li>
+  <li>Write the <b>state-space representation</b>, with $x_2$ as the output. State space is the same model rewritten as first-order equations in matrix form: $\dot{\mathbf{x}} = A\mathbf{x} + Bf$ and $y = C\mathbf{x}$.</li>
+</ol>
+
+<h3>Question 2: simulate the model in MATLAB</h3>
+<ol>
+  <li>Convert the state-space model from continuous time to <b>discrete time</b> (steps of 1 ms). The loop in MATLAB works step by step, so it needs the discrete form.</li>
+  <li>Simulate 20 s with a constant force of 2 N. All states and measurements start at zero. No noise.</li>
+  <li>Plot the <b>true position of mass 1</b>, $x_1$, against time. It is not $x_2$.</li>
+  <li>Compute the <b>percent overshoot</b> of $x_1$, if there is any.</li>
+  <li>Include the code.</li>
+</ol>
+
+<p><b>Submission:</b> one PDF on Avenue (handwritten photos are allowed) plus the <code>.m</code> file. The assignment says the questions follow the lecture material in order and reuse the code from class. This guide does the same.</p>
+
+<div class="box win"><span class="label">Final answers (check against these at the end)</span>
+<table>
+<tr><th>Item</th><th>Result</th></tr>
+<tr><td>Equations of motion</td><td>$\ddot{x}_1 = -4x_1 - \dot{x}_1 + x_2 + F$ &nbsp;·&nbsp; $\ddot{x}_2 = x_1 - 2x_2 - \dot{x}_2 + x_3$ &nbsp;·&nbsp; $\ddot{x}_3 = x_2 - 2x_3 - \dot{x}_3$</td></tr>
+<tr><td>Transfer function</td><td>$G(s)=\dfrac{s^2+s+2}{s^6+3s^5+11s^4+17s^3+26s^2+18s+10}$</td></tr>
+<tr><td>Size of state space</td><td>6 states (3 positions, 3 velocities). Matches the degree-6 denominator.</td></tr>
+<tr><td>$x_1$ settles at</td><td>0.6000 m (exactly 0.6 m)</td></tr>
+<tr><td>$x_1$ peak</td><td>0.7406 m at 1.679 s</td></tr>
+<tr><td>Percent overshoot of $x_1$</td><td>about 23.42 %</td></tr>
+</table></div>
+
+<h2><span class="num">2</span>Reading the diagram</h2>
+
+<div class="two">
+<div><svg viewBox="0 0 520 470" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica,Arial,sans-serif">
+<line x1="120" x2="420" y1="20" y2="20" stroke="#1f2328" stroke-width="2"/><text x="440" y="24" font-size="12" fill="#5b636b">ceiling</text>
+<line x1="120" x2="420" y1="450" y2="450" stroke="#1f2328" stroke-width="2"/><text x="440" y="454" font-size="12" fill="#5b636b">ground</text>
+<polyline points="190,20 190,28 198,32.5 182,41.5 198,50.5 182,59.5 198,68.5 182,77.5 190,82 190,90" fill="none" stroke="#1f2328" stroke-width="1.5"/><text x="160" y="59.0" font-size="13" fill="#1f2328">k1</text><line x1="280" x2="280" y1="20" y2="47.0" stroke="#1f2328" stroke-width="1.5"/><rect x="271" y="47.0" width="18" height="18" fill="none" stroke="#1f2328" stroke-width="1.5"/><line x1="274" x2="286" y1="55.0" y2="55.0" stroke="#1f2328" stroke-width="1.5"/><line x1="280" x2="280" y1="65.0" y2="90" stroke="#1f2328" stroke-width="1.5"/><text x="296" y="59.0" font-size="13" fill="#1f2328">c1</text>
+<rect x="150" y="90" width="170" height="36" fill="#f4f6f8" stroke="#1f2328" stroke-width="1.5"/><text x="235.0" y="113" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">M1</text>
+<line x1="170" x2="170" y1="94" y2="126" stroke="#d9480f" stroke-width="2.5"/><polygon points="164,124 176,124 170,134" fill="#d9480f"/><text x="178" y="116" font-size="12" fill="#d9480f">F</text>
+<polyline points="235,126 235,134 243,139.3 227,150.0 243,160.7 227,171.3 243,182.0 227,192.7 235,198 235,206" fill="none" stroke="#1f2328" stroke-width="1.5"/><text x="205" y="170.0" font-size="13" fill="#1f2328">k2</text>
+<rect x="150" y="206" width="260" height="36" fill="#f4f6f8" stroke="#1f2328" stroke-width="1.5"/><text x="280.0" y="229" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">M2</text>
+<polyline points="235,242 235,250 243,255.3 227,266.0 243,276.7 227,287.3 243,298.0 227,308.7 235,314 235,322" fill="none" stroke="#1f2328" stroke-width="1.5"/><text x="205" y="286.0" font-size="13" fill="#1f2328">k3</text>
+<rect x="150" y="322" width="170" height="36" fill="#f4f6f8" stroke="#1f2328" stroke-width="1.5"/><text x="235.0" y="345" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="700">M3</text>
+<polyline points="190,358 190,366 198,372.3 182,385.0 198,397.7 182,410.3 198,423.0 182,435.7 190,442 190,450" fill="none" stroke="#1f2328" stroke-width="1.5"/><text x="160" y="408.0" font-size="13" fill="#1f2328">k4</text><line x1="280" x2="280" y1="358" y2="396.0" stroke="#1f2328" stroke-width="1.5"/><rect x="271" y="396.0" width="18" height="18" fill="none" stroke="#1f2328" stroke-width="1.5"/><line x1="274" x2="286" y1="404.0" y2="404.0" stroke="#1f2328" stroke-width="1.5"/><line x1="280" x2="280" y1="414.0" y2="450" stroke="#1f2328" stroke-width="1.5"/><text x="296" y="408.0" font-size="13" fill="#1f2328">c3</text>
+<line x1="380" x2="380" y1="242" y2="450" stroke="none"/>
+<line x1="380" x2="380" y1="242" y2="338.0" stroke="#1f2328" stroke-width="1.5"/><rect x="371" y="338.0" width="18" height="18" fill="none" stroke="#1f2328" stroke-width="1.5"/><line x1="374" x2="386" y1="346.0" y2="346.0" stroke="#1f2328" stroke-width="1.5"/><line x1="380" x2="380" y1="356.0" y2="450" stroke="#1f2328" stroke-width="1.5"/><text x="396" y="350.0" font-size="13" fill="#1f2328">c2</text>
+<g stroke="#1f2328" stroke-width="1.2"><line x1="120" x2="120" y1="108" y2="108"/></g>
+<g font-size="12" fill="#1c7ed6"><text x="40" y="112">x1 ↓</text><text x="40" y="232">x2 ↓</text><text x="40" y="348">x3 ↓</text></g>
+</svg></div>
+<div>
+<p>The positions $x_1, x_2, x_3$ are measured <b>downward</b> from each mass's resting position. Zero means "sitting still, springs already holding the weight". That is why gravity does not appear in the equations.</p>
+<p>Each mass connects to its neighbours like this:</p>
+<table>
+<tr><th>Mass</th><th>Connected to</th></tr>
+<tr><td>$M_1$</td><td>ceiling by $k_1$ and $c_1$ · $M_2$ by $k_2$ · force $F$ pushes it down</td></tr>
+<tr><td>$M_2$</td><td>$M_1$ by $k_2$ · $M_3$ by $k_3$ · ground by $c_2$</td></tr>
+<tr><td>$M_3$</td><td>$M_2$ by $k_3$ · ground by $k_4$ and $c_3$</td></tr>
+</table>
+</div></div>
+
+<p>Values: $M_1=M_2=M_3=1$ kg · $c_1=c_2=c_3=1$ N·s/m · $k_1=3$ N/m · $k_2=k_3=k_4=1$ N/m.</p>
+
+<div class="box"><span class="label">Two force rules you need</span>
+<p><b>Spring:</b> force $= k \times$ (stretch). The stretch is the difference between the two ends' positions. A spring between two masses has stretch $x_a - x_b$. A spring to the fixed ceiling or ground has stretch equal to the mass's own position.</p>
+<p><b>Damper:</b> force $= c \times$ (difference in velocity). It works the same way as a spring, but with velocities $\dot{x}$ instead of positions. A damper resists motion, so it always pulls against the velocity.</p></div>
+
+<p>Only $M_1$ and $M_2$ touch each other through $k_2$. Only $M_2$ and $M_3$ touch through $k_3$. $c_2$ attaches to $M_2$ and the ground, not to $M_3$. Check this in the diagram before you write any equations. Misreading one connection is the most common error in this kind of question.</p>
+
+<h2><span class="num">3</span>Equations of motion</h2>
+
+<p><b>Newton's second law:</b> mass × acceleration = the sum of all forces on it. Take downward as positive. For each mass, list every spring and damper touching it and decide the direction of each force.</p>
+
+<h3>Mass 1</h3>
+<p>Forces on $M_1$ (positive is down):</p>
+<ul>
+  <li>The applied force pushes it down: $+F$.</li>
+  <li>$k_1$ connects to the ceiling. If $M_1$ moves down by $x_1$, the spring pulls it back up: $-k_1 x_1$.</li>
+  <li>$c_1$ connects to the ceiling. It resists the velocity: $-c_1 \dot{x}_1$.</li>
+  <li>$k_2$ connects to $M_2$. Its stretch is $x_1 - x_2$. If $M_1$ is lower than $M_2$, the spring is compressed and pushes $M_1$ back up: $-k_2(x_1 - x_2)$.</li>
+</ul>
+$$M_1\ddot{x}_1 = F - k_1x_1 - c_1\dot{x}_1 - k_2(x_1 - x_2)$$
+
+<h3>Mass 2</h3>
+<ul>
+  <li>$k_2$ to $M_1$: stretch is $x_2 - x_1$, so $-k_2(x_2 - x_1)$.</li>
+  <li>$k_3$ to $M_3$: stretch is $x_2 - x_3$, so $-k_3(x_2 - x_3)$.</li>
+  <li>$c_2$ to the ground: $-c_2\dot{x}_2$.</li>
+</ul>
+$$M_2\ddot{x}_2 = -k_2(x_2 - x_1) - k_3(x_2 - x_3) - c_2\dot{x}_2$$
+
+<h3>Mass 3</h3>
+<ul>
+  <li>$k_3$ to $M_2$: $-k_3(x_3 - x_2)$.</li>
+  <li>$k_4$ to the ground: $-k_4 x_3$.</li>
+  <li>$c_3$ to the ground: $-c_3\dot{x}_3$.</li>
+</ul>
+$$M_3\ddot{x}_3 = -k_3(x_3 - x_2) - k_4x_3 - c_3\dot{x}_3$$
+
+<h3>Put the numbers in</h3>
+<p>Every mass is 1 kg and every damper is 1. Group the terms by $x_1, x_2, x_3$:</p>
+$$\ddot{x}_1 + \dot{x}_1 + 4x_1 - x_2 = F$$
+$$\ddot{x}_2 + \dot{x}_2 - x_1 + 2x_2 - x_3 = 0$$
+$$\ddot{x}_3 + \dot{x}_3 - x_2 + 2x_3 = 0$$
+
+<div class="box warn"><span class="label">Check</span>
+<p>The coefficient of $x_1$ in the first equation is $k_1 + k_2 = 3 + 1 = 4$. The coefficient of $x_2$ in the second is $k_2 + k_3 = 2$. The coefficient of $x_3$ in the third is $k_3 + k_4 = 2$. Each "own" coefficient is the sum of every spring touching that mass. Each coupling term is $-k$ for the spring shared with the neighbour. The same pattern holds for the damper terms.</p></div>
+
+<h2><span class="num">4</span>Transfer function</h2>
+
+<h3>Step 1: Laplace transform</h3>
+<p>The <b>Laplace transform</b> converts a differential equation into an algebra equation. With zero initial conditions, a derivative $\frac{d}{dt}$ becomes multiplication by $s$. So $\dot{x} \to sX(s)$ and $\ddot{x} \to s^2X(s)$.</p>
+<p>Apply it to the three equations. Every mass-damper pair gives $s^2 + s$. The hint tells you to call this $u = s^2 + s$ to shorten the algebra:</p>
+$$(u + 4)X_1 - X_2 = F$$
+$$-X_1 + (u + 2)X_2 - X_3 = 0$$
+$$-X_2 + (u + 2)X_3 = 0$$
+
+<h3>Step 2: matrix form</h3>
+<p>Write the three equations as one matrix equation. The matrix on the left is the <b>impedance matrix</b>. Its diagonal entries are the "own" terms ($u+4$, $u+2$, $u+2$). The off-diagonal entries are the couplings.</p>
+$$\begin{bmatrix} u+4 & -1 & 0 \\ -1 & u+2 & -1 \\ 0 & -1 & u+2 \end{bmatrix}\begin{bmatrix} X_1 \\ X_2 \\ X_3 \end{bmatrix} = \begin{bmatrix} F \\ 0 \\ 0 \end{bmatrix}$$
+
+<h3>Step 3: solve for $X_2$ with Cramer's rule</h3>
+<p><b>Cramer's rule</b> says $X_2 = \det(\Delta_2)/\det(\Delta)$. Here $\Delta$ is the impedance matrix. $\Delta_2$ is $\Delta$ with its <i>second column</i> replaced by the right-hand side $[F, 0, 0]^T$.</p>
+
+<p>The determinant of $\Delta$:</p>
+$$\det\Delta = (u+4)\big[(u+2)^2 - 1\big] - (u+2)$$
+<p>Factor the bracket: $(u+2)^2 - 1 = (u+1)(u+3)$. Then expand:</p>
+$$\det\Delta = (u+4)(u+1)(u+3) - (u+2) = u^3 + 8u^2 + 18u + 10$$
+
+<p>The determinant of $\Delta_2$:</p>
+$$\Delta_2 = \begin{bmatrix} u+4 & F & 0 \\ -1 & 0 & -1 \\ 0 & 0 & u+2 \end{bmatrix}, \qquad \det\Delta_2 = F\,(u+2)$$
+<p>(Expand along the third row: only $(u+2)$ survives, times the $2\times2$ minor $0\cdot(u+4)-F\cdot(-1)$, which is $F$.)</p>
+
+<p>Divide:</p>
+$$G(s) = \frac{X_2}{F} = \frac{u + 2}{u^3 + 8u^2 + 18u + 10}$$
+
+<h3>Step 4: substitute $u = s^2 + s$ back</h3>
+<p>Use $u^2 = s^4 + 2s^3 + s^2$ and $u^3 = s^6 + 3s^5 + 3s^4 + s^3$. Collect powers of $s$:</p>
+$$G(s) = \frac{s^2 + s + 2}{s^6 + 3s^5 + 11s^4 + 17s^3 + 26s^2 + 18s + 10}$$
+
+<div class="box warn"><span class="label">Checks</span>
+<ul>
+<li><b>Order.</b> Three masses, each with a second derivative, give a 6th-order system. The denominator has degree 6.</li>
+<li><b>DC gain.</b> Set $s = 0$: $G(0) = 2/10 = 0.2$ m/N. A constant 2 N therefore moves $x_2$ to $0.4$ m. Question 2 should show this.</li>
+<li><b>Second route.</b> From the third equation, $X_3 = X_2/(u+2)$. From the second, $X_1 = (u+2)X_2 - X_3$. Substitute both into the first equation and you get the same $G(s)$.</li>
+</ul></div>
+
+<h2><span class="num">5</span>State-space model</h2>
+
+<p>A second-order equation can be split into two first-order ones. For each mass, introduce a velocity variable. The <b>state vector</b> collects everything that describes the system at one instant. Here that is every position and every velocity. It has 6 entries. Use the same ordering as the L08 example, which alternates position and velocity:</p>
+$$\mathbf{x} = \begin{bmatrix} x_1 & \dot{x}_1 & x_2 & \dot{x}_2 & x_3 & \dot{x}_3 \end{bmatrix}^T$$
+
+<p>Each state gets one first-order equation. The rule has two cases:</p>
+<ul>
+<li><b>A position state.</b> Its derivative is the velocity. $\dot{x}_1 = \dot{x}_1$ is trivial: the row just has a 1 in the velocity column.</li>
+<li><b>A velocity state.</b> Its derivative is the acceleration. Solve each equation of motion for $\ddot{x}$:</li>
+</ul>
+$$\ddot{x}_1 = -4x_1 - \dot{x}_1 + x_2 + F$$
+$$\ddot{x}_2 = x_1 - 2x_2 - \dot{x}_2 + x_3$$
+$$\ddot{x}_3 = x_2 - 2x_3 - \dot{x}_3$$
+
+<p>Read the coefficients off row by row:</p>
+$$\dot{\mathbf{x}} = \underbrace{\begin{bmatrix} 0&1&0&0&0&0 \\ -4&-1&1&0&0&0 \\ 0&0&0&1&0&0 \\ 1&0&-2&-1&1&0 \\ 0&0&0&0&0&1 \\ 0&0&1&0&-2&-1 \end{bmatrix}}_{A}\mathbf{x} + \underbrace{\begin{bmatrix} 0\\1\\0\\0\\0\\0 \end{bmatrix}}_{B} F$$
+$$y = \underbrace{\begin{bmatrix} 0&0&1&0&0&0 \end{bmatrix}}_{C}\mathbf{x}, \qquad D = 0$$
+
+<p>$B$ has a single 1 in row 2 because $F$ only enters the acceleration of $M_1$ (divided by $M_1 = 1$). $C$ picks out the third state, which is $x_2$. This is the "output is $x_2$" requirement from the question.</p>
+
+<div class="box warn"><span class="label">Checks</span>
+<ul>
+<li>Rows 1, 3, 5 each have a single 1 (position derivative = velocity).</li>
+<li>Rows 2, 4, 6 match the three acceleration equations, including the signs.</li>
+<li>$A$ is 6×6, $B$ is 6×1, $C$ is 1×6.</li>
+<li>In MATLAB, <code>ss2tf(A,B,C,0)</code> should return the same $G(s)$ as Section 4. It needs the Control System Toolbox. If you can run it, it checks Question 1 for free.</li>
+</ul></div>
+
+<h2><span class="num">6</span>Discretizing for the simulation</h2>
+
+<p>The continuous model gives the <b>rate of change</b> of the state: $\dot{\mathbf{x}} = A_c\mathbf{x} + B_cF$. A MATLAB loop needs the <b>next value</b> of the state. Going from one to the other is called <b>discretization</b>. $T$ is the time step. Here $T = 1$ ms.</p>
+
+<p>L08 uses the simplest method, <b>Euler's method</b>: the next value is the current value plus the rate times the time step.</p>
+$$\mathbf{x}_{k+1} = \mathbf{x}_k + T\,\dot{\mathbf{x}}_k = \mathbf{x}_k + T(A_c\mathbf{x}_k + B_cF_k)$$
+<p>Group the terms:</p>
+$$\mathbf{x}_{k+1} = \underbrace{(I + T A_c)}_{A_d}\mathbf{x}_k + \underbrace{T B_c}_{B_d}F_k$$
+
+<div class="box warn"><span class="label">Why the assignment says "it will blow up"</span>
+<p>If you put the continuous $A_c$ directly into <code>x(:,k+1) = A*x(:,k) + B*u(k)</code>, the loop treats $A_c$ as "the next state". But $A_c$ holds rates of change, not a one-step update. The loop would apply entries like $-4$ to the state at every step instead of $-4 \times 0.001$, so the numbers grow by a large factor each step. Always build <code>A = eye(n) + T*Ac</code> and <code>B = T*Bc</code> first.</p></div>
+
+<p>The measurement equation does not change: $z_{k+1} = C\,\mathbf{x}_{k+1}$. $T = 1$ ms is small compared with the system's motion (it oscillates with a period of a few seconds), so Euler is accurate here. A check with a more precise method (Runge–Kutta 4) gave an overshoot about 0.1 percentage points from the Euler result.</p>
+
+<h2><span class="num">7</span>The MATLAB simulation and the overshoot</h2>
+
+<p>The code follows the layout of the L08 example: workspace setup, parameters, matrices, loop, plots. The new parts are the 6-state matrices and the overshoot calculation at the end.</p>
+
+<pre>%% ME 4SS3 - Assignment 1, Question 2
+%% 1. Setting up the Workspace
+clear; close all; clc;
+%% 2. Parameters
+T  = 1e-3;              % Sample rate (1 ms)
+Tf = 20;                % Final simulation time (20 s)
+t  = 0:T:Tf;            % Time vector
+n  = 6;                 % Number of states
+m  = 1;                 % Number of measurements (only x2 is measured)
+%% 3. Continuous-time model from Question 1
+% States: [x1; x1dot; x2; x2dot; x3; x3dot]
+Ac = [ 0  1  0  0  0  0;
+      -4 -1  1  0  0  0;
+       0  0  0  1  0  0;
+       1  0 -2 -1  1  0;
+       0  0  0  0  0  1;
+       0  0  1  0 -2 -1];
+Bc = [0; 1; 0; 0; 0; 0];   % Force F acts on M1 (M1 = 1 kg)
+C  = [0 0 1 0 0 0];        % Output is x2
+%% 4. Convert to discrete time (Euler, same method as L08)
+A = eye(n) + T*Ac;         % x(k+1) = x(k) + T*xdot(k)
+B = T*Bc;
+%% 5. Input and storage
+F = 2*ones(1,length(t));   % Constant 2 N force
+x = zeros(n,length(t));    % States start at zero
+z = zeros(m,length(t));    % Measurements start at zero
+%% 6. Simulate (no noise)
+for k = 1:length(t)-1
+    x(:,k+1) = A*x(:,k) + B*F(k);   % State equation
+    z(:,k+1) = C*x(:,k+1);          % Measurement equation (z = x2)
+end
+%% 7. Plot true position of M1 (state 1, NOT the measurement z)
+figure; plot(t,x(1,:),'LineWidth',2); grid on;
+xlabel('Time (sec)'); ylabel('Position of M1, x_1 (m)');
+title('True position x_1 for a constant 2 N input');
+%% 8. Percent overshoot of x1
+x_final = x(1,end);                 % Steady-state value (about 0.6 m)
+[x_peak, i_peak] = max(x(1,:));     % Peak value and where it happens
+OS = (x_peak - x_final)/x_final*100;
+fprintf('Peak = %.4f m at t = %.3f s\n', x_peak, t(i_peak));
+fprintf('Final = %.4f m\n', x_final);
+fprintf('Percent overshoot = %.2f %%\n', OS);
+%% 9. Optional check: does Question 1 match? (Control Toolbox)
+% [num,den] = ss2tf(Ac,Bc,C,0);  % Should give (s^2+s+2)/(s^6+3s^5+11s^4+17s^3+26s^2+18s+10)
+</pre>
+
+<h3>What each part does</h3>
+<ul>
+<li><b>Sections 2 to 4</b> set $T$, the time vector (20 001 points from 0 to 20 s), the matrices from Section 5 and the Euler conversion from Section 6.</li>
+<li><b>Section 5</b> makes the constant 2 N force. States and measurements start at zero, as the question requires.</li>
+<li><b>Section 6</b> is the simulation loop, identical in form to L08.</li>
+<li><b>Section 7</b> plots <code>x(1,:)</code>, the first state. This is the <b>true</b> position of $M_1$. The array <code>z</code> holds the measurement, which is $x_2$. The question asks for $x_1$, so plot <code>x(1,:)</code>, not <code>z</code>.</li>
+</ul>
+
+<h3>The expected plot</h3>
+<figure><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica,Arial,sans-serif">
+<line x1="56" x2="624" y1="260.0" y2="260.0" stroke="#dde1e5"/><text x="50" y="264.0" font-size="11" text-anchor="end" fill="#5b636b">0</text><line x1="56" x2="624" y1="198.5" y2="198.5" stroke="#dde1e5"/><text x="50" y="202.5" font-size="11" text-anchor="end" fill="#5b636b">0.2</text><line x1="56" x2="624" y1="137.0" y2="137.0" stroke="#dde1e5"/><text x="50" y="141.0" font-size="11" text-anchor="end" fill="#5b636b">0.4</text><line x1="56" x2="624" y1="75.5" y2="75.5" stroke="#dde1e5"/><text x="50" y="79.5" font-size="11" text-anchor="end" fill="#5b636b">0.6</text><line x1="56" x2="624" y1="14.0" y2="14.0" stroke="#dde1e5"/><text x="50" y="18.0" font-size="11" text-anchor="end" fill="#5b636b">0.8</text><text x="56.0" y="276" font-size="11" text-anchor="middle" fill="#5b636b">0</text><text x="198.0" y="276" font-size="11" text-anchor="middle" fill="#5b636b">5</text><text x="340.0" y="276" font-size="11" text-anchor="middle" fill="#5b636b">10</text><text x="482.0" y="276" font-size="11" text-anchor="middle" fill="#5b636b">15</text><text x="624.0" y="276" font-size="11" text-anchor="middle" fill="#5b636b">20</text>
+<line x1="56" x2="624" y1="75.5" y2="75.5" stroke="#2b8a3e" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="620" y="89.5" font-size="11" text-anchor="end" fill="#2b8a3e">final value 0.600 m</text>
+<polyline points="56.0,260.0 56.6,259.9 57.1,259.5 57.7,258.9 58.3,258.1 58.8,257.1 59.4,255.8 60.0,254.3 60.5,252.6 61.1,250.8 61.7,248.7 62.2,246.4 62.8,244.0 63.4,241.4 64.0,238.6 64.5,235.7 65.1,232.6 65.7,229.4 66.2,226.1 66.8,222.6 67.4,219.0 67.9,215.3 68.5,211.5 69.1,207.6 69.6,203.7 70.2,199.6 70.8,195.5 71.3,191.3 71.9,187.1 72.5,182.8 73.0,178.5 73.6,174.2 74.2,169.8 74.7,165.4 75.3,161.0 75.9,156.6 76.4,152.3 77.0,147.9 77.6,143.5 78.2,139.2 78.7,134.9 79.3,130.6 79.9,126.4 80.4,122.2 81.0,118.1 81.6,114.1 82.1,110.1 82.7,106.1 83.3,102.3 83.8,98.5 84.4,94.8 85.0,91.2 85.5,87.7 86.1,84.2 86.7,80.9 87.2,77.7 87.8,74.5 88.4,71.5 88.9,68.6 89.5,65.8 90.1,63.1 90.6,60.5 91.2,58.0 91.8,55.6 92.4,53.4 92.9,51.2 93.5,49.2 94.1,47.3 94.6,45.5 95.2,43.9 95.8,42.3 96.3,40.9 96.9,39.6 97.5,38.4 98.0,37.3 98.6,36.3 99.2,35.4 99.7,34.7 100.3,34.0 100.9,33.5 101.4,33.0 102.0,32.7 102.6,32.5 103.1,32.3 103.7,32.3 104.3,32.3 104.8,32.5 105.4,32.7 106.0,33.0 106.6,33.4 107.1,33.9 107.7,34.4 108.3,35.0 108.8,35.7 109.4,36.5 110.0,37.3 110.5,38.2 111.1,39.1 111.7,40.1 112.2,41.1 112.8,42.2 113.4,43.4 113.9,44.5 114.5,45.7 115.1,47.0 115.6,48.2 116.2,49.5 116.8,50.9 117.3,52.2 117.9,53.6 118.5,54.9 119.0,56.3 119.6,57.7 120.2,59.1 120.8,60.5 121.3,61.9 121.9,63.3 122.5,64.7 123.0,66.1 123.6,67.4 124.2,68.8 124.7,70.1 125.3,71.5 125.9,72.8 126.4,74.0 127.0,75.3 127.6,76.5 128.1,77.7 128.7,78.9 129.3,80.0 129.8,81.1 130.4,82.2 131.0,83.2 131.5,84.2 132.1,85.2 132.7,86.1 133.2,87.0 133.8,87.8 134.4,88.6 135.0,89.4 135.5,90.1 136.1,90.8 136.7,91.4 137.2,92.0 137.8,92.5 138.4,93.0 138.9,93.4 139.5,93.8 140.1,94.2 140.6,94.5 141.2,94.8 141.8,95.0 142.3,95.2 142.9,95.3 143.5,95.4 144.0,95.5 144.6,95.5 145.2,95.4 145.7,95.4 146.3,95.3 146.9,95.1 147.4,95.0 148.0,94.8 148.6,94.5 149.2,94.2 149.7,93.9 150.3,93.6 150.9,93.2 151.4,92.8 152.0,92.4 152.6,91.9 153.1,91.5 153.7,91.0 154.3,90.4 154.8,89.9 155.4,89.3 156.0,88.8 156.5,88.2 157.1,87.6 157.7,87.0 158.2,86.3 158.8,85.7 159.4,85.0 159.9,84.4 160.5,83.7 161.1,83.0 161.6,82.4 162.2,81.7 162.8,81.0 163.4,80.3 163.9,79.6 164.5,79.0 165.1,78.3 165.6,77.6 166.2,76.9 166.8,76.3 167.3,75.6 167.9,75.0 168.5,74.4 169.0,73.7 169.6,73.1 170.2,72.5 170.7,72.0 171.3,71.4 171.9,70.8 172.4,70.3 173.0,69.8 173.6,69.3 174.1,68.8 174.7,68.3 175.3,67.8 175.8,67.4 176.4,67.0 177.0,66.6 177.6,66.2 178.1,65.8 178.7,65.5 179.3,65.2 179.8,64.9 180.4,64.6 181.0,64.4 181.5,64.1 182.1,63.9 182.7,63.7 183.2,63.5 183.8,63.4 184.4,63.2 184.9,63.1 185.5,63.0 186.1,63.0 186.6,62.9 187.2,62.9 187.8,62.8 188.3,62.8 188.9,62.9 189.5,62.9 190.0,62.9 190.6,63.0 191.2,63.1 191.8,63.2 192.3,63.3 192.9,63.4 193.5,63.6 194.0,63.7 194.6,63.9 195.2,64.1 195.7,64.3 196.3,64.5 196.9,64.7 197.4,64.9 198.0,65.2 198.6,65.4 199.1,65.7 199.7,65.9 200.3,66.2 200.8,66.5 201.4,66.7 202.0,67.0 202.5,67.3 203.1,67.6 203.7,67.9 204.2,68.2 204.8,68.5 205.4,68.8 206.0,69.1 206.5,69.4 207.1,69.7 207.7,70.0 208.2,70.3 208.8,70.6 209.4,70.9 209.9,71.2 210.5,71.5 211.1,71.8 211.6,72.1 212.2,72.3 212.8,72.6 213.3,72.9 213.9,73.2 214.5,73.4 215.0,73.7 215.6,73.9 216.2,74.2 216.7,74.4 217.3,74.6 217.9,74.8 218.4,75.1 219.0,75.3 219.6,75.5 220.2,75.6 220.7,75.8 221.3,76.0 221.9,76.2 222.4,76.3 223.0,76.5 223.6,76.6 224.1,76.7 224.7,76.9 225.3,77.0 225.8,77.1 226.4,77.2 227.0,77.3 227.5,77.3 228.1,77.4 228.7,77.5 229.2,77.5 229.8,77.6 230.4,77.6 230.9,77.6 231.5,77.7 232.1,77.7 232.6,77.7 233.2,77.7 233.8,77.7 234.4,77.7 234.9,77.7 235.5,77.6 236.1,77.6 236.6,77.6 237.2,77.5 237.8,77.5 238.3,77.4 238.9,77.4 239.5,77.3 240.0,77.3 240.6,77.2 241.2,77.1 241.7,77.1 242.3,77.0 242.9,76.9 243.4,76.8 244.0,76.7 244.6,76.6 245.1,76.6 245.7,76.5 246.3,76.4 246.8,76.3 247.4,76.2 248.0,76.1 248.6,76.0 249.1,75.9 249.7,75.8 250.3,75.7 250.8,75.6 251.4,75.6 252.0,75.5 252.5,75.4 253.1,75.3 253.7,75.2 254.2,75.1 254.8,75.0 255.4,75.0 255.9,74.9 256.5,74.8 257.1,74.7 257.6,74.7 258.2,74.6 258.8,74.5 259.3,74.5 259.9,74.4 260.5,74.4 261.0,74.3 261.6,74.3 262.2,74.2 262.8,74.2 263.3,74.2 263.9,74.1 264.5,74.1 265.0,74.1 265.6,74.1 266.2,74.0 266.7,74.0 267.3,74.0 267.9,74.0 268.4,74.0 269.0,74.0 269.6,74.0 270.1,74.0 270.7,74.0 271.3,74.0 271.8,74.1 272.4,74.1 273.0,74.1 273.5,74.1 274.1,74.2 274.7,74.2 275.2,74.2 275.8,74.3 276.4,74.3 277.0,74.4 277.5,74.4 278.1,74.5 278.7,74.5 279.2,74.6 279.8,74.6 280.4,74.7 280.9,74.7 281.5,74.8 282.1,74.9 282.6,74.9 283.2,75.0 283.8,75.1 284.3,75.1 284.9,75.2 285.5,75.3 286.0,75.3 286.6,75.4 287.2,75.5 287.7,75.5 288.3,75.6 288.9,75.7 289.4,75.7 290.0,75.8 290.6,75.9 291.2,75.9 291.7,76.0 292.3,76.1 292.9,76.1 293.4,76.2 294.0,76.3 294.6,76.3 295.1,76.4 295.7,76.4 296.3,76.5 296.8,76.5 297.4,76.6 298.0,76.7 298.5,76.7 299.1,76.7 299.7,76.8 300.2,76.8 300.8,76.9 301.4,76.9 301.9,77.0 302.5,77.0 303.1,77.0 303.6,77.1 304.2,77.1 304.8,77.1 305.4,77.1 305.9,77.2 306.5,77.2 307.1,77.2 307.6,77.2 308.2,77.2 308.8,77.2 309.3,77.2 309.9,77.3 310.5,77.3 311.0,77.3 311.6,77.3 312.2,77.3 312.7,77.2 313.3,77.2 313.9,77.2 314.4,77.2 315.0,77.2 315.6,77.2 316.1,77.2 316.7,77.2 317.3,77.1 317.8,77.1 318.4,77.1 319.0,77.1 319.6,77.0 320.1,77.0 320.7,77.0 321.3,76.9 321.8,76.9 322.4,76.9 323.0,76.8 323.5,76.8 324.1,76.8 324.7,76.7 325.2,76.7 325.8,76.6 326.4,76.6 326.9,76.6 327.5,76.5 328.1,76.5 328.6,76.4 329.2,76.4 329.8,76.3 330.3,76.3 330.9,76.2 331.5,76.2 332.0,76.2 332.6,76.1 333.2,76.1 333.8,76.0 334.3,76.0 334.9,75.9 335.5,75.9 336.0,75.8 336.6,75.8 337.2,75.8 337.7,75.7 338.3,75.7 338.9,75.6 339.4,75.6 340.0,75.6 340.6,75.5 341.1,75.5 341.7,75.4 342.3,75.4 342.8,75.4 343.4,75.3 344.0,75.3 344.5,75.3 345.1,75.3 345.7,75.2 346.2,75.2 346.8,75.2 347.4,75.1 348.0,75.1 348.5,75.1 349.1,75.1 349.7,75.1 350.2,75.0 350.8,75.0 351.4,75.0 351.9,75.0 352.5,75.0 353.1,75.0 353.6,74.9 354.2,74.9 354.8,74.9 355.3,74.9 355.9,74.9 356.5,74.9 357.0,74.9 357.6,74.9 358.2,74.9 358.7,74.9 359.3,74.9 359.9,74.9 360.4,74.9 361.0,74.9 361.6,74.9 362.2,74.9 362.7,74.9 363.3,74.9 363.9,74.9 364.4,74.9 365.0,75.0 365.6,75.0 366.1,75.0 366.7,75.0 367.3,75.0 367.8,75.0 368.4,75.0 369.0,75.0 369.5,75.1 370.1,75.1 370.7,75.1 371.2,75.1 371.8,75.1 372.4,75.1 372.9,75.1 373.5,75.2 374.1,75.2 374.6,75.2 375.2,75.2 375.8,75.2 376.4,75.3 376.9,75.3 377.5,75.3 378.1,75.3 378.6,75.3 379.2,75.3 379.8,75.4 380.3,75.4 380.9,75.4 381.5,75.4 382.0,75.4 382.6,75.4 383.2,75.5 383.7,75.5 384.3,75.5 384.9,75.5 385.4,75.5 386.0,75.5 386.6,75.6 387.1,75.6 387.7,75.6 388.3,75.6 388.8,75.6 389.4,75.6 390.0,75.6 390.6,75.6 391.1,75.7 391.7,75.7 392.3,75.7 392.8,75.7 393.4,75.7 394.0,75.7 394.5,75.7 395.1,75.7 395.7,75.7 396.2,75.7 396.8,75.7 397.4,75.7 397.9,75.7 398.5,75.7 399.1,75.7 399.6,75.7 400.2,75.7 400.8,75.7 401.3,75.8 401.9,75.8 402.5,75.8 403.0,75.7 403.6,75.7 404.2,75.7 404.8,75.7 405.3,75.7 405.9,75.7 406.5,75.7 407.0,75.7 407.6,75.7 408.2,75.7 408.7,75.7 409.3,75.7 409.9,75.7 410.4,75.7 411.0,75.7 411.6,75.7 412.1,75.7 412.7,75.7 413.3,75.7 413.8,75.7 414.4,75.6 415.0,75.6 415.5,75.6 416.1,75.6 416.7,75.6 417.2,75.6 417.8,75.6 418.4,75.6 419.0,75.6 419.5,75.6 420.1,75.6 420.7,75.6 421.2,75.5 421.8,75.5 422.4,75.5 422.9,75.5 423.5,75.5 424.1,75.5 424.6,75.5 425.2,75.5 425.8,75.5 426.3,75.5 426.9,75.5 427.5,75.5 428.0,75.4 428.6,75.4 429.2,75.4 429.7,75.4 430.3,75.4 430.9,75.4 431.4,75.4 432.0,75.4 432.6,75.4 433.2,75.4 433.7,75.4 434.3,75.4 434.9,75.4 435.4,75.4 436.0,75.4 436.6,75.3 437.1,75.3 437.7,75.3 438.3,75.3 438.8,75.3 439.4,75.3 440.0,75.3 440.5,75.3 441.1,75.3 441.7,75.3 442.2,75.3 442.8,75.3 443.4,75.3 443.9,75.3 444.5,75.3 445.1,75.3 445.6,75.3 446.2,75.3 446.8,75.3 447.4,75.3 447.9,75.3 448.5,75.3 449.1,75.3 449.6,75.3 450.2,75.3 450.8,75.3 451.3,75.3 451.9,75.3 452.5,75.3 453.0,75.3 453.6,75.3 454.2,75.3 454.7,75.3 455.3,75.3 455.9,75.3 456.4,75.3 457.0,75.4 457.6,75.4 458.1,75.4 458.7,75.4 459.3,75.4 459.8,75.4 460.4,75.4 461.0,75.4 461.6,75.4 462.1,75.4 462.7,75.4 463.3,75.4 463.8,75.4 464.4,75.4 465.0,75.4 465.5,75.4 466.1,75.4 466.7,75.4 467.2,75.4 467.8,75.4 468.4,75.4 468.9,75.4 469.5,75.5 470.1,75.5 470.6,75.5 471.2,75.5 471.8,75.5 472.3,75.5 472.9,75.5 473.5,75.5 474.0,75.5 474.6,75.5 475.2,75.5 475.8,75.5 476.3,75.5 476.9,75.5 477.5,75.5 478.0,75.5 478.6,75.5 479.2,75.5 479.7,75.5 480.3,75.5 480.9,75.5 481.4,75.5 482.0,75.5 482.6,75.5 483.1,75.5 483.7,75.5 484.3,75.5 484.8,75.5 485.4,75.5 486.0,75.5 486.5,75.5 487.1,75.5 487.7,75.6 488.2,75.6 488.8,75.6 489.4,75.6 490.0,75.6 490.5,75.6 491.1,75.6 491.7,75.6 492.2,75.6 492.8,75.6 493.4,75.6 493.9,75.6 494.5,75.6 495.1,75.6 495.6,75.6 496.2,75.6 496.8,75.6 497.3,75.6 497.9,75.6 498.5,75.6 499.0,75.6 499.6,75.6 500.2,75.6 500.7,75.6 501.3,75.6 501.9,75.6 502.4,75.6 503.0,75.5 503.6,75.5 504.2,75.5 504.7,75.5 505.3,75.5 505.9,75.5 506.4,75.5 507.0,75.5 507.6,75.5 508.1,75.5 508.7,75.5 509.3,75.5 509.8,75.5 510.4,75.5 511.0,75.5 511.5,75.5 512.1,75.5 512.7,75.5 513.2,75.5 513.8,75.5 514.4,75.5 514.9,75.5 515.5,75.5 516.1,75.5 516.6,75.5 517.2,75.5 517.8,75.5 518.4,75.5 518.9,75.5 519.5,75.5 520.1,75.5 520.6,75.5 521.2,75.5 521.8,75.5 522.3,75.5 522.9,75.5 523.5,75.5 524.0,75.5 524.6,75.5 525.2,75.5 525.7,75.5 526.3,75.5 526.9,75.5 527.4,75.5 528.0,75.5 528.6,75.5 529.1,75.5 529.7,75.5 530.3,75.5 530.8,75.5 531.4,75.5 532.0,75.5 532.6,75.5 533.1,75.5 533.7,75.5 534.3,75.5 534.8,75.5 535.4,75.5 536.0,75.5 536.5,75.5 537.1,75.5 537.7,75.5 538.2,75.5 538.8,75.5 539.4,75.5 539.9,75.5 540.5,75.5 541.1,75.5 541.6,75.5 542.2,75.5 542.8,75.5 543.3,75.5 543.9,75.5 544.5,75.5 545.0,75.5 545.6,75.5 546.2,75.5 546.8,75.5 547.3,75.5 547.9,75.5 548.5,75.5 549.0,75.5 549.6,75.5 550.2,75.5 550.7,75.5 551.3,75.5 551.9,75.5 552.4,75.5 553.0,75.5 553.6,75.5 554.1,75.5 554.7,75.5 555.3,75.5 555.8,75.5 556.4,75.5 557.0,75.5 557.5,75.5 558.1,75.5 558.7,75.5 559.2,75.5 559.8,75.5 560.4,75.5 561.0,75.5 561.5,75.5 562.1,75.5 562.7,75.5 563.2,75.5 563.8,75.5 564.4,75.5 564.9,75.5 565.5,75.5 566.1,75.5 566.6,75.5 567.2,75.5 567.8,75.5 568.3,75.5 568.9,75.5 569.5,75.5 570.0,75.5 570.6,75.5 571.2,75.5 571.7,75.5 572.3,75.5 572.9,75.5 573.4,75.5 574.0,75.5 574.6,75.5 575.2,75.5 575.7,75.5 576.3,75.5 576.9,75.5 577.4,75.5 578.0,75.5 578.6,75.5 579.1,75.5 579.7,75.5 580.3,75.5 580.8,75.5 581.4,75.5 582.0,75.5 582.5,75.5 583.1,75.5 583.7,75.5 584.2,75.5 584.8,75.5 585.4,75.5 585.9,75.5 586.5,75.5 587.1,75.5 587.6,75.5 588.2,75.5 588.8,75.5 589.4,75.5 589.9,75.5 590.5,75.5 591.1,75.5 591.6,75.5 592.2,75.5 592.8,75.5 593.3,75.5 593.9,75.5 594.5,75.5 595.0,75.5 595.6,75.5 596.2,75.5 596.7,75.5 597.3,75.5 597.9,75.5 598.4,75.5 599.0,75.5 599.6,75.5 600.1,75.5 600.7,75.5 601.3,75.5 601.8,75.5 602.4,75.5 603.0,75.5 603.6,75.5 604.1,75.5 604.7,75.5 605.3,75.5 605.8,75.5 606.4,75.5 607.0,75.5 607.5,75.5 608.1,75.5 608.7,75.5 609.2,75.5 609.8,75.5 610.4,75.5 610.9,75.5 611.5,75.5 612.1,75.5 612.6,75.5 613.2,75.5 613.8,75.5 614.3,75.5 614.9,75.5 615.5,75.5 616.0,75.5 616.6,75.5 617.2,75.5 617.8,75.5 618.3,75.5 618.9,75.5 619.5,75.5 620.0,75.5 620.6,75.5 621.2,75.5 621.7,75.5 622.3,75.5 622.9,75.5 623.4,75.5 624.0,75.5" fill="none" stroke="#1c7ed6" stroke-width="2"/>
+<circle cx="103.7" cy="32.3" r="4" fill="#d9480f"/>
+<text x="112.7" y="28.3" font-size="11" fill="#d9480f">peak 0.741 m at 1.68 s</text>
+<text x="340.0" y="294" font-size="12" text-anchor="middle" fill="#1f2328">Time (s)</text>
+<text transform="translate(14,137.0) rotate(-90)" font-size="12" text-anchor="middle" fill="#1f2328">x1 (m)</text>
+</svg><figcaption>True position of M1 for a constant 2 N force. It overshoots its final value, then oscillates and settles.</figcaption></figure>
+
+<h3>Percent overshoot</h3>
+<p><b>Percent overshoot</b> measures how far the response goes beyond its final value, as a percentage of that final value (L07):</p>
+$$\%OS = \frac{x_{\text{peak}} - x_{\text{final}}}{x_{\text{final}}}\times 100$$
+<p>Read each value from the data. $x_{\text{peak}}$ is the maximum of <code>x(1,:)</code>. $x_{\text{final}}$ is the last value (the response has settled by 20 s).</p>
+$$\%OS = \frac{0.7406 - 0.6000}{0.6000}\times 100 \approx 23.42\,\%$$
+
+<div class="box warn"><span class="label">Checks before you submit</span>
+<ul>
+<li><b>Final values from physics.</b> At rest, all derivatives are zero, so the springs alone balance the 2 N force. Solving the three equations with derivatives set to zero gives $x_1 = 0.6$, $x_2 = 0.4$, $x_3 = 0.2$ m. Test: $4(0.6) - 0.4 = 2$ ✓ · $-0.6 + 2(0.4) - 0.2 = 0$ ✓ · $-0.4 + 2(0.2) = 0$ ✓. Your simulation should end at these values.</li>
+<li><b>The $x_2$ trap.</b> If you plot $x_2$ (the output) by mistake, the final value is 0.4 m and the overshoot is a different number (about 16 %). The question asks for $x_1$.</li>
+<li><b>Flat line at zero or numbers that explode.</b> You skipped the discretization, or you wrote <code>B</code> instead of <code>T*Bc</code>.</li>
+</ul></div>
+
+<h2><span class="num">8</span>What to write down and submit</h2>
+
+<table>
+<tr><th>Page</th><th>Contents</th></tr>
+<tr><td>Q1, page 1</td><td>The three force lists and equations of motion (Section 3). The Laplace-transformed equations (Section 4, Step 1).</td></tr>
+<tr><td>Q1, page 2</td><td>The matrix equation, the two determinants, the division, the final $G(s)$ in powers of $s$.</td></tr>
+<tr><td>Q1, page 3</td><td>The state vector, the matrices $A$, $B$, $C$, $D$.</td></tr>
+<tr><td>Q2</td><td>Discretization formulas ($A_d = I + TA_c$, $B_d = TB_c$). The plot of $x_1$ with labelled axes. The overshoot formula with the numbers substituted in. The code printed at the end.</td></tr>
+<tr><td>Files</td><td>One PDF, plus <code>a1_q2.m</code>, both to the A1 dropbox on Avenue.</td></tr>
+</table>
+
+<p>The marks are most likely split between method and result. Show each step, even when it is short. A correct final answer with no work shown can lose marks. A small slip with the work shown usually keeps most of them.</p>
+
+<h2><span class="num">9</span>Check yourself</h2>
+
+<p class="q">1. Why does gravity not appear in the equations?</p>
+<p class="a">The positions are measured from the static equilibrium. The initial spring stretch already carries each mass's weight, so only the changes from rest produce force.</p>
+
+<p class="q">2. What is the stretch of the spring $k_2$ between $M_1$ and $M_2$?</p>
+<p class="a">$x_1 - x_2$, the difference in position. It pulls on $M_1$ by $-k_2(x_1-x_2)$ and on $M_2$ by $+k_2(x_1-x_2)$.</p>
+
+<p class="q">3. What does $s$ do to a signal in the Laplace domain?</p>
+<p class="a">Multiplying by $s$ means taking a derivative (with zero initial conditions). $s^2$ is a second derivative.</p>
+
+<p class="q">4. Why is the denominator of $G(s)$ degree 6?</p>
+<p class="a">Three masses, each second order. The system has 6 states, and the denominator's degree always equals the number of states.</p>
+
+<p class="q">5. Why is the first row of $A$ equal to $[0\;1\;0\;0\;0\;0]$?</p>
+<p class="a">The first state is $x_1$. Its derivative is the second state, $\dot{x}_1$.</p>
+
+<p class="q">6. Why is $C = [0\;0\;1\;0\;0\;0]$?</p>
+<p class="a">The output is $x_2$, which is the third state.</p>
+
+<p class="q">7. What is $A_d$ in terms of $A_c$ and $T$?</p>
+<p class="a">$A_d = I + TA_c$. The next state is the current state plus $T$ times its rate.</p>
+
+<p class="q">8. How do you get the percent overshoot from the simulation?</p>
+<p class="a">Take the peak of $x_1$ and its final value. Overshoot is (peak − final) / final × 100.</p>
+
+<p class="q">9. What should $x_1$, $x_2$, $x_3$ settle to under a constant 2 N?</p>
+<p class="a">0.6, 0.4 and 0.2 m. These come from setting all derivatives to zero.</p>
+
+<script>
+renderMathInElement(document.body, {delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}], throwOnError:false});
+</script>
+</body>
+</html>

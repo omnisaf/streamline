@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4SL4 Lab 1 Study Guide</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+@page { size: 7.5in 10in; margin: 0.6in 0.6in 0.7in; }
+:root { --ink:#1f2328; --muted:#5b636b; --accent:#1c7ed6; --warm:#d9480f; --green:#2b8a3e; --rule:#dde1e5; --soft:#f4f6f8; }
+* { box-sizing: border-box; }
+body { font-family: "Charter", "Georgia", serif; font-size: 11.5pt; line-height: 1.5; color: var(--ink); background:#fff; margin:0; }
+h1, h2, h3, .label, th, .cover-sub, .toc { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+h1 { font-size: 26pt; line-height:1.15; margin: 0 0 8pt; }
+h2 { font-size: 17pt; margin: 0 0 6pt; padding-top: 2pt; break-before: page; color: var(--ink); }
+h2 .num { color: var(--accent); margin-right: 6pt; }
+h3 { font-size: 12.5pt; margin: 16pt 0 4pt; }
+p { margin: 0 0 8pt; }
+ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+li { margin-bottom: 3pt; }
+figure { margin: 10pt 0 12pt; break-inside: avoid; }
+figure img { width: 100%; display:block; }
+figcaption { font-size: 9.5pt; color: var(--muted); margin-top: 3pt; font-family: "Helvetica Neue", Arial, sans-serif; }
+.box { border-left: 3pt solid var(--accent); background: var(--soft); padding: 7pt 10pt; margin: 10pt 0; break-inside: avoid; }
+.box.warn { border-color: var(--warm); }
+.box.win { border-color: var(--green); }
+.box .label { font-size: 8.5pt; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); display:block; margin-bottom: 2pt; }
+.box.warn .label { color: var(--warm); }
+.box.win .label { color: var(--green); }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.lab { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 9pt; color: var(--muted); border:1px solid var(--rule); border-radius: 4pt; padding: 5pt 8pt; margin: 0 0 10pt; }
+.lab b { color: var(--ink); }
+table { border-collapse: collapse; width: 100%; margin: 8pt 0 12pt; font-size: 10pt; break-inside: avoid; }
+th, td { border-bottom: 1px solid var(--rule); padding: 4pt 6pt; text-align: left; vertical-align: top; }
+th { font-size: 9pt; color: var(--muted); font-weight: 600; }
+code, pre { font-family: "SF Mono", Menlo, monospace; font-size: 9pt; }
+pre { background: var(--soft); padding: 7pt 9pt; border-radius: 4pt; white-space: pre-wrap; break-inside: avoid; margin: 6pt 0 10pt; }
+.cover { height: 8.4in; display:flex; flex-direction:column; justify-content:center; }
+.cover-sub { color: var(--muted); font-size: 12pt; margin-bottom: 26pt; }
+.toc { font-size: 11pt; }
+.toc ol { padding-left: 16pt; }
+.toc li { margin-bottom: 4pt; }
+.katex { font-size: 1.05em; }
+.katex-display { margin: 8pt 0; }
+.q { font-weight: 600; margin-top: 8pt; margin-bottom: 2pt; }
+.a { color: var(--muted); }
+.two { display:grid; grid-template-columns: 1fr 1fr; gap: 12pt; }
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div class="label" style="font-family:Helvetica,Arial;color:#1c7ed6;font-weight:700;letter-spacing:.08em;font-size:9pt;">COMPENG 4SL4 · FALL 2026 · LAB 1 (DUE OCT 3)</div>
+  <h1>Machine learning from zero,<br>through Lab 1</h1>
+  <p class="cover-sub">Overfitting, underfitting, and everything you need to understand them. Read this first. Then open the lab.</p>
+  <div class="toc">
+    <ol>
+      <li>The one-page version</li>
+      <li>What machine learning is</li>
+      <li>The lab's toy world</li>
+      <li>Models, parameters, capacity</li>
+      <li>Training: make the error small</li>
+      <li>The math that does the training</li>
+      <li>Three piles of data</li>
+      <li>Overfitting and underfitting</li>
+      <li>Regularization: the second knob</li>
+      <li>Standardization</li>
+      <li>Pick the winner, test it once</li>
+      <li>Turning it into code</li>
+      <li>What the report must contain</li>
+      <li>Cheat sheet</li>
+      <li>Check yourself</li>
+    </ol>
+  </div>
+  <p style="font-size:9pt;color:#5b636b;margin-top:22pt;font-family:Helvetica,Arial">All plots here use a demo seed (4321). Your plots will use your student-ID seed, so your numbers will be a bit different. The shapes will be the same.</p>
+</section>
+
+<!-- 1 -->
+<h2><span class="num">1</span>The one-page version</h2>
+
+<p>Lab 1 asks one question: <b>how complicated should a model be?</b></p>
+
+<p>You get 9 dots. They come from a smooth wave, plus some random jitter. You try to draw a curve through them. You try curves of different "bendiness". Then you check each curve on <i>new</i> dots it never saw.</p>
+
+<ul>
+  <li><b>Too stiff</b> (a straight line): it misses the wave. Bad on old dots. Bad on new dots. This is <b>underfitting</b>.</li>
+  <li><b>Too bendy</b> (a wild degree-8 curve): it hits every old dot exactly, jitter included. Then it is wrong on new dots. This is <b>overfitting</b>.</li>
+  <li><b>Just right</b> (about degree 3): it follows the wave and ignores the jitter. Good on new dots.</li>
+</ul>
+
+<p>You control the bendiness with two knobs:</p>
+<ol>
+  <li><b>M</b>, the degree of the polynomial. Bigger M = more bendy.</li>
+  <li><b>λ</b> (lambda), a penalty on big coefficients. Bigger λ = <i>less</i> bendy.</li>
+</ol>
+
+<p>For each knob setting you measure two errors: on the training dots and on a separate "validation" set. You plot both. The training error keeps falling. The validation error makes a <b>U shape</b>. The bottom of the U is the sweet spot.</p>
+
+<p>Finally you pick the single best model and measure it <b>once</b> on a third set, the test set. That number goes in the report.</p>
+
+<div class="box win"><span class="label">If you only remember one thing</span>
+<p>A model's job is to do well on data it has <b>not</b> seen. Doing well on the data it trained on is easy, and it proves nothing.</p></div>
+
+<p>The rest of this guide builds each of these ideas from the ground up. Every section ends by pointing at the part of the lab it unlocks.</p>
+
+<!-- 2 -->
+<h2><span class="num">2</span>What machine learning is</h2>
+
+<p><b>Supervised learning</b> means learning from examples that come with the right answer. You show the computer many pairs: "here is an input, here is the correct output." It learns a rule that turns inputs into outputs. Then you use the rule on new inputs.</p>
+
+<p>The course's running example: guess a used car's price from its mileage.</p>
+<ul>
+  <li>The <b>input</b> is mileage. It is called a <b>feature</b> and written $x$.</li>
+  <li>The <b>output</b> we want is price. It is called the <b>target</b> (or label) and written $t$.</li>
+  <li>The rule is a function $f$. Its guess is $y = f(x)$. We want $y$ close to $t$.</li>
+</ul>
+
+<p>There are two kinds of supervised problem:</p>
+<ul>
+  <li><b>Regression</b>: the target is a number on a smooth scale (a price, a temperature). <i>Lab 1 is regression.</i></li>
+  <li><b>Classification</b>: the target is a category (spam or not spam, which digit).</li>
+</ul>
+
+<h3>The workflow, in three steps</h3>
+<ol>
+  <li><b>Choose a model.</b> A model is a <i>family</i> of possible functions, with some adjustable numbers inside. Example: all straight lines $f(x) = w_0 + w_1 x$. The adjustable numbers $w_0, w_1$ are the <b>parameters</b> (also called weights).</li>
+  <li><b>Train the model.</b> Pick the parameter values that make $f$ fit the training examples best. After training, you have one specific function, the <b>predictor</b>.</li>
+  <li><b>Evaluate.</b> Measure how good the predictor is on examples it did not train on.</li>
+</ol>
+
+<p>In the car example, training gives $f(x) = 14854 - 0.062x$. In words: start at about 14 854 dollars, and lose 6.2 cents per kilometre.</p>
+
+<div class="lab"><b>Lab link:</b> the whole lab is this three-step loop, repeated for many models, so you can compare them.</div>
+
+<!-- 3 -->
+<h2><span class="num">3</span>The lab's toy world</h2>
+
+<p>Real data is messy, and you never know the true rule. So the lab <b>makes up</b> data where we <i>do</i> know the true rule. This lets you see exactly how close your learned curve gets to the truth.</p>
+
+<p>The rule the lab uses is:</p>
+$$t = \sin(2\pi x) + \epsilon$$
+
+<p>Read it piece by piece:</p>
+<ul>
+  <li>$x$ is a number between 0 and 1.</li>
+  <li>$\sin(2\pi x)$ is one full wave as $x$ goes from 0 to 1. It rises to 1 at $x=0.25$, falls to −1 at $x=0.75$, and ends at 0.</li>
+  <li>$\epsilon$ (epsilon) is <b>noise</b>: a random nudge added to every point. It stands in for measurement error.</li>
+</ul>
+
+<h3>The noise, in plain words</h3>
+<p>The lab says the noise is "Gaussian with mean 0 and variance 0.04".</p>
+<ul>
+  <li><b>Gaussian</b> = the bell curve. Small nudges are common. Big nudges are rare.</li>
+  <li><b>Mean 0</b> = the nudges are up as often as down. On average they cancel.</li>
+  <li><b>Variance 0.04</b> = how spread out they are. The <b>standard deviation</b> is the square root of variance: $\sqrt{0.04} = 0.2$. So a typical nudge is about ±0.2.</li>
+</ul>
+<p>This is why the lab code says <code>0.2 * np.random.randn(...)</code>. <code>randn</code> gives bell-curve numbers with spread 1. Multiply by 0.2 and the spread becomes 0.2.</p>
+
+<figure><img src="figs/world.png"><figcaption>Orange: the 9 training points. Blue: 100 validation points. Dashed: the true wave. Every dot sits a small random distance off the wave. That distance is the noise.</figcaption></figure>
+
+<h3>The best possible predictor</h3>
+<p>Nobody can predict the noise. It is random. So the best any predictor can ever do is guess the wave itself:</p>
+$$f_{opt}(x) = \sin(2\pi x)$$
+<p>"opt" means optimal. Even this perfect predictor still has some error, because the dots are jittered. That leftover error is about 0.2, the size of the noise. <b>Nothing can beat it on average.</b> Keep this in mind. It becomes a "floor" line on your error plots.</p>
+
+<div class="lab"><b>Lab link:</b> you build 9 training points (evenly spaced from 0 to 1), 100 validation points, and 100 test points, all from this rule. You seed the random generator with the last 4 digits of your student ID, so your data is yours.</div>
+
+<!-- 4 -->
+<h2><span class="num">4</span>Models, parameters, capacity</h2>
+
+<p>The lab uses <b>polynomial</b> models. A polynomial of degree $M$ is:</p>
+$$f_M(x) = w_0 + w_1 x + w_2 x^2 + \cdots + w_M x^M$$
+
+<table>
+<tr><th>M</th><th>What it can draw</th><th>Parameters</th></tr>
+<tr><td>1</td><td>straight lines</td><td>2</td></tr>
+<tr><td>2</td><td>lines and parabolas (one bend)</td><td>3</td></tr>
+<tr><td>3</td><td>up to two bends — enough for one wave</td><td>4</td></tr>
+<tr><td>8</td><td>up to seven bends</td><td>9</td></tr>
+</table>
+
+<p>A degree-3 model can draw every straight line too: just set $w_2 = w_3 = 0$. So each bigger $M$ contains all the smaller ones, plus more.</p>
+
+<p><b>Capacity</b> is the word for "how many different shapes a model can draw". More shapes = higher capacity. Here, bigger $M$ = higher capacity.</p>
+
+<h3>Parameters vs hyperparameters</h3>
+<p>This split matters for the whole course.</p>
+<ul>
+  <li><b>Parameters</b> ($w_0, w_1, \ldots$) are chosen <b>by training</b>, using the training set.</li>
+  <li><b>Hyperparameters</b> ($M$, and later $\lambda$) are settings <b>you</b> choose <i>before</i> training. They control capacity. Training cannot pick them, because training always prefers more capacity (see section 8). You pick them with the <b>validation set</b>.</li>
+</ul>
+
+<div class="box"><span class="label">Analogy</span>
+<p>Hyperparameter = which size of toolbox you bring. Parameters = how you use the tools inside it on this job.</p></div>
+
+<div class="lab"><b>Lab link:</b> you train $N-1 = 8$ models, for $M = 1, 2, \ldots, 8$. Each one is the same recipe with a different capacity.</div>
+
+<!-- 5 -->
+<h2><span class="num">5</span>Training: make the error small</h2>
+
+<p>To train, we need a score for "how bad is this curve?". That score is the <b>loss</b>.</p>
+
+<h3>Squared error loss</h3>
+<p>For one point, take the gap between the guess $y$ and the truth $t$, and square it:</p>
+$$\ell(y, t) = (y - t)^2$$
+<p>Why square? Two reasons. A negative gap and a positive gap both count as bad. And big misses get punished much more than small ones (a gap of 2 costs 4; a gap of 0.1 costs 0.01).</p>
+
+<h3>Training error</h3>
+<p>Average the loss over all $N$ training points. This is the <b>training error</b>, or <b>cost</b>, written $C(\mathbf{w})$:</p>
+$$C(\mathbf{w}) = \frac{1}{N}\sum_{i=1}^{N}\big(f(x^{(i)}) - t^{(i)}\big)^2$$
+<p>The $^{(i)}$ just means "the $i$-th example". It is a label, not a power.</p>
+
+<p><b>Training = find the weights $\mathbf{w}$ that make $C(\mathbf{w})$ as small as possible.</b> This is called least squares.</p>
+
+<figure><img src="figs/residuals.png"><figcaption>The best straight line through the 9 training points. Each grey bar is one error. Training chooses the line that makes the average of the squared bar lengths smallest.</figcaption></figure>
+
+<h3>RMSE: the number you will report</h3>
+<p>The average squared error is in "squared units", which is hard to picture. So take the square root to get back to normal units. This is the <b>root mean squared error</b>:</p>
+$$\text{RMSE} = \sqrt{\frac{1}{N}\sum_{i=1}^{N}\big(y^{(i)} - t^{(i)}\big)^2}$$
+<p>Read it from the inside out: find each error, <b>square</b> it, take the <b>mean</b>, take the <b>root</b>. An RMSE of 0.25 means "typically off by about 0.25".</p>
+<p>You compute RMSE on the training set (<b>training RMSE</b>) and on the validation set (<b>validation RMSE</b>). Same formula, different dots.</p>
+
+<div class="lab"><b>Lab link:</b> "train by minimizing the average squared error on the training set and record the training and validation RMSE." That sentence is now fully decoded.</div>
+
+<!-- 6 -->
+<h2><span class="num">6</span>The math that does the training</h2>
+
+<p>This is the one section with real linear algebra. Go slow. The payoff is a one-line formula.</p>
+
+<h3>Step 1 — the trick: a curve is secretly "linear"</h3>
+<p>$f_M(x) = w_0 + w_1 x + w_2 x^2 + \cdots + w_M x^M$ is a curve in $x$. But look at it as a function of the <b>weights</b>. Each weight is just multiplied by a number and added. That is linear in the weights.</p>
+<p>So we invent new features: $x_1 = x,\; x_2 = x^2,\; \ldots,\; x_M = x^M$. Now the model is plain <b>linear regression</b> on $M$ features:</p>
+$$f = w_0 + w_1 x_1 + w_2 x_2 + \cdots + w_M x_M$$
+<p>The lecture calls this a <b>basis expansion</b>: you expand one input into many, then fit a linear model. Everything the course says about linear regression now applies.</p>
+
+<h3>Step 2 — stack everything into a matrix</h3>
+<p>Put one training example per row. Put a column of 1s first (it multiplies $w_0$). This is the <b>design matrix</b> $X$. For $M = 3$:</p>
+$$X = \begin{pmatrix} 1 & x^{(1)} & (x^{(1)})^2 & (x^{(1)})^3 \\ 1 & x^{(2)} & (x^{(2)})^2 & (x^{(2)})^3 \\ \vdots & \vdots & \vdots & \vdots \\ 1 & x^{(N)} & (x^{(N)})^2 & (x^{(N)})^3 \end{pmatrix}, \quad \mathbf{w} = \begin{pmatrix} w_0 \\ w_1 \\ w_2 \\ w_3 \end{pmatrix}, \quad \mathbf{t} = \begin{pmatrix} t^{(1)} \\ \vdots \\ t^{(N)} \end{pmatrix}$$
+<p>$X$ has $N$ rows (one per example) and $M+1$ columns (one per weight).</p>
+<p>Now <b>all predictions at once</b> are one multiplication: $\mathbf{y} = X\mathbf{w}$. Row $i$ times $\mathbf{w}$ gives $w_0 + w_1 x^{(i)} + w_2 (x^{(i)})^2 + \ldots$, which is exactly the prediction for example $i$.</p>
+<p>And the cost is: $C(\mathbf{w}) = \frac{1}{N}(X\mathbf{w} - \mathbf{t})^T(X\mathbf{w} - \mathbf{t})$. The $^T$ means transpose (flip a column into a row). A row times the same column = sum of squares. So this is just "average squared error" in matrix clothes.</p>
+
+<h3>Step 3 — find the bottom of the bowl</h3>
+<p>The cost is a quadratic in $\mathbf{w}$, so its graph is a bowl. The lowest point of a bowl is where the slope is zero in every direction. The "slope in every direction" is the <b>gradient</b>, $\nabla C$. The lecture works it out:</p>
+$$\nabla C(\mathbf{w}) = \frac{2}{N}\left(X^TX\mathbf{w} - X^T\mathbf{t}\right)$$
+<p>Set it to zero and solve. You get the <b>normal equations</b>, and the answer:</p>
+$$(X^TX)\,\mathbf{w} = X^T\mathbf{t} \quad\Longrightarrow\quad \boxed{\mathbf{w} = (X^TX)^{-1}X^T\mathbf{t}}$$
+
+<div class="box win"><span class="label">This is "the formula given in class"</span>
+<p>The lab says "apply the formula given in class to obtain the vector of parameters". It means this box. Build $X$, plug in, done. No loops, no guessing.</p></div>
+
+<div class="box warn"><span class="label">A numerical trap</span>
+<p>At $M = 8$, the columns $x^7$ and $x^8$ look almost the same for $x$ in [0, 1]. That makes $X^TX$ nearly impossible to invert accurately. In code, prefer <code>np.linalg.solve(X.T @ X, X.T @ t)</code> over <code>np.linalg.inv(...)</code>. It gives the same answer, more safely.</p></div>
+
+<div class="lab"><b>Lab link:</b> one function builds $X$ for a given $M$. One function solves for $\mathbf{w}$. You call them in a loop over $M$.</div>
+
+<!-- 7 -->
+<h2><span class="num">7</span>Three piles of data</h2>
+
+<p>The lab makes three separate data sets. Each has one job. Mixing them up is the most common mistake in all of ML.</p>
+
+<table>
+<tr><th>Set</th><th>Size in Lab 1</th><th>Job</th><th>Analogy</th></tr>
+<tr><td><b>Training</b></td><td>9</td><td>choose the weights $\mathbf{w}$</td><td>homework you study from</td></tr>
+<tr><td><b>Validation</b></td><td>100</td><td>choose the hyperparameters ($M$, $\lambda$)</td><td>practice exams, to decide how to study</td></tr>
+<tr><td><b>Test</b></td><td>100</td><td>report the final score, once</td><td>the real exam</td></tr>
+</table>
+
+<p>Why not score on the training set? A student who memorizes the homework answers gets 100% on the homework. That says nothing about the exam. Same for a model.</p>
+
+<p>Why not use the test set to pick $M$? Then you would be tuning to the exam. Your final score would be too optimistic. The test set must stay <b>untouched until the very end</b>.</p>
+
+<p>The average error a model makes on brand-new data is called the <b>generalization error</b>. It is what we truly care about. The validation and test errors are our estimates of it.</p>
+
+<div class="box"><span class="label">Note on sizes</span>
+<p>Only 9 training points is tiny on purpose. Small training sets make overfitting easy to see. The 100-point validation and test sets are large so their error estimates are reliable.</p></div>
+
+<!-- 8 -->
+<h2><span class="num">8</span>Overfitting and underfitting</h2>
+
+<p>This is the heart of the lab. Here are three of the eight trained models.</p>
+
+<figure><img src="figs/fits_M.png"><figcaption>Green: the trained predictor. Dashed: the truth. M = 1 cannot bend. M = 3 tracks the wave. M = 8 goes through every orange dot, and wiggles to do it (see near x = 0.9).</figcaption></figure>
+
+<h3>What happens as M grows</h3>
+<ul>
+  <li><b>Training error always falls</b> (or stays flat). A bigger model contains every smaller one, so it can never fit the training dots worse.</li>
+  <li>At $M = 8$ there are <b>9 weights and 9 points</b>. A degree-8 polynomial can pass through any 9 points exactly. Training error hits (almost) zero. The model has memorized the noise.</li>
+  <li><b>Validation error falls, then rises.</b> First the extra capacity helps it follow the wave. Past some point, the extra capacity only chases noise, which does not repeat in new data.</li>
+</ul>
+
+<figure><img src="figs/rmse_M.png"><figcaption>Demo numbers. Orange (training) falls all the way to ~0. Blue (validation) drops sharply at M = 3, is flat-ish through M = 6, then climbs. Dashed: the error of the perfect predictor, ≈ 0.21. Note the log scale on the y-axis.</figcaption></figure>
+
+<h3>How to name the regions</h3>
+<table>
+<tr><th>Region</th><th>Signature on the plot</th><th>Demo</th></tr>
+<tr><td><b>Underfitting</b></td><td>training AND validation errors both high, close together</td><td>M = 1, 2</td></tr>
+<tr><td><b>Optimal capacity</b></td><td>validation error at or near its lowest</td><td>M = 3 – 6</td></tr>
+<tr><td><b>Overfitting</b></td><td>training error very low, validation error rising; big gap between them</td><td>M = 7, 8</td></tr>
+</table>
+<p>The <b>gap</b> between training and validation error is the best single clue. Small gap + high error = underfit. Big gap = overfit.</p>
+
+<h3>The weights tell the same story</h3>
+<table>
+<tr><th>M</th><th>trained weights $w_0, w_1, \ldots$ (demo)</th></tr>
+<tr><td>1</td><td>0.57, −1.27</td></tr>
+<tr><td>3</td><td>0.05, 9.67, −31.2, 21.7</td></tr>
+<tr><td>8</td><td>0.13, 5.14, 27.5, −554, 3212, −9160, 13512, −9859, 2817</td></tr>
+</table>
+<p>At $M = 8$ the weights are in the thousands, with alternating signs. Huge terms nearly cancel each other. Tiny changes in the data would swing the curve wildly. <b>Huge weights are a fingerprint of overfitting.</b> This observation motivates the next section.</p>
+
+<h3>"What do you notice about the $f_{opt}$ line?"</h3>
+<p>The lab asks this. Three things:</p>
+<ol>
+  <li>It sits at about 0.2, which is the noise's standard deviation. It is the <b>noise floor</b>.</li>
+  <li>No trained model's validation error goes below it (apart from luck). Even the best model sits a little above.</li>
+  <li>Training error <i>can</i> go below it. That is a warning sign, not a success: it means the model is fitting noise.</li>
+</ol>
+
+<div class="lab"><b>Lab link:</b> one figure per $M$ (8 figures) showing curve, truth, and both point sets in different colours. Then one figure of training and validation RMSE vs $M$, with the $f_{opt}$ line. Then name the three regions and explain why.</div>
+
+<!-- 9 -->
+<h2><span class="num">9</span>Regularization: the second knob</h2>
+
+<p>Changing $M$ is a coarse knob. It jumps. <b>Regularization</b> gives a smooth knob. You keep the big model ($M = 8$), but you <b>charge a fee for big weights</b>.</p>
+
+<h3>The new cost</h3>
+$$\bar C(\mathbf{w}) = \underbrace{\frac{1}{N}\sum_{i=1}^{N}\big(f(x^{(i)}) - t^{(i)}\big)^2}_{\text{fit the data}} \; + \; \underbrace{\lambda \left(w_1^2 + w_2^2 + \cdots + w_M^2\right)}_{\text{keep weights small}}$$
+<ul>
+  <li>The penalty is the sum of squared weights. That is the squared "L2 length" of the weight vector, hence <b>L2 regularization</b>. Statisticians call it <b>ridge regression</b>.</li>
+  <li>$\lambda$ (lambda) sets the price. It is a <b>hyperparameter</b>.</li>
+  <li>$w_0$ is <b>not</b> penalized. It only shifts the curve up or down. It does not add wiggle.</li>
+</ul>
+
+<p>Training now balances two wishes: fit the dots, and keep weights small. Small weights mean gentle curves. So:</p>
+<ul>
+  <li><b>Small λ</b> (like $10^{-14}$): the fee is almost zero. Same as plain $M = 8$. <b>Overfits.</b></li>
+  <li><b>Huge λ</b> (like $10^{2}$): the fee dominates. All weights get crushed toward 0. The curve goes flat. <b>Underfits.</b></li>
+  <li><b>Middle λ</b>: wiggles are too expensive, but following the wave is worth it. <b>Just right.</b></li>
+</ul>
+
+<div class="box warn"><span class="label">Direction flip</span>
+<p>With $M$: bigger = more capacity. With $\lambda$: bigger = <b>less</b> capacity. So the $\lambda$ plot is the $M$ plot mirrored. Overfitting is on the <b>left</b> (small λ). Underfitting is on the <b>right</b> (big λ).</p></div>
+
+<h3>The formula</h3>
+<p>Same bowl logic as before. Set the gradient to zero. The lecture gets:</p>
+$$\mathbf{w} = \left(X^TX + \tfrac{N}{2}B\right)^{-1}X^T\mathbf{t}, \qquad B = \text{diag}(0, 2\lambda, 2\lambda, \ldots, 2\lambda)$$
+<p>Simplify $\frac{N}{2}B$: it is $N\lambda$ times the identity matrix, except the top-left entry is 0 (so $w_0$ is not penalized). The only change from section 6 is <b>one extra matrix added before inverting</b>.</p>
+
+<h3>Why λ = 10<sup>i</sup> and a log axis?</h3>
+<p>λ's effect changes over many orders of magnitude. Going from $10^{-8}$ to $10^{-7}$ can matter as much as $10^{0}$ to $10^{1}$. So the lab tries 17 values, $10^{-14}, 10^{-13}, \ldots, 10^{2}$, and plots against $\log_{10}\lambda$, which is just the exponent $i$ from −14 to 2.</p>
+
+<figure><img src="figs/rmse_lam.png"><figcaption>Demo, M = 8 with regularization. Left: training ≈ 0, validation high (overfit). Middle (around 10⁻⁸ to 10⁻⁴): validation lowest. Right: both errors high and together (underfit).</figcaption></figure>
+
+<figure><img src="figs/fits_lam.png"><figcaption>The three λ values you must pick: one per region. Left is wiggly like plain M = 8. Middle is smooth. Right is almost a flat line.</figcaption></figure>
+
+<h3>The weights for λ₁, λ₂, λ₃ (the lab asks for these)</h3>
+<table>
+<tr><th>λ</th><th>weights $w_0 \ldots w_8$ (demo, standardized features)</th></tr>
+<tr><td>$10^{-14}$</td><td>−0.06, 1.7, 9.1, −183, 1047, −2945, 4298, −3111, 884</td></tr>
+<tr><td>$10^{-7}$</td><td>−0.06, 0.9, 5.9, −24, −1.2, 41, 1.8, −47, 23</td></tr>
+<tr><td>$10^{2}$</td><td>−0.06, −0.004, −0.003, −0.003, … ≈ 0</td></tr>
+</table>
+<p><b>Do they meet expectations? Yes.</b> Weights shrink as λ grows. At λ = 10² they are almost all zero, so the prediction is just $w_0$, a flat line. And $w_0$ stays fixed at −0.06: with standardized features, $w_0$ equals the average of the training targets, and it is never penalized.</p>
+
+<div class="lab"><b>Lab link:</b> train $M = 8$ with each of the 17 λ values. Plot training and validation RMSE vs $\log_{10}\lambda$. Name the regions. Pick λ₁ (overfit), λ₂ (best), λ₃ (underfit); plot each curve; report their weight vectors.</div>
+
+<!-- 10 -->
+<h2><span class="num">10</span>Standardization</h2>
+
+<p>Before regularized training, the lab says to <b>standardize</b> the features. Here is why.</p>
+
+<p>Our features are $x, x^2, \ldots, x^8$ with $x$ in [0, 1]. They live on very different scales. $x^8$ is tiny for most $x$ (0.5⁸ ≈ 0.004). To have any effect, its weight must be huge. But the penalty charges every weight the same price. So small-scale features get punished unfairly.</p>
+
+<p>The fix: rescale each feature so they are all comparable. For each feature column $j$:</p>
+$$x_j^{(st)} = \frac{x_j - \mu_j}{\sigma_j}$$
+<ul>
+  <li>$\mu_j$ = the mean of that column. Subtracting it <b>centres</b> the feature at 0.</li>
+  <li>$\sigma_j$ = its standard deviation. Dividing by it gives every feature <b>spread 1</b>.</li>
+</ul>
+<p>Now every feature is on the same footing, and the penalty is fair. Do <b>not</b> standardize the column of 1s. Add it after.</p>
+
+<div class="box warn"><span class="label">The rule people break</span>
+<p>Compute $\mu$ and $\sigma$ from the <b>training set only</b>. Then apply those <b>same</b> numbers to the validation and test sets. Never recompute them on validation or test data.</p>
+<p>Why: the model learned its weights in "training-set units". New data must be converted into the same units, or the weights mean nothing. In sklearn: <code>fit_transform</code> on training, <code>transform</code> on the rest.</p></div>
+
+<p>The lab lets you use sklearn's <code>StandardScaler</code> for this, and nothing else from sklearn. It uses $\frac{1}{N}$ in the standard deviation, same as the lecture. If you write it yourself in numpy, <code>X.mean(axis=0)</code> and <code>X.std(axis=0)</code> match it exactly.</p>
+
+<div class="lab"><b>Lab link:</b> standardize the 8 features, fit the scaler on training data, then train with each λ. The same scaler converts validation, test, and the dense $x$ grid you use to draw curves.</div>
+
+<!-- 11 -->
+<h2><span class="num">11</span>Pick the winner, test it once</h2>
+
+<p>You now have 8 + 17 = 25 trained models. The lab asks for the best one.</p>
+
+<p><b>The rule:</b> pick the model with the <b>lowest validation RMSE</b>. Not training RMSE (that always picks the biggest, most overfit model). Not test RMSE (that is cheating, see section 7).</p>
+
+<p>In the demo, the lowest validation RMSE is $M = 8$ with $\lambda = 10^{-7}$, at about 0.250. Plain $M = 5$ is a very close second (0.252). Either is a defensible answer if you explain it. A good tie-breaker when errors are nearly equal: prefer the simpler model.</p>
+
+<p>Then, <b>and only then</b>, compute that one model's RMSE on the test set. Demo: 0.242. Report it. It should sit close to the $f_{opt}$ floor (~0.2) and close to its validation RMSE. If it does, your model generalizes.</p>
+
+<h3>"How close are the trained predictors to $f_{opt}$?"</h3>
+<p>Answer with both kinds of evidence:</p>
+<ul>
+  <li><b>Pictures:</b> the best curves hug the dashed wave. The drift is largest near the edges ($x$ near 0 and 1), where there are fewer training points to hold the curve in place.</li>
+  <li><b>Numbers:</b> the best validation RMSE is only a little above the $f_{opt}$ validation RMSE. The gap is the price of learning from just 9 noisy points.</li>
+</ul>
+
+<h3>"Are the error plots consistent with the curve plots?"</h3>
+<p>They should be. Where the RMSE plot says "overfit", the curve plot shows wiggles through the orange dots. Where it says "underfit", the curve is too stiff. Where validation error is lowest, the curve looks most like the wave. Say this in the report, with one example of each.</p>
+
+<!-- 12 -->
+<h2><span class="num">12</span>Turning it into code</h2>
+
+<p>The lab grades your code on being <b>modular</b> (one function per job), <b>vectorized</b> (matrix operations, not loops over data points), and <b>commented</b>. You must write the training yourself.</p>
+
+<h3>A sensible set of functions</h3>
+<table>
+<tr><th>Function</th><th>Does</th></tr>
+<tr><td><code>make_data(seed)</code></td><td>builds train / valid / test $x$ and $t$</td></tr>
+<tr><td><code>poly_features(x, M)</code></td><td>returns columns $x, x^2, \ldots, x^M$</td></tr>
+<tr><td><code>add_bias(F)</code></td><td>puts the column of 1s in front</td></tr>
+<tr><td><code>train(X, t, lam=0)</code></td><td>solves $(X^TX + N\lambda D)\mathbf{w} = X^T\mathbf{t}$</td></tr>
+<tr><td><code>predict(X, w)</code></td><td>returns <code>X @ w</code></td></tr>
+<tr><td><code>rmse(y, t)</code></td><td><code>np.sqrt(np.mean((y - t)**2))</code></td></tr>
+<tr><td><code>plot_fit(...)</code></td><td>one curve figure (used 8 + 3 times)</td></tr>
+<tr><td><code>plot_errors(...)</code></td><td>one RMSE-vs-knob figure (used twice)</td></tr>
+</table>
+
+<h3>Vectorized, in miniature</h3>
+<pre># all powers at once: column k is x**k
+F = x[:, None] ** np.arange(1, M + 1)       # shape (N, M)
+X = np.column_stack([np.ones(len(x)), F])   # shape (N, M+1)
+
+# regularized least squares; lam = 0 gives the plain formula
+D = np.eye(M + 1); D[0, 0] = 0              # do not penalize w0
+w = np.linalg.solve(X.T @ X + len(t) * lam * D, X.T @ t)</pre>
+<p>These few lines are the whole learning part of the lab. The rest is looping over $M$ and $\lambda$, and plotting.</p>
+
+<div class="box warn"><span class="label">Bug in the lab's starter code</span>
+<p>The handout generates training targets with <code>np.random.randn(10)</code>, but $N = 9$. That makes 10 noise values for 9 points, and numpy will throw a shape error. Use <code>np.random.randn(N)</code>.</p></div>
+
+<div class="box"><span class="label">Other small gotchas</span>
+<ul>
+  <li>Call <code>np.random.seed(...)</code> <b>once</b>, before generating anything. Use your ID digits.</li>
+  <li>The lab's code makes validation noise before training noise. Keep that order, or your data changes.</li>
+  <li>The test set is not in the starter code. Make it the same way as validation: 100 evenly spaced $x$, fresh noise.</li>
+  <li>To draw smooth curves, predict on a dense grid, e.g. <code>np.linspace(0, 1, 400)</code>. With regularization, standardize that grid with the <b>training</b> scaler.</li>
+  <li>A log y-axis (<code>plt.yscale('log')</code>) makes the RMSE plots much easier to read, because training error drops to near 0.</li>
+</ul></div>
+
+<!-- 13 -->
+<h2><span class="num">13</span>What the report must contain</h2>
+
+<p>Every ask in the handout, as a checklist. Due <b>Oct 3, 11:59 pm</b>. Submit a PDF report, a <code>.py</code> file, and a short video explaining your work.</p>
+
+<table>
+<tr><th style="width:1.2em"></th><th>Item</th><th>Guide §</th></tr>
+<tr><td>☐</td><td>8 figures, one per $M = 1..8$: trained curve, $f_{opt}$, training points, validation points, all in different colours</td><td>8</td></tr>
+<tr><td>☐</td><td>Figure: training and validation RMSE vs $M$, plus the $f_{opt}$ validation RMSE line</td><td>8</td></tr>
+<tr><td>☐</td><td>Comment on the $f_{opt}$ line</td><td>8</td></tr>
+<tr><td>☐</td><td>Name the underfitting, overfitting and optimal regions of $M$, with reasons</td><td>8</td></tr>
+<tr><td>☐</td><td>Figure: training and validation RMSE vs $\log_{10}\lambda$, $i = -14 \ldots 2$, for $M = 8$</td><td>9</td></tr>
+<tr><td>☐</td><td>Name the three λ regions, with reasons</td><td>9</td></tr>
+<tr><td>☐</td><td>3 figures for λ₁ (overfit), λ₂ (optimal), λ₃ (underfit): curve, $f_{true}$, both point sets</td><td>9</td></tr>
+<tr><td>☐</td><td>Weight vectors for λ₁, λ₂, λ₃, and whether they match expectations</td><td>9</td></tr>
+<tr><td>☐</td><td>Best model overall, with reasons</td><td>11</td></tr>
+<tr><td>☐</td><td>Its test RMSE</td><td>11</td></tr>
+<tr><td>☐</td><td>Are the error plots consistent with the curve plots?</td><td>11</td></tr>
+<tr><td>☐</td><td>How close are the trained predictors to $f_{opt}$?</td><td>11</td></tr>
+<tr><td>☐</td><td>Code: modular, vectorized, commented, own training code</td><td>12</td></tr>
+</table>
+
+<p>The handout also says to read <b>Section 1.2 of Bishop</b> (free at bishopbook.com). It runs the same experiment. Now that you have this guide, it will read quickly.</p>
+
+<!-- 14 -->
+<h2><span class="num">14</span>Cheat sheet</h2>
+
+<table>
+<tr><th>Term</th><th>Plain meaning</th></tr>
+<tr><td>feature $x$</td><td>the input</td></tr>
+<tr><td>target $t$</td><td>the correct answer</td></tr>
+<tr><td>predictor $f$, prediction $y$</td><td>the learned rule, and its guess</td></tr>
+<tr><td>model</td><td>a family of possible rules, with knobs inside</td></tr>
+<tr><td>parameters $\mathbf{w}$</td><td>knobs set by training</td></tr>
+<tr><td>hyperparameters $M, \lambda$</td><td>knobs you set, chosen with the validation set</td></tr>
+<tr><td>capacity</td><td>how many shapes the model can draw</td></tr>
+<tr><td>loss / cost</td><td>how wrong one guess is / average over the set</td></tr>
+<tr><td>RMSE</td><td>square errors, average, square root; "typical miss"</td></tr>
+<tr><td>design matrix $X$</td><td>one row per example, a 1s column, then features</td></tr>
+<tr><td>noise $\epsilon$</td><td>random jitter nobody can predict</td></tr>
+<tr><td>$f_{opt}$</td><td>the best possible predictor; its error is the noise floor</td></tr>
+<tr><td>underfitting</td><td>too simple; both errors high</td></tr>
+<tr><td>overfitting</td><td>memorized noise; train error tiny, validation high</td></tr>
+<tr><td>regularization</td><td>a fee on big weights, to smooth the curve</td></tr>
+<tr><td>standardization</td><td>rescale each feature to mean 0, spread 1, using training stats</td></tr>
+<tr><td>generalization</td><td>doing well on new data</td></tr>
+</table>
+
+<h3>The only three formulas</h3>
+$$\mathbf{w} = (X^TX)^{-1}X^T\mathbf{t}$$
+$$\mathbf{w} = (X^TX + N\lambda D)^{-1}X^T\mathbf{t}, \quad D = \text{diag}(0,1,\ldots,1)$$
+$$\text{RMSE} = \sqrt{\tfrac{1}{N}\textstyle\sum (y^{(i)} - t^{(i)})^2}$$
+
+<h3>The picture to keep in your head</h3>
+<p>Training error: always down as capacity goes up. Validation error: a U. Bottom of the U = best model. Left of it = underfit. Right of it = overfit. For λ, flip left and right.</p>
+
+<!-- 15 -->
+<h2><span class="num">15</span>Check yourself</h2>
+<p>Cover the answers. If you can say each one out loud, you are ready for the lab.</p>
+
+<p class="q">1. Why does training error never go up when M increases?</p>
+<p class="a">A bigger polynomial includes every smaller one (set the extra weights to 0). So its best fit can only be as good or better.</p>
+
+<p class="q">2. Why does M = 8 give almost zero training error with 9 points?</p>
+<p class="a">It has 9 weights. A degree-8 polynomial can pass exactly through any 9 points with different x values.</p>
+
+<p class="q">3. Why can't validation error go (reliably) below the f<sub>opt</sub> line?</p>
+<p class="a">The remaining error is random noise. No function of x can predict it. f<sub>opt</sub> already makes only the noise error.</p>
+
+<p class="q">4. Where is overfitting on the λ plot: left or right?</p>
+<p class="a">Left. Small λ means almost no penalty, so M = 8 behaves like it did without regularization.</p>
+
+<p class="q">5. Why isn't w<sub>0</sub> penalized?</p>
+<p class="a">It only moves the curve up or down. It adds no wiggle, so there is no reason to shrink it.</p>
+
+<p class="q">6. Why compute μ and σ on training data only?</p>
+<p class="a">The weights were learned in training-set units. Other data must be converted with the same numbers. Using other data's stats would also leak information from outside the training set.</p>
+
+<p class="q">7. You have 25 models. Which set do you use to pick one? Which set to report its score?</p>
+<p class="a">Pick with validation. Report on test, once.</p>
+
+<p class="q">8. What does a big gap between training and validation RMSE tell you?</p>
+<p class="a">Overfitting. The model does much better on data it has seen than on data it has not.</p>
+
+<p class="q">9. Why plot against log<sub>10</sub>λ instead of λ?</p>
+<p class="a">λ spans 10⁻¹⁴ to 10². On a normal axis, 16 of the 17 points would be squashed against zero.</p>
+
+<p class="q">10. What is wrong with the lab's <code>randn(10)</code>?</p>
+<p class="a">N = 9. You need 9 noise values. Use <code>randn(N)</code>.</p>
+
+<script>
+renderMathInElement(document.body, {delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}], throwOnError:false});
+</script>
+</body>
+</html>

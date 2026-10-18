@@ -85,3 +85,17 @@ Worked "What must work by April (baseline), and what is stretch?" (issue #8) wit
 - Draft five-module proposal posted on issue #10 (modules 3–5: rhythm/tempo, superposition engine, ML). Not decided yet.
 
 **Next action:** read the module draft on github.com/omnisaf/capstone-4oi6a/issues/10, then send it to the group for the Sep 27 report.
+
+## 2026-09-27 — report sections, module 4, figures
+- Reviewed the intro (II.2–3). Framing is right; part 3 misses the superposition gap. Abstract still pitches genre → colour via ML.
+- Wrote II.(5)+(6) merged, II.(7), and his module *Superposition of Inputs and Latency Optimization*, with lettered sources [a]–[y]. → [[drafts/proposal-sections-2026-09-27]]
+- 7 figures (SVG + PNG) in `drafts/figures/`. Rebuild with `python3 make_figs.py && ./render.sh`.
+- Non-baseline features are now called **add-ons** (not "stretch").
+- ESP preset box idea parked → [[idea-esp-preset-box]]. Laptop is the host.
+
+**Next action:** paste the two blocks into the report, drop in Figure 1, and send the review notes to the group.
+- (later) v2 of the sections file: II.(1) added, module 4 cut to ~630 words with general math, plain walkthrough added, all sources re-lettered [a]–[w] in reading order. Motivation slide (2-min script in speaker notes): https://claude.ai/artifact/1wPCkxMuJVKh4bKyAMpUFr
+
+## 2026-10-08 — Oct 30 prototype day backlogged
+- Halloween event Oct 30 (he runs the 2nd secret stage) = mini prototype day: 2 Resonnce heads (or 2 rented), laptop → DMX, line-in from the mixer, song-to-colour presets. → [[idea-oct30-prototype-day]]
+- To do, not started: revisit tickets and Wayfinder, map the full-year plan, find a clearer way to explain it to the group. Added to [[§ Next]] loop 10, item 5.

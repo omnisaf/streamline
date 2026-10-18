@@ -91,7 +91,7 @@ Sun Oct 4. Also note Sat Oct 3 is a double-deadline night, so Sunday starts slow
 | Date | What |
 |---|---|
 | Fri Oct 9 | Evening/night: birthday party. |
-| Sat Oct 10 | Night: **Overmono, Toronto.** Keep it — the midterm is behind you. |
+| Sat Oct 10 | Going home. Not going to Overmono. Quick wins, then A1s. |
 | Sun Oct 11 | Capstone peer feedback due (should already be done). |
 | Tue Oct 13 | Capstone build-planning session (target). |
 | **Wed Oct 14** | **Summer music course deferred exam, 1:00 pm.** |

@@ -25,6 +25,13 @@ The outline says Monday is virtual — the newer schedule wins. Thursday room wa
 **What that means:** **no final exam.** This course is won by steady work across the term, and
 40% rides on one group build. Nov 19 → Nov 24 → Dec 8 → Dec 10 is the crunch stretch.
 
+## Midterm 1 — Mon Oct 20 (format, from the slide he shared 2026-10-17)
+- 1 hour. Class average is usually 80–85%.
+- **Q1:** short answers, 3–4 min each. Should be straightforward.
+- **Q2 (like A1):** system modelling (gear systems), frequency domain, state-space conversion, discretization.
+- **Q3:** PID short answers. "Hole placements" on the slide (likely *pole* placement). First part of L11: how to discretize a PID (numerical estimation).
+- Prep: `math-review/math-review-4SL4-4SS3.pdf` covers state space, Laplace, Euler. Not yet covered: gears, frequency domain, PID, pole placement. L10 and L11 are not in the vault yet.
+
 ## Schedule of topics
 Modelling (Lagrangian, state space) → model programming → control theory → PID tuning →
 signal conditioning → estimation, Bayesian filters → **Kalman filter** → ML as function
